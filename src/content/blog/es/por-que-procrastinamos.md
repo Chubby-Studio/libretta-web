@@ -28,6 +28,8 @@ sources:
     url: https://www.socmot.uni-konstanz.de/publications/implementation-intentions-and-goal-achievement-meta-analysis-effects-and-processes
   - title: "Lieberman y otros (2007), Psychological Science: ponerle nombre a lo que sientes"
     url: https://pubmed.ncbi.nlm.nih.gov/17576282/
+  - title: "NHS: TDAH en adultos, síntomas y ayudas"
+    url: https://www.nhs.uk/conditions/adhd-adults/
 draft: true
 # focusKeyword: cómo dejar de procrastinar
 # scope: global
@@ -75,6 +77,22 @@ La impulsividad pesa, así que ponle obstáculos a la distracción: el móvil en
 ### 5. Perdónate el retraso de ayer
 
 Suena blando, pero se sigue de todo lo anterior: si lo que evitas es el malestar, culparte solo añade más, y más malestar es más ganas de evitarla. Ayer no lo hiciste; hoy toca el primer paso de dos minutos.
+
+## Procrastinar con TDAH: qué cambia
+
+Si tienes TDAH, o lo sospechas, todo lo anterior sirve, pero hay una diferencia de fondo: no te cuesta solo por cómo te hace sentir la tarea, sino porque organizar el tiempo y sostener la atención te cuesta más que a la mayoría. Entre los síntomas del TDAH en adultos, el servicio de salud británico (NHS) cita **distraerse con facilidad, tener dificultades para organizar el tiempo y costar terminar las tareas**.
+
+Por eso, con TDAH ayuda más la estructura de fuera que la fuerza de voluntad de dentro:
+
+| Qué suele fallar | Qué ayuda |
+|---|---|
+| Arrancar | Un primer paso de dos minutos, escrito o dicho, y empezar en el momento, no «luego» |
+| Saber por dónde ir | Partir la tarea en pasos visibles y tachar cada uno |
+| Seguir sin distraerte | Bloques cortos, el móvil fuera de la vista y una sola pestaña |
+| Acordarte de lo que dijiste que harías | Apuntarlo al instante, siempre en el mismo sitio |
+| Organizarte tú solo | Apoyarte en otra persona para planificar y estructurar las tareas, una de las ayudas en el trabajo que menciona el propio NHS |
+
+Y el punto 5 de arriba vale doble. Con TDAH, la culpa por lo que no hiciste ayer aparece a menudo, y es combustible para seguir evitándolo.
 
 ## Cuando la tarea es enorme o difusa
 

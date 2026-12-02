@@ -15,6 +15,8 @@ takeaways:
 faq:
   - q: "¿Es raro hablar solo?"
     a: "Es muy común y tiene una función: al decir algo en voz alta lo conviertes en frases, y eso deja ver los huecos. Con auriculares puestos, nadie lo nota."
+  - q: "¿Y si me quedo en blanco al empezar a hablar?"
+    a: Empieza diciendo la pregunta que tienes («lo que no sé es si…») o imagina que se lo explicas a alguien concreto. Dos o tres minutos bastan al principio.
   - q: "¿Pensar en voz alta sirve para decidir?"
     a: Sirve para ver con claridad las opciones y lo que te importa de cada una. La decisión la tomas tú, pero llegas con las ideas ordenadas.
   - q: "¿Qué hago con todo lo que grabo?"
@@ -64,6 +66,19 @@ Por eso pensar en voz alta necesita un sitio donde caer.
 5. **Guárdalas donde trabajas**, junto al resto del proyecto, no en una carpeta de audios que nunca vas a abrir.
 
 Yo pienso muchas cosas así, paseando con los AirPods. Para eso estamos haciendo Libretta: grabas el paseo, se transcribe y se ordena en tu iPhone, y la nota queda junto a las demás ideas del proyecto, en tu carpeta. Sin Libretta, una nota de voz y cinco minutos al volver para escribir esas tres líneas también funcionan.
+
+## Cómo pensar en voz alta si no te sale
+
+A mucha gente le da vergüenza o se queda en blanco en cuanto pulsa grabar. Es normal: hablar sin nadie delante no es natural al principio. Algunas formas de arrancar:
+
+- **Cuéntaselo a alguien concreto.** Imagina que le explicas el problema a una compañera que no sabe nada del proyecto. Tener un destinatario ordena más que hablar al aire.
+- **Empieza por la pregunta, en voz alta.** «Lo que no sé es si…» suele ser suficiente para que siga lo demás.
+- **Usa tres preguntas fijas** cuando no sepas qué decir: ¿qué sé seguro?, ¿qué no sé?, ¿qué haría si tuviera que decidir hoy?
+- **Acepta los silencios y lo desordenado.** Nadie va a escuchar esa grabación salvo tú, y lo que importa es lo que saques después en tres líneas.
+- **Empieza corto.** Dos o tres minutos al salir de una reunión, contándote qué te ha quedado. Cuando eso sea fácil, alarga.
+- **Si te bloqueas, escribe una frase y léela en voz alta.** Romper el silencio con algo ya escrito ayuda a seguir hablando.
+
+Al cabo de unos días deja de parecer raro. Es la misma explicación que le darías a alguien en un café, solo que la otra persona eres tú.
 
 ## Cuándo no conviene
 

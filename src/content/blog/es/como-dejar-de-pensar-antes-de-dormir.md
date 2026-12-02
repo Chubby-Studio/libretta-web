@@ -17,6 +17,8 @@ faq:
     a: Porque es el primer momento del día sin estímulos. Lo que no has cerrado, sobre todo lo que tienes que hacer mañana, ocupa ese hueco.
   - q: "¿Sirve decirlo en voz alta en lugar de escribirlo?"
     a: El estudio usó escritura. Dictar una lista concreta saca las tareas de la cabeza de la misma manera, pero no hay datos que comparen las dos cosas.
+  - q: "¿Qué hago si me despierto de madrugada y no paro de pensar?"
+    a: Apunta en una palabra lo que te ronda y vuelve a intentarlo. Si a los 15 o 20 minutos sigues despierto, levántate, haz algo tranquilo fuera del dormitorio y vuelve solo cuando tengas sueño.
   - q: "¿Cuándo debería consultar a un médico?"
     a: Si cambiar tus hábitos no ayuda, si llevas meses durmiendo mal o si te afecta tanto que te cuesta llevar el día, consulta a tu médico.
 sources:
@@ -26,6 +28,10 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16942980/
   - title: "NHS: insomnio, qué hacer y cuándo pedir ayuda"
     url: https://www.nhs.uk/conditions/insomnia/
+  - title: "RACGP: terapia conductual breve para el insomnio en adultos (control de estímulos)"
+    url: https://www.racgp.org.au/clinical-resources/clinical-guidelines/handi/a-z/b/brief-behavioural-therapy-insomnia-in-adults
+  - title: "Stanford Health Care: control de estímulos en la terapia cognitivo-conductual del insomnio"
+    url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
 draft: true
 # focusKeyword: cómo dejar de pensar tanto antes de dormir
 # scope: global
@@ -62,6 +68,17 @@ La explicación que proponen los autores es sencilla: escribir lo pendiente lo s
 5. **Y si en la cama aparece algo nuevo**, apúntalo en una palabra y vuelve a la almohada. Mañana ya tendrá su sitio.
 
 Si escribir a esas horas te cuesta, dictarlo también saca la tarea de la cabeza. Puede ser una nota de voz en el móvil o una app como Libretta, la que estamos haciendo, que lo transcribe en tu dispositivo y lo deja por escrito para mañana. El estudio usó papel, eso sí; con voz no se ha medido.
+
+## ¿Y si te despiertas a las tres de la mañana pensando?
+
+Es el momento más traicionero: está oscuro, no puedes hacer nada con lo que te preocupa y todo parece más grave de lo que será a las nueve. Funciona la misma idea, en pequeño, y después una regla que usan los tratamientos de insomnio.
+
+1. **Apúntalo en una palabra** en la libreta de la mesilla o en una nota de voz muy corta, sin encender la luz grande. No es para resolverlo; es para que tu cabeza sepa que mañana estará ahí.
+2. **Vuelve a intentar dormir**, sin mirar la hora.
+3. **Si a los 15 o 20 minutos sigues despierto, levántate.** La guía del colegio de médicos de familia de Australia (RACGP) para el insomnio lo resume así: sal de la cama si no consigues dormir en ese tiempo, al acostarte o al despertarte de noche, y haz algo tranquilo que hayas decidido de antemano, como leer o escuchar música, fuera del dormitorio.
+4. **Vuelve a la cama solo cuando tengas sueño**, no solo cansancio. Stanford Health Care insiste en esa diferencia: el cansancio es falta de energía; el sueño es que se te cierran los ojos.
+
+Se llama control de estímulos y busca algo concreto: que la cama vuelva a significar dormir, no dar vueltas. **Quedarte tumbado peleando con la cabeza refuerza justo la asociación contraria.**
 
 ## Cuando lo que da vueltas no son tareas
 
