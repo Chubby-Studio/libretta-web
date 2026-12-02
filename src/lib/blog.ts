@@ -45,3 +45,27 @@ export async function blogLanguages(): Promise<string[]> {
 export async function translations(post: Post): Promise<Post[]> {
   return (await posts()).filter((p) => p.entry.data.key === post.entry.data.key);
 }
+
+// Words of the Markdown body, without code fences, markup or link targets. Scripts written
+// without spaces count by character, at the pace such text is read.
+export function wordCount(post: Post): number {
+  const text = (post.entry.body ?? "")
+    .replace(/```[\s\S]*?```/g, " ")
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/[#>*_`|~-]/g, " ");
+  const dense = text.match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}]/gu)?.length ?? 0;
+  const words = text.replace(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}]/gu, " ").split(/\s+/).filter(Boolean).length;
+  return words + Math.round(dense / 2);
+}
+
+export function readingMinutes(post: Post): number {
+  return Math.max(1, Math.round(wordCount(post) / 220));
+}
+
+// Up to `count` other posts of the language, the ones of the same category first.
+export async function related(post: Post, count = 3): Promise<Post[]> {
+  const others = (await postsIn(post.code)).filter((p) => p.slug !== post.slug);
+  const category = post.entry.data.category;
+  return [...others.filter((p) => category && p.entry.data.category === category), ...others.filter((p) => !category || p.entry.data.category !== category)].slice(0, count);
+}

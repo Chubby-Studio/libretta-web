@@ -1,11 +1,14 @@
 ---
 import { render } from "astro:content";
-import { getImage } from "astro:assets";
+import { getImage, Image } from "astro:assets";
 import Base from "../../../layouts/Base.astro";
 import Bar from "../../../components/Bar.astro";
+import PostMeta from "../../../components/PostMeta.astro";
 import { SITE, language, localized, routeParam, texts } from "../../../lib/i18n";
-import { posts, translations, type Post } from "../../../lib/blog";
+import { posts, readingMinutes, related, translations, wordCount, type Post } from "../../../lib/blog";
+import { author as authorOf } from "../../../lib/authors";
 import { breadcrumbs, organization } from "../../../lib/schema";
+import { appStoreURL } from "../../../lib/store";
 
 export async function getStaticPaths() {
   return (await posts()).map((post) => ({ params: { lang: routeParam(post.code), slug: post.slug }, props: { post } }));
@@ -14,35 +17,64 @@ export async function getStaticPaths() {
 const { post } = Astro.props as { post: Post };
 const { code, path, entry } = post;
 const t = texts(code);
-const { title, description, date, updated } = entry.data;
-const { Content } = await render(entry);
+const { title, description, date, updated, category, tags, takeaways, faq, sources } = entry.data;
+const { Content, headings } = await render(entry);
 const inLanguage = language(code).hreflang;
 const format = new Intl.DateTimeFormat(inLanguage, { dateStyle: "long", timeZone: "UTC" });
 const alternates = (await translations(post)).map((p) => ({ code: p.code, path: p.path }));
+const blogPath = localized(code, "blog/");
+const by = authorOf(entry.data.author, t.post_team);
+const minutes = readingMinutes(post);
+const more = await related(post);
+// The contents list only earns its place on a long post.
+const sections = headings.filter((h) => h.depth === 2);
+const contents = sections.length >= 3 ? sections : [];
+const revised = updated && updated.getTime() > date.getTime() ? updated : undefined;
 
 const cover = entry.data.image ? await getImage({ src: entry.data.image, width: 1200, format: "jpg" }) : undefined;
 const image = cover
   ? { src: cover.src, width: Number(cover.attributes.width), height: Number(cover.attributes.height), alt: entry.data.imageAlt ?? title }
   : undefined;
 
+const url = SITE + path;
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
+    organization,
     {
       "@type": "BlogPosting",
+      "@id": `${url}#article`,
       headline: title,
       description,
+      ...(takeaways.length ? { abstract: takeaways.join(" ") } : {}),
       inLanguage,
       datePublished: date.toISOString(),
       dateModified: (updated ?? date).toISOString(),
-      mainEntityOfPage: SITE + path,
-      image: SITE + (image?.src ?? `/assets/og/${code}.png`),
-      author: organization,
-      publisher: organization,
+      mainEntityOfPage: url,
+      url,
+      image: image
+        ? { "@type": "ImageObject", url: SITE + image.src, width: image.width, height: image.height, caption: image.alt }
+        : `${SITE}/assets/og/${code}.png`,
+      ...(category ? { articleSection: category } : {}),
+      ...(tags.length ? { keywords: tags.join(", ") } : {}),
+      wordCount: wordCount(post),
+      timeRequired: `PT${minutes}M`,
+      author: by.schema,
+      publisher: { "@id": organization["@id"] },
+      isPartOf: { "@type": "Blog", "@id": `${SITE}${blogPath}#blog`, name: `${t.blog} · Libretta`, url: SITE + blogPath },
+      ...(sources.length ? { citation: sources.map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url })) } : {}),
     },
+    ...(faq.length
+      ? [{
+          "@type": "FAQPage",
+          "@id": `${url}#faq`,
+          inLanguage,
+          mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+        }]
+      : []),
     breadcrumbs([
       { name: "Libretta", path: localized(code) },
-      { name: t.blog, path: localized(code, "blog/") },
+      { name: t.blog, path: blogPath },
       { name: title, path },
     ]),
   ],
@@ -59,14 +91,98 @@ const jsonLd = {
   image={image}
   published={date}
   modified={updated}
+  author={by.name}
+  section={category}
+  tags={tags}
   jsonLd={jsonLd}
 >
   <Bar code={code} />
 
   <article class="post">
-    <p class="label"><a href={localized(code, "blog/")}>{t.blog}</a> · <time datetime={date.toISOString()}>{format.format(date)}</time></p>
-    <h1>{title}</h1>
-    <Content />
-    <p class="all"><a href={localized(code, "blog/")}>{t.blog_all}</a></p>
+    <header>
+      <nav class="crumbs label" aria-label="Breadcrumb">
+        <ol>
+          <li><a href={localized(code)}>Libretta</a></li>
+          <li><a href={blogPath}>{t.blog}</a></li>
+          {category && <li aria-current="page">{category}</li>}
+        </ol>
+      </nav>
+      <h1>{title}</h1>
+      <p class="standfirst">{description}</p>
+      <p class="byline">
+        <span class="author">{by.name}{by.role && <span class="role">, {by.role}</span>}</span>
+        <PostMeta code={code} date={date} minutes={minutes} />
+        {revised && <span class="revised">{t.post_updated}: <time datetime={revised.toISOString()}>{format.format(revised)}</time></span>}
+      </p>
+    </header>
+
+    {entry.data.image && (
+      <figure class="cover">
+        <Image src={entry.data.image} alt={entry.data.imageAlt ?? ""} widths={[640, 960, 1280]} sizes="(min-width: 42rem) 40rem, 100vw" loading="eager" fetchpriority="high" />
+        {entry.data.imageCaption && <figcaption>{entry.data.imageCaption}</figcaption>}
+      </figure>
+    )}
+
+    {takeaways.length > 0 && (
+      <section class="takeaways" aria-labelledby="takeaways">
+        <h2 id="takeaways" class="label">{t.post_takeaways}</h2>
+        <ul>{takeaways.map((item) => <li>{item}</li>)}</ul>
+      </section>
+    )}
+
+    {contents.length > 0 && (
+      <nav class="toc" aria-labelledby="toc">
+        <h2 id="toc" class="label">{t.post_toc}</h2>
+        <ol>{contents.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+      </nav>
+    )}
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    {faq.length > 0 && (
+      <section class="faq" aria-labelledby="faq">
+        <h2 id="faq">{t.post_faq}</h2>
+        {faq.map((f) => (
+          <details>
+            <summary><h3>{f.q}</h3></summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </section>
+    )}
+
+    {sources.length > 0 && (
+      <section class="sources" aria-labelledby="sources">
+        <h2 id="sources" class="label">{t.post_sources}</h2>
+        <ol>{sources.map((s) => <li><a href={s.url} rel="noopener">{s.title}</a></li>)}</ol>
+      </section>
+    )}
+
+    <aside class="cta">
+      <img src="/assets/icon-512.png" alt="" width="56" height="56" loading="lazy">
+      <div>
+        <p set:html={t.home_lede} />
+        <p class="label">{appStoreURL ? <a href={appStoreURL}>{t.post_cta}</a> : <a href={localized(code)}>{t.post_cta}</a>} · {t.home_soon}</p>
+      </div>
+    </aside>
+
+    {more.length > 0 && (
+      <section class="related" aria-labelledby="related">
+        <h2 id="related" class="label">{t.post_related}</h2>
+        <ol class="posts">
+          {more.map((p) => (
+            <li>
+              <PostMeta code={code} date={p.entry.data.date} minutes={readingMinutes(p)} category={p.entry.data.category} />
+              <h3><a href={p.path}>{p.entry.data.title}</a></h3>
+              <p>{p.entry.data.description}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+
+    <p class="all"><a href={blogPath}>{t.blog_all}</a></p>
   </article>
 </Base>

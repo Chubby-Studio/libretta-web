@@ -1,8 +1,10 @@
 ---
+import { Image } from "astro:assets";
 import Base from "../../../layouts/Base.astro";
 import Bar from "../../../components/Bar.astro";
+import PostMeta from "../../../components/PostMeta.astro";
 import { SITE, language, localized, routeParam, codeFromParam, texts } from "../../../lib/i18n";
-import { blogLanguages, postsIn } from "../../../lib/blog";
+import { blogLanguages, postsIn, readingMinutes } from "../../../lib/blog";
 import { breadcrumbs, organization } from "../../../lib/schema";
 
 export async function getStaticPaths() {
@@ -12,20 +14,29 @@ export async function getStaticPaths() {
 const code = codeFromParam(Astro.params.lang);
 const t = texts(code);
 const list = await postsIn(code);
+const [first, ...rest] = list;
 const inLanguage = language(code).hreflang;
-const format = new Intl.DateTimeFormat(inLanguage, { dateStyle: "long", timeZone: "UTC" });
 const path = localized(code, "blog/");
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
+    organization,
     {
       "@type": "Blog",
+      "@id": `${SITE}${path}#blog`,
       name: `${t.blog} · Libretta`,
       description: t.blog_description,
       url: SITE + path,
       inLanguage,
-      publisher: organization,
-      blogPost: list.map((p) => ({ "@type": "BlogPosting", headline: p.entry.data.title, url: SITE + p.path, datePublished: p.entry.data.date.toISOString() })),
+      publisher: { "@id": organization["@id"] },
+      blogPost: list.map((p) => ({
+        "@type": "BlogPosting",
+        headline: p.entry.data.title,
+        description: p.entry.data.description,
+        url: SITE + p.path,
+        datePublished: p.entry.data.date.toISOString(),
+        dateModified: (p.entry.data.updated ?? p.entry.data.date).toISOString(),
+      })),
     },
     breadcrumbs([
       { name: "Libretta", path: localized(code) },
@@ -47,12 +58,25 @@ const jsonLd = {
 
   <article class="blog">
     <h1>{t.blog}</h1>
-    <p>{t.blog_description}</p>
+    <p class="standfirst">{t.blog_description}</p>
+
+    {first && (
+      <section class="featured">
+        {first.entry.data.image && (
+          <a href={first.path} tabindex="-1" aria-hidden="true">
+            <Image src={first.entry.data.image} alt="" widths={[640, 960, 1280]} sizes="(min-width: 42rem) 40rem, 100vw" loading="eager" fetchpriority="high" />
+          </a>
+        )}
+        <PostMeta code={code} date={first.entry.data.date} minutes={readingMinutes(first)} category={first.entry.data.category} />
+        <h2><a href={first.path}>{first.entry.data.title}</a></h2>
+        <p>{first.entry.data.description}</p>
+      </section>
+    )}
 
     <ol class="posts">
-      {list.map((p) => (
+      {rest.map((p) => (
         <li>
-          <time class="label" datetime={p.entry.data.date.toISOString()}>{format.format(p.entry.data.date)}</time>
+          <PostMeta code={code} date={p.entry.data.date} minutes={readingMinutes(p)} category={p.entry.data.category} />
           <h2><a href={p.path}>{p.entry.data.title}</a></h2>
           <p>{p.entry.data.description}</p>
         </li>

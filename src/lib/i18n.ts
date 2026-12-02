@@ -73,6 +73,15 @@ export interface Texts {
   blog: string;
   blog_description: string;
   blog_all: string;
+  post_takeaways: string;
+  post_toc: string;
+  post_faq: string;
+  post_sources: string;
+  post_updated: string;
+  post_reading: string;
+  post_related: string;
+  post_team: string;
+  post_cta: string;
   notice_link: string;
   notice_close: string;
   cookie_text: string;

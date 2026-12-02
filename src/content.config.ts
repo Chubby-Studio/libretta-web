@@ -15,8 +15,19 @@ const blog = defineCollection({
       updated: z.coerce.date().optional(),
       image: image().optional(),
       imageAlt: z.string().optional(),
+      imageCaption: z.string().optional(),
+      category: z.string().optional(),
+      tags: z.array(z.string()).default([]),
+      // An id of src/lib/authors.ts. Without it the post is signed by the team.
+      author: z.string().optional(),
+      // The answer first: two to four sentences a reader, or an assistant, can quote on their own.
+      takeaways: z.array(z.string()).default([]),
+      faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+      sources: z.array(z.object({ title: z.string(), url: z.string().url() })).default([]),
       draft: z.boolean().default(false),
-    }),
+    })
+      // A cover without a description is invisible to screen readers, image search and assistants.
+      .refine((post) => !post.image || post.imageAlt, { message: "A post with `image` needs `imageAlt`", path: ["imageAlt"] }),
 });
 
 export const collections = { blog };

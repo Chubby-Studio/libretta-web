@@ -1,0 +1,15 @@
+---
+// The small line over a post: category, date and reading time.
+import { language, texts } from "../lib/i18n";
+
+interface Props {
+  code: string;
+  date: Date;
+  minutes: number;
+  category?: string;
+}
+
+const { code, date, minutes, category } = Astro.props;
+const format = new Intl.DateTimeFormat(language(code).hreflang, { dateStyle: "long", timeZone: "UTC" });
+---
+<span class="meta label">{category && <span class="category">{category}</span>}<time datetime={date.toISOString()}>{format.format(date)}</time><span>{texts(code).post_reading.replace("{n}", String(minutes))}</span></span>

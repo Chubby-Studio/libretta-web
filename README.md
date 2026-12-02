@@ -26,18 +26,37 @@ npm run build     # la web publicada, en dist/
 ```markdown
 ---
 key: grabar-reuniones          # igual en todas sus traducciones
-title: Graba una reunión sin perderte la conversación
-description: Una o dos frases para Google y las redes.
+title: Cómo grabar una reunión sin perderte la conversación
+description: Una o dos frases para Google y las redes. También es la entradilla del artículo.
 date: 2026-11-23
-updated: 2026-12-01            # opcional
-image: ./portada.jpg           # opcional, imagen para redes y datos estructurados
-imageAlt: Descripción de la imagen
+updated: 2026-12-01            # opcional; se muestra y va a los datos estructurados
+image: ./portada.png           # opcional, portada, imagen para redes y datos estructurados
+imageAlt: Qué se ve en la imagen   # obligatorio si hay `image`
+imageCaption: Pie de la portada    # opcional
+category: Reuniones            # opcional, una sola
+tags: [grabar reuniones, transcripción]
+author: nombre                 # opcional, un id de src/lib/authors.ts; sin él firma el equipo
+takeaways:                     # «En resumen»: la respuesta, citable sin leer el resto
+  - Una frase completa que se entienda sola.
+faq:                           # «Preguntas frecuentes», con datos FAQPage
+  - q: ¿Pregunta tal como la escribiría alguien?
+    a: Respuesta en una o dos frases.
+sources:                       # «Fuentes», con `citation` en los datos estructurados
+  - title: Nombre de la fuente
+    url: https://example.com/
 draft: true                    # se ve en `npm run dev`, nunca se publica
 ---
 ```
 
-El blog de un idioma, su RSS (`/<idioma>/blog/rss.xml`) y su enlace en el pie aparecen solo cuando ese idioma tiene algún artículo publicado.
+El cuerpo es Markdown normal. Los bloques salen de cómo se escribe:
+
+- `## Título` abre una sección; con tres o más aparece el índice «En este artículo».
+- `> Una frase` es una cita destacada. `> **Nota:** texto` (una cita que empieza en negrita) es un aviso en caja.
+- `![Texto alternativo](./imagen.png)` y, en la línea siguiente, `*Pie de la imagen*`.
+- Las tablas, listas y bloques de código de Markdown tienen su estilo.
+
+El blog de un idioma, su RSS (`/<idioma>/blog/rss.xml`) y su enlace en el pie aparecen solo cuando ese idioma tiene algún artículo publicado. `DRAFTS=1 npm run build` compila también los borradores.
 
 ## SEO
 
-Cada página lleva canonical, el título de la portada alineado con el nombre de la ficha (`home_title`), imagen para redes en su idioma, hreflang recíproco con x-default (en un artículo, solo hacia las traducciones que existen), título, descripción y Open Graph propios, y datos estructurados (Organization, WebSite y SoftwareApplication en la portada; Blog, BlogPosting y BreadcrumbList en el blog). `sitemap.xml` incluye las alternativas de idioma y `robots.txt` lo anuncia. No hay redirección automática por idioma: si el navegador pide otro idioma en el que existe la página, se ofrece con un aviso abajo, y la elección se guarda.
+Cada página lleva canonical, el título de la portada alineado con el nombre de la ficha (`home_title`), imagen para redes en su idioma, hreflang recíproco con x-default (en un artículo, solo hacia las traducciones que existen), título, descripción y Open Graph propios, y datos estructurados (Organization, WebSite y SoftwareApplication en la portada; Blog, BlogPosting con autor, sección, palabras y fuentes, FAQPage y BreadcrumbList en el blog). `/llms.txt` resume la web y lista los artículos para los asistentes. `sitemap.xml` incluye las alternativas de idioma y `robots.txt` lo anuncia. No hay redirección automática por idioma: si el navegador pide otro idioma en el que existe la página, se ofrece con un aviso abajo, y la elección se guarda.
