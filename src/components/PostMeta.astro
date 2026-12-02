@@ -1,14 +1,12 @@
 ---
-// The small line over a post in a list: its category, date and reading time.
-import { readingMinutes, shortDate, type Post } from "../lib/blog";
-import { texts } from "../lib/i18n";
+// The small line over a post in a list: a square in the colour of its head, its category and date.
+import { shortDate, type Post } from "../lib/blog";
 
 interface Props {
   post: Post;
 }
 
 const { post } = Astro.props;
-const { code } = post;
 const { date, category } = post.entry.data;
 ---
-<span class="meta">{category && <span class="category">{category}</span>}<time datetime={date.toISOString()}>{shortDate(code, date)}</time><span>{texts(code).post_reading.replace("{n}", String(readingMinutes(post)))}</span></span>
+<span class="meta">{category && <span class="category">{category}</span>}<time datetime={date.toISOString()}>{shortDate(post.code, date)}</time></span>

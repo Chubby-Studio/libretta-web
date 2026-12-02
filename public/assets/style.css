@@ -394,7 +394,7 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 /* On a dark page black meets black: a hairline keeps the black head and bands apart from it. */
 @media (prefers-color-scheme: dark) {
   .opening.head-wave { border-bottom: 1px solid #2C2C2E; }
-  .featured.head-wave, .posts li.head-wave { box-shadow: inset 0 0 0 1px #2C2C2E; }
+  .featured.head-wave { box-shadow: inset 0 0 0 1px #2C2C2E; }
 }
 
 /* The post: the same white page after every head. */
@@ -415,9 +415,6 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
   .takeaways.across ul:has(> li:nth-child(4)) { grid-template-columns: repeat(2, 1fr); }
 }
 
-.meta { display: flex; flex-wrap: wrap; gap: 0 0.55rem; font-stretch: 75%; font-weight: 500; font-size: 0.9375rem; font-variant-numeric: tabular-nums; color: var(--fg-3, var(--grey-500)); }
-.meta > * + *::before { content: "·"; margin-inline-end: 0.55rem; }
-.meta .category { color: var(--fg-2, var(--grey-700)); }
 
 /* The cover runs the width of the sheet; under it, the caption and that it was made with AI. */
 .post .cover { grid-column: 1 / -1; margin: 0; }
@@ -503,110 +500,111 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .signature .name a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--voice); }
 .signature .role, .profile .role { font-weight: 400; color: var(--grey-500); }
 
-/* The app: at the end, the orange field with the notebook drawn in white line; in the middle of a
-   long post, a band ruled in ink. */
-.cta.field { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin: 3rem 0 0; padding: 1.75rem; background: var(--field); color: #0A0A0A; }
-.cta.field .piece { display: block; width: 100%; max-width: 18rem; height: auto; justify-self: center; }
-@media (min-width: 40rem) {
-  .cta.field { grid-template-columns: 1fr 13rem; align-items: center; }
-  .cta.field .piece { max-width: none; }
+/* The launch list. One control, the email and its button in a single pill, under a title that
+   says what happens. At the end, the orange field with the notebook in white line; in the middle of
+   a long post, the grey of a form. Text on orange is ink, never white. */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.cta { color: #0A0A0A; }
+.cta .cta-title { margin: 0; color: inherit; font-weight: 600; letter-spacing: -0.03em; line-height: 1.05; text-wrap: balance; }
+.cta .cta-lede { margin: 1rem 0 0; max-width: 30rem; font-size: 1.125rem; line-height: 1.45; text-wrap: pretty; }
+.cta-lede strong { color: inherit; font-weight: 600; }
+.cta-lede mark { background: none; color: inherit; padding: 0; }
+
+.cta.is-end { display: grid; gap: 2rem; margin: 3rem 0 0; padding: clamp(1.75rem, 5vw, 3.5rem); background: var(--field); }
+.cta.is-end .cta-title { font-size: clamp(2rem, 4.4vw, 2.75rem); max-width: 14ch; }
+.cta.is-end .piece { display: block; width: 100%; max-width: 16rem; height: auto; justify-self: center; }
+@media (min-width: 46rem) {
+  .cta.is-end { grid-template-columns: 1fr 15rem; align-items: center; gap: 3rem; }
+  .cta.is-end .piece { max-width: none; }
 }
-.cta .lede { margin: 0; font-size: 1.3125rem; line-height: 1.35; letter-spacing: -0.01em; }
-.cta.field .lede, .cta.field .lede strong { color: #0A0A0A; }
-.cta.field mark { background: #0A0A0A; color: #FFFFFF; }
-.cta .go { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin: 1.25rem 0 0; font-stretch: 75%; font-weight: 500; font-size: 0.9375rem; }
-.cta .button, .signup button { transition: scale 0.15s ease-out; }
-.cta .button:active, .signup button:active:not(:disabled) { scale: 0.96; }
-.cta .button { display: inline-block; font-stretch: 100%; font-weight: 600; font-size: 1rem; text-decoration: none; border-radius: 999px; padding: 0.6rem 1.25rem; }
-.cta.field .button { background: #0A0A0A; color: #FFFFFF; }
-.cta.field .go span { color: #0A0A0A; }
-.cta.band { margin: 4rem 0; padding: 1.25rem 0 1.4rem; border-block: 1px solid var(--ink); }
-.cta.band .lede { font-size: 1.0625rem; color: var(--grey-700); }
-.cta.band .button { background: var(--voice); color: #0A0A0A; }
-.cta.band .go span { color: var(--grey-500); }
+.cta.is-mid { margin: 4.5rem 0; padding: 1.5rem 1.75rem 1.6rem; background: var(--niebla); color: var(--ink); }
+.cta.is-mid .cta-title { font-size: 1.375rem; color: var(--ink); letter-spacing: -0.02em; }
 
-.signup { margin-top: 1.25rem; }
-.cta.band .signup { margin-top: 0; }
-.signup label { display: block; font-weight: 600; font-size: 1.125rem; letter-spacing: -0.01em; margin-bottom: 0.5rem; color: var(--ink); }
-.cta.field .signup label { color: #0A0A0A; }
-.signup > div { display: flex; flex-wrap: wrap; align-items: end; gap: 0.75rem 1rem; }
-/* The field is a line to write on, as on a form. */
-.signup input[type="email"] { flex: 1 1 13rem; min-width: 0; font: inherit; font-size: 1.0625rem; color: var(--ink); caret-color: var(--voice); background: transparent; border: 0; border-bottom: 1px solid var(--grey-500); border-radius: 0; padding: 0.45rem 0; }
-.signup input[type="email"]::placeholder { color: var(--grey-500); }
-.signup input[type="email"]:focus-visible { outline: none; border-bottom: 2px solid var(--voice); margin-bottom: -1px; }
-.cta.field .signup input[type="email"] { color: #0A0A0A; caret-color: #0A0A0A; border-bottom-color: #0A0A0A; }
-.cta.field .signup input[type="email"]::placeholder { color: rgb(10 10 10 / 0.6); }
-.cta.field .signup input[type="email"]:focus-visible { border-bottom-color: #0A0A0A; }
-.signup button { font: inherit; font-size: 1rem; font-weight: 600; border: 0; border-radius: 999px; padding: 0.6rem 1.25rem; cursor: pointer; background: var(--voice); color: #0A0A0A; }
-.cta.field .signup button { background: #0A0A0A; color: #FFFFFF; }
+/* The control: a white pill with the field and the button inside it. */
+.signup, .cta .go { margin: 1.75rem 0 0; }
+.cta.is-mid :is(.signup, .go) { margin-top: 1rem; }
+.signup .control { display: flex; align-items: center; gap: 0.25rem; max-width: 30rem; height: 3.5rem; padding: 0.3rem 0.3rem 0.3rem 1.25rem; background: #FFFFFF; border-radius: 999px; box-shadow: 0 0 0 1px rgb(10 10 10 / 0.08); transition: box-shadow 0.15s ease-out; }
+.cta.is-mid .signup .control { height: 3.25rem; }
+.signup .control:focus-within { box-shadow: 0 0 0 2px #0A0A0A; }
+.signup input[type="email"] { flex: 1; min-width: 0; height: 100%; font: inherit; font-size: 1.0625rem; color: #0A0A0A; caret-color: var(--voice); background: transparent; border: 0; padding: 0; outline: none; }
+.signup input[type="email"]::placeholder { color: #6B6B70; }
+.signup button, .cta .button { flex: none; display: inline-flex; align-items: center; justify-content: center; height: 2.9rem; padding: 0 1.4rem; border: 0; border-radius: 999px; font: inherit; font-size: 1rem; font-weight: 600; text-decoration: none; cursor: pointer; background: #0A0A0A; color: #FFFFFF; }
+.cta.is-mid .signup button { height: 2.65rem; background: var(--voice); color: #0A0A0A; }
+.cta .button { height: 3.25rem; padding: 0 1.75rem; }
+.cta.is-mid .button { height: 2.75rem; background: var(--voice); color: #0A0A0A; }
 .signup button:disabled { opacity: 0.6; cursor: default; }
-.signup .note { margin: 0.6rem 0 0; font-stretch: 75%; font-weight: 500; font-size: 0.875rem; color: var(--grey-500); }
+.signup button, .cta .button { transition: scale 0.15s ease-out; }
+.signup button:active:not(:disabled), .cta .button:active { scale: 0.96; }
+.cta .signup .note { margin: 0.75rem 0 0 1.25rem; font-size: 0.875rem; color: rgb(10 10 10 / 0.72); }
+.cta.is-mid .signup .note { color: var(--grey-500); }
 .signup .note a { color: inherit; }
-.cta.field .signup .note { color: rgb(10 10 10 / 0.7); }
-.signup.done > div, .signup.done label { display: none; }
-.signup.done .note { margin: 0; font-stretch: 100%; font-size: 1.0625rem; color: var(--ink); }
-.cta.field .signup.done .note { color: #0A0A0A; }
+.signup.done .control { display: none; }
+.signup.done .note { margin: 0; font-size: 1.125rem; color: inherit; }
+@media (prefers-color-scheme: dark) { .cta.is-mid .signup .control { box-shadow: none; } }
+@media (max-width: 30rem) {
+  .signup .control, .cta.is-mid .signup .control { height: auto; flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0; background: none; box-shadow: none; }
+  .signup input[type="email"] { flex: none; height: 3.25rem; padding: 0 1.25rem; background: #FFFFFF; border-radius: 999px; box-shadow: 0 0 0 1px rgb(10 10 10 / 0.08); }
+  .signup input[type="email"]:focus-visible { box-shadow: 0 0 0 2px #0A0A0A; }
+  .signup button, .cta.is-mid .signup button { flex: none; height: 3.25rem; }
+  .cta .signup .note { margin-inline-start: 0; }
+}
 
-.post .related { margin-top: 6rem; }
-/* After a post the related ones are a quiet list: the colour of their head is a small square. */
-.post .related .posts li { background: none; color: var(--grey-700); padding: 1.25rem 0; border-top: 1px solid var(--grey-300); box-shadow: none; --fg: var(--ink); --fg-2: var(--grey-700); --fg-3: var(--grey-500); }
-.post .related .posts li:last-child { border-bottom: 1px solid var(--grey-300); }
-.post .related .meta::before { content: ""; align-self: center; width: 0.625rem; height: 0.625rem; margin-inline-end: 0.55rem; background: var(--paper); box-shadow: inset 0 0 0 1px var(--grey-500); }
-.post .related .head-wave .meta::before { background: #0A0A0A; box-shadow: none; }
-.post .related .head-form .meta::before { background: var(--niebla); }
+.post .related { grid-column: 1 / -1; margin-top: 6rem; }
+.post > .cta.is-end, .post > .all { grid-column: 1 / -1; }
+.post > .cta.is-end { margin-top: 5rem; }
 .post .all, .listing .all { margin-top: 2.5rem; }
 
-/* Lists of posts: one band per post, in the material of its head, so the week reads at a glance. */
-.posts { list-style: none; padding: 0; margin: 0; }
-.posts li { display: grid; grid-template-columns: 1fr auto; gap: 1.25rem; align-items: start; margin: 0; padding: 1.25rem clamp(1rem, 2.5vw, 1.75rem) 1.4rem; background: var(--ground); color: var(--fg-2); }
-.posts li.head-scale + li.head-scale { border-top: 1px solid var(--grey-300); }
-.posts li.head-wave + li.head-wave { box-shadow: inset 0 1px 0 #3A3A3C; }
-.posts li.head-form + li.head-form { box-shadow: inset 0 1px 0 var(--grey-300); }
-.posts li.head-scale { padding-inline: 0; }
-.posts h2, .posts h3 { color: var(--fg); font-weight: 600; font-size: 1.25rem; letter-spacing: -0.018em; line-height: 1.25; margin: 0.35rem 0 0.4rem; text-wrap: balance; }
-.posts a, .featured h2 a { color: var(--fg); text-decoration: none; }
-.posts a:hover, .featured h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--voice); }
-.posts p { margin: 0; font-size: 1rem; line-height: 1.5; }
-.posts .thumb { display: block; width: 8rem; }
-.posts .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
-@media (max-width: 40rem) { .posts .thumb { width: 5.5rem; } .posts li { gap: 1rem; } }
-.posts.wide li { padding-block: 1.75rem; }
-@media (min-width: 52rem) {
-  .posts.wide li { grid-template-columns: 1fr 13rem; gap: 2.5rem; }
-  .posts.wide li > div { display: grid; grid-template-columns: 13rem 1fr; column-gap: 2.5rem; }
-  .posts.wide .meta { flex-direction: column; grid-row: span 2; gap: 0.1rem; }
-  .posts.wide .meta > * + *::before { content: none; }
-  .posts.wide h2 { font-size: 1.625rem; margin-top: 0; }
-  .posts.wide .thumb { width: 13rem; }
-}
+/* Lists of posts: a grid of covers with their title. Quiet on purpose: the only colour of a
+   post's head here is the square in its small line. */
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem; font-stretch: 75%; font-weight: 500; font-size: 0.875rem; font-variant-numeric: tabular-nums; color: var(--fg-3, var(--grey-500)); }
+.meta > * + *::before { content: "·"; margin-inline-end: 0.5rem; }
+.meta .category { color: var(--fg-2, var(--grey-700)); }
+.meta::before { content: ""; flex: none; width: 0.625rem; height: 0.625rem; margin-inline-end: 0.15rem; background: var(--paper); box-shadow: inset 0 0 0 1px var(--grey-500); }
+.head-wave > .meta::before, .head-wave .text > .meta::before { background: #0A0A0A; box-shadow: none; }
+.head-form > .meta::before, .head-form .text > .meta::before { background: var(--niebla); box-shadow: inset 0 0 0 1px var(--grey-300); }
+.featured.head-wave .meta::before { background: #FFFFFF; }
 
-/* The index of the blog: the title, the categories with the head each one opens in, the newest
-   post large in its material, then the rest. */
-.index .lead { gap: 1.25rem; padding-bottom: 2rem; }
+.posts { list-style: none; padding: 0; margin: 0; display: grid; gap: 3.5rem 2.5rem; }
+@media (min-width: 40rem) { .posts { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 64rem) { .posts { grid-template-columns: repeat(3, 1fr); } }
+.posts li { margin: 0; display: flex; flex-direction: column; gap: 0.6rem; --fg: var(--ink); --fg-2: var(--grey-700); --fg-3: var(--grey-500); }
+.posts .thumb { display: block; margin-bottom: 0.65rem; }
+.posts .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.posts :is(h2, h3) { margin: 0; color: var(--ink); font-weight: 600; font-size: 1.375rem; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+.posts p { margin: 0; color: var(--grey-700); font-size: 1rem; line-height: 1.5; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.posts a, .featured h2 a { color: inherit; text-decoration: none; }
+.posts li:hover :is(h2, h3) a, .featured:hover h2 a { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--voice); text-underline-offset: 0.15em; }
+
+/* The index: the title and the categories as one quiet line; the newest post large, alone in the
+   colour of its head; the rest in the grid; the launch list to close. */
+.index .lead { gap: 1rem; padding: 3.5rem 0 2rem; }
 .index h1 { font-size: clamp(3.5rem, 11vw, 6rem); }
 @media (min-width: 60rem) { .index .lead { grid-template-columns: 1fr; } }
-.sections { padding-bottom: 2.5rem; }
-.sections ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; padding: 0; margin: 0; }
-.sections li { margin: 0; display: flex; align-items: center; gap: 0.5rem; }
-.sections li::before { content: ""; width: 0.875rem; height: 0.875rem; background: var(--ground); box-shadow: inset 0 0 0 1px var(--grey-500); }
-.sections li.head-wave::before { box-shadow: none; }
-.sections a { color: var(--grey-700); font-size: 1.0625rem; text-decoration: none; }
+.sections { padding: 0 0 3rem; }
+.sections ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; padding: 0; margin: 0; }
+.sections li { margin: 0; }
+.sections a { color: var(--grey-500); font-size: 1rem; text-decoration: none; }
 .sections a:hover { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--voice); }
 
-.blog > .featured, .blog > .posts.wide { grid-column: 1 / -1; }
 .blog { padding-top: 0; }
-.featured { display: grid; gap: 1.5rem; margin: 0 0 0.5rem; padding: clamp(1rem, 2.5vw, 1.75rem); background: var(--ground); color: var(--fg-2); }
-.featured.head-scale { padding-inline: 0; border-top: 1px solid var(--ink); }
-.featured .photo img { display: block; width: 100%; height: auto; }
-.featured h2 { margin: 0.6rem 0 0.85rem; color: var(--fg); font-size: clamp(1.875rem, 4.4vw, 3rem); letter-spacing: -0.035em; line-height: 1.02; text-wrap: balance; }
-.featured p { margin: 0; font-size: 1.125rem; line-height: 1.5; }
+.blog > .featured, .blog > .more, .blog > .cta { grid-column: 1 / -1; }
+.featured { display: grid; gap: 1.75rem; padding: clamp(1.25rem, 3vw, 2.5rem); background: var(--ground); color: var(--fg-2); }
+.featured.head-scale { padding: 0; }
+.featured .photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.featured h2 { margin: 0.75rem 0 1rem; color: var(--fg); font-size: clamp(2rem, 4.4vw, 3.25rem); letter-spacing: -0.035em; line-height: 1.02; text-wrap: balance; }
+.featured p { margin: 0; max-width: 32rem; font-size: 1.125rem; line-height: 1.5; text-wrap: pretty; }
+.featured .byline { margin-top: 1.75rem; }
 @media (min-width: 52rem) {
-  .featured { grid-template-columns: 1.45fr 1fr; gap: 2.5rem; align-items: end; }
+  .featured { grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: center; }
 }
+.more { margin-top: 6rem; }
+.more > h2 { margin: 0 0 2rem; color: var(--ink); font-size: 2rem; letter-spacing: -0.03em; line-height: 1.1; }
+.blog > .cta.is-end { margin-top: 6rem; }
 
 /* Lists of posts: a category, a tag, an author. */
-.listing h1 { margin-top: 2.5rem; }
-.listing .standfirst { margin-bottom: 2.5rem; }
+.listing > .posts, .listing > .all { grid-column: 1 / -1; }
+.listing h1 { margin-top: 3.5rem; font-size: clamp(2.5rem, 7vw, 4rem); }
+.listing .standfirst { margin-bottom: 3.5rem; }
 .profile { display: grid; grid-template-columns: auto 1fr; gap: 0 1.25rem; align-items: center; margin-top: 2.5rem; }
 .profile img { width: 6rem; height: 6rem; }
 .profile h1 { margin: 0 0 0.25rem; font-size: clamp(2rem, 6vw, 2.75rem); }

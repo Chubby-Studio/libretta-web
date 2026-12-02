@@ -1,6 +1,9 @@
 ---
-// The app inside a post. At the end, the orange field with the notebook of the brand drawn in line;
-// in the middle of a long post, a ruled band. Both carry the launch-list form once Loops is set.
+// The call to join the launch list. At the end of a post and of the blog, the orange field with
+// the notebook drawn in white line: a title, one line on what Libretta is, the email field and
+// its button as one control, and the promise under it. In the middle of a long post, the same
+// control smaller, on the grey of a form. Until the Loops form is set, the control is a button to
+// the home page; once the app is out, to the App Store.
 import { Image } from "astro:assets";
 import notebook from "../assets/piezas/libreta.png";
 import { localized, texts } from "../lib/i18n";
@@ -17,14 +20,16 @@ const { code, source, compact = false } = Astro.props;
 const t = texts(code);
 const id = `signup-${compact ? "mid" : "end"}`;
 const form = signupURL && !appStoreURL;
+const title = form ? t.cta_title : appStoreURL ? t.post_cta : t.home_soon;
 ---
-<aside class:list={["cta", compact ? "band" : "field"]}>
-  <div class="cta-text">
-    {!compact && <p class="lede" set:html={t.home_lede} />}
+<aside class:list={["cta", compact ? "is-mid" : "is-end"]} aria-labelledby={`${id}-title`}>
+  <div class="cta-copy">
+    <h2 class="cta-title" id={`${id}-title`}>{title}</h2>
+    {!compact && <p class="cta-lede" set:html={t.home_lede} />}
     {form ? (
       <form class="signup" action={signupURL} method="post" data-done={t.cta_done} data-error={t.cta_error}>
-        <label for={id}>{t.cta_title}</label>
-        <div>
+        <div class="control">
+          <label class="sr-only" for={id}>{t.cta_email}</label>
           <input id={id} type="email" name="email" required autocomplete="email" placeholder={t.cta_email}>
           <input type="hidden" name="language" value={code}>
           <input type="hidden" name="source" value={source}>
@@ -33,11 +38,8 @@ const form = signupURL && !appStoreURL;
         <p class="note" role="status">{t.cta_note} <a href={localized(code, "privacy/")}>{t.privacy_link}</a></p>
       </form>
     ) : (
-      <>
-        {compact && <p class="lede" set:html={t.home_lede} />}
-        <p class="go"><a class="button" href={appStoreURL ?? localized(code)}>{t.post_cta}</a>{!appStoreURL && <span>{t.home_soon}</span>}</p>
-      </>
+      <p class="go"><a class="button" href={appStoreURL ?? localized(code)}>{t.post_cta}</a></p>
     )}
   </div>
-  {!compact && <Image class="piece" src={notebook} alt="" widths={[320, 640]} sizes="16rem" loading="lazy" />}
+  {!compact && <Image class="piece" src={notebook} alt="" widths={[320, 640]} sizes="18rem" loading="lazy" />}
 </aside>
