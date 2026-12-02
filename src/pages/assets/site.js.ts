@@ -133,6 +133,17 @@ export const GET: APIRoute = () => {
       .catch(function () { button.disabled = false; status.textContent = form.getAttribute("data-error"); });
   });
 
+  // The bar of the blog stays at the top: over the head it takes the head's colours, past it the page's.
+  var opening = document.querySelector(".opening");
+  if (document.querySelector("[data-page=post] header.bar, [data-page=blog] header.bar")) {
+    var past = function () {
+      var line = opening ? opening.offsetHeight - 68 : 8;
+      document.documentElement.classList.toggle("scrolled", scrollY > line);
+    };
+    addEventListener("scroll", past, { passive: true });
+    past();
+  }
+
   // The dial of a post: the needle follows the reading, the stations move to where their sections
   // really start, the one being read is marked, and where the reader stopped is kept for next time.
   var dial = document.querySelector("[data-dial]");
