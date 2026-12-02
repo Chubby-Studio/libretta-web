@@ -1,5 +1,8 @@
 ---
-// The app inside a post: the lede of the home and, once the launch list exists, an email form.
+// The app inside a post. At the end, the orange field with the notebook of the brand drawn in line;
+// in the middle of a long post, a ruled band. Both carry the launch-list form once Loops is set.
+import { Image } from "astro:assets";
+import notebook from "../assets/piezas/libreta.png";
 import { localized, texts } from "../lib/i18n";
 import { appStoreURL } from "../lib/store";
 import { signupURL } from "../lib/newsletter";
@@ -13,12 +16,12 @@ interface Props {
 const { code, source, compact = false } = Astro.props;
 const t = texts(code);
 const id = `signup-${compact ? "mid" : "end"}`;
+const form = signupURL && !appStoreURL;
 ---
-<aside class:list={["cta", { compact }]}>
-  <img src="/assets/icon-512.png" alt="" width="56" height="56" loading="lazy">
-  <div>
-    {!compact && <p set:html={t.home_lede} />}
-    {signupURL && !appStoreURL ? (
+<aside class:list={["cta", compact ? "band" : "field"]}>
+  <div class="cta-text">
+    {!compact && <p class="lede" set:html={t.home_lede} />}
+    {form ? (
       <form class="signup" action={signupURL} method="post" data-done={t.cta_done} data-error={t.cta_error}>
         <label for={id}>{t.cta_title}</label>
         <div>
@@ -27,13 +30,14 @@ const id = `signup-${compact ? "mid" : "end"}`;
           <input type="hidden" name="source" value={source}>
           <button type="submit">{t.cta_button}</button>
         </div>
-        <p class="label" role="status">{t.cta_note} <a href={localized(code, "privacy/")}>{t.privacy_link}</a></p>
+        <p class="note" role="status">{t.cta_note} <a href={localized(code, "privacy/")}>{t.privacy_link}</a></p>
       </form>
     ) : (
       <>
-        {compact && <p set:html={t.home_lede} />}
-        <p class="label"><a href={appStoreURL ?? localized(code)}>{t.post_cta}</a>{!appStoreURL && <> · {t.home_soon}</>}</p>
+        {compact && <p class="lede" set:html={t.home_lede} />}
+        <p class="go"><a class="button" href={appStoreURL ?? localized(code)}>{t.post_cta}</a>{!appStoreURL && <span>{t.home_soon}</span>}</p>
       </>
     )}
   </div>
+  {!compact && <Image class="piece" src={notebook} alt="" widths={[320, 640]} sizes="16rem" loading="lazy" />}
 </aside>

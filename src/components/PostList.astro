@@ -1,22 +1,30 @@
 ---
-// A list of posts: the small line, the title and the description of each.
+// A list of posts: the small line, the title, the description and, when the post has one, its cover.
+import { Image } from "astro:assets";
 import PostMeta from "./PostMeta.astro";
-import { readingMinutes, type Post } from "../lib/blog";
+import type { Post } from "../lib/blog";
 
 interface Props {
-  code: string;
   list: Post[];
   level?: "h2" | "h3";
+  wide?: boolean;
 }
 
-const { code, list, level: Heading = "h2" } = Astro.props;
+const { list, level: Heading = "h2", wide = false } = Astro.props;
 ---
-<ol class="posts">
+<ol class:list={["posts", { wide }]}>
   {list.map((p) => (
     <li>
-      <PostMeta code={code} date={p.entry.data.date} minutes={readingMinutes(p)} category={p.entry.data.category} />
-      <Heading><a href={p.path}>{p.entry.data.title}</a></Heading>
-      <p>{p.entry.data.description}</p>
+      <div>
+        <PostMeta post={p} />
+        <Heading><a href={p.path}>{p.entry.data.title}</a></Heading>
+        <p>{p.entry.data.description}</p>
+      </div>
+      {p.entry.data.image && (
+        <a class="thumb" href={p.path} tabindex="-1" aria-hidden="true">
+          <Image src={p.entry.data.image} alt="" widths={[240, 480]} sizes={wide ? "12rem" : "7rem"} loading="lazy" />
+        </a>
+      )}
     </li>
   ))}
 </ol>

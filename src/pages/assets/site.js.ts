@@ -133,6 +133,22 @@ export const GET: APIRoute = () => {
       .catch(function () { button.disabled = false; status.textContent = form.getAttribute("data-error"); });
   });
 
+  // The contents of a long post, as a scale in the margin: the section being read gets the mark.
+  var toc = document.querySelector(".toc");
+  if (toc) {
+    var marks = {};
+    toc.querySelectorAll("a").forEach(function (a) { marks[decodeURIComponent(a.hash.slice(1))] = a; });
+    var heads = Array.prototype.slice.call(document.querySelectorAll(".prose h2[id]"));
+    var reading = function () {
+      var current = null;
+      heads.forEach(function (h) { if (h.getBoundingClientRect().top < window.innerHeight * 0.35) current = h; });
+      for (var id in marks) marks[id].removeAttribute("aria-current");
+      if (current && marks[current.id]) marks[current.id].setAttribute("aria-current", "location");
+    };
+    addEventListener("scroll", reading, { passive: true });
+    reading();
+  }
+
   var consent = get("consent");
   if (consent === "granted") loadTagManager();
   if (GTM && consent !== "granted" && consent !== "denied") cookieNotice();

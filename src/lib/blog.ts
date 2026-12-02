@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from "astro:content";
-import { LANGUAGES, localized } from "./i18n";
+import { LANGUAGES, language, localized } from "./i18n";
 
 export interface Post {
   code: string;
@@ -109,3 +109,15 @@ async function groups(names: (post: Post) => string[], path: (code: string, name
 export const categories = () => groups((p) => (p.entry.data.category ? [p.entry.data.category] : []), categoryPath);
 export const tags = () => groups((p) => p.entry.data.tags, tagPath);
 export const categoriesIn = async (code: string) => (await categories()).filter((g) => g.code === code);
+
+// Every post is a numbered sheet of its language, as every minutes in Libretta: No. 001 is the oldest.
+export async function sheet(post: Post): Promise<string> {
+  const list = await postsIn(post.code);
+  const index = list.findIndex((p) => p.slug === post.slug);
+  return `No. ${String(list.length - index).padStart(3, "0")}`;
+}
+
+// Dates in figures, as the brand writes them (28.10.26), in the order of each language.
+export function shortDate(code: string, date: Date): string {
+  return new Intl.DateTimeFormat(language(code).hreflang, { day: "2-digit", month: "2-digit", year: "2-digit", timeZone: "UTC" }).format(date);
+}

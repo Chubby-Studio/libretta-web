@@ -16,7 +16,10 @@ export interface Author {
   sameAs?: string[];
 }
 
-export const AUTHORS: Record<string, Author> = {};
+export const AUTHORS: Record<string, Author> = {
+  asier: { name: "Asier G. Morato" },
+  patricia: { name: "Patricia Bedoya" },
+};
 
 const pick = (text: Record<string, string> | undefined, code: string) => text?.[code] ?? text?.en;
 

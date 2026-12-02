@@ -3,9 +3,10 @@ import { Image } from "astro:assets";
 import Base from "../../../layouts/Base.astro";
 import Bar from "../../../components/Bar.astro";
 import PostMeta from "../../../components/PostMeta.astro";
+import machine from "../../../assets/piezas/maquina-iso.png";
 import { SITE, language, localized, routeParam, codeFromParam, texts } from "../../../lib/i18n";
 import PostList from "../../../components/PostList.astro";
-import { blogLanguages, categoriesIn, postsIn, readingMinutes } from "../../../lib/blog";
+import { blogLanguages, categoriesIn, postsIn } from "../../../lib/blog";
 import { breadcrumbs, organization } from "../../../lib/schema";
 
 export async function getStaticPaths() {
@@ -59,8 +60,13 @@ const jsonLd = {
   <Bar code={code} />
 
   <article class="blog">
-    <h1>{t.blog}</h1>
-    <p class="standfirst">{t.blog_description}</p>
+    <header class="field">
+      <div>
+        <h1>{t.blog}</h1>
+        <p class="standfirst">{t.blog_description}</p>
+      </div>
+      <Image class="piece" src={machine} alt="" widths={[640, 1080, 1600]} sizes="(min-width: 64rem) 40rem, 100vw" loading="eager" />
+    </header>
 
     {sections.length > 1 && (
       <nav class="sections label" aria-label={t.blog}>
@@ -71,16 +77,18 @@ const jsonLd = {
     {first && (
       <section class="featured">
         {first.entry.data.image && (
-          <a href={first.path} tabindex="-1" aria-hidden="true">
-            <Image src={first.entry.data.image} alt="" widths={[640, 960, 1280]} sizes="(min-width: 42rem) 40rem, 100vw" loading="eager" fetchpriority="high" />
+          <a class="photo" href={first.path} tabindex="-1" aria-hidden="true">
+            <Image src={first.entry.data.image} alt="" widths={[640, 960, 1440]} sizes="(min-width: 64rem) 42rem, 100vw" loading="eager" fetchpriority="high" />
           </a>
         )}
-        <PostMeta code={code} date={first.entry.data.date} minutes={readingMinutes(first)} category={first.entry.data.category} />
-        <h2><a href={first.path}>{first.entry.data.title}</a></h2>
-        <p>{first.entry.data.description}</p>
+        <div>
+          <PostMeta post={first} />
+          <h2><a href={first.path}>{first.entry.data.title}</a></h2>
+          <p>{first.entry.data.description}</p>
+        </div>
       </section>
     )}
 
-    <PostList code={code} list={rest} />
+    {rest.length > 0 && <PostList list={rest} wide />}
   </article>
 </Base>

@@ -89,6 +89,11 @@ export interface Texts {
   cta_done: string;
   cta_error: string;
   post_translated: string;
+  post_signed: string;
+  post_date: string;
+  post_reading_label: string;
+  post_words: string;
+  post_ai_image: string;
   notice_link: string;
   notice_close: string;
   cookie_text: string;

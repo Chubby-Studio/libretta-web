@@ -16,6 +16,8 @@ const blog = defineCollection({
       image: image().optional(),
       imageAlt: z.string().optional(),
       imageCaption: z.string().optional(),
+      // Who made the cover. Without it, the cover is said to be generated with AI and treated by Libretta.
+      imageCredit: z.string().optional(),
       category: z.string().optional(),
       tags: z.array(z.string()).default([]),
       // An id of src/lib/authors.ts. Without it the post is signed by the team.

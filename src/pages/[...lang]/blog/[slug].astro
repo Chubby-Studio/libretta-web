@@ -8,7 +8,7 @@ import PostList from "../../../components/PostList.astro";
 import Cta from "../../../components/Cta.astro";
 import Split from "../../../components/Split.astro";
 import { SITE, language, localized, routeParam, texts } from "../../../lib/i18n";
-import { authorPath, categoryPath, posts, readingMinutes, related, tagPath, translations, wordCount, type Post } from "../../../lib/blog";
+import { authorPath, categoryPath, posts, readingMinutes, related, sheet, shortDate, tagPath, translations, wordCount, type Post } from "../../../lib/blog";
 import { author as authorOf } from "../../../lib/authors";
 import { breadcrumbs, organization } from "../../../lib/schema";
 
@@ -22,7 +22,6 @@ const t = texts(code);
 const { title, description, date, updated, category, tags, takeaways, faq, sources, translatedFrom } = entry.data;
 const { Content, headings } = await render(entry);
 const inLanguage = language(code).hreflang;
-const format = new Intl.DateTimeFormat(inLanguage, { dateStyle: "long", timeZone: "UTC" });
 const alternates = (await translations(post)).map((p) => ({ code: p.code, path: p.path }));
 const blogPath = localized(code, "blog/");
 const by = authorOf(entry.data.author, t.post_team, code);
@@ -30,6 +29,9 @@ const original = translatedFrom ? (await translations(post)).find((p) => p.code 
 if (translatedFrom && !original) throw new Error(`${entry.id} says it is translated from ${translatedFrom}, but that post does not exist`);
 const minutes = readingMinutes(post);
 const more = await related(post);
+const number = await sheet(post);
+const words = wordCount(post);
+const figures = new Intl.NumberFormat(inLanguage);
 // The contents list only earns its place on a long post.
 const sections = headings.filter((h) => h.depth === 2);
 const contents = sections.length >= 3 ? sections : [];
@@ -61,7 +63,7 @@ const jsonLd = {
         : `${SITE}/assets/og/${code}.png`,
       ...(category ? { articleSection: category } : {}),
       ...(tags.length ? { keywords: tags.join(", ") } : {}),
-      wordCount: wordCount(post),
+      wordCount: words,
       timeRequired: `PT${minutes}M`,
       author: by.schema,
       publisher: { "@id": organization["@id"] },
@@ -103,8 +105,10 @@ const jsonLd = {
 >
   <Bar code={code} />
 
+  <div class="ruler" aria-hidden="true"><span></span></div>
+
   <article class="post">
-    <header>
+    <header class="head">
       <nav class="crumbs label" aria-label="Breadcrumb">
         <ol>
           <li><a href={localized(code)}>Libretta</a></li>
@@ -112,19 +116,45 @@ const jsonLd = {
           {category && <li><a href={categoryPath(code, category)}>{category}</a></li>}
         </ol>
       </nav>
+      <p class="sheet label">{number}</p>
       <h1>{title}</h1>
       <p class="standfirst">{description}</p>
-      <p class="byline">
-        <span class="author">{by.id ? <a href={authorPath(code, by.id)} rel="author">{by.name}</a> : by.name}{by.role && <span class="role">, {by.role}</span>}</span>
-        <PostMeta code={code} date={date} minutes={minutes} />
-        {revised && <span class="revised">{t.post_updated}: <time datetime={revised.toISOString()}>{format.format(revised)}</time></span>}
-      </p>
+      <dl class="ficha">
+        <div class="signed">
+          <dt>{t.post_signed}</dt>
+          <dd>
+            {by.photo && <img src={by.photo} alt="" width="28" height="28">}
+            {by.id ? <a href={authorPath(code, by.id)} rel="author">{by.name}</a> : by.name}
+          </dd>
+        </div>
+        <div>
+          <dt>{t.post_date}</dt>
+          <dd><time datetime={date.toISOString()}>{shortDate(code, date)}</time></dd>
+        </div>
+        {revised && (
+          <div>
+            <dt>{t.post_updated}</dt>
+            <dd><time datetime={revised.toISOString()}>{shortDate(code, revised)}</time></dd>
+          </div>
+        )}
+        <div>
+          <dt>{t.post_reading_label}</dt>
+          <dd>{minutes} min</dd>
+        </div>
+        <div>
+          <dt>{t.post_words}</dt>
+          <dd>{figures.format(words)}</dd>
+        </div>
+      </dl>
     </header>
 
     {entry.data.image && (
       <figure class="cover">
-        <Image src={entry.data.image} alt={entry.data.imageAlt ?? ""} widths={[640, 960, 1280]} sizes="(min-width: 42rem) 40rem, 100vw" loading="eager" fetchpriority="high" />
-        {entry.data.imageCaption && <figcaption>{entry.data.imageCaption}</figcaption>}
+        <Image src={entry.data.image} alt={entry.data.imageAlt ?? ""} widths={[640, 960, 1440, 2160]} sizes="(min-width: 76rem) 72rem, calc(100vw - 2.5rem)" loading="eager" fetchpriority="high" />
+        <figcaption>
+          {entry.data.imageCaption && <span>{entry.data.imageCaption}</span>}
+          <span class="credit">{entry.data.imageCredit ?? t.post_ai_image} · © Chubby Studio S.L.</span>
+        </figcaption>
       </figure>
     )}
 
@@ -135,18 +165,19 @@ const jsonLd = {
       </section>
     )}
 
-    {contents.length > 0 && (
-      <nav class="toc" aria-labelledby="toc">
-        <h2 id="toc" class="label">{t.post_toc}</h2>
-        <ol>{contents.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
-      </nav>
-    )}
-
-    <div class="prose">
-      <Split>
-        <Content />
-        <Cta slot="middle" code={code} source={entry.data.key} compact />
-      </Split>
+    <div class="body">
+      {contents.length > 0 && (
+        <nav class="toc" aria-labelledby="toc">
+          <h2 id="toc" class="label">{t.post_toc}</h2>
+          <ol>{contents.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </nav>
+      )}
+      <div class="prose">
+        <Split>
+          <Content />
+          <Cta slot="middle" code={code} source={entry.data.key} compact />
+        </Split>
+      </div>
     </div>
 
     {faq.length > 0 && (
@@ -190,7 +221,7 @@ const jsonLd = {
     {more.length > 0 && (
       <section class="related" aria-labelledby="related">
         <h2 id="related" class="label">{t.post_related}</h2>
-        <PostList code={code} list={more} level="h3" />
+        <PostList list={more} level="h3" />
       </section>
     )}
 
