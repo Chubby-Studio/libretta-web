@@ -210,7 +210,7 @@ html { overflow-x: clip; }
   transition-timing-function: ease-out;
 }
 .opening { margin-top: calc(-1 * var(--bar-h)); padding-top: var(--bar-h); }
-.opening.head-wave header.bar { background: transparent; }
+.opening.head-wave header.bar { background: #0A0A0A; }
 .scrolled :is([data-page="post"], [data-page="blog"]) header.bar,
 :is([data-page="post"], [data-page="blog"]).scrolled header.bar {
   --fg: var(--ink); --fg-3: var(--grey-500); --rule: var(--grey-300);
@@ -289,10 +289,11 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 }
 
 /* The black head: the reading time large, as on the recorder. */
-.clock dl { display: flex; gap: 2.5rem; align-items: end; margin: 0; }
+/* Reading time and words: two equal figures, side by side, as two fields of the same form. */
+.clock dl { display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); margin: 0; }
+.clock dl > div + div { margin-inline-start: 1.75rem; padding-inline-start: 1.75rem; border-inline-start: 1px solid var(--rule); }
 .clock dt { font-stretch: 75%; font-weight: 500; font-size: 0.875rem; color: var(--fg-3); }
-.clock dd { margin: 0.25rem 0 0; color: var(--fg); font-stretch: 75%; font-weight: 600; font-size: 1.75rem; line-height: 1; font-variant-numeric: tabular-nums; }
-.clock .minutes dd { font-size: clamp(3.5rem, 8vw, 6rem); letter-spacing: -0.02em; }
+.clock dd { margin: 0.4rem 0 0; color: var(--fg); font-stretch: 75%; font-weight: 600; font-size: clamp(2.25rem, 4vw, 3rem); line-height: 1; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 @media (min-width: 60rem) { .head-wave .lead { grid-template-columns: 8fr 4fr; align-items: end; } }
 
 /* The dial. A scale from 0 to the reading time; each section is a station where it starts; the
