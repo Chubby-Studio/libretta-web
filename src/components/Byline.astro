@@ -1,0 +1,25 @@
+---
+// Who signed a post and when, as FitWoody signs it: the portrait in a small circle, the name to the
+// author's page, the date. Without a portrait yet, the circle carries the initials; the team signs
+// with the icon.
+import { authorPath, shortDate } from "../lib/blog";
+import { texts } from "../lib/i18n";
+
+interface Props {
+  code: string;
+  by: { id?: string; name: string; photo?: string };
+  date: Date;
+  revised?: Date;
+}
+
+const { code, by, date, revised } = Astro.props;
+const t = texts(code);
+const initials = by.name.split(/\s+/).filter((w) => /^\p{Lu}/u.test(w)).slice(0, 2).map((w) => w[0]).join("");
+---
+<p class="byline">
+  {by.photo ? <img class="avatar" src={by.photo} alt="" width="40" height="40"> : by.id ? <span class="avatar" aria-hidden="true">{initials}</span> : <img class="avatar team" src="/assets/icon-512.png" alt="" width="40" height="40">}
+  <span>
+    {by.id ? <a class="who" href={authorPath(code, by.id)} rel="author">{by.name}</a> : <span class="who">{by.name}</span>}
+    <span class="when"><time datetime={date.toISOString()}>{shortDate(code, date)}</time>{revised && <> · {t.post_updated} <time datetime={revised.toISOString()}>{shortDate(code, revised)}</time></>}</span>
+  </span>
+</p>

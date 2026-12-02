@@ -1,8 +1,9 @@
 ---
-// A list of posts: the small line, the title, the description and, when the post has one, its cover.
+// A list of posts, each row in the material of its head: black, the grey of a form or white. The
+// small line, the title, the description and, when the post has one, its cover.
 import { Image } from "astro:assets";
 import PostMeta from "./PostMeta.astro";
-import type { Post } from "../lib/blog";
+import { head, type Post } from "../lib/blog";
 
 interface Props {
   list: Post[];
@@ -14,7 +15,7 @@ const { list, level: Heading = "h2", wide = false } = Astro.props;
 ---
 <ol class:list={["posts", { wide }]}>
   {list.map((p) => (
-    <li>
+    <li class={`head-${head(p)}`}>
       <div>
         <PostMeta post={p} />
         <Heading><a href={p.path}>{p.entry.data.title}</a></Heading>
@@ -22,7 +23,7 @@ const { list, level: Heading = "h2", wide = false } = Astro.props;
       </div>
       {p.entry.data.image && (
         <a class="thumb" href={p.path} tabindex="-1" aria-hidden="true">
-          <Image src={p.entry.data.image} alt="" widths={[240, 480]} sizes={wide ? "12rem" : "7rem"} loading="lazy" />
+          <Image src={p.entry.data.image} alt="" widths={[240, 480]} sizes={wide ? "13rem" : "8rem"} loading="lazy" />
         </a>
       )}
     </li>

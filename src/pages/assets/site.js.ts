@@ -133,20 +133,64 @@ export const GET: APIRoute = () => {
       .catch(function () { button.disabled = false; status.textContent = form.getAttribute("data-error"); });
   });
 
-  // The contents of a long post, as a scale in the margin: the section being read gets the mark.
-  var toc = document.querySelector(".toc");
-  if (toc) {
-    var marks = {};
-    toc.querySelectorAll("a").forEach(function (a) { marks[decodeURIComponent(a.hash.slice(1))] = a; });
-    var heads = Array.prototype.slice.call(document.querySelectorAll(".prose h2[id]"));
-    var reading = function () {
-      var current = null;
-      heads.forEach(function (h) { if (h.getBoundingClientRect().top < window.innerHeight * 0.35) current = h; });
-      for (var id in marks) marks[id].removeAttribute("aria-current");
-      if (current && marks[current.id]) marks[current.id].setAttribute("aria-current", "location");
+  // The dial of a post: the needle follows the reading, the stations move to where their sections
+  // really start, the one being read is marked, and where the reader stopped is kept for next time.
+  var dial = document.querySelector("[data-dial]");
+  var prose = document.querySelector("[data-prose]");
+  if (dial && prose) {
+    var slot = dial.parentNode;
+    var stations = Array.prototype.slice.call(dial.querySelectorAll("li")).map(function (li) {
+      var a = li.querySelector("a");
+      return { li: li, a: a, h: document.getElementById(decodeURIComponent(a.hash.slice(1))) };
+    }).filter(function (s) { return s.h; });
+    var bars = Array.prototype.slice.call(dial.querySelectorAll(".bars i"));
+    var now = dial.querySelector(".now");
+    var left = dial.querySelector(".left");
+    var key = "read:" + location.pathname;
+    var top = 0, height = 1, last = -1;
+    var pct = function (n) { return (Math.max(0, Math.min(1, n)) * 100).toFixed(2) + "%"; };
+    var measure = function () {
+      top = prose.getBoundingClientRect().top + scrollY;
+      height = Math.max(1, prose.offsetHeight);
+      stations.forEach(function (s, i) {
+        s.at = (s.h.getBoundingClientRect().top + scrollY - top) / height;
+        s.li.style.setProperty("--at", pct(s.at));
+      });
+      stations.forEach(function (s, i) {
+        s.li.classList.remove("near-end");
+        s.li.style.setProperty("--to", pct((i + 1 < stations.length ? stations[i + 1].at : 1) - s.at));
+      });
+      // A last section too close to the end for its name: the name ends at the end of the scale.
+      var width = dial.querySelector(".scale").offsetWidth;
+      var end = stations[stations.length - 1];
+      var need = end ? Math.min(end.a.textContent.length * 7, 224) + 16 : 0;
+      if (end && (1 - end.at) * width < need) {
+        end.li.classList.add("near-end");
+        var before = stations[stations.length - 2];
+        if (before) before.li.style.setProperty("--to", pct(1 - need / width - before.at));
+      }
     };
-    addEventListener("scroll", reading, { passive: true });
+    var saved = parseFloat(get(key));
+    if (saved > 0.05 && saved < 0.95) { left.hidden = false; left.style.setProperty("--left", pct(saved)); }
+    var reading = function () {
+      var read = Math.max(0, Math.min(1, (scrollY + innerHeight * 0.3 - top) / height));
+      dial.style.setProperty("--read", pct(read));
+      dial.classList.toggle("docked", slot.getBoundingClientRect().bottom < 0);
+      var current = null;
+      stations.forEach(function (s) { if (s.at <= read + 0.001) current = s; s.li.removeAttribute("aria-current"); });
+      if (current) current.li.setAttribute("aria-current", "location");
+      if (now) now.textContent = current ? current.a.textContent : (stations[0] ? stations[0].a.textContent : "");
+      var lit = Math.round(read * bars.length);
+      if (lit !== last) { bars.forEach(function (b, i) { b.classList.toggle("read", i < lit); }); last = lit; }
+      if (read > 0.02) set(key, read.toFixed(3));
+    };
+    var frame = 0;
+    var schedule = function () { if (!frame) frame = requestAnimationFrame(function () { frame = 0; reading(); }); };
+    measure();
     reading();
+    addEventListener("scroll", schedule, { passive: true });
+    addEventListener("resize", function () { measure(); schedule(); });
+    addEventListener("load", function () { measure(); schedule(); });
   }
 
   var consent = get("consent");

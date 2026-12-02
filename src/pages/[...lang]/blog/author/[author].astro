@@ -39,11 +39,11 @@ const person = { ...by.schema, url: SITE + path };
     {by.photo && <img src={by.photo} alt="" width="96" height="96">}
     <div>
       <h1>{by.name}</h1>
-      {by.role && <p class="label">{by.role}</p>}
+      {by.role && <p class="role">{by.role}</p>}
     </div>
     {by.bio && <p class="standfirst">{by.bio}</p>}
     {by.sameAs.length > 0 && (
-      <p class="label links">{by.sameAs.map((url) => <a href={url} rel="me noopener">{new URL(url).hostname.replace(/^www\./, "")}</a>)}</p>
+      <p class="links">{by.sameAs.map((url) => <a href={url} rel="me noopener">{new URL(url).hostname.replace(/^www\./, "")}</a>)}</p>
     )}
   </header>
 </Listing>

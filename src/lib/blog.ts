@@ -110,12 +110,59 @@ export const categories = () => groups((p) => (p.entry.data.category ? [p.entry.
 export const tags = () => groups((p) => p.entry.data.tags, tagPath);
 export const categoriesIn = async (code: string) => (await categories()).filter((g) => g.code === code);
 
-// Every post is a numbered sheet of its language, as every minutes in Libretta: No. 001 is the oldest.
-export async function sheet(post: Post): Promise<string> {
-  const list = await postsIn(post.code);
-  const index = list.findIndex((p) => p.slug === post.slug);
-  return `No. ${String(list.length - index).padStart(3, "0")}`;
+// Every post opens with one of three heads, after the layers of the brand: black to listen, for
+// what is said and recorded; the grey of a form, for what one writes for oneself; white to read,
+// for guides and method, and for any category not listed here. The categories are matched by name
+// in each language until the taxonomy gives them a fixed id.
+export type Head = "wave" | "form" | "scale";
+
+const HEADS: Record<string, Head> = {
+  meetings: "wave", reuniones: "wave",
+  communication: "wave", comunicacion: "wave",
+  interviews: "wave", entrevistas: "wave",
+  "clear-mind": "form", "mente-clara": "form",
+  journaling: "form", diario: "form",
+  ideas: "form",
+};
+
+export function head(post: Post): Head {
+  const category = post.entry.data.category;
+  return (category && HEADS[slugify(category)]) || "scale";
 }
+
+// Where each section of a post starts, as a share of its words, so the scale of the contents can
+// place it before the page measures the real headings.
+export function sectionStarts(post: Post): number[] {
+  const lines = (post.entry.body ?? "").split("\n");
+  const total = Math.max(1, lines.reduce((n, line) => n + words(line), 0));
+  const starts: number[] = [];
+  let seen = 0;
+  for (const line of lines) {
+    if (/^##\s/.test(line)) starts.push(seen / total);
+    seen += words(line);
+  }
+  return starts;
+}
+
+// The wave of a post: one bar per slice of its text, as tall as the paragraph it falls in is long,
+// with a steady grain taken from the key so a post always draws the same wave.
+export function wave(post: Post, bars = 160): number[] {
+  const paragraphs = (post.entry.body ?? "").split(/\n\s*\n/).map(words).filter((n) => n > 0);
+  const total = paragraphs.reduce((a, b) => a + b, 0) || 1;
+  const longest = Math.max(1, ...paragraphs);
+  let seed = [...post.entry.data.key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const grain = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32);
+  const heights: number[] = [];
+  for (let i = 0; i < bars; i++) {
+    let at = ((i + 0.5) / bars) * total;
+    let k = 0;
+    while (k < paragraphs.length - 1 && at > paragraphs[k]) at -= paragraphs[k++];
+    heights.push(Math.round(100 * Math.max(0.08, Math.sqrt(paragraphs[k] / longest) * (0.45 + 0.55 * grain()))));
+  }
+  return heights;
+}
+
+const words = (text: string) => text.replace(/[#>*_`|~-]/g, " ").split(/\s+/).filter(Boolean).length;
 
 // Dates in figures, as the brand writes them (28.10.26), in the order of each language.
 export function shortDate(code: string, date: Date): string {

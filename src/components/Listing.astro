@@ -49,15 +49,16 @@ const jsonLd = {
 };
 ---
 <Base code={code} page="post" title={`${name} · ${t.blog} · Libretta`} description={description} path={path} alternates={alternates} noindex={noindex} jsonLd={jsonLd}>
-  <Bar code={code} />
-
-  <article class="blog listing">
-    <nav class="crumbs label" aria-label="Breadcrumb">
+  <Bar code={code}>
+    <nav class="crumbs" aria-label="Breadcrumb">
       <ol>
         <li><a href={localized(code)}>Libretta</a></li>
         <li><a href={blogPath}>{t.blog}</a></li>
       </ol>
     </nav>
+  </Bar>
+
+  <article class="blog listing">
     <slot name="head">
       <h1>{name}</h1>
       <p class="standfirst">{description}</p>

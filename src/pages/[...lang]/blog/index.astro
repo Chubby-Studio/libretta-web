@@ -3,10 +3,9 @@ import { Image } from "astro:assets";
 import Base from "../../../layouts/Base.astro";
 import Bar from "../../../components/Bar.astro";
 import PostMeta from "../../../components/PostMeta.astro";
-import machine from "../../../assets/piezas/maquina-iso.png";
 import { SITE, language, localized, routeParam, codeFromParam, texts } from "../../../lib/i18n";
 import PostList from "../../../components/PostList.astro";
-import { blogLanguages, categoriesIn, postsIn } from "../../../lib/blog";
+import { blogLanguages, categoriesIn, head, postsIn } from "../../../lib/blog";
 import { breadcrumbs, organization } from "../../../lib/schema";
 
 export async function getStaticPaths() {
@@ -57,25 +56,22 @@ const jsonLd = {
   alternates={(await blogLanguages()).map((c) => ({ code: c, path: localized(c, "blog/") }))}
   jsonLd={jsonLd}
 >
-  <Bar code={code} />
-
-  <article class="blog">
-    <header class="field">
-      <div>
-        <h1>{t.blog}</h1>
-        <p class="standfirst">{t.blog_description}</p>
-      </div>
-      <Image class="piece" src={machine} alt="" widths={[640, 1080, 1600]} sizes="(min-width: 64rem) 40rem, 100vw" loading="eager" />
+  <div class="opening head-scale index">
+    <Bar code={code} />
+    <header class="lead">
+      <h1>{t.blog}</h1>
+      <p class="standfirst">{t.blog_description}</p>
     </header>
-
     {sections.length > 1 && (
-      <nav class="sections label" aria-label={t.blog}>
-        <ul>{sections.map((g) => <li><a href={g.path}>{g.name}</a></li>)}</ul>
+      <nav class="sections" aria-label={t.blog}>
+        <ul>{sections.map((g) => <li class={`head-${head(g.list[0])}`}><a href={g.path}>{g.name}</a></li>)}</ul>
       </nav>
     )}
+  </div>
 
+  <article class="blog">
     {first && (
-      <section class="featured">
+      <section class={`featured head-${head(first)}`}>
         {first.entry.data.image && (
           <a class="photo" href={first.path} tabindex="-1" aria-hidden="true">
             <Image src={first.entry.data.image} alt="" widths={[640, 960, 1440]} sizes="(min-width: 64rem) 42rem, 100vw" loading="eager" fetchpriority="high" />

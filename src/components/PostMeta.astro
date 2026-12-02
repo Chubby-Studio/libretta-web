@@ -1,6 +1,6 @@
 ---
-// The small line over a post in a list: its sheet number, category, date and reading time.
-import { readingMinutes, sheet, shortDate, type Post } from "../lib/blog";
+// The small line over a post in a list: its category, date and reading time.
+import { readingMinutes, shortDate, type Post } from "../lib/blog";
 import { texts } from "../lib/i18n";
 
 interface Props {
@@ -11,4 +11,4 @@ const { post } = Astro.props;
 const { code } = post;
 const { date, category } = post.entry.data;
 ---
-<span class="meta label"><span class="sheet">{await sheet(post)}</span>{category && <span class="category">{category}</span>}<time datetime={date.toISOString()}>{shortDate(code, date)}</time><span>{texts(code).post_reading.replace("{n}", String(readingMinutes(post)))}</span></span>
+<span class="meta">{category && <span class="category">{category}</span>}<time datetime={date.toISOString()}>{shortDate(code, date)}</time><span>{texts(code).post_reading.replace("{n}", String(readingMinutes(post)))}</span></span>

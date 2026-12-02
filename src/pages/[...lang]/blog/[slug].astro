@@ -3,12 +3,13 @@ import { render } from "astro:content";
 import { getImage, Image } from "astro:assets";
 import Base from "../../../layouts/Base.astro";
 import Bar from "../../../components/Bar.astro";
-import PostMeta from "../../../components/PostMeta.astro";
+import Byline from "../../../components/Byline.astro";
+import Dial from "../../../components/Dial.astro";
 import PostList from "../../../components/PostList.astro";
 import Cta from "../../../components/Cta.astro";
 import Split from "../../../components/Split.astro";
 import { SITE, language, localized, routeParam, texts } from "../../../lib/i18n";
-import { authorPath, categoryPath, posts, readingMinutes, related, sheet, shortDate, tagPath, translations, wordCount, type Post } from "../../../lib/blog";
+import { authorPath, categoryPath, head, posts, readingMinutes, related, sectionStarts, shortDate, tagPath, translations, wave, wordCount, type Post } from "../../../lib/blog";
 import { author as authorOf } from "../../../lib/authors";
 import { breadcrumbs, organization } from "../../../lib/schema";
 
@@ -29,12 +30,11 @@ const original = translatedFrom ? (await translations(post)).find((p) => p.code 
 if (translatedFrom && !original) throw new Error(`${entry.id} says it is translated from ${translatedFrom}, but that post does not exist`);
 const minutes = readingMinutes(post);
 const more = await related(post);
-const number = await sheet(post);
 const words = wordCount(post);
 const figures = new Intl.NumberFormat(inLanguage);
-// The contents list only earns its place on a long post.
-const sections = headings.filter((h) => h.depth === 2);
-const contents = sections.length >= 3 ? sections : [];
+const kind = head(post);
+const starts = sectionStarts(post);
+const sections = headings.filter((h) => h.depth === 2).map((h, i) => ({ text: h.text, slug: h.slug, at: starts[i] ?? 0 }));
 const revised = updated && updated.getTime() > date.getTime() ? updated : undefined;
 
 const cover = entry.data.image ? await getImage({ src: entry.data.image, width: 1200, format: "jpg" }) : undefined;
@@ -103,50 +103,61 @@ const jsonLd = {
   tags={tags}
   jsonLd={jsonLd}
 >
-  <Bar code={code} />
-
-  <div class="ruler" aria-hidden="true"><span></span></div>
-
-  <article class="post">
-    <header class="head">
-      <nav class="crumbs label" aria-label="Breadcrumb">
+  <div class:list={["opening", `head-${kind}`]}>
+    <Bar code={code} negative={kind === "wave"}>
+      <nav class="crumbs" aria-label="Breadcrumb">
         <ol>
           <li><a href={localized(code)}>Libretta</a></li>
           <li><a href={blogPath}>{t.blog}</a></li>
           {category && <li><a href={categoryPath(code, category)}>{category}</a></li>}
         </ol>
       </nav>
-      <p class="sheet label">{number}</p>
-      <h1>{title}</h1>
-      <p class="standfirst">{description}</p>
-      <dl class="ficha">
-        <div class="signed">
-          <dt>{t.post_signed}</dt>
-          <dd>
-            {by.photo && <img src={by.photo} alt="" width="28" height="28">}
-            {by.id ? <a href={authorPath(code, by.id)} rel="author">{by.name}</a> : by.name}
-          </dd>
-        </div>
-        <div>
-          <dt>{t.post_date}</dt>
-          <dd><time datetime={date.toISOString()}>{shortDate(code, date)}</time></dd>
-        </div>
-        {revised && (
-          <div>
-            <dt>{t.post_updated}</dt>
-            <dd><time datetime={revised.toISOString()}>{shortDate(code, revised)}</time></dd>
-          </div>
-        )}
-        <div>
-          <dt>{t.post_reading_label}</dt>
-          <dd>{minutes} min</dd>
-        </div>
-        <div>
-          <dt>{t.post_words}</dt>
-          <dd>{figures.format(words)}</dd>
-        </div>
+    </Bar>
+
+    {kind === "scale" && <Dial code={code} minutes={minutes} sections={sections} />}
+
+    {kind === "form" && (
+      <dl class="fields">
+        <div class="signed"><dt>{t.post_signed}</dt><dd><Byline code={code} by={by} date={date} /></dd></div>
+        <div><dt>{t.post_words}</dt><dd>{figures.format(words)}</dd></div>
+        <div><dt>{t.post_reading_label}</dt><dd>{minutes} min</dd></div>
+        <div><dt>{revised ? t.post_updated : t.post_date}</dt><dd><time datetime={(revised ?? date).toISOString()}>{shortDate(code, revised ?? date)}</time></dd></div>
       </dl>
+    )}
+
+    <header class="lead">
+      <div class="title">
+        <h1>{title}</h1>
+        <p class="standfirst">{description}</p>
+        {kind === "scale" && <Byline code={code} by={by} date={date} revised={revised} />}
+      </div>
+      {kind === "wave" ? (
+        <div class="clock">
+          <dl>
+            <div class="minutes"><dt>{t.post_reading_label}</dt><dd>{minutes} min</dd></div>
+            <div><dt>{t.post_words}</dt><dd>{figures.format(words)}</dd></div>
+          </dl>
+          <Byline code={code} by={by} date={date} revised={revised} />
+        </div>
+      ) : takeaways.length > 0 && (
+        <section class="takeaways" aria-labelledby="takeaways">
+          <h2 id="takeaways">{t.post_takeaways}</h2>
+          <ul>{takeaways.map((item) => <li>{item}</li>)}</ul>
+        </section>
+      )}
     </header>
+
+    {kind === "form" && <Dial code={code} minutes={minutes} sections={sections} />}
+    {kind === "wave" && <Dial code={code} minutes={minutes} sections={sections} bars={wave(post)} />}
+  </div>
+
+  <article class="post">
+    {kind === "wave" && takeaways.length > 0 && (
+      <section class="takeaways across" aria-labelledby="takeaways">
+        <h2 id="takeaways">{t.post_takeaways}</h2>
+        <ul>{takeaways.map((item) => <li>{item}</li>)}</ul>
+      </section>
+    )}
 
     {entry.data.image && (
       <figure class="cover">
@@ -158,26 +169,11 @@ const jsonLd = {
       </figure>
     )}
 
-    {takeaways.length > 0 && (
-      <section class="takeaways" aria-labelledby="takeaways">
-        <h2 id="takeaways" class="label">{t.post_takeaways}</h2>
-        <ul>{takeaways.map((item) => <li>{item}</li>)}</ul>
-      </section>
-    )}
-
-    <div class="body">
-      {contents.length > 0 && (
-        <nav class="toc" aria-labelledby="toc">
-          <h2 id="toc" class="label">{t.post_toc}</h2>
-          <ol>{contents.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
-        </nav>
-      )}
-      <div class="prose">
-        <Split>
-          <Content />
-          <Cta slot="middle" code={code} source={entry.data.key} compact />
-        </Split>
-      </div>
+    <div class="prose" data-prose>
+      <Split>
+        <Content />
+        <Cta slot="middle" code={code} source={entry.data.key} compact />
+      </Split>
     </div>
 
     {faq.length > 0 && (
@@ -194,23 +190,23 @@ const jsonLd = {
 
     {sources.length > 0 && (
       <section class="sources" aria-labelledby="sources">
-        <h2 id="sources" class="label">{t.post_sources}</h2>
+        <h2 id="sources">{t.post_sources}</h2>
         <ol>{sources.map((s) => <li><a href={s.url} rel="noopener">{s.title}</a></li>)}</ol>
       </section>
     )}
 
     {(tags.length > 0 || original) && (
       <footer class="tail">
-        {tags.length > 0 && <ul class="tags label">{tags.map((tag) => <li><a href={tagPath(code, tag)} rel="tag">{tag}</a></li>)}</ul>}
-        {original && <p class="label">{t.post_translated} <a href={original.path} hreflang={language(original.code).hreflang} lang={language(original.code).hreflang}>{language(original.code).name}</a></p>}
+        {tags.length > 0 && <ul class="tags">{tags.map((tag) => <li><a href={tagPath(code, tag)} rel="tag">{tag}</a></li>)}</ul>}
+        {original && <p class="translated">{t.post_translated} <a href={original.path} hreflang={language(original.code).hreflang} lang={language(original.code).hreflang}>{language(original.code).name}</a></p>}
       </footer>
     )}
 
     {by.id && (
       <aside class="signature">
-        {by.photo && <img src={by.photo} alt="" width="56" height="56" loading="lazy">}
+        {by.photo && <img src={by.photo} alt="" width="64" height="64" loading="lazy">}
         <div>
-          <p class="name"><a href={authorPath(code, by.id)} rel="author">{by.name}</a>{by.role && <span class="label"> {by.role}</span>}</p>
+          <p class="name"><a href={authorPath(code, by.id)} rel="author">{by.name}</a>{by.role && <span class="role"> {by.role}</span>}</p>
           {by.bio && <p>{by.bio}</p>}
         </div>
       </aside>
@@ -220,7 +216,7 @@ const jsonLd = {
 
     {more.length > 0 && (
       <section class="related" aria-labelledby="related">
-        <h2 id="related" class="label">{t.post_related}</h2>
+        <h2 id="related">{t.post_related}</h2>
         <PostList list={more} level="h3" />
       </section>
     )}
