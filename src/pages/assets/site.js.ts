@@ -172,7 +172,8 @@ export const GET: APIRoute = () => {
         s.li.style.setProperty("--to", pct((i + 1 < stations.length ? stations[i + 1].at : 1) - s.at));
       });
       // A last section too close to the end for its name: the name ends at the end of the scale.
-      var width = dial.querySelector(".scale").offsetWidth;
+      // Measured on the slot, which keeps the width of the scale while the dial is docked.
+      var width = slot.offsetWidth;
       var end = stations[stations.length - 1];
       var need = end ? Math.min(end.a.textContent.length * 7, 224) + 16 : 0;
       if (end && (1 - end.at) * width < need) {
