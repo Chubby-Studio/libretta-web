@@ -4,7 +4,8 @@ import Base from "../../../layouts/Base.astro";
 import Bar from "../../../components/Bar.astro";
 import PostMeta from "../../../components/PostMeta.astro";
 import { SITE, language, localized, routeParam, codeFromParam, texts } from "../../../lib/i18n";
-import { blogLanguages, postsIn, readingMinutes } from "../../../lib/blog";
+import PostList from "../../../components/PostList.astro";
+import { blogLanguages, categoriesIn, postsIn, readingMinutes } from "../../../lib/blog";
 import { breadcrumbs, organization } from "../../../lib/schema";
 
 export async function getStaticPaths() {
@@ -15,6 +16,7 @@ const code = codeFromParam(Astro.params.lang);
 const t = texts(code);
 const list = await postsIn(code);
 const [first, ...rest] = list;
+const sections = await categoriesIn(code);
 const inLanguage = language(code).hreflang;
 const path = localized(code, "blog/");
 const jsonLd = {
@@ -60,6 +62,12 @@ const jsonLd = {
     <h1>{t.blog}</h1>
     <p class="standfirst">{t.blog_description}</p>
 
+    {sections.length > 1 && (
+      <nav class="sections label" aria-label={t.blog}>
+        <ul>{sections.map((g) => <li><a href={g.path}>{g.name}</a></li>)}</ul>
+      </nav>
+    )}
+
     {first && (
       <section class="featured">
         {first.entry.data.image && (
@@ -73,14 +81,6 @@ const jsonLd = {
       </section>
     )}
 
-    <ol class="posts">
-      {rest.map((p) => (
-        <li>
-          <PostMeta code={code} date={p.entry.data.date} minutes={readingMinutes(p)} category={p.entry.data.category} />
-          <h2><a href={p.path}>{p.entry.data.title}</a></h2>
-          <p>{p.entry.data.description}</p>
-        </li>
-      ))}
-    </ol>
+    <PostList code={code} list={rest} />
   </article>
 </Base>

@@ -82,6 +82,13 @@ export interface Texts {
   post_related: string;
   post_team: string;
   post_cta: string;
+  cta_title: string;
+  cta_email: string;
+  cta_button: string;
+  cta_note: string;
+  cta_done: string;
+  cta_error: string;
+  post_translated: string;
   notice_link: string;
   notice_close: string;
   cookie_text: string;

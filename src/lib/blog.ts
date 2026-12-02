@@ -69,3 +69,43 @@ export async function related(post: Post, count = 3): Promise<Post[]> {
   const category = post.entry.data.category;
   return [...others.filter((p) => category && p.entry.data.category === category), ...others.filter((p) => !category || p.entry.data.category !== category)].slice(0, count);
 }
+
+// Categories and tags are written in the language of the post; their pages live at
+// /blog/category/<slug>/ and /blog/tag/<slug>/ of that language.
+export function slugify(name: string): string {
+  return name.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
+}
+
+export const categoryPath = (code: string, name: string) => localized(code, `blog/category/${slugify(name)}/`);
+export const tagPath = (code: string, name: string) => localized(code, `blog/tag/${slugify(name)}/`);
+export const authorPath = (code: string, id: string) => localized(code, `blog/author/${id}/`);
+
+// A tag page with few posts is a thin page: it exists, but search engines are told to skip it.
+export const TAG_INDEX_MINIMUM = 4;
+
+export interface Group {
+  code: string;
+  name: string;
+  slug: string;
+  path: string;
+  list: Post[];
+}
+
+async function groups(names: (post: Post) => string[], path: (code: string, name: string) => string): Promise<Group[]> {
+  const found = new Map<string, Group>();
+  for (const post of await posts()) {
+    for (const name of names(post)) {
+      const slug = slugify(name);
+      const id = `${post.code}/${slug}`;
+      const group = found.get(id) ?? { code: post.code, name, slug, path: path(post.code, name), list: [] };
+      if (group.name !== name) throw new Error(`"${group.name}" and "${name}" in ${post.code} would share a page: write them the same way`);
+      group.list.push(post);
+      found.set(id, group);
+    }
+  }
+  return [...found.values()];
+}
+
+export const categories = () => groups((p) => (p.entry.data.category ? [p.entry.data.category] : []), categoryPath);
+export const tags = () => groups((p) => p.entry.data.tags, tagPath);
+export const categoriesIn = async (code: string) => (await categories()).filter((g) => g.code === code);

@@ -249,13 +249,57 @@ article li { margin: 0.4rem 0; }
 .sources ol { margin: 0; padding-inline-start: 1.25rem; color: var(--grey-500); }
 .sources a { color: var(--grey-700); overflow-wrap: anywhere; }
 
-/* The app at the end of a post: the dark box of the notices, with the lede of the home. */
-.cta { display: flex; gap: 1.25rem; align-items: flex-start; background: var(--ink); color: var(--paper); border-radius: 1.25rem; padding: 1.5rem; margin: 3.5rem 0 0; }
+/* The app inside a post: the dark box of the notices, with the lede of the home. */
+.cta { display: flex; gap: 1.25rem; align-items: flex-start; background: var(--ink); color: var(--paper); border-radius: 1.25rem; padding: 1.5rem; margin: 3rem 0 0; }
 .cta img { width: 3.5rem; height: 3.5rem; border-radius: 0.8rem; background: none; flex: none; }
+.cta > div { flex: 1; min-width: 0; }
 .cta p { margin: 0; font-size: 1.1875rem; line-height: 1.4; }
 .cta strong { color: var(--paper); }
 .cta p.label { margin-top: 0.9rem; font-size: 0.875rem; color: var(--grey-300); }
 .cta a { color: var(--paper); }
+.cta.compact { margin: 2.5rem 0; align-items: center; }
+.cta.compact img { width: 2.75rem; height: 2.75rem; border-radius: 0.65rem; }
+.cta.compact p { font-size: 1.0625rem; }
+.signup { margin-top: 1.25rem; }
+.cta.compact .signup { margin-top: 0; }
+.signup label { display: block; font-weight: 600; font-size: 1.0625rem; margin-bottom: 0.6rem; }
+.signup > div { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.signup input[type="email"] { flex: 1 1 12rem; min-width: 0; font: inherit; font-size: 1rem; color: var(--paper); background: transparent; border: 1px solid rgb(128 128 128 / 0.6); border-radius: 999px; padding: 0.55rem 1rem; }
+.signup input[type="email"]::placeholder { color: var(--grey-500); }
+.signup input[type="email"]:focus-visible { outline: 2px solid var(--voice); outline-offset: 1px; }
+.signup button { font: inherit; font-size: 1rem; font-weight: 600; color: #0A0A0A; background: var(--voice); border: 0; border-radius: 999px; padding: 0.55rem 1.25rem; cursor: pointer; }
+.signup button:disabled { opacity: 0.6; cursor: default; }
+.signup.done > div, .signup.done label { display: none; }
+.signup.done p.label { margin-top: 0; font-size: 1.0625rem; text-transform: none; letter-spacing: 0; font-stretch: 100%; color: var(--paper); }
+
+.tail { margin-top: 3rem; }
+.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 0; }
+.tags li, .sections li { margin: 0; }
+.tags a, .sections a { display: block; padding: 0.3rem 0.8rem; border: 1px solid var(--grey-300); border-radius: 999px; color: var(--grey-700); text-decoration: none; }
+.tags a:hover, .sections a:hover { border-color: var(--ink); color: var(--ink); }
+.tail p.label { margin: 1rem 0 0; }
+.tail p.label a { color: var(--grey-700); }
+.signature { display: flex; gap: 1rem; align-items: flex-start; border-block: 1px solid var(--grey-300); padding: 1.25rem 0; margin-top: 2rem; }
+.signature img, .profile img { border-radius: 50%; flex: none; }
+.signature p { margin: 0; font-size: 0.9375rem; line-height: 1.5; }
+.signature .name { font-size: 1.0625rem; font-weight: 600; margin-bottom: 0.25rem; }
+.signature .name a { text-decoration: none; }
+.signature .name .label { margin-inline-start: 0.5rem; }
+.byline .author a { text-decoration: none; }
+.byline .author a:hover, .signature .name a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--voice); }
+
+/* Lists of posts: a category, a tag, an author */
+.sections ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 0 0 2.5rem; }
+.blog:has(.sections) .standfirst { margin-bottom: 1.5rem; }
+.listing h1 { margin-top: 0.75rem; }
+.listing .standfirst { margin-bottom: 2.5rem; }
+.listing .all { margin-top: 2.5rem; }
+.profile { display: grid; grid-template-columns: auto 1fr; gap: 0 1.25rem; align-items: center; margin-top: 1.5rem; }
+.profile h1 { margin: 0 0 0.25rem; font-size: clamp(2rem, 6vw, 2.75rem); }
+.profile .label { margin: 0; }
+.profile .standfirst, .profile .links { grid-column: 1 / -1; }
+.profile .standfirst { margin: 1.5rem 0 1rem; }
+.profile .links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-bottom: 2.5rem; }
 .related { margin-top: 3.5rem; }
 .related .posts li:last-child { padding-bottom: 0; }
 .post .all { margin-top: 2.5rem; }

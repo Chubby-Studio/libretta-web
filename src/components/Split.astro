@@ -1,0 +1,12 @@
+---
+// Renders the body of a post and drops the `middle` slot before the section heading closest to
+// its half, so a long post carries the app once in the middle. Short posts are left alone.
+const body = await Astro.slots.render("default");
+const starts = [...body.matchAll(/<h2[\s>]/g)].map((m) => m.index!);
+let html = body;
+if (starts.length >= 4) {
+  const at = starts.slice(1).reduce((best, i) => (Math.abs(i - body.length / 2) < Math.abs(best - body.length / 2) ? i : best));
+  html = body.slice(0, at) + (await Astro.slots.render("middle")) + body.slice(at);
+}
+---
+<Fragment set:html={html} />

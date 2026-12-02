@@ -1,0 +1,22 @@
+---
+// A list of posts: the small line, the title and the description of each.
+import PostMeta from "./PostMeta.astro";
+import { readingMinutes, type Post } from "../lib/blog";
+
+interface Props {
+  code: string;
+  list: Post[];
+  level?: "h2" | "h3";
+}
+
+const { code, list, level: Heading = "h2" } = Astro.props;
+---
+<ol class="posts">
+  {list.map((p) => (
+    <li>
+      <PostMeta code={code} date={p.entry.data.date} minutes={readingMinutes(p)} category={p.entry.data.category} />
+      <Heading><a href={p.path}>{p.entry.data.title}</a></Heading>
+      <p>{p.entry.data.description}</p>
+    </li>
+  ))}
+</ol>

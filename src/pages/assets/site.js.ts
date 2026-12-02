@@ -120,6 +120,19 @@ export const GET: APIRoute = () => {
   }
   window.librettaCookies = cookieNotice;
 
+  // The launch list: the form posts to Loops without leaving the page and says how it went.
+  document.addEventListener("submit", function (event) {
+    var form = event.target;
+    if (!form.classList || !form.classList.contains("signup")) return;
+    event.preventDefault();
+    var status = form.querySelector("[role=status]");
+    var button = form.querySelector("button");
+    button.disabled = true;
+    fetch(form.action, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams(new FormData(form)).toString() })
+      .then(function (r) { if (!r.ok) throw new Error(); form.classList.add("done"); status.textContent = form.getAttribute("data-done"); })
+      .catch(function () { button.disabled = false; status.textContent = form.getAttribute("data-error"); });
+  });
+
   var consent = get("consent");
   if (consent === "granted") loadTagManager();
   if (GTM && consent !== "granted" && consent !== "denied") cookieNotice();

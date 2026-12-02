@@ -24,6 +24,8 @@ const blog = defineCollection({
       takeaways: z.array(z.string()).default([]),
       faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
       sources: z.array(z.object({ title: z.string(), url: z.string().url() })).default([]),
+      // The language code of the post this one was machine translated from; a note says so.
+      translatedFrom: z.string().optional(),
       draft: z.boolean().default(false),
     })
       // A cover without a description is invisible to screen readers, image search and assistants.

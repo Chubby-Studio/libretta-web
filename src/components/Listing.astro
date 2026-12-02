@@ -1,0 +1,68 @@
+---
+// A page that lists posts under a heading: a category, a tag or an author.
+import Base, { type Alternate } from "../layouts/Base.astro";
+import Bar from "./Bar.astro";
+import PostList from "./PostList.astro";
+import { SITE, language, localized, texts } from "../lib/i18n";
+import type { Post } from "../lib/blog";
+import { breadcrumbs, organization } from "../lib/schema";
+
+interface Props {
+  code: string;
+  path: string;
+  name: string;
+  description: string;
+  list: Post[];
+  alternates?: Alternate[];
+  noindex?: boolean;
+  // Extra nodes for the structured data, and what the page is about.
+  about?: object;
+  graph?: object[];
+}
+
+const { code, path, name, description, list, noindex = false, about, graph = [] } = Astro.props;
+const alternates = Astro.props.alternates ?? [{ code, path }];
+const t = texts(code);
+const blogPath = localized(code, "blog/");
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    organization,
+    ...graph,
+    {
+      "@type": "CollectionPage",
+      "@id": `${SITE}${path}#page`,
+      name: `${name} · ${t.blog} · Libretta`,
+      description,
+      url: SITE + path,
+      inLanguage: language(code).hreflang,
+      isPartOf: { "@id": `${SITE}${blogPath}#blog` },
+      ...(about ? { about } : {}),
+      hasPart: list.map((p) => ({ "@type": "BlogPosting", headline: p.entry.data.title, url: SITE + p.path, datePublished: p.entry.data.date.toISOString() })),
+    },
+    breadcrumbs([
+      { name: "Libretta", path: localized(code) },
+      { name: t.blog, path: blogPath },
+      { name, path },
+    ]),
+  ],
+};
+---
+<Base code={code} page="post" title={`${name} · ${t.blog} · Libretta`} description={description} path={path} alternates={alternates} noindex={noindex} jsonLd={jsonLd}>
+  <Bar code={code} />
+
+  <article class="blog listing">
+    <nav class="crumbs label" aria-label="Breadcrumb">
+      <ol>
+        <li><a href={localized(code)}>Libretta</a></li>
+        <li><a href={blogPath}>{t.blog}</a></li>
+      </ol>
+    </nav>
+    <slot name="head">
+      <h1>{name}</h1>
+      <p class="standfirst">{description}</p>
+    </slot>
+    <PostList code={code} list={list} />
+    <p class="all"><a href={blogPath}>{t.blog_all}</a></p>
+  </article>
+</Base>

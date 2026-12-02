@@ -1,0 +1,49 @@
+---
+import Listing from "../../../../components/Listing.astro";
+import { SITE, routeParam, texts } from "../../../../lib/i18n";
+import { authorPath, posts, type Post } from "../../../../lib/blog";
+import { author as authorOf } from "../../../../lib/authors";
+
+export async function getStaticPaths() {
+  const all = (await posts()).filter((p) => p.entry.data.author);
+  const pages = new Map<string, { code: string; id: string; list: Post[] }>();
+  for (const p of all) {
+    const key = `${p.code}/${p.entry.data.author}`;
+    const page = pages.get(key) ?? { code: p.code, id: p.entry.data.author!, list: [] };
+    page.list.push(p);
+    pages.set(key, page);
+  }
+  return [...pages.values()].map((page) => ({
+    params: { lang: routeParam(page.code), author: page.id },
+    props: { ...page, codes: [...pages.values()].filter((other) => other.id === page.id).map((other) => other.code) },
+  }));
+}
+
+const { code, id, list, codes } = Astro.props as { code: string; id: string; list: Post[]; codes: string[] };
+const t = texts(code);
+const by = authorOf(id, t.post_team, code);
+const path = authorPath(code, id);
+const person = { ...by.schema, url: SITE + path };
+---
+<Listing
+  code={code}
+  path={path}
+  name={by.name}
+  description={by.bio ?? `${by.name}${by.role ? `, ${by.role}` : ""}. ${t.blog_description}`}
+  list={list}
+  alternates={codes.map((c) => ({ code: c, path: authorPath(c, id) }))}
+  about={{ "@id": (by.schema as { "@id": string })["@id"] }}
+  graph={[person]}
+>
+  <header slot="head" class="profile">
+    {by.photo && <img src={by.photo} alt="" width="96" height="96">}
+    <div>
+      <h1>{by.name}</h1>
+      {by.role && <p class="label">{by.role}</p>}
+    </div>
+    {by.bio && <p class="standfirst">{by.bio}</p>}
+    {by.sameAs.length > 0 && (
+      <p class="label links">{by.sameAs.map((url) => <a href={url} rel="me noopener">{new URL(url).hostname.replace(/^www\./, "")}</a>)}</p>
+    )}
+  </header>
+</Listing>

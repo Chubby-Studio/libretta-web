@@ -1,0 +1,39 @@
+---
+// The app inside a post: the lede of the home and, once the launch list exists, an email form.
+import { localized, texts } from "../lib/i18n";
+import { appStoreURL } from "../lib/store";
+import { signupURL } from "../lib/newsletter";
+
+interface Props {
+  code: string;
+  source: string;
+  compact?: boolean;
+}
+
+const { code, source, compact = false } = Astro.props;
+const t = texts(code);
+const id = `signup-${compact ? "mid" : "end"}`;
+---
+<aside class:list={["cta", { compact }]}>
+  <img src="/assets/icon-512.png" alt="" width="56" height="56" loading="lazy">
+  <div>
+    {!compact && <p set:html={t.home_lede} />}
+    {signupURL && !appStoreURL ? (
+      <form class="signup" action={signupURL} method="post" data-done={t.cta_done} data-error={t.cta_error}>
+        <label for={id}>{t.cta_title}</label>
+        <div>
+          <input id={id} type="email" name="email" required autocomplete="email" placeholder={t.cta_email}>
+          <input type="hidden" name="language" value={code}>
+          <input type="hidden" name="source" value={source}>
+          <button type="submit">{t.cta_button}</button>
+        </div>
+        <p class="label" role="status">{t.cta_note} <a href={localized(code, "privacy/")}>{t.privacy_link}</a></p>
+      </form>
+    ) : (
+      <>
+        {compact && <p set:html={t.home_lede} />}
+        <p class="label"><a href={appStoreURL ?? localized(code)}>{t.post_cta}</a>{!appStoreURL && <> · {t.home_soon}</>}</p>
+      </>
+    )}
+  </div>
+</aside>

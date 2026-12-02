@@ -36,6 +36,7 @@ imageCaption: Pie de la portada    # opcional
 category: Reuniones            # opcional, una sola
 tags: [grabar reuniones, transcripción]
 author: nombre                 # opcional, un id de src/lib/authors.ts; sin él firma el equipo
+translatedFrom: en             # opcional, el idioma del original si es traducción automática
 takeaways:                     # «En resumen»: la respuesta, citable sin leer el resto
   - Una frase completa que se entienda sola.
 faq:                           # «Preguntas frecuentes», con datos FAQPage
@@ -54,6 +55,10 @@ El cuerpo es Markdown normal. Los bloques salen de cómo se escribe:
 - `> Una frase` es una cita destacada. `> **Nota:** texto` (una cita que empieza en negrita) es un aviso en caja.
 - `![Texto alternativo](./imagen.png)` y, en la línea siguiente, `*Pie de la imagen*`.
 - Las tablas, listas y bloques de código de Markdown tienen su estilo.
+
+Cada categoría, etiqueta y autor tiene su página en el idioma del artículo: `/blog/category/<slug>/`, `/blog/tag/<slug>/` y `/blog/author/<id>/`. Una etiqueta con menos de cuatro artículos tiene página pero no se indexa ni entra en el sitemap. Los autores, con cargo, bio, foto y perfiles públicos por idioma, viven en `src/lib/authors.ts`.
+
+Los artículos con cuatro o más secciones llevan la llamada a la app también a mitad de texto. Mientras `LOOPS_FORM_ID` de `src/lib/newsletter.ts` esté vacío, la llamada enlaza a la portada; al rellenarlo se convierte en un formulario de lista de espera que guarda en Loops el idioma (`language`) y el artículo (`source`) de cada alta. Cuando haya ficha del App Store, enlaza a ella.
 
 El blog de un idioma, su RSS (`/<idioma>/blog/rss.xml`) y su enlace en el pie aparecen solo cuando ese idioma tiene algún artículo publicado. `DRAFTS=1 npm run build` compila también los borradores.
 
