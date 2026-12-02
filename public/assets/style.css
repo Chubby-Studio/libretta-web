@@ -326,7 +326,9 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 /* The wave: the same dial drawn as the post's own waveform, orange on black, read in white. */
 .dial.is-wave .track { inset: 0 0 auto; height: 5.5rem; border: 0; }
 .dial .bars { position: absolute; inset: 0; display: flex; align-items: center; gap: 2px; }
-.dial .bars i { flex: 1; height: var(--h); min-height: 2px; background: var(--voice); border-radius: 1px; }
+.dial .bars i { flex: 1; height: var(--h); min-height: 2px; background: var(--voice); border-radius: 0.5px; }
+/* On a phone, every other bar: the same wave at a width the eye can still tell apart. */
+@media (max-width: 40rem) { .dial .bars { gap: 1.5px; } .dial .bars i:nth-child(2n) { display: none; } }
 .dial .bars i.read { background: #FFFFFF; }
 .dial.is-wave .needle { bottom: auto; top: -0.5rem; height: 6.5rem; width: 2px; background: #FFFFFF; }
 .dial.is-wave .left { bottom: auto; top: 0; height: 5.5rem; }
@@ -386,6 +388,7 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
   /* The wave stands up too: each bar reaches right from the scale, read in ink. */
   .dial.is-wave.docked .track { width: 4rem; }
   .dial.is-wave.docked .bars { flex-direction: column; align-items: flex-start; gap: 1px; padding-inline-start: 0.25rem; }
+  .dial.is-wave.docked .bars i:nth-child(2n) { display: none; }
   .dial.is-wave.docked .bars i { width: var(--h); height: auto; min-height: 1px; }
   .dial.is-wave.docked .bars i.read { background: var(--ink); }
   .dial.is-wave.docked li a { inset-inline-start: 5rem; }

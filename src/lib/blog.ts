@@ -158,20 +158,27 @@ export function sectionStarts(post: Post): number[] {
   return starts;
 }
 
-// The wave of a post: one bar per slice of its text, as tall as the paragraph it falls in is long,
-// with a steady grain taken from the key so a post always draws the same wave.
-export function wave(post: Post, bars = 160): number[] {
+// The wave of a post, drawn like recorded speech: the louder stretch is the longer paragraph, the
+// bars rise and fall with the syllables, and a short silence falls between paragraphs. The grain
+// comes from the key, so a post always draws the same wave.
+export function wave(post: Post, bars = 240): number[] {
   const paragraphs = (post.entry.body ?? "").split(/\n\s*\n/).map(words).filter((n) => n > 0);
   const total = paragraphs.reduce((a, b) => a + b, 0) || 1;
   const longest = Math.max(1, ...paragraphs);
   let seed = [...post.entry.data.key].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
   const grain = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32);
+  const phase = grain() * 6.28;
   const heights: number[] = [];
   for (let i = 0; i < bars; i++) {
     let at = ((i + 0.5) / bars) * total;
     let k = 0;
     while (k < paragraphs.length - 1 && at > paragraphs[k]) at -= paragraphs[k++];
-    heights.push(Math.round(100 * Math.max(0.08, Math.sqrt(paragraphs[k] / longest) * (0.45 + 0.55 * grain()))));
+    const within = at / paragraphs[k];
+    const loudness = 0.35 + 0.65 * Math.sqrt(paragraphs[k] / longest);
+    const syllables = 0.5 + 0.5 * Math.abs(Math.sin(i * 0.83 + phase) * Math.sin(i * 0.31 + phase / 2));
+    const breath = within < 0.03 || within > 0.97 ? 0.12 : 1;
+    const h = loudness * breath * (0.2 + 0.8 * (0.55 * grain() + 0.45 * syllables));
+    heights.push(Math.max(4, Math.round(100 * h)));
   }
   return heights;
 }
