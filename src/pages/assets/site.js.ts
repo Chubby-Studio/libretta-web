@@ -169,6 +169,8 @@ export const GET: APIRoute = () => {
         var before = stations[stations.length - 2];
         if (before) before.li.style.setProperty("--to", pct(1 - need / width - before.at));
       }
+      // A name with no room left keeps its mark and says itself only when it is the one being read.
+      stations.forEach(function (s) { s.li.classList.toggle("squeezed", s.li.offsetWidth < 56 && !s.li.classList.contains("near-end")); });
     };
     var saved = parseFloat(get(key));
     if (saved > 0.05 && saved < 0.95) { left.hidden = false; left.style.setProperty("--left", pct(saved)); }

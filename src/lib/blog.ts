@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from "astro:content";
-import { LANGUAGES, language, localized } from "./i18n";
+import { LANGUAGES, language, localized, texts } from "./i18n";
 
 export interface Post {
   code: string;
@@ -24,6 +24,8 @@ export async function posts(): Promise<Post[]> {
   });
   const seen = new Set<string>();
   for (const post of list) {
+    categoryId(post);
+    for (const tag of post.entry.data.tags) tagId(post.code, tag);
     const id = `${post.code}/${post.entry.data.key}`;
     if (seen.has(id)) throw new Error(`Two posts in ${post.code} share the key ${post.entry.data.key}`);
     seen.add(id);
@@ -112,23 +114,35 @@ export const categoriesIn = async (code: string) => (await categories()).filter(
 
 // Every post opens with one of three heads, after the layers of the brand: black to listen, for
 // what is said and recorded; the grey of a form, for what one writes for oneself; white to read,
-// for guides and method, and for any category not listed here. The categories are matched by name
-// in each language until the taxonomy gives them a fixed id.
+// for guides and method, and for a post without a category.
 export type Head = "wave" | "form" | "scale";
 
 const HEADS: Record<string, Head> = {
-  meetings: "wave", reuniones: "wave",
-  communication: "wave", comunicacion: "wave",
-  interviews: "wave", entrevistas: "wave",
-  "clear-mind": "form", "mente-clara": "form",
-  journaling: "form", diario: "form",
+  meetings: "wave",
+  communication: "wave",
+  interviews: "wave",
+  mind: "form",
+  journaling: "form",
   ideas: "form",
 };
 
 export function head(post: Post): Head {
-  const category = post.entry.data.category;
-  return (category && HEADS[slugify(category)]) || "scale";
+  const id = categoryId(post);
+  return (id && HEADS[id]) || "scale";
 }
+
+// The taxonomy is closed (docs/marketing/blog.md in the app repository): a post writes its
+// category and tags by their name in its language, as src/i18n/<language>.json lists them, and
+// the build stops on any other name.
+function idOf(group: "categories" | "tags", code: string, name: string): string {
+  const names = texts(code)[group];
+  const id = Object.keys(names).find((key) => slugify(names[key]) === slugify(name));
+  if (!id) throw new Error(`"${name}" is not one of the ${group} in ${code}: ${Object.values(names).join(", ")}`);
+  return id;
+}
+
+export const categoryId = (post: Post) => (post.entry.data.category ? idOf("categories", post.code, post.entry.data.category) : undefined);
+export const tagId = (code: string, name: string) => idOf("tags", code, name);
 
 // Where each section of a post starts, as a share of its words, so the scale of the contents can
 // place it before the page measures the real headings.

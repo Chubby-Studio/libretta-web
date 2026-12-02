@@ -17,8 +17,32 @@ export interface Author {
 }
 
 export const AUTHORS: Record<string, Author> = {
-  asier: { name: "Asier G. Morato" },
-  patricia: { name: "Patricia Bedoya" },
+  asier: {
+    name: "Asier G. Morato",
+    role: {
+      en: "Co-founder of Libretta, development and product",
+      es: "Cofundador de Libretta, desarrollo y producto",
+    },
+    bio: {
+      en: "Co-founder of Chubby Studio. He builds Libretta and, before it, FitWoody (over 100,000 downloads, App of the Day). He writes about on-device transcription, privacy and working with notes in Markdown.",
+      es: "Cofundador de Chubby Studio. Desarrolla Libretta y, antes, FitWoody (más de 100.000 descargas, App del Día). Escribe sobre transcripción en el dispositivo, privacidad y cómo trabajar con notas en Markdown.",
+    },
+    photo: "/assets/authors/asier.jpg",
+    sameAs: ["https://x.com/asiergmorato"],
+  },
+  patricia: {
+    name: "Patricia Bedoya",
+    role: {
+      en: "Co-founder of Libretta, design",
+      es: "Cofundadora de Libretta, diseño",
+    },
+    bio: {
+      en: "Co-founder and designer at Chubby Studio. She designs Libretta and FitWoody, which Apple named among the best iOS 18 apps. She writes about habits, journaling and capturing ideas without friction.",
+      es: "Cofundadora y diseñadora de Chubby Studio. Diseña Libretta y FitWoody, reconocida por Apple entre las mejores apps de iOS 18. Escribe sobre hábitos, diarios y cómo capturar ideas sin fricción.",
+    },
+    photo: "/assets/authors/patricia.jpg",
+    sameAs: ["https://x.com/Patricia_Bedoya"],
+  },
 };
 
 const pick = (text: Record<string, string> | undefined, code: string) => text?.[code] ?? text?.en;

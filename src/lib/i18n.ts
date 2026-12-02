@@ -100,6 +100,9 @@ export interface Texts {
   cookie_accept: string;
   cookie_reject: string;
   cookie_link: string;
+  // The closed taxonomy of the blog: a fixed English id and its name in this language.
+  categories: Record<string, string>;
+  tags: Record<string, string>;
 }
 
 const files = import.meta.glob<Texts>("../i18n/*.json", { eager: true, import: "default" });
@@ -115,6 +118,9 @@ const reference = texts("en");
 for (const { code } of LANGUAGES) {
   const t = texts(code);
   const missing = Object.keys(reference).filter((key) => !(key in t));
+  for (const group of ["categories", "tags"] as const) {
+    missing.push(...Object.keys(reference[group]).filter((id) => !t[group]?.[id]).map((id) => `${group}.${id}`));
+  }
   if (missing.length || t.sections.length !== reference.sections.length || t.summary.length !== reference.summary.length) {
     throw new Error(`${code}.json does not match en.json (${missing.join(", ") || "section count"})`);
   }
