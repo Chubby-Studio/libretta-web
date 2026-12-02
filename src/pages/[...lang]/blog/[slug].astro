@@ -114,8 +114,6 @@ const jsonLd = {
       </nav>
     </Bar>
 
-    {kind === "scale" && <Dial code={code} minutes={minutes} sections={sections} />}
-
     {kind === "form" && (
       <dl class="fields">
         <div class="signed"><dt>{t.post_signed}</dt><dd><Byline code={code} by={by} date={date} /></dd></div>
@@ -147,7 +145,7 @@ const jsonLd = {
       )}
     </header>
 
-    {kind === "form" && <Dial code={code} minutes={minutes} sections={sections} />}
+    {kind !== "wave" && <Dial code={code} minutes={minutes} sections={sections} />}
     {kind === "wave" && <Dial code={code} minutes={minutes} sections={sections} bars={wave(post)} />}
   </div>
 
