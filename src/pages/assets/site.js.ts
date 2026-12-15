@@ -225,7 +225,10 @@ export const GET: APIRoute = () => {
       // Docked only while the body of the post is being read: at the top on a phone, down the left
       // margin on a wide screen.
       var body = prose.getBoundingClientRect();
-      dock(slot.getBoundingClientRect().bottom < 0 && body.top < innerHeight * 0.25 && body.bottom > innerHeight * 0.3);
+      // On a wide screen the dial stands in the margin beside the cover, so it waits for the cover to
+      // have gone under the bar.
+      var from = narrow.matches ? innerHeight * 0.25 : 80;
+      dock(slot.getBoundingClientRect().bottom < 0 && body.top < from && body.bottom > innerHeight * 0.3);
       var current = null;
       stations.forEach(function (s) { if (s.at <= read + 0.001) current = s; s.li.removeAttribute("aria-current"); });
       if (current) current.li.setAttribute("aria-current", "location");
