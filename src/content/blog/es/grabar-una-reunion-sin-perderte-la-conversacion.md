@@ -8,6 +8,7 @@ image: ../../../assets/blog/equipo-silla-vacia.png
 imageAlt: Cuatro personas trabajan en silencio en una mesa larga de una sala con ventanales; en primer plano, una silla vacía en naranja.
 imageCaption: La silla de quien escucha. Si grabas, no tiene que ocuparla nadie.
 category: Reuniones
+author: asier
 tags: [Transcripción, Notas de Voz, iPhone]
 takeaways:
   - Para grabar bien una reunión, avisa a todos antes de empezar, deja el teléfono en el centro de la mesa y apunta solo lo que el audio no recoge, como decisiones, nombres y dudas.
