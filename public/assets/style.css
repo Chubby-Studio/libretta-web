@@ -92,7 +92,7 @@ footer select.lang {
   max-width: 11rem;
 }
 footer select.lang:hover, footer select.lang:focus-visible { color: var(--ink); }
-footer select.lang { margin-inline-start: auto; }
+footer select.lang { margin-inline-start: auto; field-sizing: content; }
 header.bar a:hover { color: var(--ink); }
 header.bar .home { display: flex; align-items: center; gap: 0.6rem; color: var(--ink); }
 header.bar .home .wm { width: 78px; height: auto; display: block; }
@@ -613,6 +613,8 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .head-wave > .meta::before, .head-wave .text > .meta::before { background: #0A0A0A; box-shadow: none; }
 .head-form > .meta::before, .head-form .text > .meta::before { background: var(--niebla); box-shadow: inset 0 0 0 1px var(--grey-300); }
 .featured.head-wave .meta::before { background: #FFFFFF; }
+/* On a dark page the black square would vanish: it keeps the hairline the black head has there. */
+@media (prefers-color-scheme: dark) { .head-wave > .meta::before, .head-wave .text > .meta::before { box-shadow: inset 0 0 0 1px #3A3A3C; } }
 
 .posts { list-style: none; padding: 0; margin: 0; display: grid; gap: 3.5rem 2.5rem; }
 @media (min-width: 40rem) { .posts { grid-template-columns: repeat(2, 1fr); } }
