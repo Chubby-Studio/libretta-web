@@ -184,6 +184,39 @@ export const GET: APIRoute = () => {
       // A name with no room left keeps its mark and says itself only when it is the one being read.
       stations.forEach(function (s) { s.li.classList.toggle("squeezed", s.li.offsetWidth < 56 && !s.li.classList.contains("near-end")); });
     };
+    // Docking is one gesture with the bar taking the title. On a phone or tablet the dial comes out
+    // from under the bar and the wave draws itself in, left to right, as a voice does; it goes back
+    // under the bar, quicker, when the body ends. On a wide screen it fades in down the margin.
+    var narrow = matchMedia("(max-width: 75.99rem)");
+    var still = matchMedia("(prefers-reduced-motion: reduce)");
+    var rtl = document.documentElement.dir === "rtl";
+    var wave = dial.querySelector(".bars");
+    var docked = false, moves = [];
+    var stop = function () { moves.forEach(function (m) { m.cancel(); }); moves = []; };
+    var dock = function (on) {
+      if (on === docked) return;
+      docked = on;
+      stop();
+      if (on) dial.classList.add("docked");
+      if (!dial.animate) { if (!on) dial.classList.remove("docked"); return; }
+      var away = still.matches ? { opacity: 0 }
+        : narrow.matches ? { transform: "translateY(-100%)" }
+        : { opacity: 0, transform: "translateX(" + (rtl ? "" : "-") + "0.75rem)" };
+      var here = { opacity: 1, transform: "none" };
+      if (on) {
+        moves.push(dial.animate([away, here], { duration: narrow.matches ? 420 : 320, easing: "cubic-bezier(0.32, 0.72, 0, 1)" }));
+        if (wave && narrow.matches && !still.matches) {
+          moves.push(wave.animate([
+            { clipPath: rtl ? "inset(0 0 0 100%)" : "inset(0 100% 0 0)", transform: "scaleY(0.3)" },
+            { clipPath: "inset(0 0 0 0)", transform: "none" },
+          ], { duration: 640, delay: 140, easing: "cubic-bezier(0.23, 1, 0.32, 1)", fill: "backwards" }));
+        }
+      } else {
+        var out = dial.animate([here, away], { duration: 200, easing: "cubic-bezier(0.23, 1, 0.32, 1)", fill: "forwards" });
+        out.onfinish = function () { dial.classList.remove("docked"); out.cancel(); };
+        moves.push(out);
+      }
+    };
     var saved = parseFloat(get(key));
     if (saved > 0.05 && saved < 0.95) { left.hidden = false; left.style.setProperty("--left", pct(saved)); }
     var reading = function () {
@@ -192,7 +225,7 @@ export const GET: APIRoute = () => {
       // Docked only while the body of the post is being read: at the top on a phone, down the left
       // margin on a wide screen.
       var body = prose.getBoundingClientRect();
-      dial.classList.toggle("docked", slot.getBoundingClientRect().bottom < 0 && body.top < innerHeight * 0.25 && body.bottom > innerHeight * 0.3);
+      dock(slot.getBoundingClientRect().bottom < 0 && body.top < innerHeight * 0.25 && body.bottom > innerHeight * 0.3);
       var current = null;
       stations.forEach(function (s) { if (s.at <= read + 0.001) current = s; s.li.removeAttribute("aria-current"); });
       if (current) current.li.setAttribute("aria-current", "location");
