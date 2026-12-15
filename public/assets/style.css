@@ -411,6 +411,9 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 }
 
 /* The post: the same white page after every head. */
+/* A wider column and a larger body on a post, so the text holds its own under a full-width cover
+   and still reads at about seventy characters a line. */
+[data-page=post] { --measure: 44rem; }
 .post, .blog {
   margin-inline: calc((100% - var(--sheet)) / 2);
   display: grid;
@@ -441,6 +444,7 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 
 /* The body of a post. */
 .prose { padding-top: 3.5rem; font-size: 1.125rem; line-height: 1.65; }
+@media (min-width: 52rem) { .prose { font-size: 1.1875rem; } }
 :is(.prose, .takeaways, .faq, .posts, .featured, .signature, .opening) :is(p, li) { text-wrap: pretty; }
 .prose > p:first-child { font-size: 1.3125rem; line-height: 1.5; color: var(--ink); }
 .prose h2, .post :is(.faq, .related) > h2 { color: var(--ink); font-size: 2rem; letter-spacing: -0.03em; line-height: 1.1; margin: 4.5rem 0 1.25rem; text-wrap: balance; }
