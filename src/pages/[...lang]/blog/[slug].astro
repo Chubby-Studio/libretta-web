@@ -112,6 +112,7 @@ const jsonLd = {
           {category && <li><a href={categoryPath(code, category)}>{category}</a></li>}
         </ol>
       </nav>
+      <p class="bar-title" aria-hidden="true">{title}</p>
     </Bar>
 
     {kind === "form" && (

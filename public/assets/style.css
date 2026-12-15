@@ -223,6 +223,39 @@ header.bar .wm-on-dark { display: none; }
 .scrolled .opening.head-wave header.bar .wm-on-dark { display: none; }
 .scrolled .opening.head-wave header.bar .wm-on-page { display: block; }
 
+/* While a post is read the bar keeps its title: the wordmark and the crumbs give way to it, the
+   icon stays as the way home. It comes with the dial docking under the bar, as one gesture. */
+header.bar p.bar-title {
+  position: absolute;
+  inset-block: 0;
+  inset-inline: calc((100vw - var(--sheet)) / 2 + 2.5rem) calc((100vw - var(--sheet)) / 2);
+  margin: 0;
+  line-height: var(--bar-h);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--ink);
+  font-stretch: 100%;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  letter-spacing: 0;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(0.375rem);
+  filter: blur(2px);
+}
+.bar-title, header.bar .wm, header.bar .crumbs {
+  transition-property: opacity, transform, filter, visibility;
+  transition-duration: 0.28s;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+.scrolled[data-page="post"] .bar-title { opacity: 1; transform: none; filter: none; }
+.scrolled[data-page="post"] header.bar .wm,
+.scrolled[data-page="post"] header.bar .crumbs { opacity: 0; transform: translateY(-0.375rem); filter: blur(2px); visibility: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  header.bar p.bar-title, .scrolled[data-page="post"] header.bar .wm, .scrolled[data-page="post"] header.bar .crumbs { transform: none; filter: none; }
+}
+
 /* The colours a head is drawn in. White and the form follow the page; black stays black. */
 .head-scale, .head-form { --ground: var(--paper); --fg: var(--ink); --fg-2: var(--grey-700); --fg-3: var(--grey-500); --rule: var(--grey-300); --avatar: var(--niebla); }
 .head-form { --ground: var(--niebla); --avatar: var(--paper); }
