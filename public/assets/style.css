@@ -446,7 +446,7 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 /* The post: the same white page after every head. */
 /* A wider column and a larger body on a post, so the text holds its own under a full-width cover
    and still reads at about seventy characters a line. */
-[data-page=post] { --measure: 44rem; }
+[data-page=post] { --measure: 48rem; }
 .post, .blog {
   margin-inline: calc((100% - var(--sheet)) / 2);
   display: grid;
@@ -477,11 +477,12 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 
 /* The body of a post. */
 .prose { padding-top: 3.5rem; font-size: 1.125rem; line-height: 1.65; }
-@media (min-width: 52rem) { .prose { font-size: 1.1875rem; } }
+@media (min-width: 52rem) { .prose { font-size: 1.3125rem; } }
 :is(.prose, .takeaways, .faq, .posts, .featured, .signature, .opening) :is(p, li) { text-wrap: pretty; }
 .prose > p:first-child { font-size: 1.3125rem; line-height: 1.5; color: var(--ink); }
+@media (min-width: 52rem) { .prose > p:first-child { font-size: 1.5rem; line-height: 1.45; } }
 .prose h2, .post :is(.faq, .related) > h2 { color: var(--ink); font-size: 2rem; letter-spacing: -0.03em; line-height: 1.1; margin: 4.5rem 0 1.25rem; text-wrap: balance; }
-.prose h3 { color: var(--ink); font-weight: 600; font-size: 1.25rem; letter-spacing: -0.015em; margin: 2.5rem 0 0.5rem; }
+.prose h3 { color: var(--ink); font-weight: 600; font-size: 1.25em; letter-spacing: -0.015em; margin: 2.5rem 0 0.5rem; }
 .prose :is(h2, h3), .post section > h2 { scroll-margin-top: calc(var(--bar-h) + 5rem); }
 .prose ol { padding-inline-start: 1.5rem; }
 .prose ol li::marker { color: var(--grey-500); font-stretch: 75%; font-weight: 500; font-variant-numeric: tabular-nums; }
@@ -525,6 +526,7 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .faq details[open] summary::after { background-size: 100% 2px, 2px 0; }
 .faq summary:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--voice); text-underline-offset: 0.2em; }
 .faq summary h3 { margin: 0; color: var(--ink); font-weight: 600; font-size: 1.125rem; letter-spacing: -0.01em; line-height: 1.35; }
+@media (min-width: 52rem) { .prose table, .prose th { font-size: 1.0625rem; } .faq summary h3 { font-size: 1.25rem; } .faq details p { font-size: 1.1875rem; } .prose h2, .post :is(.faq, .related) > h2 { font-size: 2.25rem; } }
 .faq details p { margin: 0 0 1.25rem; max-width: 36rem; }
 .sources { margin: 4rem 0 0; font-size: 0.875rem; color: var(--grey-500); }
 .post .sources > h2 { margin: 0 0 0.5rem; color: var(--grey-700); font-size: 0.875rem; font-weight: 600; letter-spacing: 0; }
