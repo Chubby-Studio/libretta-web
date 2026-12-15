@@ -282,10 +282,13 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .fields dd { margin: 0.35rem 0 0; color: var(--fg); font-stretch: 75%; font-weight: 600; font-size: clamp(1.625rem, 3vw, 2.25rem); line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .fields .signed dd { font-stretch: 100%; font-weight: 400; font-size: 1rem; white-space: normal; }
 .fields .byline { margin: 0; }
+/* Two to a row on a phone: the date, left alone on the last row, takes the whole width. */
+.fields > div:last-child { grid-column: 1 / -1; }
 @media (min-width: 52rem) {
   .fields { grid-template-columns: 2.4fr 1fr 1fr 1fr; }
   .fields > div, .fields > div:nth-child(even) { border-inline-start: 1px solid var(--grey-300); padding-inline-start: 1rem; }
   .fields .signed { grid-column: auto; border-inline-start: 0; padding-inline-start: 0; }
+  .fields > div:last-child { grid-column: auto; }
 }
 
 /* The black head: the reading time large, as on the recorder. */
@@ -337,6 +340,8 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .dial.is-wave li::before { bottom: 0; height: 2.25rem; background: var(--rule); }
 .dial.is-wave li[aria-current]::before { background: var(--fg); }
 .dial.is-wave li a { inset-block: auto 0.1rem; }
+/* A last name pulled back to the end of the scale would sit across its own mark: the mark stops above it. */
+@media (min-width: 76rem) { .dial.is-wave:not(.docked) li.near-end::before { bottom: 1.5rem; height: 0.75rem; } }
 
 .dial.docked { position: fixed; z-index: 20; inset: var(--bar-h) 0 auto; height: 3.75rem; padding: 0 calc((100vw - var(--sheet)) / 2); background: var(--ground); }
 .dial.docked .ticks::after, .dial.docked li::before { height: 0.875rem; }
@@ -357,6 +362,9 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
   .dial.docked .now { bottom: 1.25rem; }
   .dial.is-wave .now { bottom: 0; }
   .dial.is-wave.docked .now { bottom: 0.4rem; }
+  /* On the wave the name runs under the marks: they stop above it rather than cross it. */
+  .dial.is-wave li::before { bottom: 1.5rem; height: 0.75rem; }
+  .dial.is-wave.docked li::before { bottom: 1.6rem; height: 0.4rem; }
   .dial.docked { box-shadow: 0 1px 0 var(--rule); }
 }
 
