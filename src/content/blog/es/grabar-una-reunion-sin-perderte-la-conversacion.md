@@ -18,7 +18,7 @@ faq:
   - q: ¿Es legal grabar una reunión?
     a: Depende del país y de para qué vayas a usar la grabación. Lo prudente en cualquier caso es avisar a todos los asistentes antes de empezar y grabar solo si están de acuerdo.
   - q: ¿Hace falta conexión a internet para transcribir?
-    a: No cuando la transcripción se hace en el propio dispositivo. Libretta transcribe y resume en tu iPhone, iPad o Mac, así que el audio no sale de él.
+    a: No cuando la transcripción se hace en el propio dispositivo. Libretta transcribe en tu iPhone, iPad o Mac, así que el audio no sale de él para convertirse en texto.
   - q: ¿Qué hago con una grabación de una hora?
     a: No la escuches entera. Busca en la transcripción las decisiones y las tareas, y vuelve al audio solo en los tramos que no estén claros.
 sources:
