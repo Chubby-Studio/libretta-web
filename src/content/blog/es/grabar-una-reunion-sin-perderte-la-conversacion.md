@@ -26,7 +26,7 @@ sources:
     url: https://developer.apple.com/documentation/speech
   - title: Agencia Española de Protección de Datos
     url: https://www.aepd.es/
-draft: true
+draft: false
 ---
 
 Grabar una reunión sirve para una cosa: **dejar de escribir y empezar a escuchar**. Si además de grabar sigues apuntándolo todo, tienes dos copias de lo mismo y ninguna atención puesta en la sala.
