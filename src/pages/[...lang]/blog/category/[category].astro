@@ -1,0 +1,13 @@
+---
+import Listing from "../../../../components/Listing.astro";
+import { routeParam, texts } from "../../../../lib/i18n";
+import { categories, type Group } from "../../../../lib/blog";
+
+export async function getStaticPaths() {
+  return (await categories()).map((group) => ({ params: { lang: routeParam(group.code), category: group.slug }, props: { group } }));
+}
+
+const { group } = Astro.props as { group: Group };
+const t = texts(group.code);
+---
+<Listing code={group.code} path={group.path} name={group.name} description={`${group.name}: ${t.blog_description}`} list={group.list} />

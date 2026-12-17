@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Comment enregistrer une réunion avec son iPhone, en présentiel
 description: Dictaphone, Notes ou une app qui prend les notes pour vous. Comment enregistrer une réunion en présentiel avec l'iPhone, où poser le téléphone et quoi dire avant d'appuyer sur enregistrer.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Deux personnes à une table en bois vues du dessus, seulement leurs mains et leurs avant-bras ; l'une écrit dans un carnet à spirale, l'autre tient une tasse de café, et entre elles un téléphone posé face contre la table, le seul élément en orange vif (image générée par IA).
 category: Réunions
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: enregistrer une réunion avec iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

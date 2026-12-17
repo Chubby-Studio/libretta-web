@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Ein Meeting mit dem iPhone aufnehmen, vor Ort
 description: Sprachmemos, Notizen oder eine App, die für dich mitschreibt. So nimmst du ein Meeting vor Ort mit dem iPhone auf, so legst du das Handy hin und das sagst du, bevor du auf Aufnehmen tippst.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Zwei Personen an einem Holztisch von oben gesehen, nur Hände und Unterarme; eine schreibt in ein Spiralheft, die andere hält eine Kaffeetasse, und zwischen ihnen liegt ein Handy mit dem Display nach unten, als Einziges in kräftigem Orange (KI-generiertes Bild).
 category: Meetings
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: meeting mit iphone aufnehmen
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

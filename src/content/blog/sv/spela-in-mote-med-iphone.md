@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Så spelar du in ett möte med iPhone, på plats
 description: Röstmemon, Anteckningar eller en app som antecknar åt dig. Så spelar du in ett fysiskt möte med iPhone, var du lägger telefonen och vad du säger innan du trycker på inspelning.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Två personer vid ett träbord sett ovanifrån, bara händer och underarmar syns; den ena skriver i ett spiralblock, den andra håller en kaffekopp, och mellan dem ligger en telefon med skärmen nedåt, det enda i klar orange (AI-genererad bild).
 category: Möten
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: spela in möte iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

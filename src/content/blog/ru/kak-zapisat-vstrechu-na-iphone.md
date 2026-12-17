@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Как записать встречу на iPhone, если вы в одной комнате
 description: Диктофон, Заметки или приложение, которое ведет записи за вас. Как записать очную встречу на iPhone, куда положить телефон и что сказать, прежде чем нажать запись.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Два человека за деревянным столом, вид сверху, видны только руки и предплечья; один пишет в блокноте на спирали, другой держит чашку кофе, а между ними лежит телефон экраном вниз, единственный ярко-оранжевый предмет (изображение создано ИИ).
 category: Встречи
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: как записать встречу на iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

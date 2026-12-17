@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Com gravar una reunió amb l'iPhone, en persona
 description: Notes de veu, Notes o una app que pren apunts per tu. Com gravar una reunió presencial amb l'iPhone, on deixar el mòbil i què dir abans de prémer gravar.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dues persones en una taula de fusta vistes des de dalt, només les mans i els avantbraços; una escriu en una llibreta d'espiral, l'altra aguanta una tassa de cafè, i entre elles hi ha un mòbil de cara avall, l'únic element en taronja intens (imatge generada amb IA).
 category: Reunions
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: com gravar una reunió amb l'iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

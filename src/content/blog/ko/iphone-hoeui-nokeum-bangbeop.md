@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: 아이폰으로 대면 회의 녹음하는 방법
 description: 음성 메모, 메모, 아니면 대신 필기해 주는 앱. 아이폰으로 대면 회의를 녹음하는 방법, 휴대폰을 둘 위치, 녹음 버튼을 누르기 전에 할 말을 정리했습니다.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: 위에서 내려다본 나무 테이블에 두 사람의 손과 팔뚝만 보인다. 한 사람은 스프링 노트에 글을 쓰고, 다른 사람은 커피잔을 들고 있으며, 둘 사이에 화면이 아래로 향한 휴대폰이 놓여 있는데 그것만 선명한 주황색이다 (AI 생성 이미지).
 category: 회의
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: 아이폰 회의 녹음
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

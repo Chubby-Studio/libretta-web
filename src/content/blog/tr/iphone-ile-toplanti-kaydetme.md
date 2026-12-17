@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: iPhone ile yüz yüze toplantı nasıl kaydedilir?
 description: Ses Kayıtları, Notlar ya da sizin yerinize not alan bir uygulama. iPhone ile yüz yüze bir toplantıyı nasıl kaydedeceğiniz, telefonu nereye koyacağınız ve kayda basmadan önce ne söyleyeceğiniz.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Yukarıdan görülen ahşap bir masada iki kişinin yalnızca elleri ve önkolları; biri spiralli bir deftere yazıyor, diğeri bir fincan kahve tutuyor ve aralarında ekranı aşağı bakan bir telefon duruyor, canlı turuncu olan tek şey o (yapay zekâ ile üretilmiş görsel).
 category: Toplantılar
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: iphone ile toplantı kaydetme
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

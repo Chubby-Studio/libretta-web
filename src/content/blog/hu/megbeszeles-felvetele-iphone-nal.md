@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Hogyan vegyél fel egy személyes megbeszélést iPhone-nal?
 description: Diktafon, Jegyzetek vagy egy app, amely jegyzetel helyetted. Így veszel fel egy személyes megbeszélést iPhone-nal, ide tedd a telefont, és ezt mondd, mielőtt megnyomod a felvételt.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Két ember egy faasztalnál felülről nézve, csak a kezük és az alkarjuk látszik; az egyik spirálfüzetbe ír, a másik egy csésze kávét tart, köztük pedig egy képernyővel lefelé fordított telefon fekszik, az egyetlen élénk narancssárga tárgy (MI által készített kép).
 category: Megbeszélések
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: megbeszélés felvétele iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

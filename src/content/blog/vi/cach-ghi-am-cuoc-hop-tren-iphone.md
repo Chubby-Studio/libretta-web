@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Cách ghi âm cuộc họp trực tiếp trên iPhone
 description: Ghi âm, Ghi chú hay một ứng dụng ghi chép thay bạn. Cách ghi âm cuộc họp trực tiếp trên iPhone, nên đặt điện thoại ở đâu và nên nói gì trước khi bấm ghi.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Hai người ngồi bên bàn gỗ nhìn từ trên xuống, chỉ thấy bàn tay và cẳng tay; một người viết vào cuốn sổ lò xo, người kia cầm tách cà phê, và giữa họ là chiếc điện thoại úp mặt xuống, thứ duy nhất có màu cam đậm (ảnh do AI tạo).
 category: Cuộc họp
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: cách ghi âm cuộc họp trên iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

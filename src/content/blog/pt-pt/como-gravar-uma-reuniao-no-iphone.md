@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Como gravar uma reunião no iPhone, presencialmente
 description: Gravador, Notas ou uma app que toma notas por si. Como gravar uma reunião presencial no iPhone, onde pousar o telemóvel e o que dizer antes de carregar em gravar.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Duas pessoas a uma mesa de madeira vistas de cima, só as mãos e os antebraços; uma escreve num caderno de argolas, a outra segura uma chávena de café, e entre elas está um telemóvel virado para baixo, a única coisa em laranja vivo (imagem gerada por IA).
 category: Reuniões
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: como gravar uma reunião no iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

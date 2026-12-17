@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Een vergadering opnemen met je iPhone, op locatie
 description: Dictafoon, Notities of een app die voor je aantekeningen maakt. Zo neem je een fysieke vergadering op met je iPhone, zo leg je de telefoon neer en dit zeg je voordat je op opnemen tikt.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Twee mensen aan een houten tafel van bovenaf gezien, alleen hun handen en onderarmen; de een schrijft in een spiraalschrift, de ander houdt een kop koffie vast, en tussen hen ligt een telefoon met het scherm naar beneden, het enige in fel oranje (door AI gegenereerde afbeelding).
 category: Vergaderingen
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: vergadering opnemen iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

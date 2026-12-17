@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: iPhone पर आमने-सामने की मीटिंग रिकॉर्ड कैसे करें
 description: वॉइस मेमो, नोट्स या ऐसा ऐप जो आपके लिए नोट्स लिखे। iPhone पर आमने-सामने की मीटिंग कैसे रिकॉर्ड करें, फ़ोन कहाँ रखें और रिकॉर्ड दबाने से पहले क्या कहें।
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: ऊपर से दिखती लकड़ी की मेज़ पर दो लोगों के सिर्फ़ हाथ और कलाइयाँ; एक स्पाइरल नोटबुक में लिख रहा है, दूसरा कॉफ़ी का कप पकड़े है, और दोनों के बीच एक फ़ोन उल्टा रखा है, जो अकेली चीज़ है जो गहरे नारंगी रंग की है (AI से बनी तस्वीर)।
 category: मीटिंग
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: iphone में मीटिंग रिकॉर्ड कैसे करें
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

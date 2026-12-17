@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: איך להקליט פגישה פנים אל פנים באייפון
 description: הקלטות קוליות, פתקים או אפליקציה שרושמת בשבילכם. איך להקליט פגישה פנים אל פנים באייפון, איפה להניח את הטלפון ומה לומר לפני שלוחצים על הקלטה.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: שני אנשים ליד שולחן עץ במבט מלמעלה, רואים רק את הידיים והאמות; אחד כותב במחברת ספירלה, השני מחזיק כוס קפה, וביניהם מונח טלפון הפוך עם המסך כלפי מטה, הדבר היחיד בכתום עז (תמונה שנוצרה בבינה מלאכותית).
 category: פגישות
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: איך להקליט פגישה באייפון
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

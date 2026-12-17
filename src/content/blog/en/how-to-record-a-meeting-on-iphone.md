@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: How to record a meeting on your iPhone, in person
 description: Voice Memos, Notes or an app that takes notes for you. How to record an in-person meeting on your iPhone, where to put the phone and what to say before you press record.
-date: 2026-12-21
+date: 2026-12-17
 image: ./how-to-record-a-meeting-on-iphone.png
 imageAlt: Two people at a wooden table seen from above, only their hands and forearms; one writes in a spiral notebook, the other holds a coffee cup, and between them lies a phone face down, the only thing in solid orange (AI-generated image).
 category: Meetings
@@ -28,7 +28,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: how to record a meeting on iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

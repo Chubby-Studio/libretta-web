@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Kif tirrekordja laqgħa wiċċ imb'wiċċ bl-iPhone
 description: Memos tal-Vuċi, Notes jew app li tieħu n-noti minflokok. Kif tirrekordja laqgħa wiċċ imb'wiċċ bl-iPhone, fejn tpoġġi t-telefon u x'għandek tgħid qabel tagħfas biex tirrekordja.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Żewġ persuni madwar mejda tal-injam meqjusa minn fuq, jidhru biss idejhom u dirgħajhom; waħda tikteb f'kwadern bl-ispirali, l-oħra żżomm kikkra kafè, u bejniethom hemm telefon wiċċu 'l isfel, l-uniku ħaġa oranġjo qawwi (stampa ġġenerata bl-IA).
 category: Laqgħat
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: kif tirrekordja laqgħa bl-iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

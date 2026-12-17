@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Slik tar du opp et møte på iPhone, når dere sitter sammen
 description: Taleopptak, Notater eller en app som tar notater for deg. Slik tar du opp et fysisk møte på iPhone, hvor du legger telefonen og hva du sier før du trykker på opptak.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: To personer ved et trebord sett ovenfra, bare hendene og underarmene; den ene skriver i en spiralblokk, den andre holder en kaffekopp, og mellom dem ligger en telefon med skjermen ned, det eneste i sterk oransje (KI-generert bilde).
 category: Møter
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: ta opp møte iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

@@ -1,7 +1,7 @@
 // Every indexable page with its language alternates, as Google reads hreflang from a sitemap.
 import type { APIRoute } from "astro";
 import { LANGUAGES, SITE, language, localized } from "../lib/i18n";
-import { blogLanguages, posts } from "../lib/blog";
+import { authorPath, blogLanguages, categories, posts, tags, TAG_INDEX_MINIMUM } from "../lib/blog";
 
 interface Entry {
   code: string;
@@ -23,6 +23,12 @@ export const GET: APIRoute = async () => {
     byKey.set(p.entry.data.key, list);
   }
   groups.push(...byKey.values());
+  // Category and tag pages stand alone in their language; a tag enters once it is worth indexing.
+  for (const g of await categories()) groups.push([{ code: g.code, path: g.path }]);
+  for (const g of await tags()) if (g.list.length >= TAG_INDEX_MINIMUM) groups.push([{ code: g.code, path: g.path }]);
+  const byAuthor = new Map<string, Set<string>>();
+  for (const p of await posts()) if (p.entry.data.author) byAuthor.set(p.entry.data.author, (byAuthor.get(p.entry.data.author) ?? new Set()).add(p.code));
+  for (const [id, codes] of byAuthor) groups.push([...codes].map((code) => ({ code, path: authorPath(code, id) })));
 
   const urls = groups.flatMap((group) => {
     const xDefault = group.find((e) => e.code === "en");

@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Πώς να ηχογραφήσετε μια συνάντηση με το iPhone, από κοντά
 description: Φωνητικά σημειώματα, Σημειώσεις ή μια εφαρμογή που κρατά σημειώσεις για εσάς. Πώς να ηχογραφήσετε μια δια ζώσης συνάντηση με το iPhone, πού να βάλετε το κινητό και τι να πείτε πριν πατήσετε εγγραφή.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Δύο άνθρωποι σε ξύλινο τραπέζι από ψηλά, φαίνονται μόνο τα χέρια και οι πήχεις τους· ο ένας γράφει σε σημειωματάριο με σπιράλ, ο άλλος κρατά ένα φλιτζάνι καφέ, και ανάμεσά τους υπάρχει ένα κινητό με την οθόνη προς τα κάτω, το μόνο έντονα πορτοκαλί αντικείμενο (εικόνα από τεχνητή νοημοσύνη).
 category: Συναντήσεις
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: ηχογράφηση συνάντησης iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Kako posneti sestanek v živo z iPhonom
 description: Diktafon, Beležke ali aplikacija, ki si zapiske dela namesto vas. Kako posneti sestanek v živo z iPhonom, kam položiti telefon in kaj povedati, preden pritisnete snemanje.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dve osebi za leseno mizo, gledani od zgoraj, vidijo se le roke in podlakti; ena piše v zvezek s spiralo, druga drži skodelico kave, med njima pa leži telefon z zaslonom navzdol, edini predmet v živo oranžni barvi (slika, ustvarjena z umetno inteligenco).
 category: Sestanki
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: kako posneti sestanek z iphonom
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

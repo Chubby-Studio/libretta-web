@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Ako nahrať stretnutie na iPhone, keď sedíte pri jednom stole
 description: Diktafón, Poznámky, alebo aplikácia, ktorá si robí poznámky za vás. Ako nahrať osobné stretnutie na iPhone, kam položiť telefón a čo povedať, skôr než klepnete na nahrávanie.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dvaja ľudia pri drevenom stole videní zhora, len ich ruky a predlaktia; jeden píše do krúžkového zošita, druhý drží šálku kávy a medzi nimi leží telefón displejom nadol, jediná vec v sýtej oranžovej (obrázok vytvorený AI).
 category: Stretnutia
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: ako nahrať stretnutie na iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)

@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Cómo grabar una reunión con el iPhone, en persona
 description: Notas de Voz, Notas o una app que toma apuntes por ti. Cómo grabar una reunión presencial con el iPhone, dónde dejar el móvil y qué decir antes de darle a grabar.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dos personas en una mesa de madera vistas desde arriba, solo sus manos y antebrazos; una escribe en una libreta de espiral, la otra sujeta una taza de café, y entre ellas hay un móvil boca abajo, lo único en naranja intenso (imagen generada con IA).
 category: Reuniones
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: cómo grabar una reunión con el iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -57,7 +57,7 @@ Si no lo tienes claro, empieza con Notas de Voz. Es lo más sencillo, y no pierd
 3. Para hacer una pausa en un descanso, abre la grabación y toca **Pausa**; toca **Reanudar** para seguir en el mismo archivo.
 4. Cuando acabe la reunión, toca **OK**. Cambia el nombre de la grabación enseguida, con el cliente o el tema, mientras todavía recuerdas cuál era.
 
-En el iPhone 12 o posterior, Notas de Voz también escribe una transcripción. Según Apple, puedes verla aparecer mientras grabas y, después, abrir la grabación, tocar **Más** y elegir **Ver transcripción** para copiar una parte o **Copiar transcripción** para copiarla entera. Funciona en inglés, español, francés, alemán, italiano, portugués, japonés, coreano y chino, aunque no en todos los países o regiones. El campo de búsqueda de la lista de grabaciones busca también dentro de las transcripciones, algo muy práctico cuando solo recuerdas una palabra que dijo alguien.
+En el iPhone 12 o posterior, Notas de Voz también escribe una transcripción. Según Apple, puedes verla aparecer mientras grabas y, después, abrir la grabación, tocar **Más** y elegir **Ver transcripción** para copiar una parte o **Copiar transcripción** para copiarla entera. Funciona en inglés, español, francés, alemán, italiano, portugués, japonés, coreano y chino, aunque no en todos los países o regiones. El campo de búsqueda de la lista de grabaciones busca también dentro de las transcripciones, algo muy práctico cuando solo recuerdas una palabra que dijo alguien. Si quieres saber qué cambia cuando el texto se hace dentro del teléfono, lo contamos en [qué significa transcribir en el dispositivo](/es/blog/transcribir-en-el-dispositivo/).
 
 ## ¿Cómo se graba una reunión en la app Notas?
 
@@ -89,7 +89,7 @@ La respuesta práctica es la misma en todas partes: **dilo al empezar, di para q
 
 ## ¿Qué haces con la grabación después?
 
-Una grabación que nadie escucha es solo un archivo. El valor está en los cinco minutos después de la reunión:
+Una grabación que nadie escucha es solo un archivo. El valor está en los cinco minutos después de la reunión (lo contamos con más calma en [cómo grabar una reunión sin perderte la conversación](/es/blog/grabar-una-reunion-sin-perderte-la-conversacion/)):
 
 1. **Escribe las decisiones y los siguientes pasos** mientras están frescos, aunque tengas la transcripción. Con tres líneas basta.
 2. **Usa la transcripción para comprobar, no para releer.** Busca la cifra, la fecha o el nombre del que tengas dudas.

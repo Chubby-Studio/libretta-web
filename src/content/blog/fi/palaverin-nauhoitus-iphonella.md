@@ -2,7 +2,7 @@
 key: record-meeting-iphone
 title: Näin nauhoitat palaverin iPhonella, kun istutte samassa pöydässä
 description: Äänimuistiot, Muistiinpanot vai sovellus, joka tekee muistiinpanot puolestasi. Näin nauhoitat kasvokkaisen palaverin iPhonella, minne puhelin kannattaa laittaa ja mitä sanoa ennen kuin painat nauhoitusta.
-date: 2026-12-21
+date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Kaksi ihmistä puupöydän ääressä ylhäältä kuvattuna, vain kädet ja kyynärvarret näkyvät; toinen kirjoittaa kierrevihkoon, toinen pitelee kahvikuppia, ja heidän välissään on puhelin näyttö alaspäin, ainoa kirkkaan oranssi esine (tekoälyn luoma kuva).
 category: Kokoukset
@@ -29,7 +29,7 @@ sources:
     url: https://law.cornell.edu/uscode/text/18/2511
   - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
     url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
-draft: true
+draft: false
 # focusKeyword: palaverin nauhoitus iphonella
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
