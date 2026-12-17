@@ -1,0 +1,40 @@
+---
+// The contents of a post as the dial of a radio: a scale from nothing to its reading time, each
+// section placed where it starts, the one being read in ink and the rest in grey, and an orange
+// needle that follows the reader and is left where they stopped. On a black head the scale is the
+// wave of the post. With fewer than three sections there are no stations, only the scale.
+import { texts } from "../lib/i18n";
+
+interface Props {
+  code: string;
+  minutes: number;
+  sections: { text: string; slug: string; at: number }[];
+  bars?: number[];
+}
+
+const { code, minutes, sections, bars } = Astro.props;
+const t = texts(code);
+const pct = (n: number) => `${(n * 100).toFixed(2)}%`;
+const stations = sections.length >= 3 ? sections : [];
+---
+<div class:list={["dial-slot", { wave: bars }]}>
+  <nav class:list={["dial", bars ? "is-wave" : "is-scale"]} aria-label={t.post_toc} data-dial>
+    <div class="scale">
+      <div class="track" aria-hidden="true">
+        {bars ? <span class="bars">{bars.map((h) => <i style={`--h:${h}%`}></i>)}</span> : <span class="ticks"></span>}
+        <span class="left" hidden></span>
+        <span class="needle"></span>
+      </div>
+      {!(stations[0] && stations[0].at < 0.06) && <span class="end start" aria-hidden="true">0</span>}
+      <span class="end stop" aria-hidden="true">{minutes} min</span>
+      <span class="now" aria-hidden="true">{stations[0]?.text}</span>
+      {stations.length > 0 && (
+        <ol>
+          {stations.map((s, i) => (
+            <li style={`--at:${pct(s.at)};--to:${pct((stations[i + 1]?.at ?? 1) - s.at)}`}><a href={`#${s.slug}`}>{s.text}</a></li>
+          ))}
+        </ol>
+      )}
+    </div>
+  </nav>
+</div>
