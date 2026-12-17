@@ -110,3 +110,9 @@ Los añaden la escucha (lunes) y las palabras clave (miércoles). Formato: `- [A
 ## Cambios en el calendario
 
 Una línea por cambio: fecha, día cambiado, qué sale, qué entra y por qué.
+
+- 17 dic, optimizador (sin Search Console ni Bing Webmaster; `site:libretta.app` no devuelve nada, así que aún no hay nada indexado que medir). Solo es:
+  - `notas-de-voz`: estaba huérfano. Entran enlaces desde `grabar-reuniones` y `record-meeting-iphone` (es), y sale uno nuevo a `grabar-reuniones`. Medir: impresiones de «notas de voz».
+  - `grabar-reuniones`: sale un enlace a `notas-de-voz` y otro a `transcribir-en-el-dispositivo`; se añaden `# focusKeyword: cómo grabar una reunión` y `# scope: global`, que faltaban. Medir: posición por la palabra clave.
+  - `transcribir-en-el-dispositivo`: descripción de 166 a 156 caracteres para que no se corte. Medir: CTR.
+  - `record-meeting-iphone` (es): descripción de 162 a 154 caracteres. Medir: CTR.

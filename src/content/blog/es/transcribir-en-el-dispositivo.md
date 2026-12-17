@@ -1,7 +1,7 @@
 ---
 key: transcribir-en-el-dispositivo
 title: Qué significa transcribir en el dispositivo
-description: Cuando el audio se convierte en texto dentro de tu teléfono, no hay servidor que lo reciba. Qué cambia para ti, qué límites tiene y cuándo tiene sentido usar la nube.
+description: Cuando el audio se convierte en texto dentro de tu teléfono, no hay servidor que lo reciba. Qué cambia para ti, qué límites tiene y cuándo conviene la nube.
 date: 2026-11-09
 category: Privacidad
 author: asier
