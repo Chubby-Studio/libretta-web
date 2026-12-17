@@ -71,6 +71,6 @@ Lo razonable es que el reparto sea visible: qué se hace en tu dispositivo y qu�
 
 ## ¿Cómo saber si una app transcribe en local?
 
-Pon el teléfono en modo avión y graba un minuto. Si la transcripción aparece igual, se hace en el dispositivo. Si se queda esperando conexión, se hace fuera.
+Pon el teléfono en modo avión y graba un minuto. Si la transcripción aparece igual, se hace en el dispositivo. Si se queda esperando conexión, se hace fuera. Es una buena prueba antes de [grabar una reunión con el iPhone](/es/blog/como-grabar-una-reunion-con-el-iphone/).
 
 Libretta transcribe en tu iPhone y guarda cada nota como un archivo en tu propia carpeta, así que el audio de tus reuniones no tiene que salir de él para convertirse en texto.
