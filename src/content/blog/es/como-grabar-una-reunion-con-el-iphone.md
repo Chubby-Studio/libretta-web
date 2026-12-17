@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Cómo grabar una reunión con el iPhone, en persona
-description: Notas de Voz, Notas o una app que toma apuntes por ti. Cómo grabar una reunión presencial con el iPhone, dónde dejar el móvil y qué decir antes de darle a grabar.
+description: Notas de Voz, Notas o una app que toma apuntes por ti. Cómo grabar una reunión presencial con el iPhone, dónde dejar el móvil y qué decir antes de grabar.
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dos personas en una mesa de madera vistas desde arriba, solo sus manos y antebrazos; una escribe en una libreta de espiral, la otra sujeta una taza de café, y entre ellas hay un móvil boca abajo, lo único en naranja intenso (imagen generada con IA).
@@ -93,7 +93,7 @@ Una grabación que nadie escucha es solo un archivo. El valor está en los cinco
 
 1. **Escribe las decisiones y los siguientes pasos** mientras están frescos, aunque tengas la transcripción. Con tres líneas basta.
 2. **Usa la transcripción para comprobar, no para releer.** Busca la cifra, la fecha o el nombre del que tengas dudas.
-3. **Guarda la grabación con las notas.** Una reunión que puedes volver a encontrar vale más que una grabada a la perfección.
+3. **Guarda la grabación con las notas.** Una reunión que puedes [volver a encontrar](/es/blog/notas-de-voz-que-vuelves-a-leer/) vale más que una grabada a la perfección.
 
 Esta es la parte para la que estamos haciendo Libretta: grabas una reunión presencial con el iPhone, escribes solo las cuatro palabras que importan y, cuando acaba, Libretta junta tus notas con lo que se dijo, transcrito en el dispositivo, con las decisiones y las tareas arriba. La nota se queda en tu propia carpeta, como un archivo Markdown normal.
 

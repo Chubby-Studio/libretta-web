@@ -27,6 +27,8 @@ sources:
   - title: Agencia Española de Protección de Datos
     url: https://www.aepd.es/
 draft: false
+# focusKeyword: cómo grabar una reunión
+# scope: global
 ---
 
 Grabar una reunión sirve para una cosa: **dejar de escribir y empezar a escuchar**. Si además de grabar sigues apuntándolo todo, tienes dos copias de lo mismo y ninguna atención puesta en la sala.
@@ -58,7 +60,7 @@ Apunta solo lo que el audio no va a recoger.
 
 ## Después: de una hora de audio a cinco líneas
 
-Repasa la nota el mismo día, mientras recuerdas el contexto.
+[Repasa la nota el mismo día](/es/blog/notas-de-voz-que-vuelves-a-leer/), mientras recuerdas el contexto.
 
 | Qué buscas | Dónde está | Qué haces con ello |
 | --- | --- | --- |
@@ -70,4 +72,4 @@ Lo que no entre en ninguna de las tres filas se queda en el audio, por si hace f
 
 ## Qué pedirle a la herramienta
 
-Que no te haga elegir entre escribir, hablar y grabar: las tres cosas en la misma nota. Y que el audio de tus reuniones no tenga que salir de tu dispositivo para convertirse en texto.
+Que no te haga elegir entre escribir, hablar y grabar: las tres cosas en la misma nota. Y que el audio de tus reuniones no tenga que [salir de tu dispositivo](/es/blog/transcribir-en-el-dispositivo/) para convertirse en texto.

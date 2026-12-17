@@ -78,4 +78,4 @@ El audio se queda por si hace falta volver al tono o a una frase exacta, pero lo
 
 Que transcriba sola, para que puedas leer en lugar de escuchar. Que deje buscar por palabras dentro del texto, no solo por fecha. Y que la nota de voz viva junto a lo que escribes a mano, no en una app aparte que solo abres para grabar.
 
-Es lo que buscamos con Libretta: escribir y hablar en la misma nota, con la voz convertida en texto [en tu dispositivo](/es/blog/transcribir-en-el-dispositivo/), para que lo que dijiste aparezca cuando lo busques.
+Es lo que buscamos con Libretta: [escribir y hablar en la misma nota](/es/blog/grabar-una-reunion-sin-perderte-la-conversacion/), con la voz convertida en texto [en tu dispositivo](/es/blog/transcribir-en-el-dispositivo/), para que lo que dijiste aparezca cuando lo busques.
