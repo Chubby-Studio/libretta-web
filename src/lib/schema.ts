@@ -27,7 +27,7 @@ export const app = (description: string, inLanguage: string) => ({
   description,
   inLanguage,
   applicationCategory: "ProductivityApplication",
-  operatingSystem: "iOS, iPadOS, macOS",
+  operatingSystem: "iOS, iPadOS, macOS, watchOS",
   image: `${SITE}/assets/icon-512.png`,
   ...(appStoreURL ? { installUrl: appStoreURL, downloadUrl: appStoreURL, sameAs: [appStoreURL] } : {}),
   publisher: { "@id": organization["@id"] },
