@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: 読んだ内容を覚える方法、記憶研究でわかったこと
 description: 読み返しやマーカー引きは勉強した気になれますが、効果は小さめです。読んだ内容を覚えるには、本を閉じて自分の言葉で思い出し、数日後にもう一度戻ってきましょう。
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: がらんとした明るい部屋で、黒い椅子に一人で脚を組んで座り、開いたノートを顔の前に掲げる人。鮮やかなオレンジ色なのはノートだけ（AI生成画像）。
 category: 勉強
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: 読んだ内容を覚える方法
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ draft: true
 短く、記憶から書いたもの。本を開いたまま一節を書き写すのは、ペンを持った読み返しです。本を閉じてから3行書けば思い出す練習になり、その3行が次回の答え合わせのリストになります。
 
 書く代わりに話すほうが好きな人もいます。本を閉じ、いま読んだことについて1分話し、その録音を残しておくのです。同じ「思い出す」を、より少ない手間でできます。私たちがLibrettaを作ったのは、まさにこういうメモのためです。あなたが話すと、iPhone上で文字起こしされ、メモは自分のフォルダに置かれたただのMarkdownファイルになります。本に戻ってきたとき、すぐに読み返せます。ノートでもまったく同じように使えます。大切なのは、言葉がページからではなく、あなたの記憶から出てくることです。
+
+会議のあとも同じです。何が決まったかを思い出すのに使う数分は、録音そのものより価値があります。詳しくは[iPhoneで会議を録音する方法](/ja/blog/iphone-kaigi-rokuon-houhou/)で説明しています。
 
 何を使うにしても、ルールは同じです。開いた本は読むためのもの、閉じた本は覚えるためのものです。

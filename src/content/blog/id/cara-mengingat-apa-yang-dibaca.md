@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Cara mengingat apa yang dibaca, menurut riset tentang memori
 description: Membaca ulang dan menandai dengan stabilo terasa seperti belajar, tetapi kurang membantu. Untuk mengingat apa yang kamu baca, tutup bukunya, ingat kembali isinya dengan kata-katamu sendiri, lalu kembali ke sana beberapa hari kemudian.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Seseorang duduk sendirian di kursi hitam di ruangan kosong yang terang, menyilangkan kaki, dan memegang buku catatan terbuka di depan wajahnya; buku catatan itu satu-satunya benda berwarna oranye terang (gambar buatan AI).
 category: Belajar
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: cara mengingat apa yang dibaca
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Jadi jangan membaca seluruh bab dengan suara keras. Bacalah keras definisi, angk
 Singkat dan ditulis dari ingatan. Menyalin kutipan dengan buku terbuka sama saja membaca ulang sambil memegang pena. Menulis tiga baris setelah menutup buku adalah mengingat kembali, dan tiga baris itu menjadi daftar untuk kamu periksa lain kali.
 
 Sebagian orang lebih suka mengucapkannya daripada menuliskannya: tutup buku, bicara satu menit tentang apa yang baru saja dibaca, lalu simpan rekamannya. Itu cara mengingat kembali yang sama, dengan hambatan lebih kecil, dan itulah jenis catatan yang menjadi alasan kami membuat Libretta. Kamu bicara, Libretta mentranskripsikannya di iPhone-mu, dan catatannya berupa file Markdown biasa di foldermu sendiri, siap dibaca lagi saat kamu kembali ke buku itu. Buku catatan juga sama baiknya; yang penting, kata-katanya datang dari ingatanmu, bukan dari halaman.
+
+Hal yang sama berlaku setelah rapat: beberapa menit yang kamu pakai untuk mengingat kembali apa yang diputuskan lebih berharga daripada rekamannya sendiri, seperti yang kami jelaskan di [cara merekam rapat di iPhone](/id/blog/cara-merekam-rapat-di-iphone/).
 
 Apa pun yang kamu pakai, aturannya sama: buku terbuka untuk membaca, buku tertutup untuk mengingat.

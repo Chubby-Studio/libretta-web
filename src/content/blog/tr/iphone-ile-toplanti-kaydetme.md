@@ -95,6 +95,8 @@ Kimsenin dinlemediği bir kayıt sadece bir dosyadır. Değer, toplantıdan sonr
 2. **Transkripti yeniden okumak için değil, kontrol etmek için kullanın.** Emin olmadığınız sayıyı, tarihi ya da ismi arayın.
 3. **Kaydı notlarla birlikte saklayın.** Yeniden bulabildiğiniz bir toplantı, kusursuz kaydedilmiş bir toplantıdan daha değerlidir.
 
+Önce hafızadan yazmak bir ayrıntı değil: [okuduğunuzu hatırlamanıza](/tr/blog/okudugunu-hatirlamak/) yardımcı olan aynı geri çağırmadır ve kendi başınıza hatırladığınız şey kalıcı olur.
+
 Libretta'yı tam da bu kısım için geliştiriyoruz: iPhone ile yüz yüze bir toplantıyı kaydedersiniz, yalnızca önemli olan birkaç kelimeyi yazarsınız ve toplantı bitince Libretta notlarınızı söylenenlerle, cihazda metne dökülmüş hâliyle birleştirir; kararlar ve görevler en üstte olur. Not, sade bir Markdown dosyası olarak kendi klasörünüzde kalır.
 
 Ne kullanırsanız kullanın amaç aynı: toplantı sırasında yazmayı bırakıp gerçekten orada olmak.

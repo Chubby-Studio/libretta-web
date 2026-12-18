@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Onthouden wat je leest, volgens geheugenonderzoek
 description: Herlezen en markeren voelen als leren, maar helpen weinig. Om te onthouden wat je leest, sluit je het boek, haal je het in je eigen woorden op en kom je er een paar dagen later op terug.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Iemand zit alleen op een zwarte stoel in een lege, lichte ruimte, met de benen over elkaar, en houdt een open notitieboek voor het gezicht; het notitieboek is het enige in fel oranje (door AI gegenereerde afbeelding).
 category: Studeren
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: onthouden wat je leest
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Lees dus geen hele hoofdstukken hardop. Lees de definitie, het getal of de zin d
 Kort en uit je hoofd geschreven. Passages overschrijven met het boek open is herlezen met een pen. Drie regels schrijven nadat je het boek hebt gesloten is ophalen, en die drie regels worden de lijst waarmee je de volgende keer controleert.
 
 Sommige mensen zeggen het liever dan dat ze het opschrijven: boek dicht, een minuut praten over wat je net hebt gelezen en de opname bewaren. Het is hetzelfde ophalen, met minder drempel, en het is het soort notitie waarvoor we Libretta hebben gemaakt. Jij praat, Libretta transcribeert op je iPhone, en de notitie is een gewoon Markdown-bestand in je eigen map, klaar om terug te lezen als je weer bij het boek bent. Een notitieboek werkt net zo goed; het gaat erom dat de woorden uit je geheugen komen, niet van de pagina.
+
+Hetzelfde werkt na een vergadering: de paar minuten waarin je terughaalt wat er besloten is, zijn meer waard dan de opname zelf, zoals we uitleggen in [een vergadering opnemen met je iPhone](/nl/blog/vergadering-opnemen-met-iphone/).
 
 Wat je ook gebruikt, de regel blijft dezelfde: het open boek is om te lezen, het gesloten boek is om te onthouden.

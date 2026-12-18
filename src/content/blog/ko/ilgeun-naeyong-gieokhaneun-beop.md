@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: 읽은 내용 기억하는 법, 기억 연구가 말해 주는 것
 description: 다시 읽기와 형광펜 긋기는 공부하는 느낌을 주지만 효과는 작습니다. 읽은 내용을 기억하려면 책을 덮고 내 말로 떠올린 뒤, 며칠 후에 다시 돌아오세요.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: 텅 빈 밝은 방에서 검은 의자에 홀로 다리를 꼬고 앉은 사람이 펼친 노트를 얼굴 앞에 들고 있다. 선명한 주황색은 노트뿐이다 (AI 생성 이미지).
 category: 공부
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: 읽은 내용 기억하는 법
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ draft: true
 짧고, 기억에 의존해 쓴 것. 책을 펼친 채 구절을 옮겨 적는 건 펜을 든 다시 읽기입니다. 책을 덮은 뒤 세 줄을 쓰는 건 떠올리기이고, 그 세 줄은 다음번에 맞춰 볼 목록이 됩니다.
 
 쓰는 대신 말하는 걸 더 좋아하는 사람도 있습니다. 책을 덮고, 방금 읽은 내용을 1분 동안 말하고, 그 녹음을 남겨 두는 거죠. 같은 떠올리기를 더 적은 수고로 하는 방법이고, 우리가 Libretta를 만든 이유가 바로 이런 메모입니다. 말하면 iPhone에서 바로 받아 적고, 메모는 내 폴더에 있는 평범한 Markdown 파일이 되어 책으로 돌아왔을 때 바로 다시 읽을 수 있습니다. 노트도 똑같이 좋습니다. 중요한 건 말이 페이지가 아니라 내 기억에서 나오는 것입니다.
+
+회의가 끝난 뒤에도 마찬가지입니다. 무엇이 결정됐는지 떠올리는 데 쓰는 몇 분이 녹음 자체보다 더 값집니다. 자세한 내용은 [iPhone으로 회의를 녹음하는 방법](/ko/blog/iphone-hoeui-nokeum-bangbeop/)에서 설명합니다.
 
 무엇을 쓰든 규칙은 같습니다. 펼친 책은 읽기 위한 것이고, 덮은 책은 기억하기 위한 것입니다.

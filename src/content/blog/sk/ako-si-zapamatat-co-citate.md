@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Ako si zapamätať, čo čítate, podľa výskumu pamäti
 description: Opakované čítanie a podčiarkovanie vyzerajú ako učenie, no pomáhajú málo. Aby ste si zapamätali, čo čítate, zatvorte knihu, vybavte si obsah vlastnými slovami a vráťte sa k nemu o pár dní.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Človek sedí sám na čiernej stoličke v prázdnej, svetlej miestnosti, s prekríženými nohami, a drží pred tvárou otvorený zápisník; zápisník je jediná vec v sýtej oranžovej farbe (obrázok vytvorený AI).
 category: Štúdium
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: ako si zapamätať čo čítam
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Nečítajte teda nahlas celé kapitoly. Nahlas si prečítajte definíciu, čís
 Krátke a písané spamäti. Odpisovať pasáže s otvorenou knihou je opakované čítanie s perom. Napísať tri riadky po zatvorení knihy je vybavovanie a z tých troch riadkov sa stane zoznam, s ktorým sa nabudúce porovnáte.
 
 Niekto to radšej povie, než by to písal: zatvorí knihu, minútu hovorí o tom, čo práve prečítal, a nahrávku si nechá. Je to rovnaké vybavovanie s menšou námahou a presne pre takéto poznámky sme vytvorili Librettu. Hovoríte, ona prepisuje na vašom iPhone a poznámka je obyčajný súbor Markdown vo vašom vlastnom priečinku, pripravený na čítanie, keď sa ku knihe vrátite. Zápisník poslúži rovnako dobre; ide o to, aby slová prichádzali z vašej pamäti, nie zo stránky.
+
+To isté platí po stretnutí: tých pár minút, keď si vybavujete, čo sa rozhodlo, má väčšiu cenu ako samotný záznam, ako vysvetľujeme v článku [ako nahrať stretnutie na iPhone](/sk/blog/ako-nahrat-stretnutie-na-iphone/).
 
 Nech používate čokoľvek, pravidlo je rovnaké: otvorená kniha je na čítanie, zatvorená kniha je na zapamätanie.

@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Gelesenes besser merken, so geht es laut Gedächtnisforschung
 description: Nochmal lesen und Markieren fühlen sich nach Lernen an, helfen aber wenig. Um dir Gelesenes zu merken, schließ das Buch, ruf den Inhalt in eigenen Worten ab und komm ein paar Tage später darauf zurück.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Eine Person sitzt allein auf einem schwarzen Stuhl in einem leeren, hellen Raum, die Beine übereinandergeschlagen, und hält ein aufgeschlagenes Notizbuch vor ihr Gesicht; das Notizbuch ist das Einzige in kräftigem Orange (KI-generiertes Bild).
 category: Lernen
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: gelesenes besser merken
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Lies also nicht ganze Kapitel laut. Lies die Definition, die Zahl oder den Satz 
 Kurz und aus dem Gedächtnis geschrieben. Passagen bei offenem Buch abzuschreiben ist Nochmal-Lesen mit Stift. Drei Zeilen nach dem Zuklappen zu schreiben ist Abrufen, und diese drei Zeilen werden zur Liste, mit der du beim nächsten Mal vergleichst.
 
 Manche sagen es lieber, statt es zu schreiben: Buch zu, eine Minute über das Gelesene sprechen und die Aufnahme behalten. Es ist dasselbe Abrufen mit weniger Aufwand, und genau für solche Notizen haben wir Libretta gebaut. Du sprichst, sie transkribiert auf deinem iPhone, und die Notiz ist eine einfache Markdown-Datei in deinem eigenen Ordner, bereit zum Nachlesen, wenn du zum Buch zurückkehrst. Ein Notizbuch funktioniert genauso gut; entscheidend ist, dass die Worte aus deinem Gedächtnis kommen, nicht von der Seite.
+
+Dasselbe gilt nach einem Meeting: Die paar Minuten, in denen du dir in Erinnerung rufst, was entschieden wurde, sind mehr wert als die Aufnahme selbst, wie wir in [Meeting mit dem iPhone aufnehmen](/de/blog/meeting-mit-iphone-aufnehmen/) erklären.
 
 Egal, was du nutzt, die Regel bleibt dieselbe: Das offene Buch ist zum Lesen da, das geschlossene zum Erinnern.

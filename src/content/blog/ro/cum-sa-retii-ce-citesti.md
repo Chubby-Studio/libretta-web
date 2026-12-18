@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Cum să reții ce citești, potrivit cercetărilor despre memorie
 description: Recititul și sublinierea par învățare, dar ajută puțin. Ca să reții ce citești, închide cartea, amintește-ți conținutul cu cuvintele tale și revino la el peste câteva zile.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: O persoană stă singură pe un scaun negru într-o cameră goală și luminoasă, cu picioarele încrucișate, și ține un caiet deschis în fața feței; caietul este singurul lucru portocaliu aprins (imagine generată cu IA).
 category: Studiu
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: cum să reții ce citești
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Deci nu citi capitole întregi cu voce tare. Citește cu voce tare definiția, c
 Scurte și scrise din memorie. Să copiezi pasaje cu cartea deschisă înseamnă să recitești cu pixul în mână. Să scrii trei rânduri după ce ai închis cartea înseamnă reamintire, iar acele trei rânduri devin lista cu care verifici data viitoare.
 
 Unii preferă să spună în loc să scrie: închid cartea, vorbesc un minut despre ce tocmai au citit și păstrează înregistrarea. E aceeași reamintire, cu mai puțin efort, și e genul de notiță pentru care am creat Libretta. Tu vorbești, ea transcrie pe iPhone-ul tău, iar notița e un simplu fișier Markdown în propriul tău dosar, gata de recitit când revii la carte. Un caiet funcționează la fel de bine; ce contează e ca vorbele să vină din memoria ta, nu de pe pagină.
+
+La fel funcționează și după o ședință: cele câteva minute în care îți amintești ce s-a decis valorează mai mult decât înregistrarea în sine, cum explicăm în [cum înregistrezi o ședință pe iPhone](/ro/blog/cum-inregistrezi-o-sedinta-pe-iphone/).
 
 Orice ai folosi, regula e aceeași: cartea deschisă e pentru citit, cartea închisă e pentru amintit.

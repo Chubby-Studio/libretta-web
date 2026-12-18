@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Slik husker du det du leser, ifølge hukommelsesforskningen
 description: Å lese om igjen og streke under føles som læring, men hjelper lite. For å huske det du leser, lukk boken, hent fram innholdet med egne ord og gå tilbake til det noen dager senere.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: En person sitter alene på en svart stol i et tomt, lyst rom, med beina i kors, og holder en åpen notatbok foran ansiktet; notatboka er det eneste i klar oransje (AI-generert bilde).
 category: Studier
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: huske det du leser
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Så ikke les hele kapitler høyt. Les definisjonen, tallet eller setningen du he
 Korte og skrevet fra hukommelsen. Å skrive av avsnitt med boken åpen er omlesing med penn. Å skrive tre linjer etter at du har lukket boken, er gjenhenting, og de tre linjene blir listen du sjekker mot neste gang.
 
 Noen foretrekker å si det i stedet for å skrive det: lukke boken, snakke i ett minutt om det de nettopp har lest, og ta vare på opptaket. Det er den samme gjenhentingen, med mindre friksjon, og det er den typen notat vi laget Libretta for. Du snakker, den transkriberer på iPhonen din, og notatet er en vanlig Markdown-fil i din egen mappe, klar til å leses når du går tilbake til boken. En notatbok fungerer like godt; det viktige er at ordene kommer fra hukommelsen din, ikke fra siden.
+
+Det samme gjelder etter et møte: de få minuttene du bruker på å hente fram hva som ble bestemt, er mer verdt enn selve opptaket, slik vi forklarer i [slik tar du opp et møte på iPhone](/no/blog/ta-opp-mote-pa-iphone/).
 
 Uansett hva du bruker, er regelen den samme: den åpne boken er for å lese, den lukkede boken er for å huske.

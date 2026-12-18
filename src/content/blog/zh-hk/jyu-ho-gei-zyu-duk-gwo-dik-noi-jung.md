@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: 如何記住讀過的內容：記憶研究給出的方法
 description: 重讀和用螢光筆劃重點令人覺得在溫書，但幫助不大。想記住讀過的內容，就合上書，用自己的話回想一遍，過幾日再回來溫習。
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: 一個人獨自蹺著腳坐在空蕩明亮房間裏的黑色椅子上，把一本打開的筆記簿舉在面前；筆記簿是畫面中唯一的鮮橙色物件（AI 生成圖像）。
 category: 學習
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: 如何記住讀過的內容
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ draft: true
 簡短，並且憑記憶寫成。翻著書抄段落，是拿著筆的重讀。合上書後寫下三行，才是回想，而這三行會成為你下次核對的清單。
 
 有些人更喜歡說出來而不是寫下來：合上書，用一分鐘講講剛讀的內容，然後把錄音留下。這是同樣的回想，只是阻力更小，而這正是我們做 Libretta 的原因。你開口說，它在你的 iPhone 上完成轉錄，筆記就是你自己資料夾裏一個普通的 Markdown 檔案，等你回到這本書時隨時可以重讀。用筆記簿也一樣好；重要的是，字句來自你的記憶，而不是書頁。
+
+開會之後也是一樣：花幾分鐘回想作出了甚麼決定，比錄音本身更有價值，我們在[如何用 iPhone 錄下會議](/zh-hk/blog/iphone-wui-luk-yam/)裏講過這一點。
 
 不論用甚麼工具，規則都一樣：打開的書用來讀，合上的書用來記。

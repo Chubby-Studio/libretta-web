@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Kuidas loetut meelde jätta, mälu-uuringute põhjal
 description: Ülelugemine ja allajoonimine tunduvad õppimisena, kuid aitavad vähe. Et loetut meelde jätta, pane raamat kinni, meenuta sisu oma sõnadega ja tule selle juurde paari päeva pärast tagasi.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Inimene istub üksi mustal toolil tühjas valges ruumis, jalad üle põlve, ja hoiab avatud märkmikku näo ees; märkmik on ainus erkoranž asi (tehisintellekti loodud pilt).
 category: Õppimine
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: kuidas loetut meelde jätta
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Seega ära loe valjusti terveid peatükke. Loe valjusti definitsioon, arv või l
 Lühikesed ja peast kirjutatud. Lõikude ümberkirjutamine avatud raamatuga on pliiatsiga ülelugemine. Kolm rida pärast raamatu sulgemist on meenutamine ja need kolm rida saavad nimekirjaks, millega järgmisel korral võrdled.
 
 Mõni eelistab seda öelda, mitte kirjutada: paneb raamatu kinni, räägib minuti äsja loetust ja jätab salvestise alles. See on sama meenutamine väiksema vaevaga ja just selliste märkmete jaoks tegime Libretta. Sina räägid, see transkribeerib su iPhone'is ja märge on tavaline Markdowni fail sinu enda kaustas, valmis lugemiseks, kui raamatu juurde naased. Märkmik toimib sama hästi; oluline on, et sõnad tuleksid sinu mälust, mitte leheküljelt.
+
+Sama kehtib pärast koosolekut: need paar minutit, mil meenutad, mida otsustati, on väärt rohkem kui salvestis ise, nagu selgitame artiklis [kuidas koosolekut iPhone'iga salvestada](/et/blog/kuidas-koosolekut-iphonega-salvestada/).
 
 Mida iganes kasutad, reegel on sama: avatud raamat on lugemiseks, suletud raamat meelde jätmiseks.

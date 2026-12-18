@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Kako si zapomniti prebrano, po raziskavah spomina
 description: Ponovno branje in podčrtovanje se zdita kot učenje, a pomagata malo. Da si zapomnite, kar preberete, zaprite knjigo, prikličite vsebino s svojimi besedami in se k njej vrnite čez nekaj dni.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Oseba sedi sama na črnem stolu v prazni, svetli sobi, s prekrižanimi nogami, in drži odprt zvezek pred obrazom; zvezek je edina stvar v živo oranžni barvi (slika, ustvarjena z UI).
 category: Učenje
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: kako si zapomniti prebrano
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Zato ne berite celih poglavij na glas. Na glas preberite definicijo, številko a
 Kratki in napisani na pamet. Prepisovanje odlomkov ob odprti knjigi je ponovno branje s pisalom. Tri vrstice, napisane po tem, ko zaprete knjigo, so priklic, in te tri vrstice postanejo seznam, s katerim boste naslednjič preverjali.
 
 Nekateri raje povedo, kot da bi pisali: zaprejo knjigo, minuto govorijo o tem, kar so pravkar prebrali, in posnetek shranijo. To je isti priklic z manj truda in prav za takšne zapiske smo naredili Libretto. Vi govorite, ona prepisuje na vašem iPhonu, zapisek pa je navadna datoteka Markdown v vaši lastni mapi, pripravljena za branje, ko se vrnete h knjigi. Zvezek deluje enako dobro; pomembno je, da besede prihajajo iz vašega spomina, ne s strani.
+
+Enako velja po sestanku: nekaj minut, ki jih porabite, da se spomnite, kaj je bilo dogovorjeno, je vrednih več kot sam posnetek, kot pojasnjujemo v članku [kako posneti sestanek z iPhonom](/sl/blog/kako-posneti-sestanek-z-iphonom/).
 
 Karkoli uporabljate, pravilo je enako: odprta knjiga je za branje, zaprta knjiga je za pomnjenje.

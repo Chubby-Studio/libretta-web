@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: วิธีจำสิ่งที่อ่าน ตามงานวิจัยเรื่องความจำ
 description: การอ่านซ้ำและการไฮไลต์ดูเหมือนการเรียน แต่ช่วยได้น้อย ถ้าอยากจำสิ่งที่อ่าน ให้ปิดหนังสือ นึกเนื้อหาออกมาด้วยคำพูดของตัวเอง แล้วกลับมาทบทวนอีกครั้งในอีกไม่กี่วัน
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: คนคนหนึ่งนั่งไขว่ห้างอยู่คนเดียวบนเก้าอี้สีดำในห้องว่างที่สว่าง ถือสมุดโน้ตที่เปิดอยู่ไว้หน้าหน้า สมุดเป็นสิ่งเดียวที่เป็นสีส้มสด (ภาพสร้างด้วย AI)
 category: การเรียน
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: วิธีจำสิ่งที่อ่าน
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ draft: true
 สั้นและเขียนจากความจำ การลอกข้อความขณะเปิดหนังสือคือการอ่านซ้ำโดยถือปากกา การเขียนสามบรรทัดหลังปิดหนังสือคือการนึก และสามบรรทัดนั้นจะกลายเป็นรายการที่คุณใช้ตรวจสอบในครั้งต่อไป
 
 บางคนชอบพูดมากกว่าเขียน ปิดหนังสือ พูดหนึ่งนาทีเกี่ยวกับสิ่งที่เพิ่งอ่าน แล้วเก็บไฟล์เสียงไว้ นี่คือการนึกแบบเดียวกันแต่ติดขัดน้อยกว่า และเป็นโน้ตแบบที่เราสร้าง Libretta ขึ้นมาเพื่อมัน คุณพูด Libretta ถอดเสียงบน iPhone ของคุณ และโน้ตเป็นไฟล์ Markdown ธรรมดาในโฟลเดอร์ของคุณเอง พร้อมให้อ่านเมื่อกลับมาที่หนังสือ สมุดโน้ตก็ใช้ได้ดีพอกัน สิ่งสำคัญคือถ้อยคำต้องมาจากความจำของคุณ ไม่ใช่จากหน้าหนังสือ
+
+หลังประชุมก็เช่นกัน ไม่กี่นาทีที่ใช้นึกทบทวนว่าตกลงอะไรกันไว้มีค่ามากกว่าตัวไฟล์บันทึกเสียงเสียอีก ดังที่เราอธิบายไว้ใน[วิธีอัดเสียงการประชุมด้วย iPhone](/th/blog/withi-ad-siang-prachum-iphone/)
 
 ไม่ว่าจะใช้อะไร กฎก็เหมือนเดิม หนังสือที่เปิดไว้มีไว้อ่าน หนังสือที่ปิดแล้วมีไว้จำ

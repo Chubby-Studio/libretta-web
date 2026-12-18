@@ -95,6 +95,8 @@ Snimka koju nitko ne sluša samo je datoteka. Vrijednost je u pet minuta nakon s
 2. **Transkripciju koristite za provjeru, ne za ponovno čitanje.** Potražite broj, datum ili ime u koje niste sigurni.
 3. **Čuvajte snimku uz bilješke.** Sastanak koji možete ponovno pronaći vrijedi više od savršeno snimljenog.
 
+Pisati najprije iz sjećanja nije sitnica: to je isto prisjećanje koje vam pomaže [zapamtiti pročitano](/hr/blog/kako-zapamtiti-procitano/), a ono čega se sami prisjetite, to i ostaje.
+
 Upravo za taj dio radimo Libretta: snimite sastanak uživo na iPhoneu, zapišete samo nekoliko riječi koje su važne, a kad završi, Libretta spaja vaše bilješke s onim što je rečeno, transkribiranim na uređaju, s odlukama i zadacima na vrhu. Bilješka ostaje u vašoj vlastitoj mapi kao obična Markdown datoteka.
 
 Što god koristili, cilj je isti: prestati tipkati tijekom sastanka i stvarno biti u njemu.

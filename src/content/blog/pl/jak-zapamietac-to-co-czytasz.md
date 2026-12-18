@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Jak zapamiętać to, co czytasz, według badań nad pamięcią
 description: Ponowne czytanie i zakreślanie wyglądają na naukę, ale pomagają niewiele. Aby zapamiętać to, co czytasz, zamknij książkę, przypomnij sobie treść własnymi słowami i wróć do niej kilka dni później.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Osoba siedzi sama na czarnym krześle w pustym, jasnym pomieszczeniu, z nogą założoną na nogę, i trzyma otwarty notes przed twarzą; notes jest jedyną rzeczą w intensywnym pomarańczowym kolorze (obraz wygenerowany przez AI).
 category: Nauka
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: jak zapamiętać to co czytam
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Nie czytaj więc na głos całych rozdziałów. Przeczytaj na głos definicję, 
 Krótkie i pisane z pamięci. Przepisywanie fragmentów przy otwartej książce to ponowne czytanie z długopisem. Napisanie trzech linijek po zamknięciu książki to przypominanie, a te trzy linijki stają się listą, z którą porównasz się następnym razem.
 
 Niektórzy wolą to powiedzieć zamiast zapisać: zamknąć książkę, mówić przez minutę o tym, co właśnie przeczytali, i zachować nagranie. To to samo przypominanie, z mniejszym wysiłkiem, i to właśnie dla takich notatek stworzyliśmy Librettę. Mówisz, ona transkrybuje na twoim iPhonie, a notatka jest zwykłym plikiem Markdown w twoim własnym folderze, gotowym do przeczytania, gdy wrócisz do książki. Notes sprawdzi się równie dobrze; liczy się to, żeby słowa pochodziły z twojej pamięci, a nie ze strony.
+
+To samo działa po spotkaniu: kilka minut, które poświęcasz na przypomnienie sobie, co ustalono, jest warte więcej niż samo nagranie, o czym piszemy w artykule [jak nagrać spotkanie na iPhonie](/pl/blog/jak-nagrac-spotkanie-na-iphonie/).
 
 Czegokolwiek używasz, zasada jest ta sama: otwarta książka służy do czytania, zamknięta do zapamiętywania.

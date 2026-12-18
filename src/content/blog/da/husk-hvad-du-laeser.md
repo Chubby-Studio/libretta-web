@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Sådan husker du, hvad du læser, ifølge hukommelsesforskningen
 description: Genlæsning og overstregning føles som læring, men hjælper kun lidt. For at huske, hvad du læser, så luk bogen, genkald indholdet med dine egne ord og vend tilbage til det et par dage senere.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: En person sidder alene på en sort stol i et tomt, lyst rum med benene over kors og holder en åben notesbog op foran ansigtet; notesbogen er det eneste i klar orange (AI-genereret billede).
 category: Studier
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: huske hvad man læser
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Så læs ikke hele kapitler højt. Læs definitionen, tallet eller den sætning,
 Korte og skrevet ud fra hukommelsen. At skrive passager af med bogen åben er genlæsning med en kuglepen. At skrive tre linjer efter at have lukket bogen er genkaldelse, og de tre linjer bliver listen, du tjekker mod næste gang.
 
 Nogle foretrækker at sige det i stedet for at skrive det: luk bogen, tal et minut om det, du lige har læst, og gem optagelsen. Det er den samme genkaldelse med mindre besvær, og det er den slags note, vi har lavet Libretta til. Du taler, den transskriberer på din iPhone, og noten er en almindelig Markdown-fil i din egen mappe, klar til at blive læst, når du vender tilbage til bogen. En notesbog virker lige så godt; det vigtige er, at ordene kommer fra din hukommelse, ikke fra siden.
+
+Det samme gælder efter et møde: de få minutter, du bruger på at genkalde, hvad der blev besluttet, er mere værd end selve optagelsen, som vi forklarer i [sådan optager du et møde på iPhone](/da/blog/optag-mode-pa-iphone/).
 
 Uanset hvad du bruger, er reglen den samme: den åbne bog er til at læse, den lukkede bog er til at huske.

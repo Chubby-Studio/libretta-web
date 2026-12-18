@@ -95,6 +95,8 @@ En optagelse, som ingen lytter til, er bare en fil. Værdien ligger i de fem min
 2. **Brug transskriptionen til at tjekke, ikke til at genlæse.** Søg efter tallet, datoen eller navnet, du er i tvivl om.
 3. **Gem optagelsen sammen med noterne.** Et møde, du kan finde igen, er mere værd end et, der er optaget perfekt.
 
+At skrive det fra hukommelsen først er ikke en detalje: det er den samme genkaldelse, der hjælper dig med at [huske, hvad du læser](/da/blog/husk-hvad-du-laeser/), og det, du selv henter frem, er det, der bliver siddende.
+
 Det er den del, vi bygger Libretta til: du optager et fysisk møde på iPhone, skriver kun de få ord, der betyder noget, og når det er slut, samler Libretta dine noter med det, der blev sagt, transskriberet på enheden, med beslutninger og opgaver øverst. Noten bliver i din egen mappe som en almindelig Markdown-fil.
 
 Uanset hvad du bruger, er målet det samme: hold op med at skrive under mødet, og vær der rigtigt.

@@ -95,6 +95,8 @@ Una gravació que ningú escolta és només un fitxer. El valor és en els cinc 
 2. **Fes servir la transcripció per comprovar, no per rellegir.** Busca la xifra, la data o el nom del qual no estàs segur.
 3. **Guarda la gravació amb les notes.** Una reunió que pots tornar a trobar val més que una de gravada a la perfecció.
 
+Escriure-ho primer de memòria no és un detall: és el mateix esforç de record que t'ajuda a [recordar el que llegeixes](/ca/blog/com-recordar-el-que-llegeixes/), i el que recuperes tu sol és el que queda.
+
 Aquesta és la part per a la qual estem fent Libretta: graves una reunió presencial amb l'iPhone, escrius només les quatre paraules que importen i, quan acaba, Libretta ajunta les teves notes amb el que es va dir, transcrit al dispositiu, amb les decisions i les tasques a dalt. La nota es queda a la teva pròpia carpeta, com un fitxer Markdown normal.
 
 Facis servir el que facis servir, l'objectiu és el mateix: deixar de teclejar durant la reunió i ser-hi de debò.

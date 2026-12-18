@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Com recordar el que llegeixes, segons la recerca sobre la memòria
 description: Rellegir i subratllar semblen estudiar, però ajuden poc. Per recordar el que llegeixes, tanca el llibre, recorda'l amb les teves paraules i torna-hi uns dies després.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Una persona asseguda sola en una cadira negra en una sala buida i lluminosa, amb les cames creuades, sosté una llibreta oberta davant la cara; la llibreta és l'única cosa en taronja intens (imatge generada amb IA).
 category: Estudi
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: com recordar el que llegeixes
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Així que no llegeixis capítols sencers en veu alta. Llegeix en veu alta la def
 Curtes i escrites de memòria. Copiar fragments amb el llibre obert és rellegir amb un bolígraf. Escriure tres línies després de tancar el llibre és recordar, i aquestes tres línies es converteixen en la llista amb què comprovaràs la propera vegada.
 
 Hi ha qui prefereix dir-ho en lloc d'escriure-ho: tancar el llibre, parlar un minut del que acaba de llegir i guardar la gravació. És el mateix record, amb menys fricció, i és el tipus de nota per a la qual vam fer Libretta. Parles, la transcriu al teu iPhone, i la nota és un fitxer Markdown normal a la teva pròpia carpeta, a punt per rellegir quan tornis al llibre. Una llibreta funciona igual de bé; el que importa és que les paraules surtin de la teva memòria, no de la pàgina.
+
+El mateix funciona després d'una reunió: els pocs minuts que dediques a recordar què s'ha decidit valen més que la gravació mateixa, com expliquem a [com gravar una reunió amb l'iPhone](/ca/blog/com-gravar-una-reunio-amb-iphone/).
 
 Facis servir el que facis servir, la regla és la mateixa: el llibre obert és per llegir, el llibre tancat és per recordar.

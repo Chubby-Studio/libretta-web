@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Kif tiftakar dak li taqra, skont ir-riċerka fuq il-memorja
 description: Li terġa' taqra u li tissottolinja jidhru studju, iżda jgħinu ftit. Biex tiftakar dak li taqra, agħlaq il-ktieb, ftakar il-kontenut bi kliemek u erġa' lura għalih ftit jiem wara.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Persuna bilqiegħda waħedha fuq siġġu iswed f'kamra vojta u mdawla, b'riġel fuq riġel, iżżomm notebook miftuħ quddiem wiċċha; in-notebook huwa l-unika ħaġa oranġjo qawwi (immaġni ġġenerata bl-IA).
 category: Studju
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: kif tiftakar dak li taqra
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Allura taqrax kapitli sħaħ b'leħen għoli. Aqra b'leħen għoli d-definizzjon
 Qosra u miktuba minn moħħok. Li tikkopja siltiet bil-ktieb miftuħ huwa qari mill-ġdid b'pinna f'idejk. Li tikteb tliet linji wara li tagħlaq il-ktieb hija tifkira, u dawk it-tliet linji jsiru l-lista li magħha tiċċekkja d-darba li jmiss.
 
 Xi wħud jippreferu jgħiduha milli jiktbuha: jagħlqu l-ktieb, jitkellmu għal minuta dwar dak li għadhom kif qraw u jżommu r-reġistrazzjoni. Hija l-istess tifkira, b'inqas tbatija, u huwa t-tip ta' nota li għalih għamilna Libretta. Int titkellem, hi tittraskrivi fuq l-iPhone tiegħek, u n-nota hija fajl Markdown sempliċi fil-folder tiegħek stess, lest biex terġa' taqrah meta terġa' lura għall-ktieb. Notebook jaħdem daqstant tajjeb; dak li jgħodd hu li l-kliem jiġi mill-memorja tiegħek, mhux mill-paġna.
+
+L-istess japplika wara laqgħa: il-ftit minuti li tqatta' tiftakar x'ġie deċiż jiswew aktar mir-reġistrazzjoni nnifisha, kif nispjegaw f'[kif tirrekordja laqgħa bl-iPhone](/mt/blog/kif-tirrekordja-laqgha-bl-iphone/).
 
 Tuża x'tuża, ir-regola hija l-istess: il-ktieb miftuħ huwa biex taqra, il-ktieb magħluq huwa biex tiftakar.

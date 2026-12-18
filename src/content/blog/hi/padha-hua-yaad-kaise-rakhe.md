@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: पढ़ा हुआ याद कैसे रखें, याददाश्त पर हुए शोध के मुताबिक
 description: दोबारा पढ़ना और हाइलाइट करना पढ़ाई जैसा लगता है, लेकिन कम मदद करता है। पढ़ा हुआ याद रखने के लिए किताब बंद करें, अपने शब्दों में उसे याद करें और कुछ दिन बाद फिर उस पर लौटें।
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: एक खाली, रोशन कमरे में काली कुर्सी पर अकेला बैठा एक व्यक्ति, पैर पर पैर रखे, अपने चेहरे के सामने खुली नोटबुक पकड़े हुए है; नोटबुक ही अकेली चीज़ है जो गहरे नारंगी रंग में है (AI से बनी तस्वीर)।
 category: पढ़ाई
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: पढ़ा हुआ याद कैसे रखें
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ draft: true
 छोटे और याद से लिखे हुए। किताब खुली रखकर अंश उतारना हाथ में पेन लेकर दोबारा पढ़ना है। किताब बंद करने के बाद तीन पंक्तियाँ लिखना याद करना है, और वही तीन पंक्तियाँ अगली बार जाँचने की सूची बन जाती हैं।
 
 कुछ लोग लिखने के बजाय बोलना पसंद करते हैं: किताब बंद करें, अभी पढ़ी चीज़ के बारे में एक मिनट बोलें और रिकॉर्डिंग रख लें। यह वही याद करना है, कम झंझट के साथ, और यही वह नोट है जिसके लिए हमने Libretta बनाया। आप बोलते हैं, यह आपके iPhone पर ही ट्रांसक्राइब करता है, और नोट आपके अपने फ़ोल्डर में एक साधारण Markdown फ़ाइल होता है, किताब पर लौटने पर पढ़ने के लिए तैयार। एक नोटबुक भी उतनी ही अच्छी चलती है; ज़रूरी यह है कि शब्द आपकी याददाश्त से आएँ, पन्ने से नहीं।
+
+यही बात मीटिंग के बाद भी लागू होती है: जो कुछ तय हुआ उसे याद करने में लगाए गए कुछ मिनट रिकॉर्डिंग से भी ज़्यादा काम के होते हैं, जैसा कि हम [iPhone पर मीटिंग रिकॉर्ड कैसे करें](/hi/blog/iphone-par-meeting-record-kaise-kare/) में बताते हैं।
 
 आप जो भी इस्तेमाल करें, नियम एक ही है: खुली किताब पढ़ने के लिए है, बंद किताब याद रखने के लिए।

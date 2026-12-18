@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: How to remember what you read, according to memory research
 description: Rereading and highlighting feel like learning but help little. To remember what you read, close the book, recall it in your own words and come back a few days later.
-date: 2026-12-22
+date: 2026-12-18
 image: ./how-to-remember-what-you-read.png
 imageAlt: A person sits alone on a black chair in an empty, bright room, legs crossed, holding an open notebook in front of their face; the notebook is the only thing in solid orange (AI-generated image).
 category: Study
@@ -32,7 +32,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: how to remember what you read
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, generador-prompts.html: notebook, one person, reading in a chair, wide, small with lots of air, plain studio, natural light, 16:9; treated with tratamiento.py)
@@ -97,5 +97,7 @@ So do not read whole chapters aloud. Read aloud the definition, the number or th
 Short and written from memory. Copying passages with the book open is rereading with a pen. Writing three lines after closing the book is recall, and those three lines become the list you check against the next time.
 
 Some people prefer to say it instead of writing it: close the book, talk for one minute about what you just read, and keep the recording. It is the same recall, with less friction, and it is the kind of note we built Libretta for. You talk, it transcribes on your iPhone, and the note is a plain Markdown file in your own folder, ready to read back when you return to the book. A notebook works just as well; what matters is that the words come from your memory, not from the page.
+
+The same works after a meeting: the few minutes you spend recalling what was decided are worth more than the recording itself, as we explain in [how to record a meeting on your iPhone](/blog/how-to-record-a-meeting-on-iphone/).
 
 Whatever you use, the rule is the same: the book open is for reading, the book closed is for remembering.

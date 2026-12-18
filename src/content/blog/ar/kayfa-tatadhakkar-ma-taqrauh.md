@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: كيف تتذكر ما تقرأه، بحسب أبحاث الذاكرة
 description: إعادة القراءة والتظليل تبدوان مذاكرة، لكنهما لا تساعدان كثيرًا. لتتذكر ما تقرأه، أغلق الكتاب واسترجع محتواه بكلماتك، ثم عُد إليه بعد بضعة أيام.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: شخص يجلس وحده على كرسي أسود في غرفة فارغة ومضيئة، واضعًا ساقًا على ساق، ويمسك دفترًا مفتوحًا أمام وجهه؛ الدفتر هو الشيء الوحيد باللون البرتقالي الزاهي (صورة مولّدة بالذكاء الاصطناعي).
 category: الدراسة
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: كيف أتذكر ما أقرأ
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ draft: true
 قصيرة ومكتوبة من الذاكرة. نسخ المقاطع والكتاب مفتوح هو إعادة قراءة بقلم في اليد. أما كتابة ثلاثة أسطر بعد إغلاق الكتاب فهي استرجاع، وتصبح هذه الأسطر الثلاثة القائمة التي تتحقق منها في المرة القادمة.
 
 يفضّل بعض الناس قولها بدلًا من كتابتها: يغلقون الكتاب، ويتحدثون دقيقة عمّا قرؤوه للتو، ويحتفظون بالتسجيل. إنه الاسترجاع نفسه بجهد أقل، وهو نوع الملاحظات الذي صنعنا Libretta من أجله. أنت تتحدث، وهو يفرّغ كلامك نصًا على جهاز iPhone الخاص بك، وتكون الملاحظة ملف Markdown عاديًا في مجلدك الخاص، جاهزًا للقراءة حين تعود إلى الكتاب. والدفتر يؤدي الغرض بالقدر نفسه؛ المهم أن تأتي الكلمات من ذاكرتك لا من الصفحة.
+
+وينطبق الأمر نفسه بعد الاجتماع: الدقائق القليلة التي تقضيها في استرجاع ما تقرر تساوي أكثر من التسجيل نفسه، كما نشرح في [كيف تسجّل اجتماعًا بالآيفون](/ar/blog/kayfa-tusajjil-ijtima-bil-iphone/).
 
 أيًّا كانت أداتك، القاعدة واحدة: الكتاب المفتوح للقراءة، والكتاب المغلق للتذكر.

@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Comment retenir ce qu'on lit, selon la recherche sur la mémoire
 description: Relire et surligner donnent l'impression d'apprendre, mais aident peu. Pour retenir ce que vous lisez, fermez le livre, rappelez-vous le contenu avec vos mots et revenez-y quelques jours plus tard.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Une personne assise seule sur une chaise noire dans une pièce vide et lumineuse, jambes croisées, tient un carnet ouvert devant son visage ; le carnet est la seule chose en orange vif (image générée par IA).
 category: Études
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: comment retenir ce qu'on lit
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Ne lisez donc pas des chapitres entiers à voix haute. Lisez à voix haute la d�
 Courtes et écrites de mémoire. Recopier des passages livre ouvert, c'est relire avec un stylo. Écrire trois lignes après avoir fermé le livre, c'est se rappeler, et ces trois lignes deviennent la liste à vérifier la fois suivante.
 
 Certaines personnes préfèrent le dire plutôt que l'écrire : fermer le livre, parler une minute de ce qu'elles viennent de lire et garder l'enregistrement. C'est le même rappel, avec moins de friction, et c'est le genre de note pour lequel nous avons créé Libretta. Vous parlez, elle transcrit sur votre iPhone, et la note est un simple fichier Markdown dans votre propre dossier, prêt à être relu quand vous reprenez le livre. Un carnet fonctionne tout aussi bien ; ce qui compte, c'est que les mots viennent de votre mémoire, pas de la page.
+
+C'est la même chose après une réunion : les quelques minutes passées à vous rappeler ce qui a été décidé valent plus que l'enregistrement lui-même, comme nous l'expliquons dans [comment enregistrer une réunion avec son iPhone](/fr/blog/enregistrer-une-reunion-avec-son-iphone/).
 
 Quel que soit votre outil, la règle reste la même : le livre ouvert sert à lire, le livre fermé sert à retenir.

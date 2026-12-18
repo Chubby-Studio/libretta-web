@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Cách nhớ những gì đã đọc, theo nghiên cứu về trí nhớ
 description: Đọc lại và tô đậm trông giống học, nhưng giúp ích rất ít. Để nhớ những gì bạn đọc, hãy gấp sách lại, nhớ lại nội dung bằng lời của chính mình và quay lại nó vài ngày sau.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Một người ngồi một mình trên chiếc ghế đen trong căn phòng trống, sáng sủa, bắt chéo chân, cầm cuốn sổ mở trước mặt; cuốn sổ là thứ duy nhất có màu cam đậm (hình ảnh do AI tạo).
 category: Học tập
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: cách nhớ những gì đã đọc
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Vì vậy đừng đọc to cả chương. Hãy đọc to định nghĩa, con s�
 Ngắn gọn và viết theo trí nhớ. Chép lại đoạn văn khi sách đang mở là đọc lại với cây bút trong tay. Viết ba dòng sau khi gấp sách là nhớ lại, và ba dòng đó trở thành danh sách để bạn đối chiếu lần sau.
 
 Có người thích nói ra hơn là viết: gấp sách, nói trong một phút về những gì vừa đọc và giữ lại bản ghi âm. Đó vẫn là nhớ lại, chỉ ít trở ngại hơn, và đó là kiểu ghi chú mà chúng tôi làm ra Libretta để phục vụ. Bạn nói, Libretta chép lời ngay trên iPhone của bạn, và ghi chú là một tệp Markdown bình thường trong thư mục của chính bạn, sẵn sàng để đọc lại khi bạn quay về với cuốn sách. Một cuốn sổ cũng tốt không kém; điều quan trọng là chữ đến từ trí nhớ của bạn, không phải từ trang sách.
+
+Điều này cũng đúng sau một cuộc họp: vài phút bạn dành để nhớ lại những gì đã được quyết định đáng giá hơn cả bản ghi âm, như chúng tôi giải thích trong [cách ghi âm cuộc họp trên iPhone](/vi/blog/cach-ghi-am-cuoc-hop-tren-iphone/).
 
 Dù dùng gì, quy tắc vẫn vậy: sách mở là để đọc, sách gấp là để nhớ.

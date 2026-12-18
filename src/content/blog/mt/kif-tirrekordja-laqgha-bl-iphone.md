@@ -95,6 +95,8 @@ Reġistrazzjoni li ħadd ma jismagħha hija biss fajl. Il-valur jinsab fil-ħame
 2. **Uża t-traskrizzjoni biex tiċċekkja, mhux biex terġa' taqra.** Fittex in-numru, id-data jew l-isem li m'intix ċert minnu.
 3. **Żomm ir-reġistrazzjoni man-noti.** Laqgħa li tista' terġa' ssibha tiswa aktar minn waħda rrekordjata perfettament.
 
+Li tikteb mill-memorja l-ewwel mhuwiex dettall: huwa l-istess tfakkir li jgħinek [tiftakar dak li taqra](/mt/blog/kif-tiftakar-dak-li-taqra/), u dak li ġġib lura waħdek huwa dak li jibqa'.
+
 Din hija l-parti li għaliha qed nibnu Libretta: tirrekordja laqgħa wiċċ imb'wiċċ bl-iPhone, tikteb biss il-ftit kliem li jgħoddu, u meta tispiċċa, Libretta tgħaqqad in-noti tiegħek ma' dak li ntqal, traskritt fuq l-apparat, bid-deċiżjonijiet u l-kompiti fuq nett. In-nota tibqa' fil-folder tiegħek stess, bħala fajl Markdown sempliċi.
 
 Tuża x'tuża, l-għan huwa l-istess: tieqaf tittajpja waqt il-laqgħa u tkun hemm tassew.

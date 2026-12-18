@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Cómo recordar lo que lees, según la investigación sobre la memoria
 description: Releer y subrayar parecen estudiar, pero ayudan poco. Para recordar lo que lees, cierra el libro, recuérdalo con tus palabras y vuelve a él unos días después.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Una persona sentada sola en una silla negra en una sala vacía y luminosa, con las piernas cruzadas, sostiene un cuaderno abierto delante de la cara; el cuaderno es lo único en naranja intenso (imagen generada con IA).
 category: Estudio
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: cómo recordar lo que lees
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Así que no leas capítulos enteros en voz alta. Lee en voz alta la definición,
 Cortas y escritas de memoria. Copiar fragmentos con el libro abierto es releer con un bolígrafo. Escribir tres líneas después de cerrar el libro es recordar, y esas tres líneas se convierten en la lista con la que comprobarás la próxima vez.
 
 Hay quien prefiere decirlo en vez de escribirlo: cierra el libro, habla un minuto de lo que acabas de leer y guarda la grabación. Es el mismo recuerdo, con menos fricción, y es el tipo de nota para el que hicimos Libretta. Hablas, la transcribe en tu iPhone, y la nota es un archivo Markdown normal en tu propia carpeta, listo para releer cuando vuelvas al libro. Un cuaderno funciona igual de bien; lo que importa es que las palabras salgan de tu memoria, no de la página.
+
+Lo mismo vale fuera de los libros: una nota de voz solo sirve si [vuelves a leerla](/es/blog/notas-de-voz-que-vuelves-a-leer/), y después de una reunión, los pocos minutos que dedicas a recordar lo que se decidió valen más que la propia grabación, como contamos en [cómo grabar una reunión con el iPhone](/es/blog/como-grabar-una-reunion-con-el-iphone/).
 
 Uses lo que uses, la regla es la misma: el libro abierto es para leer, el libro cerrado es para recordar.

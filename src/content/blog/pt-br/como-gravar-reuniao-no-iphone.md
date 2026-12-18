@@ -95,6 +95,8 @@ Uma gravação que ninguém escuta é só um arquivo. O valor está nos cinco mi
 2. **Use a transcrição para conferir, não para reler.** Procure o número, a data ou o nome de que você não tem certeza.
 3. **Guarde a gravação junto com as anotações.** Uma reunião que você consegue encontrar de novo vale mais do que uma gravada com perfeição.
 
+Escrever primeiro de memória não é detalhe: é a mesma evocação que ajuda você a [memorizar o que lê](/pt-br/blog/como-memorizar-o-que-le/), e o que você recupera sozinho é o que fica.
+
 É para essa parte que estamos criando o Libretta: você grava uma reunião presencial no iPhone, escreve só as poucas palavras que importam e, quando ela termina, o Libretta junta suas anotações com o que foi dito, transcrito no próprio aparelho, com as decisões e as tarefas no topo. A nota fica na sua própria pasta, como um arquivo Markdown simples.
 
 Seja qual for a ferramenta, o objetivo é o mesmo: parar de digitar durante a reunião e estar presente de verdade.

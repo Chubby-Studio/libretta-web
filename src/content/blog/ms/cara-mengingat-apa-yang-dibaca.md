@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Cara mengingat apa yang dibaca, menurut kajian tentang ingatan
 description: Membaca semula dan menyerlahkan teks terasa seperti belajar, tetapi kurang membantu. Untuk mengingat apa yang anda baca, tutup buku, ingat semula isinya dengan kata-kata sendiri dan kembali kepadanya beberapa hari kemudian.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Seseorang duduk bersendirian di atas kerusi hitam dalam bilik kosong yang terang, bersilang kaki, sambil memegang buku nota yang terbuka di hadapan muka; buku nota itu satu-satunya benda berwarna oren terang (imej dijana AI).
 category: Pembelajaran
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: cara mengingat apa yang dibaca
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Jadi jangan baca seluruh bab dengan kuat. Baca dengan kuat definisi, angka atau 
 Pendek dan ditulis daripada ingatan. Menyalin petikan dengan buku terbuka ialah membaca semula sambil memegang pen. Menulis tiga baris selepas menutup buku ialah mengingat semula, dan tiga baris itu menjadi senarai untuk anda semak pada kali seterusnya.
 
 Ada orang lebih suka menyebutnya daripada menulisnya: tutup buku, bercakap selama seminit tentang apa yang baru dibaca dan simpan rakamannya. Ia ingatan semula yang sama, dengan kurang geseran, dan itulah jenis nota yang menjadi sebab kami membina Libretta. Anda bercakap, ia mentranskripsikannya pada iPhone anda, dan nota itu ialah fail Markdown biasa dalam folder anda sendiri, sedia dibaca semula apabila anda kembali kepada buku itu. Buku nota juga sama baiknya; yang penting, kata-kata itu datang daripada ingatan anda, bukan daripada halaman.
+
+Perkara yang sama berlaku selepas mesyuarat: beberapa minit yang anda gunakan untuk mengingat semula apa yang diputuskan lebih bernilai daripada rakaman itu sendiri, seperti yang kami terangkan dalam [cara merakam mesyuarat di iPhone](/ms/blog/cara-rakam-mesyuarat-di-iphone/).
 
 Apa pun yang anda gunakan, peraturannya sama: buku terbuka untuk membaca, buku tertutup untuk mengingat.

@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: איך לזכור את מה שקוראים, לפי מחקרי זיכרון
 description: קריאה חוזרת והדגשה מרגישות כמו למידה, אבל עוזרות מעט. כדי לזכור את מה שאתם קוראים, סגרו את הספר, שלפו את התוכן מהזיכרון במילים שלכם וחזרו אליו כעבור כמה ימים.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: אדם יושב לבדו על כיסא שחור בחדר ריק ומואר, רגל על רגל, ומחזיק מחברת פתוחה מול הפנים; המחברת היא הדבר היחיד בכתום עז (תמונה שנוצרה בבינה מלאכותית).
 category: לימודים
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: איך לזכור מה שקוראים
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ draft: true
 קצרות וכתובות מהזיכרון. העתקת קטעים כשהספר פתוח היא קריאה חוזרת עם עט ביד. כתיבת שלוש שורות אחרי שסגרתם את הספר היא שליפה, ושלוש השורות האלה הופכות לרשימה שמולה תבדקו בפעם הבאה.
 
 יש מי שמעדיפים לומר במקום לכתוב: לסגור את הספר, לדבר דקה על מה שקראו זה עתה ולשמור את ההקלטה. זו אותה שליפה, עם פחות חיכוך, וזה סוג ההערה שבשבילו בנינו את Libretta. אתם מדברים, היא מתמללת ב־iPhone שלכם, וההערה היא קובץ Markdown רגיל בתיקייה שלכם, מוכנה לקריאה כשתחזרו לספר. מחברת עובדת טוב באותה מידה; מה שחשוב הוא שהמילים יבואו מהזיכרון שלכם, לא מהדף.
+
+אותו דבר עובד אחרי פגישה: הדקות הספורות שאתם מקדישים להיזכר במה הוחלט שוות יותר מההקלטה עצמה, כפי שאנחנו מסבירים ב[איך להקליט פגישה באייפון](/he/blog/eich-lehaklit-pgisha-baiphone/).
 
 במה שלא תשתמשו, הכלל זהה: ספר פתוח הוא לקריאה, ספר סגור הוא לזכירה.

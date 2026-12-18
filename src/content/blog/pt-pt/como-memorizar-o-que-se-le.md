@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Como memorizar o que se lê, segundo a investigação sobre memória
 description: Reler e sublinhar parecem estudo, mas ajudam pouco. Para memorizar o que lê, feche o livro, recorde o conteúdo pelas suas palavras e volte a ele alguns dias depois.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Uma pessoa sentada sozinha numa cadeira preta, numa sala vazia e luminosa, de pernas cruzadas, segura um caderno aberto à frente da cara; o caderno é a única coisa em laranja forte (imagem gerada por IA).
 category: Estudo
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: como memorizar o que se lê
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Portanto, não leia capítulos inteiros em voz alta. Leia em voz alta a definiç
 Curtas e escritas de memória. Copiar passagens com o livro aberto é reler com uma caneta. Escrever três linhas depois de fechar o livro é recordar, e essas três linhas tornam-se a lista para verificar da próxima vez.
 
 Há quem prefira dizê-lo em vez de o escrever: fechar o livro, falar um minuto sobre o que acabou de ler e guardar a gravação. É a mesma recordação, com menos atrito, e é o tipo de nota para o qual criámos a Libretta. Fala, ela transcreve no seu iPhone, e a nota é um ficheiro Markdown simples na sua própria pasta, pronto a reler quando voltar ao livro. Um caderno funciona igualmente bem; o que importa é que as palavras venham da sua memória, não da página.
+
+O mesmo vale depois de uma reunião: os poucos minutos que passa a recordar o que foi decidido valem mais do que a própria gravação, como explicamos em [como gravar uma reunião no iPhone](/pt-pt/blog/como-gravar-uma-reuniao-no-iphone/).
 
 Use o que usar, a regra é a mesma: o livro aberto é para ler, o livro fechado é para recordar.

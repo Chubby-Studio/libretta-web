@@ -74,6 +74,8 @@ Por eso conviene repasar las notas el mismo día, aunque sea cinco minutos al fi
 
 El audio se queda por si hace falta volver al tono o a una frase exacta, pero lo que vas a usar ya está escrito.
 
+Y si lo que grabas es lo que recuerdas de un libro, repasarlo a los pocos días es lo que lo fija: lo explicamos en [cómo recordar lo que lees](/es/blog/como-recordar-lo-que-lees/).
+
 ## ¿Qué necesitas de la app?
 
 Que transcriba sola, para que puedas leer en lugar de escuchar. Que deje buscar por palabras dentro del texto, no solo por fecha. Y que la nota de voz viva junto a lo que escribes a mano, no en una app aparte que solo abres para grabar.

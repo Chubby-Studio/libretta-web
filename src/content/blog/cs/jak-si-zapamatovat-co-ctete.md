@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Jak si zapamatovat, co čtete, podle výzkumu paměti
 description: Opakované čtení a podtrhávání vypadají jako učení, ale pomáhají málo. Abyste si zapamatovali, co čtete, zavřete knihu, vybavte si obsah vlastními slovy a vraťte se k němu za pár dní.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Člověk sedí sám na černé židli v prázdné, světlé místnosti, nohu přes nohu, a drží před obličejem otevřený zápisník; zápisník je jediná věc v sytě oranžové barvě (obrázek vytvořený AI).
 category: Studium
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: jak si zapamatovat co čtu
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Nečtěte tedy nahlas celé kapitoly. Nahlas si přečtěte definici, číslo ne
 Krátké a psané zpaměti. Opisovat pasáže s otevřenou knihou je opakované čtení s propiskou. Napsat tři řádky po zavření knihy je vybavování a z těch tří řádků se stane seznam, se kterým se příště porovnáte.
 
 Někdo to raději řekne, než aby to psal: zavře knihu, minutu mluví o tom, co právě přečetl, a nahrávku si nechá. Je to stejné vybavování s menší námahou a přesně pro takové poznámky jsme vytvořili Librettu. Mluvíte, ona přepisuje na vašem iPhonu a poznámka je obyčejný soubor Markdown ve vaší vlastní složce, připravený k přečtení, až se ke knize vrátíte. Zápisník poslouží stejně dobře; jde o to, aby slova přicházela z vaší paměti, ne ze stránky.
+
+Totéž platí po schůzce: pár minut, kdy si vybavujete, co se rozhodlo, má větší cenu než samotný záznam, jak vysvětlujeme v článku [jak nahrát schůzku na iPhonu](/cs/blog/jak-nahrat-schuzku-na-iphonu/).
 
 Ať používáte cokoli, pravidlo je stejné: otevřená kniha je na čtení, zavřená kniha je na zapamatování.

@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Så kommer du ihåg det du läser, enligt minnesforskningen
 description: Att läsa om och stryka under känns som lärande men hjälper lite. För att komma ihåg det du läser, stäng boken, återkalla innehållet med egna ord och gå tillbaka till det några dagar senare.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: En person sitter ensam på en svart stol i ett tomt, ljust rum, med benen i kors, och håller upp ett uppslaget anteckningsblock framför ansiktet; blocket är det enda i klar orange (AI-genererad bild).
 category: Studier
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: komma ihåg det man läser
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Läs alltså inte hela kapitel högt. Läs definitionen, siffran eller meningen 
 Korta och skrivna ur minnet. Att skriva av stycken med boken öppen är att läsa om med penna. Att skriva tre rader efter att du stängt boken är återkallning, och de tre raderna blir listan du kontrollerar mot nästa gång.
 
 Vissa föredrar att säga det i stället för att skriva det: stänga boken, prata en minut om det de just läst och spara inspelningen. Det är samma återkallning, med mindre friktion, och det är den sortens anteckning vi byggde Libretta för. Du pratar, den transkriberar på din iPhone, och anteckningen är en vanlig Markdown-fil i din egen mapp, redo att läsas när du återvänder till boken. Ett anteckningsblock fungerar lika bra; det viktiga är att orden kommer ur ditt minne, inte från sidan.
+
+Samma sak gäller efter ett möte: de få minuter du lägger på att plocka fram vad som beslutades är värda mer än själva inspelningen, som vi förklarar i [så spelar du in ett möte med iPhone](/sv/blog/spela-in-mote-med-iphone/).
 
 Vad du än använder är regeln densamma: den öppna boken är till för att läsa, den stängda boken är till för att minnas.

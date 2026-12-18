@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Kā atcerēties izlasīto, saskaņā ar atmiņas pētījumiem
 description: Pārlasīšana un pasvītrošana šķiet kā mācīšanās, bet palīdz maz. Lai atcerētos izlasīto, aizver grāmatu, atsauc saturu atmiņā saviem vārdiem un atgriezies pie tā pēc dažām dienām.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Cilvēks sēž viens uz melna krēsla tukšā, gaišā telpā, sakrustojis kājas, un tur atvērtu piezīmju grāmatiņu sejas priekšā; grāmatiņa ir vienīgais spilgti oranžais priekšmets (ar MI ģenerēts attēls).
 category: Mācības
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: kā atcerēties izlasīto
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Tāpēc nelasi skaļi veselas nodaļas. Skaļi izlasi definīciju, skaitli vai t
 Īsām un rakstītām no galvas. Pārrakstīt fragmentus ar atvērtu grāmatu nozīmē pārlasīt ar pildspalvu rokā. Uzrakstīt trīs rindiņas pēc grāmatas aizvēršanas nozīmē atsaukt atmiņā, un šīs trīs rindiņas kļūst par sarakstu, ar kuru salīdzināsi nākamreiz.
 
 Daži labāk pasaka, nevis uzraksta: aizver grāmatu, minūti runā par tikko izlasīto un saglabā ierakstu. Tā ir tā pati atsaukšana atmiņā ar mazākām pūlēm, un tieši šādām piezīmēm mēs izveidojām Libretta. Tu runā, tā transkribē tavā iPhone, un piezīme ir parasts Markdown fails tavā paša mapē, gatavs lasīšanai, kad atgriezīsies pie grāmatas. Piezīmju grāmatiņa der tikpat labi; svarīgi, lai vārdi nāktu no tavas atmiņas, nevis no lapas.
+
+Tas pats darbojas arī pēc sanāksmes: tās dažas minūtes, ko velti, lai atsauktu atmiņā, kas tika nolemts, ir vērtīgākas par pašu ierakstu, kā skaidrojam rakstā [kā ierakstīt sanāksmi ar iPhone](/lv/blog/ka-ierakstit-sanaksmi-ar-iphone/).
 
 Lai ko tu izmantotu, noteikums ir viens: atvērta grāmata ir lasīšanai, aizvērta grāmata ir atcerēšanai.

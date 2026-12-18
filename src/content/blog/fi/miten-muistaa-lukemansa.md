@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Miten muistaa lukemansa, muistitutkimuksen mukaan
 description: Uudelleenlukeminen ja alleviivaaminen tuntuvat oppimiselta, mutta auttavat vähän. Jotta muistat lukemasi, sulje kirja, palauta sisältö mieleen omin sanoin ja palaa siihen muutaman päivän päästä.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Ihminen istuu yksin mustalla tuolilla tyhjässä, valoisassa huoneessa jalat ristissä ja pitää avointa muistikirjaa kasvojensa edessä; muistikirja on ainoa kirkkaan oranssi asia (tekoälyn luoma kuva).
 category: Opiskelu
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: miten muistaa lukemansa
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Kyllä, valitsemiesi kohtien osalta. Vuonna 2010 julkaistussa koesarjassa Colin 
 Lyhyitä ja muistista kirjoitettuja. Kohtien kopioiminen kirja auki on uudelleenlukemista kynä kädessä. Kolmen rivin kirjoittaminen kirjan sulkemisen jälkeen on mieleen palauttamista, ja niistä kolmesta rivistä tulee lista, johon vertaat seuraavalla kerralla.
 
 Jotkut sanovat sen mieluummin kuin kirjoittavat: sulkevat kirjan, puhuvat minuutin siitä, mitä juuri lukivat, ja tallentavat äänityksen. Se on samaa mieleen palauttamista pienemmällä vaivalla, ja juuri tällaista muistiinpanoa varten teimme Librettan. Sinä puhut, se litteroi iPhonellasi, ja muistiinpano on tavallinen Markdown-tiedosto omassa kansiossasi, valmiina luettavaksi, kun palaat kirjaan. Muistikirja toimii yhtä hyvin; tärkeintä on, että sanat tulevat muististasi, eivät sivulta.
+
+Sama toimii palaverin jälkeen: ne muutamat minuutit, jotka käytät päätettyjen asioiden palauttamiseen mieleen, ovat arvokkaampia kuin itse nauhoitus, kuten kerromme jutussa [palaverin nauhoitus iPhonella](/fi/blog/palaverin-nauhoitus-iphonella/).
 
 Mitä tahansa käytätkin, sääntö on sama: avoin kirja on lukemista varten, suljettu kirja muistamista varten.

@@ -95,6 +95,8 @@ Salvestis, mida keegi ei kuula, on lihtsalt fail. Väärtus peitub koosolekule j
 2. **Kasuta transkriptsiooni kontrollimiseks, mitte ülelugemiseks.** Otsi arvu, kuupäeva või nime, milles sa kindel pole.
 3. **Hoia salvestist koos märkmetega.** Koosolek, mille uuesti üles leiad, on väärtuslikum kui täiuslikult salvestatud.
 
+Esmalt mälu järgi kirjutamine ei ole pisiasi: see on sama meenutamine, mis aitab sul [loetut meelde jätta](/et/blog/kuidas-loetut-meelde-jatta/), ja see, mille ise meelde tuletad, jääbki püsima.
+
 Just selle osa jaoks teeme Librettat: salvestad silmast silma koosoleku iPhone'iga, kirjutad üles vaid paar olulist sõna ja kui see lõpeb, ühendab Libretta sinu märkmed öelduga, mis on transkribeeritud seadmes, ning paneb otsused ja ülesanded kõige üles. Märge jääb sinu enda kausta tavalise Markdown-failina.
 
 Mida iganes sa kasutad, eesmärk on sama: lõpeta koosoleku ajal trükkimine ja ole seal päriselt kohal.

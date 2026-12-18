@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Kaip įsiminti, ką skaitai, pagal atminties tyrimus
 description: Perskaitymas iš naujo ir pabraukimas atrodo kaip mokymasis, bet padeda mažai. Kad įsimintum, ką skaitai, užverk knygą, prisimink turinį savais žodžiais ir sugrįžk prie jo po kelių dienų.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Žmogus sėdi vienas ant juodos kėdės tuščiame, šviesiame kambaryje, sukryžiavęs kojas, ir laiko atverstą užrašų knygelę prieš veidą; knygelė yra vienintelis ryškiai oranžinis daiktas (dirbtinio intelekto sukurtas vaizdas).
 category: Mokymasis
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: kaip įsiminti ką skaitai
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Taigi neskaityk balsu ištisų skyrių. Balsu perskaityk apibrėžimą, skaiči�
 Trumpi ir parašyti iš atminties. Persirašinėti ištraukas su atversta knyga reiškia skaityti iš naujo su rašikliu. Parašyti tris eilutes užvertus knygą reiškia prisiminti, o tos trys eilutės tampa sąrašu, su kuriuo kitą kartą tikrinsiesi.
 
 Kai kurie mieliau pasako, nei užrašo: užverčia knygą, minutę kalba apie tai, ką ką tik perskaitė, ir išsaugo įrašą. Tai tas pats prisiminimas su mažesnėmis pastangomis, ir būtent tokiems užrašams sukūrėme Libretta. Tu kalbi, ji transkribuoja tavo iPhone, o užrašas yra paprastas Markdown failas tavo paties aplanke, paruoštas skaityti, kai sugrįši prie knygos. Užrašų knygelė tinka ne prasčiau; svarbu, kad žodžiai ateitų iš tavo atminties, o ne iš puslapio.
+
+Tas pats tinka ir po susitikimo: kelios minutės, kurias skiri prisiminti, kas nuspręsta, vertos daugiau nei pats įrašas, kaip aiškiname straipsnyje [kaip įrašyti susitikimą su iPhone](/lt/blog/kaip-irasyti-susitikima-su-iphone/).
 
 Kad ir ką naudotum, taisyklė ta pati: atversta knyga skirta skaityti, užversta knyga skirta prisiminti.

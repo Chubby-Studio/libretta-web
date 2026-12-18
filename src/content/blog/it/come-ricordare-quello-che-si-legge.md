@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Come ricordare quello che si legge, secondo la ricerca sulla memoria
 description: Rileggere ed evidenziare sembrano studio, ma aiutano poco. Per ricordare quello che leggi, chiudi il libro, richiamalo con parole tue e tornaci qualche giorno dopo.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Una persona seduta da sola su una sedia nera in una stanza vuota e luminosa, a gambe incrociate, tiene un quaderno aperto davanti al viso; il quaderno è l'unica cosa in arancione pieno (immagine generata con IA).
 category: Studio
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: come ricordare quello che si legge
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Quindi non leggere interi capitoli ad alta voce. Leggi ad alta voce la definizio
 Brevi e scritti a memoria. Copiare passaggi con il libro aperto è rileggere con una penna in mano. Scrivere tre righe dopo aver chiuso il libro è richiamo, e quelle tre righe diventano l'elenco con cui verificherai la volta successiva.
 
 C'è chi preferisce dirlo invece di scriverlo: chiudere il libro, parlare per un minuto di ciò che ha appena letto e tenere la registrazione. È lo stesso richiamo, con meno attrito, ed è il tipo di nota per cui abbiamo creato Libretta. Tu parli, lei trascrive sul tuo iPhone, e la nota è un semplice file Markdown nella tua cartella, pronto da rileggere quando torni al libro. Un quaderno funziona altrettanto bene; ciò che conta è che le parole vengano dalla tua memoria, non dalla pagina.
+
+Lo stesso vale dopo una riunione: i pochi minuti che dedichi a ricordare cosa si è deciso valgono più della registrazione stessa, come spieghiamo in [come registrare una riunione con l'iPhone](/it/blog/come-registrare-una-riunione-con-iphone/).
 
 Qualunque cosa usi, la regola è la stessa: il libro aperto serve a leggere, il libro chiuso serve a ricordare.

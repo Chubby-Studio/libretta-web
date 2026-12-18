@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Okuduğunu hatırlamak için ne yapmalı? Bellek araştırmalarına göre
 description: Tekrar okumak ve altını çizmek ders çalışmak gibi görünür ama az işe yarar. Okuduğunu hatırlamak için kitabı kapat, içeriği kendi sözlerinle hatırla ve birkaç gün sonra ona geri dön.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Boş ve aydınlık bir odada siyah bir sandalyede tek başına bacak bacak üstüne atmış oturan bir kişi, yüzünün önünde açık bir defter tutuyor; defter canlı turuncu olan tek şey (yapay zekâyla üretilmiş görsel).
 category: Ders çalışma
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: okuduğunu hatırlamak
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Bu yüzden bütün bölümleri sesli okuma. Tanımı, sayıyı ya da en çok akl
 Kısa ve ezberden yazılmış. Kitap açıkken pasajları kopyalamak, elinde kalemle tekrar okumaktır. Kitabı kapattıktan sonra üç satır yazmak hatırlamaktır ve bu üç satır bir sonraki sefere karşılaştıracağın liste olur.
 
 Bazıları yazmak yerine söylemeyi tercih eder: kitabı kapatır, az önce okuduğu şey hakkında bir dakika konuşur ve kaydı saklar. Bu, daha az zahmetle yapılan aynı hatırlamadır ve Libretta'yı tam da bu tür notlar için yaptık. Sen konuşursun, o iPhone'unda yazıya döker ve not, kendi klasöründe duran sade bir Markdown dosyası olur; kitaba döndüğünde okumaya hazırdır. Bir defter de aynı derecede işe yarar; önemli olan kelimelerin sayfadan değil, hafızandan gelmesidir.
+
+Aynısı bir toplantıdan sonra da işe yarar: Neye karar verildiğini hatırlamaya ayırdığın birkaç dakika, kaydın kendisinden daha değerlidir; bunu [iPhone ile toplantı kaydetme](/tr/blog/iphone-ile-toplanti-kaydetme/) yazısında anlatıyoruz.
 
 Ne kullanırsan kullan kural aynı: açık kitap okumak içindir, kapalı kitap hatırlamak için.

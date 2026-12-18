@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Hogyan jegyezzük meg, amit olvasunk, a memóriakutatás szerint
 description: Az újraolvasás és a kiemelés tanulásnak tűnik, de keveset segít. Hogy megjegyezd, amit olvasol, csukd be a könyvet, idézd fel a saját szavaiddal, és néhány nap múlva térj vissza hozzá.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Egy ember egyedül ül egy fekete széken egy üres, világos szobában, keresztbe tett lábbal, és nyitott jegyzetfüzetet tart az arca elé; a füzet az egyetlen élénk narancssárga dolog (MI által generált kép).
 category: Tanulás
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: hogyan jegyezzem meg amit olvasok
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Ne olvass tehát hangosan egész fejezeteket. A definíciót, a számot vagy azt
 Rövidek és fejből írottak. Nyitott könyv mellett részeket kimásolni tollal végzett újraolvasás. Három sort írni a könyv becsukása után felidézés, és ez a három sor lesz a lista, amelyhez legközelebb viszonyítasz.
 
 Van, aki inkább kimondja, mint leírja: becsukja a könyvet, egy percig beszél arról, amit épp elolvasott, és megtartja a felvételt. Ugyanaz a felidézés, kevesebb súrlódással, és pontosan az ilyen jegyzetekhez készítettük a Librettát. Te beszélsz, ő átírja az iPhone-odon, a jegyzet pedig egy egyszerű Markdown-fájl a saját mappádban, készen arra, hogy újraolvasd, amikor visszatérsz a könyvhöz. Egy jegyzetfüzet ugyanolyan jól működik; az számít, hogy a szavak a memóriádból jöjjenek, ne az oldalról.
+
+Ugyanez működik egy megbeszélés után is: az a pár perc, amit arra szánsz, hogy felidézd, mit döntöttetek, többet ér magánál a felvételnél, ahogy a [hogyan vegyél fel egy megbeszélést iPhone-nal](/hu/blog/megbeszeles-felvetele-iphone-nal/) cikkben elmagyarázzuk.
 
 Bármit használsz, a szabály ugyanaz: a nyitott könyv olvasásra való, a csukott könyv emlékezésre.

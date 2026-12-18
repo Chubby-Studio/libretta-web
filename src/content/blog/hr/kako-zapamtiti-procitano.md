@@ -2,7 +2,7 @@
 key: remember-what-you-read
 title: Kako zapamtiti pročitano, prema istraživanjima pamćenja
 description: Ponovno čitanje i podcrtavanje izgledaju kao učenje, ali malo pomažu. Da biste zapamtili ono što čitate, zatvorite knjigu, prisjetite se sadržaja svojim riječima i vratite mu se nekoliko dana kasnije.
-date: 2026-12-22
+date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Osoba sjedi sama na crnoj stolici u praznoj, svijetloj prostoriji, prekriženih nogu, i drži otvorenu bilježnicu ispred lica; bilježnica je jedino u žarko narančastoj boji (slika generirana umjetnom inteligencijom).
 category: Učenje
@@ -33,7 +33,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/16719566/
   - title: "MacLeod, Gopie, Hourihan, Neary and Ozubko (2010), The production effect: delineation of a phenomenon, Journal of Experimental Psychology: Learning, Memory, and Cognition 36(3)"
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/jep10.pdf
-draft: true
+draft: false
 # focusKeyword: kako zapamtiti pročitano
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-remember-what-you-read (gemini-3.1-flash-image, treated with tratamiento.py)
@@ -98,5 +98,7 @@ Zato ne čitajte cijela poglavlja naglas. Naglas pročitajte definiciju, broj il
 Kratke i napisane napamet. Prepisivanje odlomaka uz otvorenu knjigu ponovno je čitanje s olovkom. Napisati tri retka nakon što zatvorite knjigu znači prisjećati se, a ta tri retka postaju popis s kojim ćete se usporediti sljedeći put.
 
 Neki to radije izgovore nego zapišu: zatvore knjigu, minutu pričaju o onome što su upravo pročitali i spreme snimku. To je isto prisjećanje, s manje napora, i upravo smo za takve bilješke napravili Librettu. Vi govorite, ona transkribira na vašem iPhoneu, a bilješka je obična Markdown datoteka u vašoj vlastitoj mapi, spremna za čitanje kad se vratite knjizi. Bilježnica jednako dobro funkcionira; važno je da riječi dolaze iz vašeg pamćenja, a ne sa stranice.
+
+Isto vrijedi i nakon sastanka: nekoliko minuta koje provedete prisjećajući se što je dogovoreno vrijedi više od same snimke, kao što objašnjavamo u članku [kako snimiti sastanak na iPhoneu](/hr/blog/kako-snimiti-sastanak-na-iphoneu/).
 
 Što god koristili, pravilo je isto: otvorena knjiga je za čitanje, zatvorena knjiga je za pamćenje.
