@@ -95,6 +95,8 @@ Một bản ghi không ai nghe chỉ là một tệp. Giá trị nằm ở năm 
 2. **Dùng bản chép lời để kiểm tra, không phải để đọc lại.** Tìm con số, ngày tháng hoặc cái tên mà bạn không chắc.
 3. **Lưu bản ghi cùng với ghi chú.** Một cuộc họp bạn tìm lại được có giá trị hơn một cuộc họp được ghi âm hoàn hảo.
 
+Viết lại từ trí nhớ trước không phải chuyện nhỏ: đó cũng chính là cách gợi nhớ giúp bạn [nhớ những gì đã đọc](/vi/blog/cach-nho-nhung-gi-da-doc/), và điều bạn tự nhớ ra mới là điều ở lại.
+
 Đây chính là phần mà chúng tôi làm Libretta: bạn ghi âm cuộc họp trực tiếp trên iPhone, chỉ viết vài chữ quan trọng, và khi cuộc họp kết thúc, Libretta ghép ghi chú của bạn với những gì đã được nói, được chép lời ngay trên thiết bị, với các quyết định và việc cần làm ở trên cùng. Ghi chú nằm trong thư mục của chính bạn, dưới dạng một tệp Markdown đơn giản.
 
 Dù bạn dùng gì, mục tiêu vẫn như nhau: thôi gõ phím trong cuộc họp và thật sự có mặt ở đó.

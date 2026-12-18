@@ -95,6 +95,8 @@ Un enregistrement que personne n'écoute n'est qu'un fichier. La valeur est dans
 2. **Servez-vous de la transcription pour vérifier, pas pour relire.** Cherchez le chiffre, la date ou le nom dont vous n'êtes pas sûr.
 3. **Gardez l'enregistrement avec les notes.** Une réunion que vous retrouvez vaut mieux qu'une réunion parfaitement enregistrée.
 
+Écrire d'abord de mémoire n'est pas un détail : c'est le même effort de rappel qui aide à [retenir ce qu'on lit](/fr/blog/comment-retenir-ce-qu-on-lit/), et ce que l'on retrouve par soi-même est ce qui reste.
+
 C'est pour cette partie que nous construisons Libretta : vous enregistrez une réunion en présentiel avec votre iPhone, vous écrivez seulement les quelques mots qui comptent et, à la fin, Libretta réunit vos notes et ce qui a été dit, transcrit sur l'appareil, avec les décisions et les tâches en haut. La note reste dans votre propre dossier, sous forme de simple fichier Markdown.
 
 Quel que soit l'outil, le but est le même : arrêter de taper pendant la réunion et y être vraiment.

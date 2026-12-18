@@ -95,6 +95,8 @@ O înregistrare pe care n-o ascultă nimeni e doar un fișier. Valoarea e în ce
 2. **Folosește transcrierea ca să verifici, nu ca să recitești.** Caută numărul, data sau numele de care nu ești sigur.
 3. **Păstrează înregistrarea împreună cu notițele.** O ședință pe care o poți regăsi valorează mai mult decât una înregistrată perfect.
 
+Să scrii întâi din memorie nu e un detaliu: e aceeași reamintire care te ajută [să reții ce citești](/ro/blog/cum-sa-retii-ce-citesti/), iar ce scoți singur din memorie e ce rămâne.
+
 Pentru partea asta construim Libretta: înregistrezi o ședință față în față pe iPhone, scrii doar cele câteva cuvinte care contează, iar când se termină, Libretta îți unește notițele cu ce s-a spus, transcris pe dispozitiv, cu deciziile și sarcinile sus. Notița rămâne în propriul tău dosar, ca un simplu fișier Markdown.
 
 Orice ai folosi, scopul e același: să nu mai tastezi în timpul ședinței și să fii cu adevărat acolo.

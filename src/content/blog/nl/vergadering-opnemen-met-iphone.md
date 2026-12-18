@@ -95,6 +95,8 @@ Een opname waar niemand naar luistert, is gewoon een bestand. De waarde zit in d
 2. **Gebruik de transcriptie om te controleren, niet om te herlezen.** Zoek het getal, de datum of de naam waar je niet zeker van bent.
 3. **Bewaar de opname bij de aantekeningen.** Een vergadering die je terugvindt, is meer waard dan een die perfect is opgenomen.
 
+Eerst uit je geheugen schrijven is geen detail: het is hetzelfde ophalen dat je helpt [onthouden wat je leest](/nl/blog/onthouden-wat-je-leest/), en wat je zelf terughaalt, is wat blijft hangen.
+
 Voor dit deel bouwen we Libretta: je neemt een fysieke vergadering op met je iPhone, schrijft alleen de paar woorden die ertoe doen, en als het afgelopen is voegt Libretta je aantekeningen samen met wat er is gezegd, getranscribeerd op het apparaat, met de besluiten en taken bovenaan. De notitie blijft in je eigen map, als een gewoon Markdown-bestand.
 
 Wat je ook gebruikt, het doel is hetzelfde: stoppen met typen tijdens de vergadering en er echt bij zijn.

@@ -95,6 +95,8 @@ Az a felvétel, amit senki sem hallgat meg, csak egy fájl. Az érték a megbesz
 2. **Az átiratot ellenőrzésre használd, ne újraolvasásra.** Keress rá a számra, a dátumra vagy a névre, amiben nem vagy biztos.
 3. **Tartsd a felvételt a jegyzetek mellett.** Egy megbeszélés, amit újra megtalálsz, többet ér, mint egy tökéletesen felvett.
 
+Először fejből leírni nem apróság: ugyanaz a felidézés, ami segít [megjegyezni, amit olvasol](/hu/blog/hogyan-jegyezzuk-meg-amit-olvasunk/), és az marad meg, amit magad hozol elő.
+
 Ezért a részért készítjük a Librettát: iPhone-nal felveszel egy személyes megbeszélést, csak azt a néhány szót írod le, ami számít, és amikor véget ér, a Libretta összefésüli a jegyzeteidet az elhangzottakkal, a készüléken átírva, a döntésekkel és a feladatokkal legfelül. A jegyzet a saját mappádban marad, egyszerű Markdown-fájlként.
 
 Bármit használsz, a cél ugyanaz: ne gépelj a megbeszélés alatt, hanem legyél ott igazán.

@@ -95,6 +95,8 @@ Una grabación que nadie escucha es solo un archivo. El valor está en los cinco
 2. **Usa la transcripción para comprobar, no para releer.** Busca la cifra, la fecha o el nombre del que tengas dudas.
 3. **Guarda la grabación con las notas.** Una reunión que puedes [volver a encontrar](/es/blog/notas-de-voz-que-vuelves-a-leer/) vale más que una grabada a la perfección.
 
+Escribirlo primero de memoria no es un detalle: es el mismo esfuerzo de recordar que te ayuda a [recordar lo que lees](/es/blog/como-recordar-lo-que-lees/), y lo que sacas tú solo es lo que se queda.
+
 Esta es la parte para la que estamos haciendo Libretta: grabas una reunión presencial con el iPhone, escribes solo las cuatro palabras que importan y, cuando acaba, Libretta junta tus notas con lo que se dijo, transcrito en el dispositivo, con las decisiones y las tareas arriba. La nota se queda en tu propia carpeta, como un archivo Markdown normal.
 
 Uses lo que uses, el objetivo es el mismo: dejar de teclear durante la reunión y estar de verdad en ella.

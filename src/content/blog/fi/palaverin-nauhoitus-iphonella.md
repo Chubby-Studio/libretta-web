@@ -95,6 +95,8 @@ Nauhoite, jota kukaan ei kuuntele, on vain tiedosto. Arvo on palaverin jälkeisi
 2. **Käytä litterointia tarkistamiseen, älä uudelleenlukemiseen.** Hae luku, päivämäärä tai nimi, josta et ole varma.
 3. **Säilytä nauhoite muistiinpanojen kanssa.** Palaveri, jonka löydät uudelleen, on arvokkaampi kuin täydellisesti nauhoitettu.
 
+Muistinvarainen kirjoittaminen ensin ei ole yksityiskohta: se on samaa mieleen palauttamista, joka auttaa [muistamaan lukemasi](/fi/blog/miten-muistaa-lukemansa/), ja se, minkä palautat itse mieleen, myös jää.
+
 Juuri tätä osaa varten teemme Librettaa: nauhoitat kasvokkaisen palaverin iPhonella, kirjoitat vain ne muutamat sanat, joilla on merkitystä, ja kun palaveri päättyy, Libretta yhdistää muistiinpanosi siihen, mitä sanottiin, laitteella litteroituna, päätökset ja tehtävät ylimpänä. Muistiinpano jää omaan kansioosi tavallisena Markdown-tiedostona.
 
 Käytitpä mitä tahansa, tavoite on sama: lopeta kirjoittaminen palaverin aikana ja ole siinä oikeasti läsnä.
