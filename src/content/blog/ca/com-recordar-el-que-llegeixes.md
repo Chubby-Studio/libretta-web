@@ -99,6 +99,6 @@ Curtes i escrites de memòria. Copiar fragments amb el llibre obert és rellegir
 
 Hi ha qui prefereix dir-ho en lloc d'escriure-ho: tancar el llibre, parlar un minut del que acaba de llegir i guardar la gravació. És el mateix record, amb menys fricció, i és el tipus de nota per a la qual vam fer Libretta. Parles, la transcriu al teu iPhone, i la nota és un fitxer Markdown normal a la teva pròpia carpeta, a punt per rellegir quan tornis al llibre. Una llibreta funciona igual de bé; el que importa és que les paraules surtin de la teva memòria, no de la pàgina.
 
-El mateix funciona després d'una reunió: els pocs minuts que dediques a recordar què s'ha decidit valen més que la gravació mateixa, com expliquem a [com gravar una reunió amb l'iPhone](/ca/blog/com-gravar-una-reunio-amb-iphone/).
+El mateix funciona després d'una reunió: els pocs minuts que dediques a recordar què s'ha decidit valen més que la gravació mateixa, com expliquem a [com gravar una reunió amb l'iPhone](/ca/blog/com-gravar-una-reunio-amb-iphone/). I si tens el cap massa ple per retenir res, comença per [ordenar els pensaments](/ca/blog/com-ordenar-els-pensaments/).
 
 Facis servir el que facis servir, la regla és la mateixa: el llibre obert és per llegir, el llibre tancat és per recordar.

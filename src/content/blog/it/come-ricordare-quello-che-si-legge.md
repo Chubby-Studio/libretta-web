@@ -99,6 +99,6 @@ Brevi e scritti a memoria. Copiare passaggi con il libro aperto è rileggere con
 
 C'è chi preferisce dirlo invece di scriverlo: chiudere il libro, parlare per un minuto di ciò che ha appena letto e tenere la registrazione. È lo stesso richiamo, con meno attrito, ed è il tipo di nota per cui abbiamo creato Libretta. Tu parli, lei trascrive sul tuo iPhone, e la nota è un semplice file Markdown nella tua cartella, pronto da rileggere quando torni al libro. Un quaderno funziona altrettanto bene; ciò che conta è che le parole vengano dalla tua memoria, non dalla pagina.
 
-Lo stesso vale dopo una riunione: i pochi minuti che dedichi a ricordare cosa si è deciso valgono più della registrazione stessa, come spieghiamo in [come registrare una riunione con l'iPhone](/it/blog/come-registrare-una-riunione-con-iphone/).
+Lo stesso vale dopo una riunione: i pochi minuti che dedichi a ricordare cosa si è deciso valgono più della registrazione stessa, come spieghiamo in [come registrare una riunione con l'iPhone](/it/blog/come-registrare-una-riunione-con-iphone/). E se hai la testa troppo piena per assorbire qualcosa, comincia col [mettere ordine nei pensieri](/it/blog/come-mettere-ordine-nei-pensieri/).
 
 Qualunque cosa usi, la regola è la stessa: il libro aperto serve a leggere, il libro chiuso serve a ricordare.

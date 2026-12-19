@@ -99,6 +99,6 @@ Kratke i napisane napamet. Prepisivanje odlomaka uz otvorenu knjigu ponovno je �
 
 Neki to radije izgovore nego zapišu: zatvore knjigu, minutu pričaju o onome što su upravo pročitali i spreme snimku. To je isto prisjećanje, s manje napora, i upravo smo za takve bilješke napravili Librettu. Vi govorite, ona transkribira na vašem iPhoneu, a bilješka je obična Markdown datoteka u vašoj vlastitoj mapi, spremna za čitanje kad se vratite knjizi. Bilježnica jednako dobro funkcionira; važno je da riječi dolaze iz vašeg pamćenja, a ne sa stranice.
 
-Isto vrijedi i nakon sastanka: nekoliko minuta koje provedete prisjećajući se što je dogovoreno vrijedi više od same snimke, kao što objašnjavamo u članku [kako snimiti sastanak na iPhoneu](/hr/blog/kako-snimiti-sastanak-na-iphoneu/).
+Isto vrijedi i nakon sastanka: nekoliko minuta koje provedete prisjećajući se što je dogovoreno vrijedi više od same snimke, kao što objašnjavamo u članku [kako snimiti sastanak na iPhoneu](/hr/blog/kako-snimiti-sastanak-na-iphoneu/). A ako vam je glava prepuna da bi išta primila, počnite tako da [posložite misli](/hr/blog/kako-posloziti-misli/).
 
 Što god koristili, pravilo je isto: otvorena knjiga je za čitanje, zatvorena knjiga je za pamćenje.

@@ -95,7 +95,7 @@ Nahrávka, kterou nikdo neposlouchá, je jen soubor. Hodnota je v pěti minutác
 2. **Přepis používejte k ověření, ne ke znovučtení.** Vyhledejte číslo, datum nebo jméno, kterým si nejste jistí.
 3. **Nahrávku mějte u poznámek.** Schůzka, kterou znovu najdete, má větší cenu než ta dokonale nahraná.
 
-Psát nejdřív zpaměti není detail: je to stejné vybavování, které vám pomáhá [zapamatovat si, co čtete](/cs/blog/jak-si-zapamatovat-co-ctete/), a co si vybavíte sami, to vám zůstane.
+Psát nejdřív zpaměti není detail: je to stejné vybavování, které vám pomáhá [zapamatovat si, co čtete](/cs/blog/jak-si-zapamatovat-co-ctete/), a co si vybavíte sami, to vám zůstane. A pokud vám po schůzce zůstane hlava plná nedořešených věcí, tady je [jak si utřídit myšlenky](/cs/blog/jak-si-utridit-myslenky/).
 
 Právě pro tuhle část děláme Libretta: nahrajete osobní schůzku na iPhonu, zapíšete si jen pár slov, na kterých záleží, a když skončí, Libretta spojí vaše poznámky s tím, co zaznělo, přepsaným přímo v zařízení, s rozhodnutími a úkoly nahoře. Poznámka zůstane ve vaší vlastní složce jako obyčejný soubor Markdown.
 

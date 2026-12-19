@@ -95,7 +95,7 @@ Rekaman yang tidak pernah didengarkan hanyalah sebuah file. Nilainya ada di lima
 2. **Gunakan transkripsi untuk memeriksa, bukan untuk membaca ulang.** Cari angka, tanggal, atau nama yang Anda ragukan.
 3. **Simpan rekaman bersama catatannya.** Rapat yang bisa Anda temukan lagi lebih berharga daripada rapat yang terekam sempurna.
 
-Menulis dari ingatan lebih dulu bukan hal kecil: itu proses mengingat kembali yang sama yang membantu Anda [mengingat apa yang dibaca](/id/blog/cara-mengingat-apa-yang-dibaca/), dan yang Anda ingat sendiri itulah yang bertahan.
+Menulis dari ingatan lebih dulu bukan hal kecil: itu proses mengingat kembali yang sama yang membantu Anda [mengingat apa yang dibaca](/id/blog/cara-mengingat-apa-yang-dibaca/), dan yang Anda ingat sendiri itulah yang bertahan. Dan kalau rapat membuat kepalamu penuh urusan yang belum selesai, begini [cara menata pikiran](/id/blog/cara-menata-pikiran/).
 
 Bagian inilah yang menjadi alasan kami membuat Libretta: Anda merekam rapat tatap muka di iPhone, menulis hanya beberapa kata yang penting, dan saat rapat selesai Libretta menggabungkan catatan Anda dengan apa yang dibicarakan, yang ditranskripsi di perangkat, dengan keputusan dan tugas di bagian atas. Catatan itu tetap berada di folder Anda sendiri, sebagai file Markdown biasa.
 

@@ -95,7 +95,7 @@ En inspelning som ingen lyssnar på är bara en fil. Värdet ligger i de fem min
 2. **Använd transkriptionen för att kontrollera, inte för att läsa om.** Sök efter siffran, datumet eller namnet du är osäker på.
 3. **Spara inspelningen med anteckningarna.** Ett möte du kan hitta igen är värt mer än ett som spelats in perfekt.
 
-Att skriva ur minnet först är ingen detalj: det är samma återkallande som hjälper dig att [komma ihåg det du läser](/sv/blog/komma-ihag-det-du-laser/), och det du plockar fram själv är det som stannar kvar.
+Att skriva ur minnet först är ingen detalj: det är samma återkallande som hjälper dig att [komma ihåg det du läser](/sv/blog/komma-ihag-det-du-laser/), och det du plockar fram själv är det som stannar kvar. Och om ett möte lämnar huvudet fullt av lösa trådar kan du läsa hur du [sorterar tankarna](/sv/blog/sortera-tankarna/).
 
 Det är den här delen vi bygger Libretta för: du spelar in ett fysiskt möte med iPhone, skriver bara de få ord som spelar roll, och när det är slut lägger Libretta ihop dina anteckningar med det som sades, transkriberat på enheten, med beslut och uppgifter överst. Anteckningen stannar i din egen mapp, som en vanlig Markdown-fil.
 

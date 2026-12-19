@@ -99,6 +99,6 @@ Pendek dan ditulis daripada ingatan. Menyalin petikan dengan buku terbuka ialah 
 
 Ada orang lebih suka menyebutnya daripada menulisnya: tutup buku, bercakap selama seminit tentang apa yang baru dibaca dan simpan rakamannya. Ia ingatan semula yang sama, dengan kurang geseran, dan itulah jenis nota yang menjadi sebab kami membina Libretta. Anda bercakap, ia mentranskripsikannya pada iPhone anda, dan nota itu ialah fail Markdown biasa dalam folder anda sendiri, sedia dibaca semula apabila anda kembali kepada buku itu. Buku nota juga sama baiknya; yang penting, kata-kata itu datang daripada ingatan anda, bukan daripada halaman.
 
-Perkara yang sama berlaku selepas mesyuarat: beberapa minit yang anda gunakan untuk mengingat semula apa yang diputuskan lebih bernilai daripada rakaman itu sendiri, seperti yang kami terangkan dalam [cara merakam mesyuarat di iPhone](/ms/blog/cara-rakam-mesyuarat-di-iphone/).
+Perkara yang sama berlaku selepas mesyuarat: beberapa minit yang anda gunakan untuk mengingat semula apa yang diputuskan lebih bernilai daripada rakaman itu sendiri, seperti yang kami terangkan dalam [cara merakam mesyuarat di iPhone](/ms/blog/cara-rakam-mesyuarat-di-iphone/). Dan jika kepala anda terlalu penuh untuk menerima apa-apa, mulakan dengan [menyusun fikiran anda](/ms/blog/cara-menyusun-fikiran/).
 
 Apa pun yang anda gunakan, peraturannya sama: buku terbuka untuk membaca, buku tertutup untuk mengingat.
