@@ -99,6 +99,6 @@ Krátke a písané spamäti. Odpisovať pasáže s otvorenou knihou je opakovan�
 
 Niekto to radšej povie, než by to písal: zatvorí knihu, minútu hovorí o tom, čo práve prečítal, a nahrávku si nechá. Je to rovnaké vybavovanie s menšou námahou a presne pre takéto poznámky sme vytvorili Librettu. Hovoríte, ona prepisuje na vašom iPhone a poznámka je obyčajný súbor Markdown vo vašom vlastnom priečinku, pripravený na čítanie, keď sa ku knihe vrátite. Zápisník poslúži rovnako dobre; ide o to, aby slová prichádzali z vašej pamäti, nie zo stránky.
 
-To isté platí po stretnutí: tých pár minút, keď si vybavujete, čo sa rozhodlo, má väčšiu cenu ako samotný záznam, ako vysvetľujeme v článku [ako nahrať stretnutie na iPhone](/sk/blog/ako-nahrat-stretnutie-na-iphone/).
+To isté platí po stretnutí: tých pár minút, keď si vybavujete, čo sa rozhodlo, má väčšiu cenu ako samotný záznam, ako vysvetľujeme v článku [ako nahrať stretnutie na iPhone](/sk/blog/ako-nahrat-stretnutie-na-iphone/). A ak máte hlavu takú plnú, že už nič nepojme, začnite tým, že si [usporiadate myšlienky](/sk/blog/ako-si-usporiadat-myslienky/).
 
 Nech používate čokoľvek, pravidlo je rovnaké: otvorená kniha je na čítanie, zatvorená kniha je na zapamätanie.

@@ -95,7 +95,7 @@ Praktinis atsakymas visur tas pats: **pasakykite pradžioje, pasakykite kodėl i
 2. **Transkripciją naudokite tikrinti, o ne perskaityti iš naujo.** Ieškokite skaičiaus, datos ar vardo, dėl kurio abejojate.
 3. **Laikykite įrašą kartu su užrašais.** Susitikimas, kurį galite vėl rasti, vertas daugiau nei puikiai įrašytas.
 
-Pirmiausia rašyti iš atminties nėra smulkmena: tai tas pats prisiminimas, kuris padeda [įsiminti, ką skaitote](/lt/blog/kaip-isiminti-ka-skaitai/), o tai, ką prisimenate patys, ir lieka.
+Pirmiausia rašyti iš atminties nėra smulkmena: tai tas pats prisiminimas, kuris padeda [įsiminti, ką skaitote](/lt/blog/kaip-isiminti-ka-skaitai/), o tai, ką prisimenate patys, ir lieka. O jei po susitikimo galva pilna nebaigtų reikalų, štai [kaip susidėlioti mintis](/lt/blog/kaip-susidelioti-mintis/).
 
 Būtent šiai daliai kuriame „Libretta“: įrašote gyvą susitikimą su iPhone, užsirašote tik kelis svarbius žodžius, o kai jis baigiasi, „Libretta“ sujungia jūsų užrašus su tuo, kas buvo pasakyta, transkribuota įrenginyje, su sprendimais ir užduotimis viršuje. Užrašas lieka jūsų pačių aplanke, kaip paprastas Markdown failas.
 

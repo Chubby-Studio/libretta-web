@@ -33,7 +33,7 @@ sources:
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411/
   - title: "Klein and Boals (2001), Expressive writing can increase working memory capacity, Journal of Experimental Psychology: General 130(3)"
     url: https://pubmed.ncbi.nlm.nih.gov/11561925/
-draft: true
+draft: false
 # focusKeyword: gondolatok rendezése
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-organize-your-thoughts (gemini-3.1-flash-image, generador-prompts.html: sheet, one person, reading in a chair, wide, small with lots of air, window light, natural, 16:9; second of two tries, the first had two orange sheets; treated with tratamiento.py)

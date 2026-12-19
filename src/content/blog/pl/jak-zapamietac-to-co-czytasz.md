@@ -99,6 +99,6 @@ Krótkie i pisane z pamięci. Przepisywanie fragmentów przy otwartej książce 
 
 Niektórzy wolą to powiedzieć zamiast zapisać: zamknąć książkę, mówić przez minutę o tym, co właśnie przeczytali, i zachować nagranie. To to samo przypominanie, z mniejszym wysiłkiem, i to właśnie dla takich notatek stworzyliśmy Librettę. Mówisz, ona transkrybuje na twoim iPhonie, a notatka jest zwykłym plikiem Markdown w twoim własnym folderze, gotowym do przeczytania, gdy wrócisz do książki. Notes sprawdzi się równie dobrze; liczy się to, żeby słowa pochodziły z twojej pamięci, a nie ze strony.
 
-To samo działa po spotkaniu: kilka minut, które poświęcasz na przypomnienie sobie, co ustalono, jest warte więcej niż samo nagranie, o czym piszemy w artykule [jak nagrać spotkanie na iPhonie](/pl/blog/jak-nagrac-spotkanie-na-iphonie/).
+To samo działa po spotkaniu: kilka minut, które poświęcasz na przypomnienie sobie, co ustalono, jest warte więcej niż samo nagranie, o czym piszemy w artykule [jak nagrać spotkanie na iPhonie](/pl/blog/jak-nagrac-spotkanie-na-iphonie/). A jeśli masz w głowie tyle, że nic więcej się nie mieści, zacznij od tego, żeby [uporządkować myśli](/pl/blog/jak-uporzadkowac-mysli/).
 
 Czegokolwiek używasz, zasada jest ta sama: otwarta książka służy do czytania, zamknięta do zapamiętywania.

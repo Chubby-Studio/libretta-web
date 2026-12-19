@@ -99,6 +99,6 @@ Krátké a psané zpaměti. Opisovat pasáže s otevřenou knihou je opakované 
 
 Někdo to raději řekne, než aby to psal: zavře knihu, minutu mluví o tom, co právě přečetl, a nahrávku si nechá. Je to stejné vybavování s menší námahou a přesně pro takové poznámky jsme vytvořili Librettu. Mluvíte, ona přepisuje na vašem iPhonu a poznámka je obyčejný soubor Markdown ve vaší vlastní složce, připravený k přečtení, až se ke knize vrátíte. Zápisník poslouží stejně dobře; jde o to, aby slova přicházela z vaší paměti, ne ze stránky.
 
-Totéž platí po schůzce: pár minut, kdy si vybavujete, co se rozhodlo, má větší cenu než samotný záznam, jak vysvětlujeme v článku [jak nahrát schůzku na iPhonu](/cs/blog/jak-nahrat-schuzku-na-iphonu/).
+Totéž platí po schůzce: pár minut, kdy si vybavujete, co se rozhodlo, má větší cenu než samotný záznam, jak vysvětlujeme v článku [jak nahrát schůzku na iPhonu](/cs/blog/jak-nahrat-schuzku-na-iphonu/). A pokud máte hlavu tak plnou, že už nic nepojme, začněte tím, že si [utřídíte myšlenky](/cs/blog/jak-si-utridit-myslenky/).
 
 Ať používáte cokoli, pravidlo je stejné: otevřená kniha je na čtení, zavřená kniha je na zapamatování.

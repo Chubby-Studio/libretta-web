@@ -99,6 +99,6 @@ Curtas e escritas de memória. Copiar passagens com o livro aberto é reler com 
 
 Há quem prefira dizê-lo em vez de o escrever: fechar o livro, falar um minuto sobre o que acabou de ler e guardar a gravação. É a mesma recordação, com menos atrito, e é o tipo de nota para o qual criámos a Libretta. Fala, ela transcreve no seu iPhone, e a nota é um ficheiro Markdown simples na sua própria pasta, pronto a reler quando voltar ao livro. Um caderno funciona igualmente bem; o que importa é que as palavras venham da sua memória, não da página.
 
-O mesmo vale depois de uma reunião: os poucos minutos que passa a recordar o que foi decidido valem mais do que a própria gravação, como explicamos em [como gravar uma reunião no iPhone](/pt-pt/blog/como-gravar-uma-reuniao-no-iphone/).
+O mesmo vale depois de uma reunião: os poucos minutos que passa a recordar o que foi decidido valem mais do que a própria gravação, como explicamos em [como gravar uma reunião no iPhone](/pt-pt/blog/como-gravar-uma-reuniao-no-iphone/). E se tem a cabeça demasiado cheia para reter o que quer que seja, comece por [organizar os pensamentos](/pt-pt/blog/como-organizar-os-pensamentos/).
 
 Use o que usar, a regra é a mesma: o livro aberto é para ler, o livro fechado é para recordar.

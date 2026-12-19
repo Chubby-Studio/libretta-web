@@ -99,6 +99,6 @@ Courtes et écrites de mémoire. Recopier des passages livre ouvert, c'est relir
 
 Certaines personnes préfèrent le dire plutôt que l'écrire : fermer le livre, parler une minute de ce qu'elles viennent de lire et garder l'enregistrement. C'est le même rappel, avec moins de friction, et c'est le genre de note pour lequel nous avons créé Libretta. Vous parlez, elle transcrit sur votre iPhone, et la note est un simple fichier Markdown dans votre propre dossier, prêt à être relu quand vous reprenez le livre. Un carnet fonctionne tout aussi bien ; ce qui compte, c'est que les mots viennent de votre mémoire, pas de la page.
 
-C'est la même chose après une réunion : les quelques minutes passées à vous rappeler ce qui a été décidé valent plus que l'enregistrement lui-même, comme nous l'expliquons dans [comment enregistrer une réunion avec son iPhone](/fr/blog/enregistrer-une-reunion-avec-son-iphone/).
+C'est la même chose après une réunion : les quelques minutes passées à vous rappeler ce qui a été décidé valent plus que l'enregistrement lui-même, comme nous l'expliquons dans [comment enregistrer une réunion avec son iPhone](/fr/blog/enregistrer-une-reunion-avec-son-iphone/). Et si vous avez la tête trop pleine pour retenir quoi que ce soit, commencez par [mettre de l'ordre dans vos pensées](/fr/blog/mettre-de-l-ordre-dans-ses-pensees/).
 
 Quel que soit votre outil, la règle reste la même : le livre ouvert sert à lire, le livre fermé sert à retenir.

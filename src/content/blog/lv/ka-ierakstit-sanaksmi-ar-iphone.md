@@ -95,7 +95,7 @@ Ieraksts, ko neviens neklausās, ir tikai fails. Vērtība ir piecās minūtēs 
 2. **Izmantojiet transkripciju, lai pārbaudītu, nevis lai pārlasītu.** Meklējiet skaitli, datumu vai vārdu, par kuru neesat drošs.
 3. **Glabājiet ierakstu kopā ar piezīmēm.** Sanāksme, ko varat atkal atrast, ir vērtīgāka par perfekti ierakstītu.
 
-Vispirms rakstīt no atmiņas nav sīkums: tā ir tā pati atsaukšana atmiņā, kas palīdz [atcerēties izlasīto](/lv/blog/ka-atcereties-izlasito/), un paliek tas, ko atsaucat atmiņā paši.
+Vispirms rakstīt no atmiņas nav sīkums: tā ir tā pati atsaukšana atmiņā, kas palīdz [atcerēties izlasīto](/lv/blog/ka-atcereties-izlasito/), un paliek tas, ko atsaucat atmiņā paši. Un, ja pēc sanāksmes galva ir pilna ar nepabeigtām lietām, lūk, [kā sakārtot domas](/lv/blog/ka-sakartot-domas/).
 
 Tieši šai daļai mēs veidojam Libretta: jūs ierakstāt klātienes sanāksmi ar iPhone, pierakstāt tikai dažus svarīgos vārdus, un, kad tā beidzas, Libretta apvieno jūsu piezīmes ar teikto, kas transkribēts ierīcē, ar lēmumiem un uzdevumiem augšā. Piezīme paliek jūsu pašu mapē kā vienkāršs Markdown fails.
 

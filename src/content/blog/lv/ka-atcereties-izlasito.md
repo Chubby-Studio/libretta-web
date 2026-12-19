@@ -99,6 +99,6 @@ Tāpēc nelasi skaļi veselas nodaļas. Skaļi izlasi definīciju, skaitli vai t
 
 Daži labāk pasaka, nevis uzraksta: aizver grāmatu, minūti runā par tikko izlasīto un saglabā ierakstu. Tā ir tā pati atsaukšana atmiņā ar mazākām pūlēm, un tieši šādām piezīmēm mēs izveidojām Libretta. Tu runā, tā transkribē tavā iPhone, un piezīme ir parasts Markdown fails tavā paša mapē, gatavs lasīšanai, kad atgriezīsies pie grāmatas. Piezīmju grāmatiņa der tikpat labi; svarīgi, lai vārdi nāktu no tavas atmiņas, nevis no lapas.
 
-Tas pats darbojas arī pēc sanāksmes: tās dažas minūtes, ko velti, lai atsauktu atmiņā, kas tika nolemts, ir vērtīgākas par pašu ierakstu, kā skaidrojam rakstā [kā ierakstīt sanāksmi ar iPhone](/lv/blog/ka-ierakstit-sanaksmi-ar-iphone/).
+Tas pats darbojas arī pēc sanāksmes: tās dažas minūtes, ko velti, lai atsauktu atmiņā, kas tika nolemts, ir vērtīgākas par pašu ierakstu, kā skaidrojam rakstā [kā ierakstīt sanāksmi ar iPhone](/lv/blog/ka-ierakstit-sanaksmi-ar-iphone/). Un, ja galva ir pārāk pilna, lai kaut ko uzņemtu, sāc ar to, ka [sakārto domas](/lv/blog/ka-sakartot-domas/).
 
 Lai ko tu izmantotu, noteikums ir viens: atvērta grāmata ir lasīšanai, aizvērta grāmata ir atcerēšanai.
