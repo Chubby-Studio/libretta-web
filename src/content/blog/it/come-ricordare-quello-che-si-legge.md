@@ -1,6 +1,6 @@
 ---
 key: remember-what-you-read
-title: Come ricordare quello che si legge, secondo la ricerca sulla memoria
+title: "Come ricordare quello che si legge, secondo la scienza"
 description: Rileggere ed evidenziare sembrano studio, ma aiutano poco. Per ricordare quello che leggi, chiudi il libro, richiamalo con parole tue e tornaci qualche giorno dopo.
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png

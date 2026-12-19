@@ -116,3 +116,8 @@ Una línea por cambio: fecha, día cambiado, qué sale, qué entra y por qué.
   - `grabar-reuniones`: sale un enlace a `notas-de-voz` y otro a `transcribir-en-el-dispositivo`; se añaden `# focusKeyword: cómo grabar una reunión` y `# scope: global`, que faltaban. Medir: posición por la palabra clave.
   - `transcribir-en-el-dispositivo`: descripción de 166 a 156 caracteres para que no se corte. Medir: CTR.
   - `record-meeting-iphone` (es): descripción de 162 a 154 caracteres. Medir: CTR.
+- 19 dic, optimizador (sigue sin Search Console ni Bing Webmaster; `site:libretta.app` no devuelve nada indexado). Medición de los cambios del 17 dic: sin datos todavía, se vuelve a medir en la próxima pasada. La plantilla añade « · Libretta» (11 caracteres) al `<title>`, así que se acortan los títulos de más de 65 caracteres y las descripciones de más de 160:
+  - `organize-your-thoughts`: descripción es de 191 a 160 y en de 172 a 158; título fr de 66 a 58 (empieza ahora por la palabra clave) y el de 66 a 48. Medir: CTR y posición por la palabra clave en es, en, fr y el.
+  - `remember-what-you-read`: título es de 66 a 57, it de 68 a 54 y el de 69 a 58; descripción en de 165 a 160. Medir: CTR.
+  - `record-meeting-iphone` (en): descripción de 169 a 153. Medir: CTR.
+  - Pendiente para las próximas pasadas: quedan unas 85 descripciones de más de 160 caracteres en el resto de idiomas de esos tres artículos (las peores, id, ms, el, de y fr, pasan de 200).
