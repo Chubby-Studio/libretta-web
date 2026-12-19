@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: How to organize your thoughts when everything feels jumbled
-description: Your head holds about four things at once. To organize your thoughts, get everything out on paper or out loud, sort it into three piles and give each open loop a next step.
+description: "Your head holds about four things at once. To organize your thoughts, get them out on paper or out loud, sort them into three piles and give each a next step."
 date: 2026-12-19
 image: ./how-to-organize-your-thoughts.png
 imageAlt: A person sits on a chair in a bright, sparse room, reading, beside a table with one handwritten sheet of notes; the sheet is the only thing in solid orange, and a few other people sit apart in the background (AI-generated image).
