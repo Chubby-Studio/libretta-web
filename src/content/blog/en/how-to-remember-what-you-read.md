@@ -98,6 +98,6 @@ Short and written from memory. Copying passages with the book open is rereading 
 
 Some people prefer to say it instead of writing it: close the book, talk for one minute about what you just read, and keep the recording. It is the same recall, with less friction, and it is the kind of note we built Libretta for. You talk, it transcribes on your iPhone, and the note is a plain Markdown file in your own folder, ready to read back when you return to the book. A notebook works just as well; what matters is that the words come from your memory, not from the page.
 
-The same works after a meeting: the few minutes you spend recalling what was decided are worth more than the recording itself, as we explain in [how to record a meeting on your iPhone](/blog/how-to-record-a-meeting-on-iphone/). And if your head is too full to take anything in, start by [organizing your thoughts](/blog/how-to-organize-your-thoughts/).
+The same works after a meeting: the few minutes you spend recalling what was decided are worth more than the recording itself, as we explain in [how to record a meeting on your iPhone](/blog/how-to-record-a-meeting-on-iphone/). And if your head is too full to take anything in, start by [organizing your thoughts](/blog/how-to-organize-your-thoughts/). And if your mind keeps wandering while you read, keep [one list for every distraction](/blog/how-to-focus-better/) beside you.
 
 Whatever you use, the rule is the same: the book open is for reading, the book closed is for remembering.

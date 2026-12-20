@@ -97,7 +97,7 @@ Whichever you will actually do. The studies above used writing, but what they me
 
 You can have both. Talk through your brain dump into your phone, then sort the transcript instead of a blank page. That is the loop we built Libretta for: you talk, it transcribes on your iPhone, and the note is a plain Markdown file in your own folder, ready to be split into piles. The recording is only the raw material; the sorting is still yours.
 
-If you already capture conversations this way, the habit is the same one we describe in [how to record a meeting on your iPhone](/blog/how-to-record-a-meeting-on-iphone/): get it down first, decide what matters afterwards. And if part of what crowds your head is what you have been reading, closing the book and recalling it is the next step, as in [how to remember what you read](/blog/how-to-remember-what-you-read/).
+If you already capture conversations this way, the habit is the same one we describe in [how to record a meeting on your iPhone](/blog/how-to-record-a-meeting-on-iphone/): get it down first, decide what matters afterwards. And if part of what crowds your head is what you have been reading, closing the book and recalling it is the next step, as in [how to remember what you read](/blog/how-to-remember-what-you-read/). To keep the jumble from building up again while you work, see [how to focus better](/blog/how-to-focus-better/).
 
 ## When is it more than a busy mind?
 

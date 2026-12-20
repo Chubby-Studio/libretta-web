@@ -99,6 +99,6 @@ Trumpi ir parašyti iš atminties. Persirašinėti ištraukas su atversta knyga 
 
 Kai kurie mieliau pasako, nei užrašo: užverčia knygą, minutę kalba apie tai, ką ką tik perskaitė, ir išsaugo įrašą. Tai tas pats prisiminimas su mažesnėmis pastangomis, ir būtent tokiems užrašams sukūrėme Libretta. Tu kalbi, ji transkribuoja tavo iPhone, o užrašas yra paprastas Markdown failas tavo paties aplanke, paruoštas skaityti, kai sugrįši prie knygos. Užrašų knygelė tinka ne prasčiau; svarbu, kad žodžiai ateitų iš tavo atminties, o ne iš puslapio.
 
-Tas pats tinka ir po susitikimo: kelios minutės, kurias skiri prisiminti, kas nuspręsta, vertos daugiau nei pats įrašas, kaip aiškiname straipsnyje [kaip įrašyti susitikimą su iPhone](/lt/blog/kaip-irasyti-susitikima-su-iphone/). O jei galva per daug pilna, kad ką nors priimtų, pradėk nuo to, kad [susidėliotum mintis](/lt/blog/kaip-susidelioti-mintis/).
+Tas pats tinka ir po susitikimo: kelios minutės, kurias skiri prisiminti, kas nuspręsta, vertos daugiau nei pats įrašas, kaip aiškiname straipsnyje [kaip įrašyti susitikimą su iPhone](/lt/blog/kaip-irasyti-susitikima-su-iphone/). O jei galva per daug pilna, kad ką nors priimtų, pradėk nuo to, kad [susidėliotum mintis](/lt/blog/kaip-susidelioti-mintis/). O jei skaitant mintys nuklysta, laikyk šalia [vieną sąrašą kiekvienam blaškymuisi](/lt/blog/kaip-geriau-susikaupti/).
 
 Kad ir ką naudotum, taisyklė ta pati: atversta knyga skirta skaityti, užversta knyga skirta prisiminti.

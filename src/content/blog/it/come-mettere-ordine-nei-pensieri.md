@@ -98,7 +98,7 @@ Quello che farai davvero. Gli studi qui sopra usavano la scrittura, ma ciò che 
 
 Puoi avere entrambe le cose. Fai il tuo brain dump parlando al telefono, poi riordina la trascrizione invece di una pagina bianca. È il ciclo per cui abbiamo creato Libretta: parli, lui trascrive sul tuo iPhone, e la nota è un semplice file Markdown nella tua cartella, pronto da dividere in mucchi. La registrazione è solo la materia prima; riordinare resta compito tuo.
 
-Se catturi già le conversazioni in questo modo, l'abitudine è la stessa che descriviamo in [come registrare una riunione con l'iPhone](/it/blog/come-registrare-una-riunione-con-iphone/): prima annota, poi decidi cosa conta. E se parte di quello che ti affolla la testa è ciò che hai letto, chiudere il libro e richiamarlo alla mente è il passo successivo, come in [come ricordare quello che si legge](/it/blog/come-ricordare-quello-che-si-legge/).
+Se catturi già le conversazioni in questo modo, l'abitudine è la stessa che descriviamo in [come registrare una riunione con l'iPhone](/it/blog/come-registrare-una-riunione-con-iphone/): prima annota, poi decidi cosa conta. E se parte di quello che ti affolla la testa è ciò che hai letto, chiudere il libro e richiamarlo alla mente è il passo successivo, come in [come ricordare quello che si legge](/it/blog/come-ricordare-quello-che-si-legge/). Perché la confusione non si riaccumuli mentre lavori, guarda [come concentrarti meglio](/it/blog/come-concentrarsi-meglio/).
 
 ## Quando è più di una testa piena?
 

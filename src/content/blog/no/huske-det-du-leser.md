@@ -99,6 +99,6 @@ Korte og skrevet fra hukommelsen. Å skrive av avsnitt med boken åpen er omlesi
 
 Noen foretrekker å si det i stedet for å skrive det: lukke boken, snakke i ett minutt om det de nettopp har lest, og ta vare på opptaket. Det er den samme gjenhentingen, med mindre friksjon, og det er den typen notat vi laget Libretta for. Du snakker, den transkriberer på iPhonen din, og notatet er en vanlig Markdown-fil i din egen mappe, klar til å leses når du går tilbake til boken. En notatbok fungerer like godt; det viktige er at ordene kommer fra hukommelsen din, ikke fra siden.
 
-Det samme gjelder etter et møte: de få minuttene du bruker på å hente fram hva som ble bestemt, er mer verdt enn selve opptaket, slik vi forklarer i [slik tar du opp et møte på iPhone](/no/blog/ta-opp-mote-pa-iphone/). Og hvis hodet er for fullt til å ta inn noe, start med å [rydde i tankene](/no/blog/rydde-i-tankene/).
+Det samme gjelder etter et møte: de få minuttene du bruker på å hente fram hva som ble bestemt, er mer verdt enn selve opptaket, slik vi forklarer i [slik tar du opp et møte på iPhone](/no/blog/ta-opp-mote-pa-iphone/). Og hvis hodet er for fullt til å ta inn noe, start med å [rydde i tankene](/no/blog/rydde-i-tankene/). Og hvis tankene vandrer mens du leser, ha [én liste for hver distraksjon](/no/blog/bedre-konsentrasjon/) ved siden av deg.
 
 Uansett hva du bruker, er regelen den samme: den åpne boken er for å lese, den lukkede boken er for å huske.

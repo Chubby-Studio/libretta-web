@@ -98,7 +98,7 @@ To, ko tu tiešām darīsi. Iepriekš minētajos pētījumos izmantoja rakstīš
 
 Vari iegūt abus. Izrunā savu domu izgāšanu telefonā un pēc tam kārto atšifrējumu, nevis tukšu lapu. Tieši šim ciklam mēs izveidojām Libretta: tu runā, tā pārvērš to tekstā tavā iPhone, un piezīme ir parasts Markdown fails tavā mapē, gatavs sadalīšanai kaudzēs. Ieraksts ir tikai izejviela; kārtošana joprojām ir tava.
 
-Ja jau tā fiksē sarunas, tas ir tas pats ieradums, ko aprakstām rakstā [kā ierakstīt sanāksmi ar iPhone](/lv/blog/ka-ierakstit-sanaksmi-ar-iphone/): vispirms pieraksti, pēc tam izlem, kas ir svarīgs. Un, ja daļa no tā, kas pilda tavu galvu, ir izlasītais, nākamais solis ir aizvērt grāmatu un to atsaukt atmiņā, kā rakstā [kā atcerēties izlasīto](/lv/blog/ka-atcereties-izlasito/).
+Ja jau tā fiksē sarunas, tas ir tas pats ieradums, ko aprakstām rakstā [kā ierakstīt sanāksmi ar iPhone](/lv/blog/ka-ierakstit-sanaksmi-ar-iphone/): vispirms pieraksti, pēc tam izlem, kas ir svarīgs. Un, ja daļa no tā, kas pilda tavu galvu, ir izlasītais, nākamais solis ir aizvērt grāmatu un to atsaukt atmiņā, kā rakstā [kā atcerēties izlasīto](/lv/blog/ka-atcereties-izlasito/). Lai darba laikā haoss atkal nesakrātos, paskaties, [kā labāk koncentrēties](/lv/blog/ka-labak-koncentreties/).
 
 ## Kad tas ir kas vairāk nekā aizņemta galva?
 

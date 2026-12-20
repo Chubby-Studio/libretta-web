@@ -99,6 +99,6 @@ Korte og skrevet ud fra hukommelsen. At skrive passager af med bogen åben er ge
 
 Nogle foretrækker at sige det i stedet for at skrive det: luk bogen, tal et minut om det, du lige har læst, og gem optagelsen. Det er den samme genkaldelse med mindre besvær, og det er den slags note, vi har lavet Libretta til. Du taler, den transskriberer på din iPhone, og noten er en almindelig Markdown-fil i din egen mappe, klar til at blive læst, når du vender tilbage til bogen. En notesbog virker lige så godt; det vigtige er, at ordene kommer fra din hukommelse, ikke fra siden.
 
-Det samme gælder efter et møde: de få minutter, du bruger på at genkalde, hvad der blev besluttet, er mere værd end selve optagelsen, som vi forklarer i [sådan optager du et møde på iPhone](/da/blog/optag-mode-pa-iphone/). Og hvis dit hoved er for fuldt til at tage noget ind, så start med at [få styr på dine tanker](/da/blog/sadan-far-du-styr-pa-dine-tanker/).
+Det samme gælder efter et møde: de få minutter, du bruger på at genkalde, hvad der blev besluttet, er mere værd end selve optagelsen, som vi forklarer i [sådan optager du et møde på iPhone](/da/blog/optag-mode-pa-iphone/). Og hvis dit hoved er for fuldt til at tage noget ind, så start med at [få styr på dine tanker](/da/blog/sadan-far-du-styr-pa-dine-tanker/). Og hvis tankerne vandrer, mens du læser, så hav [én liste til hver forstyrrelse](/da/blog/bedre-koncentration/) ved siden af dig.
 
 Uanset hvad du bruger, er reglen den samme: den åbne bog er til at læse, den lukkede bog er til at huske.

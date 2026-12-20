@@ -98,7 +98,7 @@ Gerçekten yapacağın hangisiyse. Yukarıdaki çalışmalar yazmayı kullandı 
 
 İkisine birden sahip olabilirsin. Zihin boşaltmanı telefonuna konuşarak yap, sonra boş bir sayfa yerine metin dökümünü düzenle. Libretta'yı tam da bu döngü için yaptık: sen konuşursun, o iPhone'unda metne döker ve not, kendi klasöründe yığınlara ayrılmaya hazır sade bir Markdown dosyasıdır. Kayıt yalnızca ham malzemedir; düzenlemek yine sana kalır.
 
-Konuşmaları zaten böyle kaydediyorsan, bu [iPhone ile toplantı kaydetme](/tr/blog/iphone-ile-toplanti-kaydetme/) yazısında anlattığımız alışkanlığın aynısı: önce kaydet, sonra neyin önemli olduğuna karar ver. Kafanı dolduran şeylerin bir kısmı okuduklarınsa, bir sonraki adım kitabı kapatıp hatırlamaktır, tıpkı [okuduğunu hatırlamak](/tr/blog/okudugunu-hatirlamak/) yazısındaki gibi.
+Konuşmaları zaten böyle kaydediyorsan, bu [iPhone ile toplantı kaydetme](/tr/blog/iphone-ile-toplanti-kaydetme/) yazısında anlattığımız alışkanlığın aynısı: önce kaydet, sonra neyin önemli olduğuna karar ver. Kafanı dolduran şeylerin bir kısmı okuduklarınsa, bir sonraki adım kitabı kapatıp hatırlamaktır, tıpkı [okuduğunu hatırlamak](/tr/blog/okudugunu-hatirlamak/) yazısındaki gibi. Çalışırken karmaşanın yeniden birikmemesi için [nasıl daha iyi odaklanılır](/tr/blog/nasil-odaklanilir/) yazısına göz at.
 
 ## Ne zaman yoğun bir kafadan fazlasıdır?
 

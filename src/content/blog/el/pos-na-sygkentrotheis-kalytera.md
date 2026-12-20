@@ -37,7 +37,7 @@ sources:
     url: https://www.washington.edu/news/2018/01/16/task-interrupted-a-plan-for-returning-helps-you-move-on/
   - title: "Mark, Gudith and Klocke (2008), The cost of interrupted work: more speed and stress, Proceedings of CHI 2008"
     url: https://interruptions.net/literature/Mark-CHI08.pdf
-draft: true
+draft: false
 # focusKeyword: πώς να συγκεντρωθώ
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-focus-better (gemini-3.1-flash-image, generador-prompts.html: phone, one person, reading in a chair, medium, small with lots of air, window light, natural, 16:9; second of two tries, the first came out as a cartoon with a face in profile; treated with tratamiento.py)

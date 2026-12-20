@@ -98,7 +98,7 @@ Azt, amit tényleg megcsinálsz. A fenti vizsgálatok írást használtak, de az
 
 Mindkettő lehet a tiéd. Mondd bele az agyürítést a telefonodba, aztán a leiratot rendezd egy üres oldal helyett. Pontosan erre a körre készítettük a Librettát: te beszélsz, ő leírja az iPhone-odon, a jegyzet pedig egy egyszerű Markdown-fájl a saját mappádban, készen arra, hogy kupacokra oszd. A felvétel csak nyersanyag; a rendezés továbbra is a te dolgod.
 
-Ha már így rögzíted a beszélgetéseket, ez ugyanaz a szokás, amit a [megbeszélés felvétele iPhone-nal](/hu/blog/megbeszeles-felvetele-iphone-nal/) című cikkben írunk le: előbb rögzítsd, aztán döntsd el, mi számít. És ha a fejedet részben az tölti meg, amit olvastál, a következő lépés becsukni a könyvet és felidézni, ahogy a [hogyan jegyezzük meg, amit olvasunk](/hu/blog/hogyan-jegyezzuk-meg-amit-olvasunk/) című cikkben.
+Ha már így rögzíted a beszélgetéseket, ez ugyanaz a szokás, amit a [megbeszélés felvétele iPhone-nal](/hu/blog/megbeszeles-felvetele-iphone-nal/) című cikkben írunk le: előbb rögzítsd, aztán döntsd el, mi számít. És ha a fejedet részben az tölti meg, amit olvastál, a következő lépés becsukni a könyvet és felidézni, ahogy a [hogyan jegyezzük meg, amit olvasunk](/hu/blog/hogyan-jegyezzuk-meg-amit-olvasunk/) című cikkben. Hogy munka közben ne gyűljön újra össze a káosz, nézd meg, [hogyan koncentrálj jobban](/hu/blog/hogyan-koncentraljunk-jobban/).
 
 ## Mikor több ez egy zsúfolt fejnél?
 

@@ -98,7 +98,7 @@ Das, was du wirklich tust. Die Studien oben haben mit Schreiben gearbeitet, aber
 
 Du kannst beides haben. Sprich deinen Braindump ins Handy und sortier dann das Transkript statt einer leeren Seite. Genau für diesen Ablauf haben wir Libretta gebaut: Du sprichst, es transkribiert auf deinem iPhone, und die Notiz ist eine einfache Markdown-Datei in deinem eigenen Ordner, bereit, in Stapel aufgeteilt zu werden. Die Aufnahme ist nur das Rohmaterial; das Sortieren bleibt deins.
 
-Wenn du Gespräche schon so festhältst, ist es dieselbe Gewohnheit, die wir in [Meeting mit dem iPhone aufnehmen](/de/blog/meeting-mit-iphone-aufnehmen/) beschreiben: erst festhalten, dann entscheiden, was zählt. Und wenn ein Teil dessen, was deinen Kopf füllt, aus dem Gelesenen stammt, ist der nächste Schritt, das Buch zu schließen und dich zu erinnern, wie in [Gelesenes besser merken](/de/blog/gelesenes-besser-merken/).
+Wenn du Gespräche schon so festhältst, ist es dieselbe Gewohnheit, die wir in [Meeting mit dem iPhone aufnehmen](/de/blog/meeting-mit-iphone-aufnehmen/) beschreiben: erst festhalten, dann entscheiden, was zählt. Und wenn ein Teil dessen, was deinen Kopf füllt, aus dem Gelesenen stammt, ist der nächste Schritt, das Buch zu schließen und dich zu erinnern, wie in [Gelesenes besser merken](/de/blog/gelesenes-besser-merken/). Damit sich das Durcheinander beim Arbeiten nicht wieder aufstaut, lies, wie du dich [besser konzentrieren](/de/blog/besser-konzentrieren/) kannst.
 
 ## Wann ist es mehr als ein voller Kopf?
 
