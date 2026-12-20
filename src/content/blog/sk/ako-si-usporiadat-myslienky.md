@@ -98,7 +98,7 @@ To, čo naozaj urobíte. Uvedené štúdie používali písanie, ale merajú dos
 
 Môžete mať oboje. Vysypte myšlienky nahlas do telefónu a potom triedte prepis namiesto prázdnej stránky. Práve pre tento postup sme vytvorili Librettu: rozprávate, ona to prepíše na vašom iPhone a poznámka je obyčajný súbor Markdown vo vašom vlastnom priečinku, pripravený na rozdelenie do kôpok. Nahrávka je len surovina; triedenie zostáva na vás.
 
-Ak už takto zachytávate rozhovory, je to rovnaký zvyk, aký opisujeme v článku [ako nahrať stretnutie na iPhone](/sk/blog/ako-nahrat-stretnutie-na-iphone/): najprv zapísať, potom rozhodnúť, čo je dôležité. A ak časť toho, čo vám plní hlavu, je to, čo čítate, ďalším krokom je zavrieť knihu a vybaviť si obsah, ako v článku [ako si zapamätať, čo čítate](/sk/blog/ako-si-zapamatat-co-citate/).
+Ak už takto zachytávate rozhovory, je to rovnaký zvyk, aký opisujeme v článku [ako nahrať stretnutie na iPhone](/sk/blog/ako-nahrat-stretnutie-na-iphone/): najprv zapísať, potom rozhodnúť, čo je dôležité. A ak časť toho, čo vám plní hlavu, je to, čo čítate, ďalším krokom je zavrieť knihu a vybaviť si obsah, ako v článku [ako si zapamätať, čo čítate](/sk/blog/ako-si-zapamatat-co-citate/). Aby sa zmätok pri práci znova nenahromadil, pozrite si, [ako sa lepšie sústrediť](/sk/blog/ako-sa-lepsie-sustredit/).
 
 ## Kedy ide o viac než o plnú hlavu?
 

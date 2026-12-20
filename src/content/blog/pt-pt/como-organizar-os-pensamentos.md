@@ -98,7 +98,7 @@ O que for realmente fazer. Os estudos acima usaram a escrita, mas o que medem é
 
 Pode ter as duas. Faça o despejo mental a falar para o telemóvel e depois organize a transcrição em vez de uma página em branco. É o ciclo para o qual fizemos o Libretta: fala, ele transcreve no seu iPhone, e a nota é um simples ficheiro Markdown na sua própria pasta, pronto a dividir em montes. A gravação é só a matéria-prima; organizar continua a ser consigo.
 
-Se já regista conversas assim, o hábito é o mesmo que descrevemos em [como gravar uma reunião no iPhone](/pt-pt/blog/como-gravar-uma-reuniao-no-iphone/): primeiro aponte, depois decida o que importa. E se parte do que lhe enche a cabeça é o que tem andado a ler, fechar o livro e recordá-lo é o passo seguinte, como em [como memorizar o que se lê](/pt-pt/blog/como-memorizar-o-que-se-le/).
+Se já regista conversas assim, o hábito é o mesmo que descrevemos em [como gravar uma reunião no iPhone](/pt-pt/blog/como-gravar-uma-reuniao-no-iphone/): primeiro aponte, depois decida o que importa. E se parte do que lhe enche a cabeça é o que tem andado a ler, fechar o livro e recordá-lo é o passo seguinte, como em [como memorizar o que se lê](/pt-pt/blog/como-memorizar-o-que-se-le/). Para que a confusão não volte a acumular-se enquanto trabalha, veja [como melhorar a concentração](/pt-pt/blog/como-melhorar-a-concentracao/).
 
 ## Quando é mais do que uma cabeça ocupada?
 

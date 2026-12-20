@@ -98,7 +98,7 @@ draft: false
 
 两者可以兼得。对着手机把脑力倾倒说出来，然后整理转写稿，而不是对着一张白纸。我们做 Libretta，正是为了这个循环：你说话，它在你的 iPhone 上转成文字，笔记是你自己文件夹里一个普通的 Markdown 文件，随时可以分堆。录音只是原材料，整理仍然由你来做。
 
-如果你已经这样记录谈话，那和我们在[如何用 iPhone 录制会议](/zh-hans/blog/iphone-huiyi-luyin/)里讲的是同一个习惯：先记下来，之后再决定什么重要。如果让你满脑子的部分内容来自阅读，下一步就是合上书、回想内容，正如[如何记住读过的内容](/zh-hans/blog/ruhe-jizhu-du-guo-de-neirong/)所说。
+如果你已经这样记录谈话，那和我们在[如何用 iPhone 录制会议](/zh-hans/blog/iphone-huiyi-luyin/)里讲的是同一个习惯：先记下来，之后再决定什么重要。如果让你满脑子的部分内容来自阅读，下一步就是合上书、回想内容，正如[如何记住读过的内容](/zh-hans/blog/ruhe-jizhu-du-guo-de-neirong/)所说。想在工作时不让思绪再次乱成一团，可以看看[如何提高专注力](/zh-hans/blog/ruhe-tigao-zhuanzhuli/)。
 
 ## 什么时候不只是脑子太满？
 

@@ -99,6 +99,6 @@ Kratki in napisani na pamet. Prepisovanje odlomkov ob odprti knjigi je ponovno b
 
 Nekateri raje povedo, kot da bi pisali: zaprejo knjigo, minuto govorijo o tem, kar so pravkar prebrali, in posnetek shranijo. To je isti priklic z manj truda in prav za takšne zapiske smo naredili Libretto. Vi govorite, ona prepisuje na vašem iPhonu, zapisek pa je navadna datoteka Markdown v vaši lastni mapi, pripravljena za branje, ko se vrnete h knjigi. Zvezek deluje enako dobro; pomembno je, da besede prihajajo iz vašega spomina, ne s strani.
 
-Enako velja po sestanku: nekaj minut, ki jih porabite, da se spomnite, kaj je bilo dogovorjeno, je vrednih več kot sam posnetek, kot pojasnjujemo v članku [kako posneti sestanek z iPhonom](/sl/blog/kako-posneti-sestanek-z-iphonom/). In če imate glavo preveč polno, da bi še kaj sprejela, začnite tako, da [uredite misli](/sl/blog/kako-urediti-misli/).
+Enako velja po sestanku: nekaj minut, ki jih porabite, da se spomnite, kaj je bilo dogovorjeno, je vrednih več kot sam posnetek, kot pojasnjujemo v članku [kako posneti sestanek z iPhonom](/sl/blog/kako-posneti-sestanek-z-iphonom/). In če imate glavo preveč polno, da bi še kaj sprejela, začnite tako, da [uredite misli](/sl/blog/kako-urediti-misli/). In če vam med branjem misli odtavajo, imejte ob sebi [en seznam za vsako motnjo](/sl/blog/kako-se-bolje-zbrati/).
 
 Karkoli uporabljate, pravilo je enako: odprta knjiga je za branje, zaprta knjiga je za pomnjenje.

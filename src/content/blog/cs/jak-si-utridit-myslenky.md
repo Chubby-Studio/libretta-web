@@ -98,7 +98,7 @@ To, co opravdu uděláte. Výše zmíněné studie používaly psaní, ale měř
 
 Můžete mít obojí. Vysypte myšlenky nahlas do telefonu a pak třiďte přepis místo prázdné stránky. Právě pro tenhle postup jsme vytvořili Librettu: mluvíte, ona to přepíše na vašem iPhonu a poznámka je obyčejný soubor Markdown ve vaší vlastní složce, připravený k rozdělení na hromádky. Nahrávka je jen surovina; třídění zůstává na vás.
 
-Pokud už takhle zachycujete rozhovory, je to stejný zvyk, jaký popisujeme v článku [jak nahrát schůzku na iPhonu](/cs/blog/jak-nahrat-schuzku-na-iphonu/): nejdřív zapsat, potom rozhodnout, co je důležité. A pokud část toho, co vám plní hlavu, je to, co čtete, dalším krokem je zavřít knihu a vybavit si obsah, jako v článku [jak si zapamatovat, co čtete](/cs/blog/jak-si-zapamatovat-co-ctete/).
+Pokud už takhle zachycujete rozhovory, je to stejný zvyk, jaký popisujeme v článku [jak nahrát schůzku na iPhonu](/cs/blog/jak-nahrat-schuzku-na-iphonu/): nejdřív zapsat, potom rozhodnout, co je důležité. A pokud část toho, co vám plní hlavu, je to, co čtete, dalším krokem je zavřít knihu a vybavit si obsah, jako v článku [jak si zapamatovat, co čtete](/cs/blog/jak-si-zapamatovat-co-ctete/). Aby se zmatek při práci znovu nenahromadil, podívejte se, [jak se lépe soustředit](/cs/blog/jak-se-lepe-soustredit/).
 
 ## Kdy jde o víc než o plnou hlavu?
 

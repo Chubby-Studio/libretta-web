@@ -98,7 +98,7 @@ draft: false
 
 兩樣可以兼得。對住手機將腦力傾倒講出嚟，然後整理逐字稿，而唔係對住一張白紙。我哋整 Libretta，正正係為咗呢個循環：你講嘢，佢喺你部 iPhone 上面轉成文字，筆記係你自己資料夾入面一個普通嘅 Markdown 檔案，隨時可以分堆。錄音只係原材料，整理仍然由你嚟做。
 
-如果你已經咁樣記錄傾偈，咁同我哋喺[點樣用 iPhone 錄會議](/zh-hk/blog/iphone-wui-luk-yam/)入面講嘅係同一個習慣：先記低，之後先決定乜嘢重要。如果令你滿腦子嘅部分內容嚟自閱讀，下一步就係合埋本書、諗返內容，正如[點樣記住讀過嘅內容](/zh-hk/blog/jyu-ho-gei-zyu-duk-gwo-dik-noi-jung/)所講。
+如果你已經咁樣記錄傾偈，咁同我哋喺[點樣用 iPhone 錄會議](/zh-hk/blog/iphone-wui-luk-yam/)入面講嘅係同一個習慣：先記低，之後先決定乜嘢重要。如果令你滿腦子嘅部分內容嚟自閱讀，下一步就係合埋本書、諗返內容，正如[點樣記住讀過嘅內容](/zh-hk/blog/jyu-ho-gei-zyu-duk-gwo-dik-noi-jung/)所講。想喺工作時唔好俾思緒再亂成一團，可以睇吓[點樣更專注](/zh-hk/blog/dim-joeng-zyun-zyu-di/)。
 
 ## 幾時唔只係個腦太滿？
 

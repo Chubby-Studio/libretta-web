@@ -98,7 +98,7 @@ Yang benar-benar akan kamu lakukan. Studi-studi di atas memakai tulisan, tetapi 
 
 Kamu bisa mendapatkan keduanya. Lakukan brain dump dengan berbicara ke ponselmu, lalu pilah transkripnya alih-alih halaman kosong. Itulah siklus yang menjadi alasan kami membuat Libretta: kamu berbicara, ia mentranskripsi di iPhone-mu, dan catatannya berupa berkas Markdown biasa di foldermu sendiri, siap dibagi ke dalam tumpukan. Rekamannya hanya bahan mentah; memilahnya tetap tugasmu.
 
-Kalau kamu sudah biasa mencatat percakapan seperti ini, kebiasaannya sama dengan yang kami jelaskan di [cara merekam rapat di iPhone](/id/blog/cara-merekam-rapat-di-iphone/): catat dulu, putuskan mana yang penting belakangan. Dan kalau sebagian yang memenuhi kepalamu adalah hal yang kamu baca, langkah berikutnya adalah menutup buku dan mengingat kembali isinya, seperti di [cara mengingat apa yang dibaca](/id/blog/cara-mengingat-apa-yang-dibaca/).
+Kalau kamu sudah biasa mencatat percakapan seperti ini, kebiasaannya sama dengan yang kami jelaskan di [cara merekam rapat di iPhone](/id/blog/cara-merekam-rapat-di-iphone/): catat dulu, putuskan mana yang penting belakangan. Dan kalau sebagian yang memenuhi kepalamu adalah hal yang kamu baca, langkah berikutnya adalah menutup buku dan mengingat kembali isinya, seperti di [cara mengingat apa yang dibaca](/id/blog/cara-mengingat-apa-yang-dibaca/). Supaya kekacauan itu tidak menumpuk lagi saat kamu bekerja, lihat [cara agar lebih fokus](/id/blog/cara-agar-lebih-fokus/).
 
 ## Kapan ini lebih dari sekadar kepala yang sibuk?
 

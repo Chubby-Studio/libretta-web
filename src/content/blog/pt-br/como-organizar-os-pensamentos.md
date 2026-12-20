@@ -98,7 +98,7 @@ O que você vai de fato fazer. Os estudos acima usaram escrita, mas o que eles m
 
 Dá para ter as duas. Faça seu brain dump falando no celular e depois organize a transcrição em vez de uma página em branco. É o ciclo para o qual criamos o Libretta: você fala, ele transcreve no seu iPhone, e a nota é um arquivo Markdown comum na sua própria pasta, pronto para ser separado em pilhas. A gravação é só a matéria-prima; organizar continua sendo com você.
 
-Se você já registra conversas assim, o hábito é o mesmo que descrevemos em [como gravar uma reunião no iPhone](/pt-br/blog/como-gravar-reuniao-no-iphone/): primeiro anote, depois decida o que importa. E se parte do que enche sua cabeça é o que você tem lido, fechar o livro e lembrar é o próximo passo, como em [como memorizar o que você lê](/pt-br/blog/como-memorizar-o-que-le/).
+Se você já registra conversas assim, o hábito é o mesmo que descrevemos em [como gravar uma reunião no iPhone](/pt-br/blog/como-gravar-reuniao-no-iphone/): primeiro anote, depois decida o que importa. E se parte do que enche sua cabeça é o que você tem lido, fechar o livro e lembrar é o próximo passo, como em [como memorizar o que você lê](/pt-br/blog/como-memorizar-o-que-le/). Para a bagunça não voltar a se acumular enquanto você trabalha, veja [como ter mais foco](/pt-br/blog/como-ter-mais-foco/).
 
 ## Quando é mais do que uma cabeça cheia?
 

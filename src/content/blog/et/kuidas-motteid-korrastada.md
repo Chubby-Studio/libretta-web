@@ -98,7 +98,7 @@ Seda, mida sa päriselt teed. Ülaltoodud uuringutes kasutati kirjutamist, kuid 
 
 Võid saada mõlemad. Räägi oma mõtted telefoni ja sorteeri siis tühja lehe asemel transkriptsiooni. Just selle tsükli jaoks tegime Libretta: sina räägid, see teeb iPhone'is tekstiks ja märge on tavaline Markdown-fail sinu enda kaustas, valmis hunnikutesse jagamiseks. Salvestus on vaid toormaterjal; sorteerimine jääb ikka sinu teha.
 
-Kui jäädvustad vestlusi juba nii, on see sama harjumus, mida kirjeldame artiklis [kuidas koosolekut iPhone'iga salvestada](/et/blog/kuidas-koosolekut-iphonega-salvestada/): kõigepealt kirja, siis otsusta, mis on oluline. Ja kui osa sellest, mis su pead täidab, on loetu, on järgmine samm raamat kinni panna ja see meelde tuletada, nagu artiklis [kuidas loetut meelde jätta](/et/blog/kuidas-loetut-meelde-jatta/).
+Kui jäädvustad vestlusi juba nii, on see sama harjumus, mida kirjeldame artiklis [kuidas koosolekut iPhone'iga salvestada](/et/blog/kuidas-koosolekut-iphonega-salvestada/): kõigepealt kirja, siis otsusta, mis on oluline. Ja kui osa sellest, mis su pead täidab, on loetu, on järgmine samm raamat kinni panna ja see meelde tuletada, nagu artiklis [kuidas loetut meelde jätta](/et/blog/kuidas-loetut-meelde-jatta/). Et segadus töö ajal uuesti ei koguneks, vaata, [kuidas paremini keskenduda](/et/blog/kuidas-paremini-keskenduda/).
 
 ## Millal on see midagi enamat kui täis pea?
 

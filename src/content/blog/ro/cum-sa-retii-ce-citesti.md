@@ -99,6 +99,6 @@ Scurte și scrise din memorie. Să copiezi pasaje cu cartea deschisă înseamnă
 
 Unii preferă să spună în loc să scrie: închid cartea, vorbesc un minut despre ce tocmai au citit și păstrează înregistrarea. E aceeași reamintire, cu mai puțin efort, și e genul de notiță pentru care am creat Libretta. Tu vorbești, ea transcrie pe iPhone-ul tău, iar notița e un simplu fișier Markdown în propriul tău dosar, gata de recitit când revii la carte. Un caiet funcționează la fel de bine; ce contează e ca vorbele să vină din memoria ta, nu de pe pagină.
 
-La fel funcționează și după o ședință: cele câteva minute în care îți amintești ce s-a decis valorează mai mult decât înregistrarea în sine, cum explicăm în [cum înregistrezi o ședință pe iPhone](/ro/blog/cum-inregistrezi-o-sedinta-pe-iphone/). Iar dacă ai mintea prea plină ca să mai rețină ceva, începe prin a-ți [ordona gândurile](/ro/blog/cum-sa-ti-ordonezi-gandurile/).
+La fel funcționează și după o ședință: cele câteva minute în care îți amintești ce s-a decis valorează mai mult decât înregistrarea în sine, cum explicăm în [cum înregistrezi o ședință pe iPhone](/ro/blog/cum-inregistrezi-o-sedinta-pe-iphone/). Iar dacă ai mintea prea plină ca să mai rețină ceva, începe prin a-ți [ordona gândurile](/ro/blog/cum-sa-ti-ordonezi-gandurile/). Iar dacă mintea îți fuge în altă parte când citești, ține lângă tine [o listă pentru distrageri](/ro/blog/cum-sa-te-concentrezi-mai-bine/).
 
 Orice ai folosi, regula e aceeași: cartea deschisă e pentru citit, cartea închisă e pentru amintit.

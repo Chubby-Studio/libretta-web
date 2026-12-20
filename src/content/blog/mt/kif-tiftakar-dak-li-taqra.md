@@ -99,6 +99,6 @@ Qosra u miktuba minn moħħok. Li tikkopja siltiet bil-ktieb miftuħ huwa qari m
 
 Xi wħud jippreferu jgħiduha milli jiktbuha: jagħlqu l-ktieb, jitkellmu għal minuta dwar dak li għadhom kif qraw u jżommu r-reġistrazzjoni. Hija l-istess tifkira, b'inqas tbatija, u huwa t-tip ta' nota li għalih għamilna Libretta. Int titkellem, hi tittraskrivi fuq l-iPhone tiegħek, u n-nota hija fajl Markdown sempliċi fil-folder tiegħek stess, lest biex terġa' taqrah meta terġa' lura għall-ktieb. Notebook jaħdem daqstant tajjeb; dak li jgħodd hu li l-kliem jiġi mill-memorja tiegħek, mhux mill-paġna.
 
-L-istess japplika wara laqgħa: il-ftit minuti li tqatta' tiftakar x'ġie deċiż jiswew aktar mir-reġistrazzjoni nnifisha, kif nispjegaw f'[kif tirrekordja laqgħa bl-iPhone](/mt/blog/kif-tirrekordja-laqgha-bl-iphone/). U jekk rasek mimlija wisq biex tieħu xi ħaġa ġdida, ibda billi [torganizza l-ħsibijiet tiegħek](/mt/blog/kif-torganizza-l-hsibijiet-tieghek/).
+L-istess japplika wara laqgħa: il-ftit minuti li tqatta' tiftakar x'ġie deċiż jiswew aktar mir-reġistrazzjoni nnifisha, kif nispjegaw f'[kif tirrekordja laqgħa bl-iPhone](/mt/blog/kif-tirrekordja-laqgha-bl-iphone/). U jekk rasek mimlija wisq biex tieħu xi ħaġa ġdida, ibda billi [torganizza l-ħsibijiet tiegħek](/mt/blog/kif-torganizza-l-hsibijiet-tieghek/). U jekk moħħok jiġri x'imkien ieħor waqt li tkun qed taqra, żomm ħdejk [lista waħda għal kull distrazzjoni](/mt/blog/kif-tikkoncentra-ahjar/).
 
 Tuża x'tuża, ir-regola hija l-istess: il-ktieb miftuħ huwa biex taqra, il-ktieb magħluq huwa biex tiftakar.

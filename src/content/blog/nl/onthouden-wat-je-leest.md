@@ -99,6 +99,6 @@ Kort en uit je hoofd geschreven. Passages overschrijven met het boek open is her
 
 Sommige mensen zeggen het liever dan dat ze het opschrijven: boek dicht, een minuut praten over wat je net hebt gelezen en de opname bewaren. Het is hetzelfde ophalen, met minder drempel, en het is het soort notitie waarvoor we Libretta hebben gemaakt. Jij praat, Libretta transcribeert op je iPhone, en de notitie is een gewoon Markdown-bestand in je eigen map, klaar om terug te lezen als je weer bij het boek bent. Een notitieboek werkt net zo goed; het gaat erom dat de woorden uit je geheugen komen, niet van de pagina.
 
-Hetzelfde werkt na een vergadering: de paar minuten waarin je terughaalt wat er besloten is, zijn meer waard dan de opname zelf, zoals we uitleggen in [een vergadering opnemen met je iPhone](/nl/blog/vergadering-opnemen-met-iphone/). En als je hoofd te vol zit om nog iets op te nemen, begin dan met [je gedachten ordenen](/nl/blog/gedachten-ordenen/).
+Hetzelfde werkt na een vergadering: de paar minuten waarin je terughaalt wat er besloten is, zijn meer waard dan de opname zelf, zoals we uitleggen in [een vergadering opnemen met je iPhone](/nl/blog/vergadering-opnemen-met-iphone/). En als je hoofd te vol zit om nog iets op te nemen, begin dan met [je gedachten ordenen](/nl/blog/gedachten-ordenen/). En als je gedachten afdwalen terwijl je leest, leg dan [één lijst voor elke afleiding](/nl/blog/beter-concentreren/) naast je neer.
 
 Wat je ook gebruikt, de regel blijft dezelfde: het open boek is om te lezen, het gesloten boek is om te onthouden.

@@ -99,6 +99,6 @@ Ngắn gọn và viết theo trí nhớ. Chép lại đoạn văn khi sách đan
 
 Có người thích nói ra hơn là viết: gấp sách, nói trong một phút về những gì vừa đọc và giữ lại bản ghi âm. Đó vẫn là nhớ lại, chỉ ít trở ngại hơn, và đó là kiểu ghi chú mà chúng tôi làm ra Libretta để phục vụ. Bạn nói, Libretta chép lời ngay trên iPhone của bạn, và ghi chú là một tệp Markdown bình thường trong thư mục của chính bạn, sẵn sàng để đọc lại khi bạn quay về với cuốn sách. Một cuốn sổ cũng tốt không kém; điều quan trọng là chữ đến từ trí nhớ của bạn, không phải từ trang sách.
 
-Điều này cũng đúng sau một cuộc họp: vài phút bạn dành để nhớ lại những gì đã được quyết định đáng giá hơn cả bản ghi âm, như chúng tôi giải thích trong [cách ghi âm cuộc họp trên iPhone](/vi/blog/cach-ghi-am-cuoc-hop-tren-iphone/). Và nếu đầu óc bạn quá đầy để tiếp nhận thêm điều gì, hãy bắt đầu bằng việc [sắp xếp suy nghĩ](/vi/blog/cach-sap-xep-suy-nghi/).
+Điều này cũng đúng sau một cuộc họp: vài phút bạn dành để nhớ lại những gì đã được quyết định đáng giá hơn cả bản ghi âm, như chúng tôi giải thích trong [cách ghi âm cuộc họp trên iPhone](/vi/blog/cach-ghi-am-cuoc-hop-tren-iphone/). Và nếu đầu óc bạn quá đầy để tiếp nhận thêm điều gì, hãy bắt đầu bằng việc [sắp xếp suy nghĩ](/vi/blog/cach-sap-xep-suy-nghi/). Và nếu bạn hay xao nhãng khi đọc, hãy để bên cạnh [một danh sách cho mọi thứ gây xao nhãng](/vi/blog/cach-tap-trung-tot-hon/).
 
 Dù dùng gì, quy tắc vẫn vậy: sách mở là để đọc, sách gấp là để nhớ.

@@ -98,7 +98,7 @@ Lo que de verdad vayas a hacer. Los estudios anteriores usaron la escritura, per
 
 Puedes tener las dos. Haz tu volcado mental hablando al móvil y luego ordena la transcripción en lugar de una página en blanco. Es el ciclo para el que hicimos Libretta: hablas, lo transcribe en tu iPhone, y la nota es un archivo Markdown normal en tu propia carpeta, listo para repartirlo en montones. La grabación es solo la materia prima; ordenar sigue siendo cosa tuya.
 
-Si ya capturas conversaciones así, el hábito es el mismo que contamos en [cómo grabar una reunión con el iPhone](/es/blog/como-grabar-una-reunion-con-el-iphone/): primero apúntalo, después decide qué importa. Y si parte de lo que te llena la cabeza es lo que has estado leyendo, cerrar el libro y recordarlo es el siguiente paso, como en [cómo recordar lo que lees](/es/blog/como-recordar-lo-que-lees/).
+Si ya capturas conversaciones así, el hábito es el mismo que contamos en [cómo grabar una reunión con el iPhone](/es/blog/como-grabar-una-reunion-con-el-iphone/): primero apúntalo, después decide qué importa. Y si parte de lo que te llena la cabeza es lo que has estado leyendo, cerrar el libro y recordarlo es el siguiente paso, como en [cómo recordar lo que lees](/es/blog/como-recordar-lo-que-lees/). Para que el lío no vuelva a acumularse mientras trabajas, mira [cómo concentrarte mejor](/es/blog/como-concentrarse-mejor/).
 
 ## ¿Cuándo es algo más que una mente ocupada?
 
