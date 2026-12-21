@@ -277,7 +277,6 @@ header.bar p.bar-title {
 header.bar .crumbs { font-size: 0.9375rem; }
 header.bar .crumbs a.crumb-category { display: inline-flex; align-items: center; gap: 0.4rem; }
 .crumbs .glyph { width: 1rem; height: 1rem; stroke: currentColor; }
-.crumbs .glyph-mind .bubble { fill: currentColor; }
 header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-block: 0.6rem; margin-block: -0.6rem; }
 .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 0 0.5rem; padding: 0; margin: 0; }
 .crumbs li { margin: 0; }
@@ -627,39 +626,33 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem; font-stretch: 75%; font-weight: 500; font-size: 0.875rem; font-variant-numeric: tabular-nums; color: var(--fg-3, var(--grey-500)); }
 .meta > :not(.glyph) + *::before { content: "·"; margin-inline-end: 0.5rem; }
 .meta .category { color: var(--fg-2, var(--grey-700)); }
-/* The symbol of the category leads the line: a fine line in the ink of the text, its voice in orange. */
+/* The symbol of the category leads the line, drawn like the app's own symbols: one round stroke,
+   the ink of the text, one orange dot. */
 .meta .glyph { margin-inline-end: 0.1rem; }
-.glyph { flex: none; width: 1.25rem; height: 1.25rem; overflow: visible; fill: none; stroke: var(--fg, var(--ink)); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.glyph.is-l { width: 4.5rem; height: 4.5rem; stroke-width: 0.9; }
-.glyph :is(.capsule, .rec) { fill: var(--voice); stroke: var(--voice); }
-.glyph-meetings .seat:nth-child(2) { fill: var(--voice); stroke: var(--voice); }
-.glyph-mind .bubble { fill: var(--fg, var(--ink)); stroke: none; }
-.glyph-communication .bar:nth-of-type(3), .glyph-notes-ai .bar:nth-of-type(2) { stroke: var(--voice); }
-.glyph-apple .rec { stroke: none; }
+.glyph { flex: none; width: 1.25rem; height: 1.25rem; overflow: visible; fill: none; stroke: var(--fg, var(--ink)); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.glyph.is-l { width: 4.5rem; height: 4.5rem; }
+.glyph .dot { fill: var(--voice); stroke: none; }
 
-/* Pointed at, the symbol does its one thing: the voice passes round the table, the bubble settles,
-   the needle rises, the shackle closes. Short, eased out, and only for a pointer that hovers. */
+/* Pointed at, the symbol does its one thing: the line is written and the dot set after it, the
+   recording beats, the hand goes round, the shackle closes, the tangle calms down, the bulb lights.
+   Short, eased out, and only for a pointer that hovers. */
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .glyph * { transform-box: fill-box; }
-  .glyph-mind .bubble { --off: translateX(-5px); }
-  .glyph-productivity .needle { --off: rotate(-75deg); transform-origin: 0% 100%; }
-  .glyph-privacy .shackle { --off: translateY(-2px); }
-  .glyph-ideas .ray { --off: scale(0.6); transform-origin: center; }
-  .glyph-journaling .ribbon { --off: scaleY(0.4); transform-origin: top; }
-  .glyph-study .line { --off: scaleX(0); transform-origin: left; }
-  :is(.posts li, .featured, .sections a):hover .glyph :is(.bubble, .needle, .shackle, .ray, .ribbon, .line) { animation: settle 0.7s cubic-bezier(0.23, 1, 0.32, 1); }
-  :is(.posts li, .featured, .sections a):hover .glyph-meetings .seat { animation: speak 1.2s steps(1) infinite; }
-  :is(.posts li, .featured, .sections a):hover .glyph-meetings .seat:nth-child(3) { animation-delay: -0.9s; }
-  :is(.posts li, .featured, .sections a):hover .glyph-meetings .seat:nth-child(4) { animation-delay: -0.6s; }
-  :is(.posts li, .featured, .sections a):hover .glyph-meetings .seat:nth-child(5) { animation-delay: -0.3s; }
-  :is(.posts li, .featured, .sections a):hover :is(.glyph-communication, .glyph-notes-ai) .bar { transform-origin: center; animation: talk 0.6s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate; }
-  :is(.posts li, .featured, .sections a):hover :is(.glyph-communication, .glyph-notes-ai) .bar:nth-of-type(odd) { animation-delay: -0.3s; }
-  :is(.posts li, .featured, .sections a):hover :is(.glyph-interviews .capsule, .glyph-apple .rec) { animation: rec 1s ease-in-out infinite alternate; }
+  .glyph .line { --off: scaleX(0); transform-origin: left center; }
+  [dir="rtl"] .glyph .line { transform-origin: right center; }
+  .glyph .dot { --off: scale(0); transform-origin: center; }
+  .glyph-mind .wave { --off: scaleY(2.2); transform-origin: center; }
+  .glyph-productivity .hand { --off: rotate(-360deg); transform-origin: 50% 100%; }
+  .glyph-privacy .shackle { --off: translateY(-2.5px); }
+  :is(.posts li, .featured, .sections a):hover .glyph :is(.line, .wave, .hand, .shackle) { animation: settle 0.7s cubic-bezier(0.23, 1, 0.32, 1) backwards; }
+  :is(.posts li, .featured, .sections a):hover .glyph .line + .line { animation-delay: 0.12s; }
+  :is(.posts li, .featured, .sections a):hover .glyph :is(.line, .wave) ~ .dot, :is(.posts li, .featured, .sections a):hover .glyph-ideas .dot { animation: settle 0.5s 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) backwards; }
+  :is(.posts li, .featured, .sections a):hover :is(.glyph-meetings, .glyph-interviews, .glyph-apple) .dot { animation: beat 1.2s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+  :is(.posts li, .featured, .sections a):hover .glyph-notes-ai .bar { transform-origin: center; animation: talk 0.5s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate; }
+  :is(.posts li, .featured, .sections a):hover .glyph-notes-ai .bar:nth-of-type(even) { animation-delay: -0.25s; }
 }
 @keyframes settle { from { transform: var(--off); } }
-@keyframes speak { 0% { fill: var(--voice); stroke: var(--voice); } 25% { fill: none; stroke: var(--fg, var(--ink)); } }
-@keyframes talk { to { transform: scaleY(0.45); } }
-@keyframes rec { to { opacity: 0.35; } }
+@keyframes talk { to { transform: scaleY(0.4); } }
 
 .posts { list-style: none; padding: 0; margin: 0; display: grid; gap: 3.5rem 2.5rem; }
 @media (min-width: 40rem) { .posts { grid-template-columns: repeat(2, 1fr); } }
