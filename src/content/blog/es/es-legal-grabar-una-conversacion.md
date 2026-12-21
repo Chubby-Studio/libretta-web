@@ -42,7 +42,7 @@ sources:
     url: https://www.aepd.es/documento/reposicion-ps-00368-2021.pdf
   - title: "Apple, Grabar y transcribir una llamada en el iPhone"
     url: https://support.apple.com/es-lamr/guide/personal-safety/ipsfa513e1a6/web
-draft: true
+draft: false
 # focusKeyword: es legal grabar una conversación
 # scope: local:es
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame es-legal-grabar-una-conversacion (gemini-3.1-flash-image, generador-prompts.html: phone, two people, 1:1, hands, small with lots of air, window light, natural, 16:9; first try; treated with tratamiento.py)

@@ -21,7 +21,7 @@ Firma: Asier (`asier`) o Patricia (`patricia`), alternando. Donde pone «cualqui
 | 9 | mar 22 dic | Estudio | `remember-what-you-read` | How to remember what you read | global | A | Patricia | publicado 18 dic |
 | 10 | mié 23 dic | Mente clara | `organize-your-thoughts` | How to organize your thoughts when everything feels jumbled | global | A | Patricia | publicado 19 dic |
 | 11 | jue 24 dic | Productividad | `focus-better` | How to focus better: one list for every distraction | global | A | Asier | publicado 20 dic |
-| 12 | vie 25 dic | Privacidad | `legal-record-es` | ¿Es legal grabar una conversación en España? | local:es | A | Asier | traducido |
+| 12 | vie 25 dic | Privacidad | `legal-record-es` | ¿Es legal grabar una conversación en España? | local:es | A | Asier | publicado 21 dic |
 | 13 | sáb 26 dic | Diario | `journaling-benefits` | What journaling does for you, according to research | global | A | Patricia | pendiente |
 | 14 | dom 27 dic | Diario | `year-end-review` | Questions to close the year | global | A | Patricia | pendiente |
 | 15 | lun 28 dic | Comunicación | `better-listener` | How to be a better listener, and remember what was said | global | A | Patricia | pendiente |

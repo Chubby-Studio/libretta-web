@@ -35,7 +35,7 @@ Grabar una reunión sirve para una cosa: **dejar de escribir y empezar a escucha
 
 ## Antes de empezar
 
-Avisa de que vas a grabar y explica para qué. Una frase basta: «Grabo para no tener que apuntar, la nota se queda en mi equipo». Si alguien prefiere que no, no grabes.
+Avisa de que vas a grabar y explica para qué. Una frase basta: «Grabo para no tener que apuntar, la nota se queda en mi equipo». Si alguien prefiere que no, no grabes. Si te preguntas qué dice la ley, aquí explicamos [si es legal grabar una conversación en España](/es/blog/es-legal-grabar-una-conversacion/).
 
 1. Deja el teléfono en el centro de la mesa, boca arriba y sin funda gruesa. Si es un iPhone, aquí tienes [cómo grabar una reunión con el iPhone](/es/blog/como-grabar-una-reunion-con-el-iphone/), paso a paso.
 2. Aleja lo que hace ruido: el portátil con ventilador, las tazas, el proyector.
