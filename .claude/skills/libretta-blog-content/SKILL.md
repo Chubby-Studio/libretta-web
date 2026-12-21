@@ -32,6 +32,7 @@ Los siete artículos del piloto están juntos en la PR 9 (rama `blog/piloto`). N
 - Taxonomía cerrada de §4 de la estrategia: categoría y etiquetas con su nombre en el idioma del artículo, el que dicen los `src/i18n/<idioma>.json`. Nunca una nueva.
 - `author` es `asier` o `patricia`, según el mapa.
 - Título, slug, descripción y palabra clave de cada idioma salen de las búsquedas de ese idioma, no de traducir el título.
+- El formato del artículo y del título sale de lo que muestra la búsqueda para esa palabra clave, no de una plantilla fija: guía paso a paso, lista, pregunta directa, qué dice la investigación, comparativa, plantilla con ejemplos, problema y causas, mitos, opinión firmada o caso real. La palabra clave va en el título aunque no vaya al principio. Nunca dos publicados seguidos con el mismo formato, y como mucho uno de cada tres empieza por «How to», «Cómo» o su equivalente.
 - Respuesta en la primera frase, `takeaways` de dos a cuatro frases, H2 en forma de pregunta, preguntas frecuentes reales y fuentes primarias abiertas antes de citarlas. Si no se puede verificar una fuente, no se escribe el artículo y se dice.
 - Longitud según §10 de la estrategia: no hay mínimo, solo horquillas de referencia.
 - Libretta aparece una vez y donde encaja. Los temas de salud mental terminan diciendo cuándo conviene pedir ayuda profesional.

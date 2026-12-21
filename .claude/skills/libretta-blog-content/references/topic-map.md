@@ -23,23 +23,23 @@ Firma: Asier (`asier`) o Patricia (`patricia`), alternando. Donde pone «cualqui
 | 11 | jue 24 dic | Productividad | `focus-better` | How to focus better: one list for every distraction | global | A | Asier | publicado 20 dic |
 | 12 | vie 25 dic | Privacidad | `legal-record-es` | ¿Es legal grabar una conversación en España? | local:es | A | Asier | publicado 21 dic |
 | 13 | sáb 26 dic | Diario | `journaling-benefits` | What journaling does for you, according to research | global | A | Patricia | pendiente |
-| 14 | dom 27 dic | Diario | `year-end-review` | Questions to close the year | global | A | Patricia | pendiente |
-| 15 | lun 28 dic | Comunicación | `better-listener` | How to be a better listener, and remember what was said | global | A | Patricia | pendiente |
-| 16 | mar 29 dic | Estudio | `record-a-lecture` | How to record a lecture and actually use the recording | global | A | Patricia | pendiente |
+| 14 | dom 27 dic | Diario | `year-end-review` | 25 questions to close the year | global | A | Patricia | pendiente |
+| 15 | lun 28 dic | Comunicación | `better-listener` | 7 habits of good listeners (and how to remember what was said) | global | A | Patricia | pendiente |
+| 16 | mar 29 dic | Estudio | `record-a-lecture` | Is recording your lectures worth it? Yes, if you do this afterwards | global | A | Patricia | pendiente |
 | 17 | mié 30 dic | Mente clara | `stop-ruminating-conversations` | Replaying a conversation in your head? How to stop ruminating | global | A | Patricia | pendiente |
-| 18 | jue 31 dic | Productividad | `make-decisions` | How to make a hard decision | global | A | Asier | pendiente |
+| 18 | jue 31 dic | Productividad | `make-decisions` | Hard decision? Five questions that make it easier | global | A | Asier | pendiente |
 | 19 | vie 1 ene | Productividad | `set-goals-stick` | Goals that survive February: if-then plans | global | A | Patricia | pendiente |
-| 20 | sáb 2 ene | Ideas | `brain-dump-by-voice` | How to do a brain dump by voice | global | A | Patricia | pendiente |
+| 20 | sáb 2 ene | Ideas | `brain-dump-by-voice` | Brain dump by voice: a 10-minute template | global | A | Patricia | pendiente |
 | 21 | dom 3 ene | Notas e IA | `markdown-notes` | Why your notes should be plain Markdown files | global | A | Asier | pendiente |
-| 22 | lun 4 ene | Reuniones | `meeting-summary` | How to write a meeting summary in five minutes | global | A | Patricia | pendiente |
-| 23 | mar 5 ene | Estudio | `memorize-for-exam` | How to memorize for an exam, oral ones too | global | A | Patricia | pendiente |
+| 22 | lun 4 ene | Reuniones | `meeting-summary` | Meeting summary template: three examples you can copy | global | A | Patricia | pendiente |
+| 23 | mar 5 ene | Estudio | `memorize-for-exam` | Memorizing for an exam: six techniques that work, and two that don't | global | A | Patricia | pendiente |
 | 24 | mié 6 ene | Mente clara | `name-your-emotions` | Why putting feelings into words helps | global | A | Patricia | pendiente |
 | 25 | jue 7 ene | Productividad | `plan-your-day` | Plan your workday in five minutes | global | A | Patricia | pendiente |
 | 26 | vie 8 ene | Guías de Apple | `where-voice-memos-stored` | Where are Voice Memos stored on iPhone and Mac? | global | A | Asier | pendiente |
-| 27 | sáb 9 ene | Diario | `journaling-beginners` | How to start journaling if you never have | global | A | Patricia | pendiente |
-| 28 | dom 10 ene | Entrevistas | `transcribe-an-interview` | How to transcribe an interview, fast and accurately | global | A | Asier | pendiente |
+| 27 | sáb 9 ene | Diario | `journaling-beginners` | Journaling for beginners: your first week, day by day | global | A | Patricia | pendiente |
+| 28 | dom 10 ene | Entrevistas | `transcribe-an-interview` | Transcribing an interview: by hand, with an app or on your device? | global | A | Asier | pendiente |
 | 29 | lun 11 ene | Comunicación | `public-speaking-record` | Get better at public speaking: record yourself | global | A | Asier | pendiente |
-| 30 | mar 12 ene | Estudio | `concentrate-studying` | How to concentrate when you study | global | A | Patricia | pendiente |
+| 30 | mar 12 ene | Estudio | `concentrate-studying` | Can't concentrate when you study? Eight causes and what to do | global | A | Patricia | pendiente |
 | 31 | mié 13 ene | Mente clara | `know-yourself` | How to know yourself better: questions to answer out loud | global | A | Patricia | pendiente |
 | 32 | jue 14 ene | Productividad | `autonomy-at-work` | How to be more autonomous at work | global | A | Asier | pendiente |
 | 33 | vie 15 ene | Privacidad | `one-party-vs-all-party` | One-party vs all-party consent, explained | global | A | Asier | pendiente |
