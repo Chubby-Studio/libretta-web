@@ -21,6 +21,6 @@ const initials = by.name.split(/\s+/).filter((w) => /^\p{Lu}/u.test(w)).slice(0,
   {by.photo ? <img class="avatar" src={by.photo} alt="" width="40" height="40"> : by.id ? <span class="avatar" aria-hidden="true">{initials}</span> : <img class="avatar team" src="/assets/icon-512.png" alt="" width="40" height="40">}
   <span>
     {by.id ? <a class="who" href={authorPath(code, by.id)} rel="author">{by.name}</a> : <span class="who">{by.name}</span>}
-    <span class="when"><time datetime={date.toISOString()}>{shortDate(code, date)}</time>{revised && <> · {t.post_updated} <time datetime={revised.toISOString()}>{shortDate(code, revised)}</time></>}{minutes && <>{" · "}{t.post_reading.replace("{n}", String(minutes))}</>}</span>
+    <span class="when"><time datetime={date.toISOString()}>{shortDate(code, date)}</time>{revised && <> · {t.post_updated} <time datetime={revised.toISOString()}>{shortDate(code, revised)}</time></>}{minutes && <>{"\u00A0· "}{t.post_reading.replace("{n}", String(minutes))}</>}</span>
   </span>
 </p>
