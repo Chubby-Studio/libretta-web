@@ -86,9 +86,10 @@ export async function related(post: Post, count = 3): Promise<Post[]> {
 }
 
 // Categories and tags are written in the language of the post; their pages live at
-// /blog/category/<slug>/ and /blog/tag/<slug>/ of that language.
+// /blog/category/<slug>/ and /blog/tag/<slug>/ of that language. Latin accents go; the marks other
+// scripts spell with stay, recomposed (NFC) so that the link matches the folder Astro writes.
 export function slugify(name: string): string {
-  return name.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
+  return name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").normalize("NFC").toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
 }
 
 export const categoryPath = (code: string, name: string) => localized(code, `blog/category/${slugify(name)}/`);
