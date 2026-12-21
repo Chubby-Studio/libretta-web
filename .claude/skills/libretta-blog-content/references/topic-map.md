@@ -21,7 +21,7 @@ Firma: Asier (`asier`) o Patricia (`patricia`), alternando. Donde pone «cualqui
 | 9 | mar 22 dic | Estudio | `remember-what-you-read` | How to remember what you read | global | A | Patricia | publicado 18 dic |
 | 10 | mié 23 dic | Mente clara | `organize-your-thoughts` | How to organize your thoughts when everything feels jumbled | global | A | Patricia | publicado 19 dic |
 | 11 | jue 24 dic | Productividad | `focus-better` | How to focus better: one list for every distraction | global | A | Asier | publicado 20 dic |
-| 12 | vie 25 dic | Privacidad | `legal-record-es` | ¿Es legal grabar una conversación en España? | local:es | A | Asier | publicado 21 dic |
+| 12 | vie 25 dic | Privacidad | `legal-record-es` | ¿Es legal grabar una conversación en España? | local:es | A | Asier | retirado 21 dic |
 | 13 | sáb 26 dic | Diario | `journaling-benefits` | What journaling does for you, according to research | global | A | Patricia | pendiente |
 | 14 | dom 27 dic | Diario | `year-end-review` | 25 questions to close the year | global | A | Patricia | pendiente |
 | 15 | lun 28 dic | Comunicación | `better-listener` | 7 habits of good listeners (and how to remember what was said) | global | A | Patricia | pendiente |
@@ -124,3 +124,4 @@ Una línea por cambio: fecha, día cambiado, qué sale, qué entra y por qué.
   - `record-meeting-iphone` (en): descripción de 169 a 153. Medir: CTR.
   - Pendiente para las próximas pasadas: quedan unas 85 descripciones de más de 160 caracteres en el resto de idiomas de esos tres artículos (las peores, id, ms, el, de y fr, pasan de 200).
 - 21 dic, a petición de Patricia: los tres artículos antiguos que solo estaban en es (`grabar-reuniones`, `notas-de-voz`, `transcribir-en-el-dispositivo`) se traducen a los otros 40 idiomas y se publican, con slug y palabra clave de cada idioma y `translatedFrom: es`. Fuera de es no llevan el enlace a `legal-record-es` (es local). Entra un enlace a `notas-de-voz` desde `remember-what-you-read` en los 40 idiomas. `legal-record-es` sigue solo en es. Medir: impresiones de los tres fuera de es.
+- 21 dic, Patricia: se retira `legal-record-es` (12), publicado ese mismo día, por la regla de no tocar temas legales. Se borra el artículo, salen sus enlaces desde `grabar-reuniones` y `record-meeting-iphone` (es) y su URL redirige a `grabar-reuniones` (es) en `astro.config.mjs`. El día 12 queda sin artículo.
