@@ -2,6 +2,7 @@
 // A page that lists posts under a heading: a category, a tag or an author.
 import Base, { type Alternate } from "../layouts/Base.astro";
 import Bar from "./Bar.astro";
+import Glyph from "./Glyph.astro";
 import PostList from "./PostList.astro";
 import { SITE, language, localized, texts } from "../lib/i18n";
 import type { Post } from "../lib/blog";
@@ -15,12 +16,14 @@ interface Props {
   list: Post[];
   alternates?: Alternate[];
   noindex?: boolean;
+  // The symbol of a category, over its name.
+  glyph?: string;
   // Extra nodes for the structured data, and what the page is about.
   about?: object;
   graph?: object[];
 }
 
-const { code, path, name, description, list, noindex = false, about, graph = [] } = Astro.props;
+const { code, path, name, description, list, noindex = false, about, graph = [], glyph } = Astro.props;
 const alternates = Astro.props.alternates ?? [{ code, path }];
 const t = texts(code);
 const blogPath = localized(code, "blog/");
@@ -60,6 +63,7 @@ const jsonLd = {
 
   <article class="blog listing">
     <slot name="head">
+      {glyph && <Glyph id={glyph} size="l" />}
       <h1>{name}</h1>
       <p class="standfirst">{description}</p>
     </slot>

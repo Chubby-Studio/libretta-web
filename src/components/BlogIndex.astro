@@ -6,11 +6,12 @@ import Base from "../layouts/Base.astro";
 import Bar from "./Bar.astro";
 import Byline from "./Byline.astro";
 import Cta from "./Cta.astro";
+import Glyph from "./Glyph.astro";
 import Pager from "./Pager.astro";
 import PostList from "./PostList.astro";
 import { author as authorOf } from "../lib/authors";
 import { SITE, language, localized, texts } from "../lib/i18n";
-import { blogLanguages, blogPagePath, blogPages, categoriesIn, head } from "../lib/blog";
+import { blogLanguages, blogPagePath, blogPages, categoriesIn, categoryId, head } from "../lib/blog";
 import { breadcrumbs, organization } from "../lib/schema";
 
 interface Props {
@@ -91,7 +92,7 @@ const jsonLd = {
     </header>
     {sections.length > 1 && (
       <nav class="sections" aria-label={t.blog}>
-        <ul>{sections.map((g) => <li><a href={g.path}>{g.name}</a></li>)}</ul>
+        <ul>{sections.map((g) => <li><a href={g.path}><Glyph id={categoryId(g.list[0])} />{g.name}</a></li>)}</ul>
       </nav>
     )}
   </div>
@@ -105,7 +106,7 @@ const jsonLd = {
           </a>
         )}
         <div class="text">
-          {first.entry.data.category && <span class="meta"><span class="category">{first.entry.data.category}</span></span>}
+          {first.entry.data.category && <span class="meta"><Glyph id={categoryId(first)} /><span class="category">{first.entry.data.category}</span></span>}
           <h2><a href={first.path}>{first.entry.data.title}</a></h2>
           <p>{first.entry.data.description}</p>
           {by && <Byline code={code} by={by} date={first.entry.data.date} />}

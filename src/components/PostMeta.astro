@@ -1,6 +1,7 @@
 ---
-// The small line over a post in a list: a square in the colour of its head, its category and date.
-import { shortDate, type Post } from "../lib/blog";
+// The small line over a post in a list: the symbol of its category, the category and the date.
+import Glyph from "./Glyph.astro";
+import { categoryId, shortDate, type Post } from "../lib/blog";
 
 interface Props {
   post: Post;
@@ -9,4 +10,4 @@ interface Props {
 const { post } = Astro.props;
 const { date, category } = post.entry.data;
 ---
-<span class="meta">{category && <span class="category">{category}</span>}<time datetime={date.toISOString()}>{shortDate(post.code, date)}</time></span>
+<span class="meta"><Glyph id={categoryId(post)} />{category && <span class="category">{category}</span>}<time datetime={date.toISOString()}>{shortDate(post.code, date)}</time></span>
