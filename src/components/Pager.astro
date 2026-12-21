@@ -1,0 +1,34 @@
+---
+// The pages of the blog index, as a row under the grid: newer on the reading side, the numbers
+// in the middle, older at the end. Long runs fold into an ellipsis around the current page.
+import { language, texts } from "../lib/i18n";
+import { blogPagePath } from "../lib/blog";
+
+interface Props {
+  code: string;
+  page: number;
+  count: number;
+}
+
+const { code, page, count } = Astro.props;
+const t = texts(code);
+const figures = new Intl.NumberFormat(language(code).hreflang);
+const shown = [...new Set([1, page - 1, page, page + 1, count])].filter((n) => n >= 1 && n <= count).sort((a, b) => a - b);
+const items = shown.flatMap((n, i) => (i > 0 && n - shown[i - 1] > 1 ? ["gap", n] : [n]));
+const label = (n: number) => t.blog_page.replace("{n}", figures.format(n));
+---
+<nav class="pager" aria-label={t.blog_pages}>
+  {page > 1
+    ? <a class="step newer" href={blogPagePath(code, page - 1)} rel="prev"><span class="arrow" aria-hidden="true">←</span>{t.blog_newer}</a>
+    : <span class="step newer" aria-hidden="true"><span class="arrow">←</span>{t.blog_newer}</span>}
+  <ol>
+    {items.map((n) => n === "gap"
+      ? <li class="gap" aria-hidden="true">…</li>
+      : <li>{n === page
+          ? <span aria-current="page" aria-label={label(n as number)}>{figures.format(n as number)}</span>
+          : <a href={blogPagePath(code, n as number)} aria-label={label(n as number)}>{figures.format(n as number)}</a>}</li>)}
+  </ol>
+  {page < count
+    ? <a class="step older" href={blogPagePath(code, page + 1)} rel="next">{t.blog_older}<span class="arrow" aria-hidden="true">→</span></a>
+    : <span class="step older" aria-hidden="true">{t.blog_older}<span class="arrow">→</span></span>}
+</nav>
