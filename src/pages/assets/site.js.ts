@@ -144,29 +144,6 @@ export const GET: APIRoute = () => {
     past();
   }
 
-  // The tape of the blog: the bar pointed at takes the needle and the readout names its post; away
-  // from the tape, both go back to the newest.
-  var tape = document.querySelector("[data-tape]");
-  if (tape) {
-    var readTitle = tape.querySelector(".readout .title");
-    var readDate = tape.querySelector(".readout time");
-    var newest = tape.querySelector("li[aria-current] a");
-    var point = function (a) {
-      var box = tape.getBoundingClientRect(), bar = a.parentNode.getBoundingClientRect();
-      var at = (bar.left + bar.width / 2 - box.left) / box.width;
-      if (document.documentElement.dir === "rtl") at = 1 - at;
-      tape.style.setProperty("--at", (at * 100).toFixed(2) + "%");
-      readTitle.textContent = a.textContent;
-      readDate.textContent = a.getAttribute("data-date");
-    };
-    var here = function (e) { var a = e.target.closest && e.target.closest("a"); if (a) point(a); };
-    tape.addEventListener("pointerover", here);
-    tape.addEventListener("focusin", here);
-    var back = function () { tape.style.removeProperty("--at"); if (newest) { readTitle.textContent = newest.textContent; readDate.textContent = newest.getAttribute("data-date"); } };
-    tape.addEventListener("pointerleave", back);
-    tape.addEventListener("focusout", function (e) { if (!tape.contains(e.relatedTarget)) back(); });
-  }
-
   // The dial of a post: the needle follows the reading, the stations move to where their sections
   // really start, the one being read is marked, and where the reader stopped is kept for next time.
   var dial = document.querySelector("[data-dial]");
