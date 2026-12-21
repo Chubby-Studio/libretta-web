@@ -72,4 +72,4 @@ draft: false
 
 ## 对工具的要求
 
-不要逼你在写字、说话和录音之间做选择：三者都在同一篇笔记里。还有，你的会议录音不必[离开设备](/zh-hans/blog/shenme-shi-sheben-zhuanxie/)就能变成文字。
+不要逼你在写字、说话和录音之间做选择：三者都在同一篇笔记里。还有，你的会议录音不必[离开设备](/zh-hans/blog/shenme-shi-shebei-duan-zhuanxie/)就能变成文字。
