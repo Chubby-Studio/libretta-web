@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dvaja ľudia pri drevenom stole videní zhora, len ich ruky a predlaktia; jeden píše do krúžkového zošita, druhý drží šálku kávy a medzi nimi leží telefón displejom nadol, jediná vec v sýtej oranžovej (obrázok vytvorený AI).
 category: Stretnutia
-tags: [iPhone, Diktafón, Prepis, Zákony o nahrávaní]
+tags: [iPhone, Diktafón, Prepis]
 author: patricia
 translatedFrom: en
 takeaways:
   - Ak chcete nahrať osobné stretnutie na iPhone, otvorte Diktafón, klepnite na Nahrať a položte telefón displejom nahor doprostred stola, bližšie k tomu, kto hovorí najtichšie.
   - Ak chcete slová, a nie len zvuk, nahrávajte v poznámke v aplikácii Poznámky alebo si pozrite prepis v Diktafóne. Obe aplikácie prepisujú na iPhone 12 a novšom, asi v desiatich jazykoch.
-  - Skôr než začnete, povedzte, že nahrávate, a prečo. Na mnohých miestach stačí súhlas jedného človeka, inde však musia súhlasiť všetci, a opýtať sa stojí jednu vetu.
+  - Skôr než začnete, povedzte, že nahrávate, a prečo.
 faq:
   - q: "Prepisuje Diktafón stretnutia?"
     a: Áno, na iPhone 12 a novšom a v podporovaných jazykoch, ako je angličtina, španielčina, francúzština, nemčina, taliančina, portugalčina, japončina, kórejčina a čínština. Prepis môžete sledovať počas nahrávania a potom ho skopírovať.
-  - q: "Je legálne nahrať stretnutie na iPhone bez toho, aby som to niekomu povedal?"
-    a: Závisí od toho, kde ste. Federálny zákon USA to dovoľuje, ak sa rozhovoru zúčastňujete, ale niekoľko štátov, napríklad Kalifornia, Florida, Illinois, Pensylvánia a Washington, vyžaduje súhlas všetkých. Mimo USA platia zase iné pravidlá. Bezpečný zvyk je opýtať sa vopred.
   - q: "Kam položiť iPhone, keď nahrávam stretnutie?"
     a: Doprostred stola, displejom nahor a ďalej od šálok, notebookov a všetkého, čo bzučí. Ak niekto hovorí potichu, posuňte telefón trochu k nemu.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: ako nahrať stretnutie na iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Ak chcete nahrať osobné stretnutie na iPhone, **otvorte Diktafón, klepnite na Nahrať a nechajte telefón ležať displejom nahor uprostred stola**. Viac aplikácia nepotrebuje. Užitočnou nahrávku neskôr robí všetko okolo: kde telefón leží, či máte aj prepis a či nahlas poviete, že nahrávate.
@@ -82,8 +76,6 @@ Ak je stretnutie vo veľkej miestnosti alebo niekto sedí na druhom konci dlhéh
 ## Musíte povedať, že nahrávate?
 
 Áno. Aj tam, kde to zákon nevyžaduje, nahrávanie bez upozornenia naruší dôveru vo chvíli, keď sa to dotyčný dozvie, a zvyčajne sa to dozvie.
-
-Zákony sa navyše líšia viac, než si ľudia myslia. V USA federálny zákon dovoľuje nahrávať rozhovor, ktorého sa zúčastňujete: 18 U.S.C. § 2511(2)(d) to povoľuje, ak ste stranou rozhovoru alebo jedna zo strán súhlasila, pokiaľ nahrávka neslúži na spáchanie trestného činu alebo občianskoprávneho deliktu. Niekoľko štátov však vyžaduje súhlas všetkých, medzi nimi Kalifornia, Florida, Illinois, Maryland, Massachusetts, Pensylvánia a Washington, podľa prehľadu všetkých 50 štátov na webe Justia. Iné krajiny majú vlastné pravidlá a zákony o ochrane údajov, ako je GDPR, navyše upravujú, čo s nahrávkou robíte potom.
 
 Praktická odpoveď je všade rovnaká: **povedzte to na začiatku, povedzte prečo a ponúknite, že nahrávať nebudete**. Stačí jedna veta: „Vadilo by vám, keby som si to nahral? Aby som mohol počúvať namiesto písania.“
 

@@ -15,8 +15,6 @@ takeaways:
   - "Az átirat nem helyettesíti a jegyzeteket. Arra jó, hogy pontosan ahhoz a pillanathoz térj vissza, amikor valami elhangzott."
   - "Még aznap nézd át a jegyzetet, és sűrítsd döntésekre, felelőssel ellátott feladatokra és nyitott kérdésekre."
 faq:
-  - q: "Legális felvenni egy megbeszélést?"
-    a: "Ez az országtól függ, és attól, mire használod a felvételt. Mindenképp az a körültekintő, ha kezdés előtt minden résztvevőnek szólsz, és csak akkor veszed fel, ha beleegyeznek."
   - q: "Kell internet az átíráshoz?"
     a: "Nem, ha az átírás magán az eszközön történik. A Libretta az iPhone-on, iPaden vagy Macen ír át, így a hang nem hagyja el az eszközt ahhoz, hogy szöveg legyen belőle."
   - q: "Mit kezdjek egy egyórás felvétellel?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: megbeszélés felvétele
 # scope: global

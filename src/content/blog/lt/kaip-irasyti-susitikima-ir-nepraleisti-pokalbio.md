@@ -15,8 +15,6 @@ takeaways:
   - "Transkripcija nepakeičia užrašų. Ji padeda grįžti tiksliai į tą akimirką, kai kažkas buvo pasakyta."
   - "Peržiūrėk užrašą tą pačią dieną ir sutrauk jį į sprendimus, užduotis su atsakingu asmeniu ir atvirus klausimus."
 faq:
-  - q: "Ar teisėta įrašyti susitikimą?"
-    a: "Tai priklauso nuo šalies ir nuo to, kam naudosi įrašą. Bet kuriuo atveju protinga perspėti visus dalyvius prieš pradedant ir įrašinėti tik jei jie sutinka."
   - q: "Ar transkripcijai reikia interneto?"
     a: "Ne, kai transkripcija atliekama pačiame įrenginyje. Libretta transkribuoja tavo iPhone, iPad ar Mac, todėl garsas nepalieka įrenginio, kad taptų tekstu."
   - q: "Ką daryti su valandos įrašu?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: kaip įrašyti susitikimą
 # scope: global

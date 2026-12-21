@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dve osebi za leseno mizo, gledani od zgoraj, vidijo se le roke in podlakti; ena piše v zvezek s spiralo, druga drži skodelico kave, med njima pa leži telefon z zaslonom navzdol, edini predmet v živo oranžni barvi (slika, ustvarjena z umetno inteligenco).
 category: Sestanki
-tags: [iPhone, Diktafon, Prepis, Zakoni o snemanju]
+tags: [iPhone, Diktafon, Prepis]
 author: patricia
 translatedFrom: en
 takeaways:
   - Če želite posneti sestanek v živo z iPhonom, odprite Diktafon, tapnite Snemaj in položite telefon z zaslonom navzgor na sredino mize, bliže tistemu, ki govori najtiše.
   - Če želite besede in ne le zvoka, snemajte v beležki v aplikaciji Beležke ali si oglejte prepis v Diktafonu. Obe naredita prepis na iPhonu 12 ali novejšem, v približno desetih jezikih.
-  - Preden začnete, povejte, da snemate, in zakaj. Ponekod zadošča soglasje ene osebe, drugod pa se morajo strinjati vsi, vprašati pa stane en stavek.
+  - Preden začnete, povejte, da snemate, in zakaj.
 faq:
   - q: "Ali Diktafon naredi prepis sestankov?"
     a: Da, na iPhonu 12 ali novejšem in v podprtih jezikih, kot so angleščina, španščina, francoščina, nemščina, italijanščina, portugalščina, japonščina, korejščina in kitajščina. Prepis lahko spremljate med snemanjem in ga pozneje kopirate.
-  - q: "Ali je zakonito posneti sestanek z iPhonom, ne da bi komu povedal?"
-    a: Odvisno od tega, kje ste. Zvezni zakon ZDA to dovoljuje, če sodelujete v pogovoru, vendar več zveznih držav, med njimi Kalifornija, Florida, Illinois, Pensilvanija in Washington, zahteva soglasje vseh. Zunaj ZDA veljajo spet drugačna pravila. Varna navada je, da vprašate vnaprej.
   - q: "Kam položiti iPhone, ko snemam sestanek?"
     a: Na sredino mize, z zaslonom navzgor in stran od skodelic, prenosnikov in vsega, kar brni. Če kdo govori tiho, telefon malo približajte tej osebi.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: kako posneti sestanek z iphonom
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Če želite posneti sestanek v živo z iPhonom, **odprite Diktafon, tapnite Snemaj in pustite telefon z zaslonom navzgor na sredini mize**. To je vse, kar aplikacija potrebuje. Posnetek pozneje naredi uporaben vse, kar je okoli njega: kje leži telefon, ali imate tudi prepis in ali na glas poveste, da snemate.
@@ -82,8 +76,6 @@ Večina slabih posnetkov sestankov ni krivda aplikacije. Izvirajo iz tega, kje j
 ## Ali morate povedati, da snemate?
 
 Da. Tudi tam, kjer zakon tega ne zahteva, snemanje brez opozorila poruši zaupanje v trenutku, ko oseba izve, in navadno izve.
-
-Zakoni se poleg tega razlikujejo bolj, kot ljudje mislijo. V ZDA zvezni zakon dovoljuje snemanje pogovora, v katerem sodelujete: 18 U.S.C. § 2511(2)(d) to dovoljuje, če ste stranka v pogovoru ali je ena od strank privolila, razen če se posnetek naredi zaradi storitve kaznivega dejanja ali civilnega delikta. Več zveznih držav pa zahteva soglasje vseh, med njimi Kalifornija, Florida, Illinois, Maryland, Massachusetts, Pensilvanija in Washington, kot navaja Justiin pregled vseh 50 zveznih držav. Druge države imajo svoja pravila, zakoni o varstvu podatkov, kot je GDPR, pa urejajo tudi, kaj s posnetkom počnete pozneje.
 
 Praktični odgovor je povsod enak: **povejte na začetku, povejte zakaj in ponudite, da ne boste snemali**. Zadošča en stavek: „Vas moti, če posnamem? Da lahko poslušam, namesto da tipkam.“
 

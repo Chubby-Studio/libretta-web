@@ -15,8 +15,6 @@ takeaways:
   - "Una trascrizione non sostituisce gli appunti. Serve a tornare al momento esatto in cui qualcosa è stato detto."
   - "Rivedi la nota lo stesso giorno e riducila a decisioni, compiti con un responsabile e domande aperte."
 faq:
-  - q: "È legale registrare una riunione?"
-    a: "Dipende dal paese e dall'uso che farai della registrazione. In ogni caso la cosa prudente è avvisare tutti i partecipanti prima di iniziare e registrare solo se sono d'accordo."
   - q: "Serve una connessione internet per trascrivere?"
     a: "No, se la trascrizione avviene sul dispositivo stesso. Libretta trascrive sul tuo iPhone, iPad o Mac, quindi l'audio non ne esce per diventare testo."
   - q: "Cosa faccio con una registrazione di un'ora?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: registrare una riunione
 # scope: global

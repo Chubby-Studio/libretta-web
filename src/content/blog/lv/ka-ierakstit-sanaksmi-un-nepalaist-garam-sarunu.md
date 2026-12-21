@@ -15,8 +15,6 @@ takeaways:
   - "Transkripcija neaizstāj piezīmes. Tā palīdz atgriezties tieši tajā brīdī, kad kaut kas tika pateikts."
   - "Pārskati piezīmi tajā pašā dienā un saīsini to līdz lēmumiem, uzdevumiem ar atbildīgo un atvērtiem jautājumiem."
 faq:
-  - q: "Vai sanāksmes ierakstīšana ir likumīga?"
-    a: "Tas atkarīgs no valsts un no tā, kam izmantosi ierakstu. Jebkurā gadījumā prātīgi ir brīdināt visus dalībniekus pirms sākuma un ierakstīt tikai tad, ja viņi piekrīt."
   - q: "Vai transkripcijai vajag internetu?"
     a: "Nē, ja transkripcija notiek pašā ierīcē. Libretta transkribē tavā iPhone, iPad vai Mac, tāpēc skaņa neatstāj ierīci, lai kļūtu par tekstu."
   - q: "Ko darīt ar stundu garu ierakstu?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: kā ierakstīt sanāksmi
 # scope: global

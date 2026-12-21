@@ -15,8 +15,6 @@ takeaways:
   - "Litterointi ei korvaa muistiinpanoja. Sen avulla palaat juuri siihen hetkeen, jolloin jotain sanottiin."
   - "Käy muistiinpano läpi samana päivänä ja tiivistä se päätöksiksi, vastuuhenkilöllisiksi tehtäviksi ja avoimiksi kysymyksiksi."
 faq:
-  - q: "Onko kokouksen nauhoittaminen laillista?"
-    a: "Se riippuu maasta ja siitä, mihin aiot nauhoitetta käyttää. Viisainta on joka tapauksessa kertoa kaikille osallistujille ennen alkua ja nauhoittaa vain, jos he suostuvat."
   - q: "Tarvitsenko internetyhteyden litterointiin?"
     a: "Et, kun litterointi tehdään itse laitteella. Libretta litteroi iPhonessa, iPadissa tai Macissa, joten ääni ei poistu laitteelta muuttuakseen tekstiksi."
   - q: "Mitä teen tunnin mittaiselle nauhoitteelle?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: kokouksen nauhoittaminen
 # scope: global

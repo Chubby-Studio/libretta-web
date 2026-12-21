@@ -17,7 +17,7 @@ Decidido por Patricia el 16 de diciembre de 2026: los artículos se publican sin
 
 ## Sin temas legales
 
-Decidido por Patricia el 21 de diciembre de 2026, y manda sobre la estrategia: no se escriben artículos sobre si algo es legal, consentimiento, normativa o demandas, en ningún país, porque nos pueden caer encima. Los huecos van a lo que más se busca según la investigación de palabras clave: TDAH, reuniones vistas desde la persona, emprendedores y dirección, estudio y los temas humanos. La escucha y las palabras clave no proponen candidatos legales. Lo ya publicado no se toca.
+Decidido por Patricia el 21 de diciembre de 2026, y manda sobre la estrategia: no se escriben artículos sobre si algo es legal, consentimiento, normativa o demandas, en ningún país, porque nos pueden caer encima. Los huecos van a lo que más se busca según la investigación de palabras clave: TDAH, reuniones vistas desde la persona, emprendedores y dirección, estudio y los temas humanos. La escucha y las palabras clave no proponen candidatos legales. Tampoco dentro de otro artículo: ni preguntas frecuentes, ni párrafos, ni fuentes, ni etiquetas sobre qué dice la ley; decir que avisas antes de grabar, por confianza, sí vale. Lo legal ya publicado se retiró el 21 de diciembre.
 
 ## Cómo viaja un artículo
 

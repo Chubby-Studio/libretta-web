@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: 木のテーブルを上から見た写真で、二人の手と前腕だけが写っている。一人はリングノートに書き込み、もう一人はコーヒーカップを持ち、二人の間には伏せたスマートフォンがあり、それだけが鮮やかなオレンジ色をしている（AI生成画像）。
 category: 会議
-tags: [iPhone, ボイスメモ, 文字起こし, 録音と法律]
+tags: [iPhone, ボイスメモ, 文字起こし]
 author: patricia
 translatedFrom: en
 takeaways:
   - iPhoneで対面の会議を録音するには、ボイスメモを開いて録音ボタンをタップし、iPhoneを画面を上にしてテーブルの中央、いちばん声の小さい人の近くに置きます。
   - 音声だけでなく言葉もほしいなら、メモアプリのメモの中で録音するか、ボイスメモの文字起こしを確認します。どちらもiPhone 12以降で、10ほどの言語で文字起こしができます。
-  - 始める前に、録音することとその理由を伝えましょう。一人の同意で足りる地域も多いものの、全員の同意が必要な地域もあり、尋ねるのは一言で済みます。
+  - 始める前に、録音することとその理由を伝えましょう。
 faq:
   - q: "ボイスメモは会議を文字起こしできますか？"
     a: はい。iPhone 12以降で、英語、スペイン語、フランス語、ドイツ語、イタリア語、ポルトガル語、日本語、韓国語、中国語などの対応言語なら可能です。録音中に文字起こしを追い、あとでコピーできます。
-  - q: "誰にも言わずにiPhoneで会議を録音してもいいですか？"
-    a: どこにいるかによります。アメリカの連邦法では、自分が会話に参加していれば認められますが、カリフォルニア、フロリダ、イリノイ、ペンシルベニア、ワシントンなど、全員の同意を求める州もあります。アメリカ以外ではまたルールが変わります。先に尋ねるのが安全な習慣です。
   - q: "会議を録音するとき、iPhoneはどこに置けばいいですか？"
     a: テーブルの中央に、画面を上にして、カップやノートパソコン、うなる音を出すものから離して置きます。声の小さい人がいれば、その人のほうに少し寄せてください。
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: iphone 会議 録音
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 iPhoneで対面の会議を録音するには、**ボイスメモを開いて録音ボタンをタップし、iPhoneを画面を上にしてテーブルの中央に置く**だけです。アプリに必要なのはそれだけ。あとで録音を役立つものにするのは、その周りのことです。iPhoneをどこに置くか、文字起こしもあるか、そして録音していると声に出して伝えるかどうか。
@@ -82,8 +76,6 @@ Appleによれば、メモの音声文字起こしはiPhone 12以降で、10ほ�
 ## 録音していることを伝える必要はある？
 
 あります。法律で求められていない場所でも、黙って録音すれば、相手が知った瞬間に信頼が崩れます。そして、たいていは知られます。
-
-法律も、思っている以上に場所によって違います。アメリカでは、連邦法により自分が参加している会話は録音できます。18 U.S.C. § 2511(2)(d)は、自分が会話の当事者であるか当事者の一人が同意している場合に録音を認めています。ただし、犯罪や不法行為のための録音は除かれます。一方で、Justiaの50州調査によると、カリフォルニア、フロリダ、イリノイ、メリーランド、マサチューセッツ、ペンシルベニア、ワシントンなど、全員の同意を求める州もあります。ほかの国にはそれぞれのルールがあり、GDPRのようなデータ保護法は、録音をあとでどう扱うかも規制しています。
 
 実際の答えはどこでも同じです。**最初に伝え、理由を言い、録音しない選択肢も示す**こと。一言で足ります。「録音してもいいですか？ 入力する代わりに、話をちゃんと聞きたいので」
 

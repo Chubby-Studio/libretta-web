@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dua orang di meja kayu dilihat dari atas, hanya tangan dan lengan bawah mereka; seorang menulis dalam buku nota berpilin, seorang lagi memegang cawan kopi, dan di antara mereka ada telefon yang diletakkan menelungkup, satu-satunya benda berwarna jingga terang (imej dijana AI).
 category: Mesyuarat
-tags: [iPhone, Memo Suara, Transkripsi, Undang-undang rakaman]
+tags: [iPhone, Memo Suara, Transkripsi]
 author: patricia
 translatedFrom: en
 takeaways:
   - Untuk merakam mesyuarat bersemuka di iPhone, buka Memo Suara, ketik Rakam dan letakkan telefon dengan skrin menghadap ke atas di tengah meja, lebih dekat dengan orang yang bercakap paling perlahan.
   - Jika anda mahukan perkataannya dan bukan sekadar bunyi, rakam di dalam nota dalam app Nota atau lihat transkripsi dalam Memo Suara. Kedua-duanya mentranskripsi pada iPhone 12 atau lebih baharu, dalam kira-kira sepuluh bahasa.
-  - Beritahu bahawa anda sedang merakam sebelum bermula, dan sebabnya. Di banyak tempat, persetujuan seorang sudah memadai, tetapi di tempat lain semua orang perlu bersetuju, dan bertanya hanya memerlukan satu ayat.
+  - Beritahu bahawa anda sedang merakam sebelum bermula, dan sebabnya.
 faq:
   - q: "Adakah Memo Suara mentranskripsi mesyuarat?"
     a: Ya, pada iPhone 12 atau lebih baharu dan dalam bahasa yang disokong seperti Inggeris, Sepanyol, Perancis, Jerman, Itali, Portugis, Jepun, Korea dan Cina. Anda boleh mengikuti transkripsi semasa merakam dan menyalinnya kemudian.
-  - q: "Adakah sah merakam mesyuarat dengan iPhone tanpa memberitahu sesiapa?"
-    a: Bergantung pada tempat anda berada. Undang-undang persekutuan Amerika Syarikat membenarkannya jika anda menyertai perbualan itu, tetapi beberapa negeri, termasuk California, Florida, Illinois, Pennsylvania dan Washington, memerlukan persetujuan semua orang. Di luar Amerika Syarikat peraturannya berbeza lagi. Tabiat yang selamat ialah bertanya dahulu.
   - q: "Di mana patut saya letakkan iPhone untuk merakam mesyuarat?"
     a: Di tengah meja, skrin menghadap ke atas dan jauh daripada cawan, komputer riba dan apa-apa sahaja yang berdengung. Jika ada yang bercakap perlahan, alihkan telefon sedikit lebih dekat kepadanya.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: cara rakam mesyuarat di iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Untuk merakam mesyuarat bersemuka di iPhone, **buka Memo Suara, ketik Rakam dan biarkan telefon dengan skrin menghadap ke atas di tengah meja**. Itu sahaja yang diperlukan oleh app. Apa yang menjadikan rakaman berguna kemudian ialah segala-galanya di sekelilingnya: di mana telefon diletakkan, sama ada anda juga mendapat transkripsi, dan sama ada anda menyebut dengan jelas bahawa anda sedang merakam.
@@ -82,8 +76,6 @@ Jika mesyuarat diadakan di bilik besar atau ada yang duduk di hujung meja panjan
 ## Perlukah anda memberitahu bahawa anda sedang merakam?
 
 Perlu. Walaupun di tempat yang undang-undangnya tidak mewajibkan, merakam seseorang tanpa memberitahunya merosakkan kepercayaan sebaik sahaja dia tahu, dan biasanya dia akan tahu.
-
-Undang-undangnya juga lebih berbeza daripada yang disangka. Di Amerika Syarikat, undang-undang persekutuan membenarkan anda merakam perbualan yang anda sertai: 18 U.S.C. § 2511(2)(d) membenarkannya apabila anda salah satu pihak atau salah satu pihak telah bersetuju, kecuali jika rakaman dibuat untuk melakukan jenayah atau tort. Tetapi beberapa negeri memerlukan persetujuan semua orang, antaranya California, Florida, Illinois, Maryland, Massachusetts, Pennsylvania dan Washington, menurut tinjauan 50 negeri oleh Justia. Negara lain mempunyai peraturan sendiri, dan undang-undang perlindungan data seperti GDPR juga mengawal apa yang anda lakukan dengan rakaman itu kemudian.
 
 Jawapan praktikalnya sama di mana-mana: **beritahu pada permulaan, nyatakan sebabnya dan tawarkan untuk tidak merakam**. Satu ayat sudah memadai: "Boleh saya rakam? Supaya saya boleh mendengar dan tidak sibuk menaip."
 

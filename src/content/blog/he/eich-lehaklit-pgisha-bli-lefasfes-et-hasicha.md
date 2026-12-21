@@ -15,8 +15,6 @@ takeaways:
   - "תמלול לא מחליף רשימות. הוא מאפשר לחזור בדיוק לרגע שבו משהו נאמר."
   - "עברו על הרשומה באותו יום וצמצמו אותה להחלטות, למשימות עם אחראי ולשאלות פתוחות."
 faq:
-  - q: "האם מותר להקליט פגישה?"
-    a: "זה תלוי במדינה ובמטרה שלשמה תשתמשו בהקלטה. בכל מקרה, הדבר הנבון הוא לעדכן את כל המשתתפים לפני שמתחילים ולהקליט רק אם הם מסכימים."
   - q: "האם צריך אינטרנט כדי לתמלל?"
     a: "לא, כשהתמלול נעשה במכשיר עצמו. Libretta מתמללת ב-iPhone, ב-iPad או ב-Mac שלכם, כך שהשמע לא יוצא מהמכשיר כדי להפוך לטקסט."
   - q: "מה עושים עם הקלטה של שעה?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: איך להקליט פגישה
 # scope: global

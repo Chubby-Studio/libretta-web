@@ -15,8 +15,6 @@ takeaways:
   - "Ein Transkript ersetzt keine Notizen. Es bringt dich zu dem genauen Moment zurück, in dem etwas gesagt wurde."
   - "Geh die Notiz noch am selben Tag durch und verdichte sie auf Entscheidungen, Aufgaben mit Verantwortlichen und offene Fragen."
 faq:
-  - q: "Darf man ein Meeting aufnehmen?"
-    a: "Das hängt vom Land ab und davon, wofür du die Aufnahme nutzen willst. Klug ist es in jedem Fall, alle Teilnehmenden vor Beginn zu informieren und nur aufzunehmen, wenn sie einverstanden sind."
   - q: "Brauche ich zum Transkribieren eine Internetverbindung?"
     a: "Nicht, wenn die Transkription auf dem Gerät selbst passiert. Libretta transkribiert auf deinem iPhone, iPad oder Mac, das Audio verlässt es also nicht, um zu Text zu werden."
   - q: "Was mache ich mit einer einstündigen Aufnahme?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: meeting aufnehmen
 # scope: global

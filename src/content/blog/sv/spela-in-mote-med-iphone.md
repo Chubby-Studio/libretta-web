@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Två personer vid ett träbord sett ovanifrån, bara händer och underarmar syns; den ena skriver i ett spiralblock, den andra håller en kaffekopp, och mellan dem ligger en telefon med skärmen nedåt, det enda i klar orange (AI-genererad bild).
 category: Möten
-tags: [iPhone, Röstmemon, Transkribering, Lagar om inspelning]
+tags: [iPhone, Röstmemon, Transkribering]
 author: patricia
 translatedFrom: en
 takeaways:
   - För att spela in ett fysiskt möte med iPhone öppnar du Röstmemon, trycker på Spela in och lägger telefonen med skärmen uppåt mitt på bordet, närmast den som pratar tystast.
   - Om du vill ha orden och inte bara ljudet, spela in i en anteckning i appen Anteckningar eller titta på transkriptionen i Röstmemon. Båda transkriberar på iPhone 12 eller senare, på ett tiotal språk.
-  - Säg att du spelar in innan du börjar, och varför. På många ställen räcker det att en person samtycker, men på andra måste alla gå med på det, och att fråga kostar en mening.
+  - Säg att du spelar in innan du börjar, och varför.
 faq:
   - q: "Transkriberar Röstmemon möten?"
     a: Ja, på iPhone 12 eller senare och på språk som stöds, till exempel engelska, spanska, franska, tyska, italienska, portugisiska, japanska, koreanska och kinesiska. Du kan följa transkriptionen medan du spelar in och kopiera den efteråt.
-  - q: "Är det lagligt att spela in ett möte med iPhone utan att säga det?"
-    a: Det beror på var du är. Den amerikanska federala lagen tillåter det om du själv deltar i samtalet, men flera delstater, bland dem Kalifornien, Florida, Illinois, Pennsylvania och Washington, kräver allas samtycke. Utanför USA gäller andra regler igen. Den säkra vanan är att fråga först.
   - q: "Var ska jag lägga iPhone när jag spelar in ett möte?"
     a: Mitt på bordet, med skärmen uppåt och en bit från koppar, datorer och allt som surrar. Om någon pratar tyst, flytta den lite närmare den personen.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: spela in möte iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 För att spela in ett fysiskt möte med iPhone **öppnar du Röstmemon, trycker på Spela in och låter telefonen ligga med skärmen uppåt mitt på bordet**. Mer behöver appen inte. Det som gör inspelningen användbar efteråt är allt runt omkring: var telefonen ligger, om du också får en transkription och att du säger högt att du spelar in.
@@ -82,8 +76,6 @@ Om mötet är i ett stort rum eller någon sitter längst bort vid ett långt bo
 ## Måste man säga att man spelar in?
 
 Ja. Även där lagen inte kräver det bryter en hemlig inspelning förtroendet i samma stund som den andra får veta det, och det brukar den.
-
-Lagarna skiljer sig också mer än många tror. I USA får du enligt federal lag spela in ett samtal som du själv deltar i: 18 U.S.C. § 2511(2)(d) tillåter det när du är part eller en av parterna har samtyckt, om inte inspelningen görs för att begå ett brott eller en skadegörande handling. Men flera delstater kräver allas samtycke, bland dem Kalifornien, Florida, Illinois, Maryland, Massachusetts, Pennsylvania och Washington, enligt Justias genomgång av alla 50 delstater. Andra länder har egna regler, och dataskyddslagar som GDPR styr dessutom vad du gör med inspelningen efteråt.
 
 Det praktiska svaret är detsamma överallt: **säg det i början, säg varför och erbjud dig att låta bli att spela in**. En mening räcker: ”Är det okej om jag spelar in det här? Då kan jag lyssna i stället för att skriva.”
 

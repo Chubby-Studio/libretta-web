@@ -15,8 +15,6 @@ takeaways:
   - "Een transcriptie vervangt je aantekeningen niet. Ze brengt je terug naar het precieze moment waarop iets gezegd werd."
   - "Neem de notitie nog dezelfde dag door en breng haar terug tot besluiten, taken met een eigenaar en open vragen."
 faq:
-  - q: "Mag je een vergadering opnemen?"
-    a: "Dat hangt af van het land en van waarvoor je de opname gebruikt. Verstandig is in elk geval om alle deelnemers vooraf te laten weten dat je opneemt en alleen op te nemen als ze akkoord zijn."
   - q: "Heb ik internet nodig om te transcriberen?"
     a: "Niet als de transcriptie op het apparaat zelf gebeurt. Libretta transcribeert op je iPhone, iPad of Mac, dus de audio verlaat het apparaat niet om tekst te worden."
   - q: "Wat doe ik met een opname van een uur?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: vergadering opnemen
 # scope: global

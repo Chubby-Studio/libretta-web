@@ -15,8 +15,6 @@ takeaways:
   - "Döküm notların yerini tutmaz. Bir şeyin söylendiği ana tam olarak geri dönmeni sağlar."
   - "Notu aynı gün gözden geçir; kararlara, sorumlusu belli görevlere ve açık sorulara indir."
 faq:
-  - q: "Bir toplantıyı kaydetmek yasal mı?"
-    a: "Ülkeye ve kaydı ne için kullanacağına bağlı. Her durumda akıllıca olan, başlamadan önce tüm katılımcılara haber vermek ve yalnızca kabul ederlerse kaydetmektir."
   - q: "Döküm için internet bağlantısı gerekir mi?"
     a: "Döküm doğrudan cihazda yapılıyorsa hayır. Libretta iPhone, iPad veya Mac'inde döküm yapar, yani ses metne dönüşmek için cihazdan çıkmaz."
   - q: "Bir saatlik kayıtla ne yapmalıyım?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: toplantı kaydetme
 # scope: global

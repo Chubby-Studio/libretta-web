@@ -15,8 +15,6 @@ takeaways:
   - "Prepis nenahrádza poznámky. Slúži na to, aby ste sa vrátili presne k okamihu, keď niečo odznelo."
   - "Prejdite si poznámku ešte v ten deň a zhustite ju na rozhodnutia, úlohy so zodpovednou osobou a otvorené otázky."
 faq:
-  - q: "Je legálne nahrávať stretnutie?"
-    a: "Závisí to od krajiny a od toho, na čo nahrávku použijete. Rozumné je v každom prípade upozorniť všetkých účastníkov pred začiatkom a nahrávať len vtedy, ak súhlasia."
   - q: "Potrebujem na prepis internet?"
     a: "Nie, ak prepis prebieha priamo v zariadení. Libretta prepisuje vo vašom iPhone, iPade alebo Macu, takže zvuk ho kvôli premene na text neopúšťa."
   - q: "Čo s hodinovou nahrávkou?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: ako nahrať stretnutie
 # scope: global

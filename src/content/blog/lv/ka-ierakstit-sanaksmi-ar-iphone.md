@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Divi cilvēki pie koka galda, skatoties no augšas, redzamas tikai rokas un apakšdelmi; viens raksta burtnīcā ar spirāli, otrs tur kafijas tasi, un starp viņiem guļ telefons ar ekrānu uz leju, vienīgais spilgti oranžais priekšmets (MI ģenerēts attēls).
 category: Sanāksmes
-tags: [iPhone, Balss piezīmes, Transkripcija, Ierakstīšanas likumi]
+tags: [iPhone, Balss piezīmes, Transkripcija]
 author: patricia
 translatedFrom: en
 takeaways:
   - Lai ierakstītu klātienes sanāksmi ar iPhone, atveriet Balss piezīmes, pieskarieties Ierakstīt un nolieciet telefonu ar ekrānu uz augšu galda vidū, tuvāk tam, kurš runā visklusāk.
   - Ja vēlaties vārdus, nevis tikai skaņu, ierakstiet piezīmē lietotnē Piezīmes vai apskatiet transkripciju Balss piezīmēs. Abas transkribē iPhone 12 vai jaunākā, aptuveni desmit valodās.
-  - Pirms sākat, pasakiet, ka ierakstāt, un kāpēc. Daudzviet pietiek ar viena cilvēka piekrišanu, bet citur jāpiekrīt visiem, un pajautāt maksā vienu teikumu.
+  - Pirms sākat, pasakiet, ka ierakstāt, un kāpēc.
 faq:
   - q: "Vai Balss piezīmes transkribē sanāksmes?"
     a: Jā, iPhone 12 vai jaunākā un atbalstītās valodās, piemēram, angļu, spāņu, franču, vācu, itāļu, portugāļu, japāņu, korejiešu un ķīniešu. Transkripciju varat sekot ierakstīšanas laikā un nokopēt vēlāk.
-  - q: "Vai ir likumīgi ierakstīt sanāksmi ar iPhone, nevienam nepasakot?"
-    a: Tas atkarīgs no tā, kur atrodaties. ASV federālais likums to atļauj, ja piedalāties sarunā, bet vairāki štati, tostarp Kalifornija, Florida, Ilinoisa, Pensilvānija un Vašingtona, prasa visu piekrišanu. Ārpus ASV noteikumi atkal ir citi. Drošs ieradums ir pajautāt iepriekš.
   - q: "Kur nolikt iPhone, ierakstot sanāksmi?"
     a: Galda vidū, ar ekrānu uz augšu un tālāk no tasēm, klēpjdatoriem un visa, kas dūc. Ja kāds runā klusi, pabīdiet telefonu nedaudz tuvāk šim cilvēkam.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: kā ierakstīt sanāksmi ar iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Lai ierakstītu klātienes sanāksmi ar iPhone, **atveriet Balss piezīmes, pieskarieties Ierakstīt un atstājiet telefonu ar ekrānu uz augšu galda vidū**. Tas ir viss, kas lietotnei vajadzīgs. Ierakstu vēlāk noderīgu padara viss, kas ap to: kur atrodas telefons, vai jums ir arī transkripcija un vai skaļi pateicāt, ka ierakstāt.
@@ -82,8 +76,6 @@ Ja sanāksme notiek lielā zālē vai kāds sēž garā galda otrā galā, ārē
 ## Vai jāpasaka, ka ierakstāt?
 
 Jā. Pat tur, kur likums to neprasa, ierakstīt kādu, nepasakot, sagrauj uzticēšanos brīdī, kad cilvēks to uzzina, un parasti viņš uzzina.
-
-Turklāt likumi atšķiras vairāk, nekā cilvēki domā. ASV federālais likums ļauj ierakstīt sarunu, kurā piedalāties: 18 U.S.C. § 2511(2)(d) to atļauj, ja esat sarunas puse vai viena no pusēm ir piekritusi, ja vien ieraksts netiek veikts, lai izdarītu noziegumu vai civiltiesisku deliktu. Taču vairāki štati prasa visu piekrišanu, starp tiem Kalifornija, Florida, Ilinoisa, Merilenda, Masačūsetsa, Pensilvānija un Vašingtona, liecina Justia pārskats par visiem 50 štatiem. Citām valstīm ir savi noteikumi, un datu aizsardzības likumi, piemēram, VDAR, regulē arī to, ko ar ierakstu darāt pēc tam.
 
 Praktiskā atbilde visur ir viena: **pasakiet to sākumā, pasakiet kāpēc un piedāvājiet neierakstīt**. Pietiek ar vienu teikumu: “Vai drīkstu ierakstīt? Lai varu klausīties, nevis rakstīt.”
 

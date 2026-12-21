@@ -15,8 +15,6 @@ takeaways:
   - "Bản chép lời không thay thế được ghi chú. Nó giúp bạn quay lại đúng khoảnh khắc một điều được nói ra."
   - "Xem lại ghi chú ngay trong ngày và rút gọn thành các quyết định, việc cần làm có người phụ trách và câu hỏi còn bỏ ngỏ."
 faq:
-  - q: "Ghi âm cuộc họp có hợp pháp không?"
-    a: "Điều đó tùy vào quốc gia và vào việc bạn dùng bản ghi để làm gì. Dù thế nào, cách thận trọng là báo cho tất cả người tham dự trước khi bắt đầu và chỉ ghi âm nếu họ đồng ý."
   - q: "Có cần internet để chép lời không?"
     a: "Không, khi việc chép lời diễn ra ngay trên thiết bị. Libretta chép lời trên iPhone, iPad hoặc Mac của bạn, nên âm thanh không rời khỏi thiết bị để trở thành văn bản."
   - q: "Làm gì với một bản ghi âm dài một giờ?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: cách ghi âm cuộc họp
 # scope: global

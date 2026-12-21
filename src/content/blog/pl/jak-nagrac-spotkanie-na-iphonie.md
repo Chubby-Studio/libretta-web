@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dwie osoby przy drewnianym stole widziane z góry, tylko dłonie i przedramiona; jedna pisze w kołonotatniku, druga trzyma filiżankę kawy, a między nimi leży telefon ekranem w dół, jedyna rzecz w intensywnym pomarańczowym kolorze (obraz wygenerowany przez AI).
 category: Spotkania
-tags: [iPhone, Dyktafon, Transkrypcja, Prawo nagrywania]
+tags: [iPhone, Dyktafon, Transkrypcja]
 author: patricia
 translatedFrom: en
 takeaways:
   - Aby nagrać spotkanie na żywo iPhonem, otwórz Dyktafon, stuknij Nagrywaj i połóż telefon ekranem do góry na środku stołu, bliżej osoby, która mówi najciszej.
   - Jeśli chcesz mieć słowa, a nie tylko dźwięk, nagrywaj w notatce w aplikacji Notatki albo sprawdź transkrypcję w Dyktafonie. Obie robią transkrypcję na iPhonie 12 lub nowszym, w około dziesięciu językach.
-  - Zanim zaczniesz, powiedz, że nagrywasz, i po co. W wielu miejscach wystarczy zgoda jednej osoby, ale gdzie indziej muszą się zgodzić wszyscy, a zapytanie kosztuje jedno zdanie.
+  - Zanim zaczniesz, powiedz, że nagrywasz, i po co.
 faq:
   - q: "Czy Dyktafon robi transkrypcję spotkań?"
     a: Tak, na iPhonie 12 lub nowszym i w obsługiwanych językach, takich jak angielski, hiszpański, francuski, niemiecki, włoski, portugalski, japoński, koreański i chiński. Możesz śledzić transkrypcję podczas nagrywania i skopiować ją później.
-  - q: "Czy można legalnie nagrać spotkanie iPhonem, nikomu nie mówiąc?"
-    a: To zależy od miejsca. Prawo federalne USA na to pozwala, jeśli bierzesz udział w rozmowie, ale kilka stanów, w tym Kalifornia, Floryda, Illinois, Pensylwania i Waszyngton, wymaga zgody wszystkich. Poza USA zasady znów są inne. Bezpieczny nawyk to zapytać wcześniej.
   - q: "Gdzie położyć iPhone'a, żeby nagrać spotkanie?"
     a: Na środku stołu, ekranem do góry, z dala od kubków, laptopów i wszystkiego, co buczy. Jeśli ktoś mówi cicho, przesuń telefon trochę w jego stronę.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: jak nagrać spotkanie na iphonie
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Aby nagrać spotkanie na żywo iPhonem, **otwórz Dyktafon, stuknij Nagrywaj i zostaw telefon ekranem do góry na środku stołu**. Tyle wystarczy aplikacji. To, czy nagranie przyda się później, zależy od wszystkiego dookoła: gdzie leży telefon, czy masz też transkrypcję i czy powiedziałeś na głos, że nagrywasz.
@@ -82,8 +76,6 @@ Jeśli spotkanie odbywa się w dużej sali albo ktoś siedzi na drugim końcu d�
 ## Czy trzeba mówić, że nagrywasz?
 
 Tak. Nawet tam, gdzie prawo tego nie wymaga, nagrywanie kogoś bez uprzedzenia niszczy zaufanie w chwili, gdy się o tym dowie, a zwykle się dowiaduje.
-
-Prawo różni się też bardziej, niż się wydaje. W USA prawo federalne pozwala nagrywać rozmowę, w której uczestniczysz: 18 U.S.C. § 2511(2)(d) zezwala na to, gdy jesteś stroną rozmowy lub jedna ze stron wyraziła zgodę, chyba że nagranie służy popełnieniu przestępstwa lub czynu niedozwolonego. Ale kilka stanów wymaga zgody wszystkich, wśród nich Kalifornia, Floryda, Illinois, Maryland, Massachusetts, Pensylwania i Waszyngton, według zestawienia 50 stanów w serwisie Justia. Inne kraje mają własne zasady, a przepisy o ochronie danych, takie jak RODO, regulują też to, co robisz z nagraniem później.
 
 Praktyczna odpowiedź jest wszędzie taka sama: **powiedz to na początku, powiedz po co i zaproponuj, że nie będziesz nagrywać**. Wystarczy jedno zdanie: „Nie masz nic przeciwko, żebym to nagrał? Wtedy mogę słuchać zamiast pisać”.
 

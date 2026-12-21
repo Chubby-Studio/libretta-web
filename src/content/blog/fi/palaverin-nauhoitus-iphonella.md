@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Kaksi ihmistä puupöydän ääressä ylhäältä kuvattuna, vain kädet ja kyynärvarret näkyvät; toinen kirjoittaa kierrevihkoon, toinen pitelee kahvikuppia, ja heidän välissään on puhelin näyttö alaspäin, ainoa kirkkaan oranssi esine (tekoälyn luoma kuva).
 category: Kokoukset
-tags: [iPhone, Äänimuistiot, Litterointi, Tallentamisen lait]
+tags: [iPhone, Äänimuistiot, Litterointi]
 author: patricia
 translatedFrom: en
 takeaways:
   - Kun haluat nauhoittaa kasvokkaisen palaverin iPhonella, avaa Äänimuistiot, napauta Tallenna ja aseta puhelin näyttö ylöspäin keskelle pöytää, lähemmäs sitä, joka puhuu hiljaisimmin.
   - Jos haluat sanat etkä pelkkää ääntä, nauhoita Muistiinpanot-apin muistiinpanon sisällä tai katso litterointi Äänimuistioista. Molemmat litteroivat iPhone 12:lla ja uudemmilla noin kymmenellä kielellä.
-  - Kerro ennen aloittamista, että nauhoitat, ja miksi. Monessa paikassa yhden ihmisen suostumus riittää, mutta toisaalla kaikkien on suostuttava, ja kysyminen vie yhden lauseen.
+  - Kerro ennen aloittamista, että nauhoitat, ja miksi.
 faq:
   - q: "Litteroiko Äänimuistiot palaverit?"
     a: Kyllä, iPhone 12:lla ja uudemmilla sekä tuetuilla kielillä, kuten englanniksi, espanjaksi, ranskaksi, saksaksi, italiaksi, portugaliksi, japaniksi, koreaksi ja kiinaksi. Voit seurata litterointia nauhoituksen aikana ja kopioida sen jälkikäteen.
-  - q: "Saako palaverin nauhoittaa iPhonella kertomatta siitä kenellekään?"
-    a: Se riippuu siitä, missä olet. Yhdysvaltain liittovaltion laki sallii sen, jos osallistut keskusteluun itse, mutta useat osavaltiot, kuten Kalifornia, Florida, Illinois, Pennsylvania ja Washington, vaativat kaikkien suostumuksen. Yhdysvaltain ulkopuolella säännöt ovat taas toiset. Turvallinen tapa on kysyä ensin.
   - q: "Mihin iPhone kannattaa laittaa, kun nauhoitan palaveria?"
     a: Keskelle pöytää, näyttö ylöspäin ja kauas kupeista, läppäreistä ja kaikesta, mikä hurisee. Jos joku puhuu hiljaa, siirrä puhelinta vähän häntä kohti.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: palaverin nauhoitus iphonella
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Kun haluat nauhoittaa kasvokkaisen palaverin iPhonella, **avaa Äänimuistiot, napauta Tallenna ja jätä puhelin näyttö ylöspäin keskelle pöytää**. Muuta sovellus ei tarvitse. Nauhoituksesta tekee myöhemmin hyödyllisen kaikki sen ympärillä: missä puhelin on, saatko myös litteroinnin ja sanotko ääneen, että nauhoitat.
@@ -82,8 +76,6 @@ Jos palaveri on isossa huoneessa tai joku istuu pitkän pöydän toisessa pääs
 ## Pitääkö kertoa, että nauhoittaa?
 
 Pitää. Vaikka laki ei sitä vaatisi, salainen nauhoitus rikkoo luottamuksen sillä hetkellä, kun toinen saa tietää siitä, ja yleensä hän saa.
-
-Lait myös vaihtelevat enemmän kuin luullaan. Yhdysvalloissa liittovaltion laki sallii nauhoittaa keskustelun, johon itse osallistut: 18 U.S.C. § 2511(2)(d) sallii sen, kun olet keskustelun osapuoli tai joku osapuolista on antanut suostumuksensa, ellei nauhoitusta tehdä rikoksen tai vahingonkorvausvelvollisuuden synnyttävän teon tekemiseksi. Useat osavaltiot kuitenkin vaativat kaikkien suostumuksen, muun muassa Kalifornia, Florida, Illinois, Maryland, Massachusetts, Pennsylvania ja Washington, Justian kaikkia 50 osavaltiota koskevan katsauksen mukaan. Muilla mailla on omat sääntönsä, ja tietosuojalait, kuten GDPR, säätelevät lisäksi sitä, mitä nauhoitteella teet jälkikäteen.
 
 Käytännön vastaus on kaikkialla sama: **kerro se alussa, kerro miksi ja tarjoudu olemaan nauhoittamatta**. Yksi lause riittää: ”Haittaako, jos nauhoitan tämän? Niin voin kuunnella sen sijaan, että kirjoitan.”
 

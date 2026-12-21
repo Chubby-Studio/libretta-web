@@ -15,8 +15,6 @@ takeaways:
   - "文字起こしはメモの代わりにはなりません。誰かがそれを言った瞬間に正確に戻れるようにするものです。"
   - "その日のうちにメモを見直し、決定事項、担当者のついたタスク、未解決の質問にまとめます。"
 faq:
-  - q: "会議を録音するのは合法ですか？"
-    a: "国や録音の使い道によって異なります。いずれにしても、始める前に全員に伝え、同意を得られた場合だけ録音するのが賢明です。"
   - q: "文字起こしにインターネット接続は必要ですか？"
     a: "文字起こしがデバイス上で行われるなら必要ありません。Libretta は iPhone、iPad、Mac の中で文字起こしするので、音声が文字になるために外へ出ることはありません。"
   - q: "1時間の録音はどうすればいいですか？"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: 会議 録音
 # scope: global

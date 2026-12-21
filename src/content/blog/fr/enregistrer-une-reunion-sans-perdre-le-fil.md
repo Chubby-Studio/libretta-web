@@ -15,8 +15,6 @@ takeaways:
   - "Une transcription ne remplace pas les notes. Elle permet de revenir au moment exact où quelque chose a été dit."
   - "Relisez la note le jour même et réduisez-la à des décisions, des tâches avec un responsable et des questions ouvertes."
 faq:
-  - q: "Est-il légal d'enregistrer une réunion ?"
-    a: "Cela dépend du pays et de l'usage que vous ferez de l'enregistrement. Dans tous les cas, le plus prudent est de prévenir tous les participants avant de commencer et de n'enregistrer que s'ils sont d'accord."
   - q: "Faut-il une connexion internet pour transcrire ?"
     a: "Pas quand la transcription se fait sur l'appareil lui-même. Libretta transcrit sur votre iPhone, iPad ou Mac, donc l'audio n'en sort pas pour devenir du texte."
   - q: "Que faire d'un enregistrement d'une heure ?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: enregistrer une réunion
 # scope: global

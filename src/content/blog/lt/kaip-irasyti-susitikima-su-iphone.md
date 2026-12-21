@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Du žmonės prie medinio stalo iš viršaus, matyti tik jų rankos ir dilbiai; vienas rašo į sąsiuvinį su spirale, kitas laiko kavos puodelį, o tarp jų guli telefonas ekranu žemyn, vienintelis ryškiai oranžinis daiktas (DI sukurtas vaizdas).
 category: Susitikimai
-tags: [iPhone, Diktofonas, Transkripcija, Įrašymo įstatymai]
+tags: [iPhone, Diktofonas, Transkripcija]
 author: patricia
 translatedFrom: en
 takeaways:
   - Norėdami įrašyti gyvą susitikimą su iPhone, atidarykite Diktofoną, bakstelėkite Įrašyti ir padėkite telefoną ekranu aukštyn stalo viduryje, arčiau to, kuris kalba tyliausiai.
   - Jei norite žodžių, o ne tik garso, įrašinėkite pastaboje programėlėje Pastabos arba peržiūrėkite transkripciją Diktofone. Abi programėlės transkribuoja iPhone 12 ar naujesniame, maždaug dešimčia kalbų.
-  - Prieš pradėdami pasakykite, kad įrašote, ir kodėl. Daug kur pakanka vieno žmogaus sutikimo, bet kitur sutikti turi visi, o paklausti kainuoja vieną sakinį.
+  - Prieš pradėdami pasakykite, kad įrašote, ir kodėl.
 faq:
   - q: "Ar Diktofonas transkribuoja susitikimus?"
     a: Taip, iPhone 12 ar naujesniame ir palaikomomis kalbomis, pavyzdžiui, anglų, ispanų, prancūzų, vokiečių, italų, portugalų, japonų, korėjiečių ir kinų. Transkripciją galite sekti įrašydami ir nukopijuoti vėliau.
-  - q: "Ar teisėta įrašyti susitikimą su iPhone niekam nepasakius?"
-    a: Priklauso nuo to, kur esate. JAV federalinė teisė tai leidžia, jei dalyvaujate pokalbyje, bet kelios valstijos, tarp jų Kalifornija, Florida, Ilinojus, Pensilvanija ir Vašingtonas, reikalauja visų sutikimo. Už JAV ribų taisyklės vėl kitokios. Saugus įprotis yra paklausti iš anksto.
   - q: "Kur padėti iPhone įrašant susitikimą?"
     a: Stalo viduryje, ekranu aukštyn ir toliau nuo puodelių, nešiojamųjų kompiuterių ir visko, kas zyzia. Jei kas nors kalba tyliai, pastumkite telefoną šiek tiek arčiau to žmogaus.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: kaip įrašyti susitikimą su iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Norėdami įrašyti gyvą susitikimą su iPhone, **atidarykite Diktofoną, bakstelėkite Įrašyti ir palikite telefoną ekranu aukštyn stalo viduryje**. Daugiau programėlei nieko nereikia. Įrašą vėliau naudingą padaro viskas aplink jį: kur guli telefonas, ar turite ir transkripciją ir ar garsiai pasakėte, kad įrašote.
@@ -82,8 +76,6 @@ Jei susitikimas vyksta didelėje salėje arba kas nors sėdi kitame ilgo stalo g
 ## Ar reikia pasakyti, kad įrašote?
 
 Taip. Net ten, kur įstatymas to nereikalauja, įrašinėti ką nors nepasakius sugriauna pasitikėjimą tą akimirką, kai žmogus sužino, o paprastai jis sužino.
-
-Be to, įstatymai skiriasi labiau, nei žmonės mano. JAV federalinė teisė leidžia įrašyti pokalbį, kuriame dalyvaujate: 18 U.S.C. § 2511(2)(d) tai leidžia, kai esate pokalbio šalis arba viena iš šalių sutiko, nebent įrašas daromas nusikaltimui ar civiliniam deliktui padaryti. Tačiau kelios valstijos reikalauja visų sutikimo, tarp jų Kalifornija, Florida, Ilinojus, Merilandas, Masačusetsas, Pensilvanija ir Vašingtonas, kaip nurodo „Justia“ visų 50 valstijų apžvalga. Kitos šalys turi savo taisykles, o duomenų apsaugos įstatymai, tokie kaip BDAR, dar reglamentuoja, ką su įrašu darote vėliau.
 
 Praktinis atsakymas visur tas pats: **pasakykite pradžioje, pasakykite kodėl ir pasiūlykite neįrašyti**. Pakanka vieno sakinio: „Ar galiu įrašyti? Kad galėčiau klausytis, o ne rašyti.“
 

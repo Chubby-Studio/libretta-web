@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: 위에서 내려다본 나무 테이블에 두 사람의 손과 팔뚝만 보인다. 한 사람은 스프링 노트에 글을 쓰고, 다른 사람은 커피잔을 들고 있으며, 둘 사이에 화면이 아래로 향한 휴대폰이 놓여 있는데 그것만 선명한 주황색이다 (AI 생성 이미지).
 category: 회의
-tags: [iPhone, 음성 메모, 텍스트 변환, 녹음 법규]
+tags: [iPhone, 음성 메모, 텍스트 변환]
 author: patricia
 translatedFrom: en
 takeaways:
   - 아이폰으로 대면 회의를 녹음하려면 음성 메모를 열고 녹음을 탭한 뒤, 휴대폰을 화면이 위로 오게 테이블 가운데, 목소리가 가장 작은 사람 가까이에 두세요.
   - 소리뿐 아니라 말까지 필요하다면 메모 앱의 메모 안에서 녹음하거나 음성 메모의 텍스트 변환을 확인하세요. 둘 다 iPhone 12 이상에서 열 개 정도의 언어로 텍스트를 만들어 줍니다.
-  - 시작하기 전에 녹음한다는 것과 그 이유를 말하세요. 한 사람의 동의로 충분한 곳도 많지만 모두가 동의해야 하는 곳도 있고, 묻는 데는 한 문장이면 됩니다.
+  - 시작하기 전에 녹음한다는 것과 그 이유를 말하세요.
 faq:
   - q: "음성 메모로 회의 내용을 텍스트로 변환할 수 있나요?"
     a: 네. iPhone 12 이상에서 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 일본어, 한국어, 중국어 같은 지원 언어라면 가능합니다. 녹음하는 동안 텍스트를 따라 읽고 나중에 복사할 수 있습니다.
-  - q: "아무에게도 말하지 않고 아이폰으로 회의를 녹음해도 되나요?"
-    a: 어디에 있느냐에 따라 다릅니다. 미국 연방법은 내가 대화에 참여하고 있다면 허용하지만, 캘리포니아, 플로리다, 일리노이, 펜실베이니아, 워싱턴 등 여러 주는 모두의 동의를 요구합니다. 미국 밖에서는 규칙이 또 달라집니다. 먼저 묻는 것이 안전한 습관입니다.
   - q: "회의를 녹음할 때 아이폰은 어디에 둬야 하나요?"
     a: 테이블 가운데에 화면이 위로 오게, 컵이나 노트북, 웅웅거리는 물건에서 떨어뜨려 두세요. 작게 말하는 사람이 있으면 그쪽으로 조금 옮기세요.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: 아이폰 회의 녹음
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 아이폰으로 대면 회의를 녹음하려면 **음성 메모를 열고 녹음을 탭한 뒤, 휴대폰을 화면이 위로 오게 테이블 가운데에 두면 됩니다**. 앱에 필요한 건 그게 전부입니다. 나중에 녹음을 쓸모 있게 만드는 건 그 주변의 일입니다. 휴대폰을 어디에 두는지, 텍스트 변환도 함께 받는지, 그리고 녹음 중이라고 소리 내어 말하는지.
@@ -82,8 +76,6 @@ Apple은 메모의 오디오 텍스트 변환이 iPhone 12 이상에서 열 개 
 ## 녹음한다고 알려야 할까?
 
 네. 법이 요구하지 않는 곳에서도, 말없이 녹음하면 상대가 알게 되는 순간 신뢰가 무너지고, 대개는 알게 됩니다.
-
-법도 생각보다 지역마다 다릅니다. 미국에서는 연방법상 내가 참여하는 대화는 녹음할 수 있습니다. 18 U.S.C. § 2511(2)(d)는 내가 대화 당사자이거나 당사자 중 한 명이 동의한 경우 이를 허용하며, 범죄나 불법 행위를 위한 녹음은 예외입니다. 하지만 Justia의 50개 주 조사에 따르면 캘리포니아, 플로리다, 일리노이, 메릴랜드, 매사추세츠, 펜실베이니아, 워싱턴 등 여러 주는 모두의 동의를 요구합니다. 다른 나라에는 각자의 규칙이 있고, GDPR 같은 개인정보 보호법은 녹음한 뒤 그것을 어떻게 다루는지도 규율합니다.
 
 현실적인 답은 어디서나 같습니다. **처음에 말하고, 이유를 말하고, 녹음하지 않는 선택지도 주세요.** 한 문장이면 충분합니다. "녹음해도 괜찮을까요? 받아 적는 대신 잘 듣고 싶어서요."
 

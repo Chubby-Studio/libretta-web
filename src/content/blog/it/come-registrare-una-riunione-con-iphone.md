@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Due persone a un tavolo di legno viste dall'alto, solo mani e avambracci; una scrive su un quaderno a spirale, l'altra tiene una tazza di caffè, e tra loro c'è un telefono a faccia in giù, l'unica cosa in arancione pieno (immagine generata con IA).
 category: Riunioni
-tags: [iPhone, Memo Vocali, Trascrizione, Leggi sulla registrazione]
+tags: [iPhone, Memo Vocali, Trascrizione]
 author: patricia
 translatedFrom: en
 takeaways:
   - Per registrare una riunione in presenza con l'iPhone, apri Memo Vocali, tocca Registra e lascia il telefono a faccia in su al centro del tavolo, più vicino a chi parla a voce più bassa.
   - Se vuoi le parole e non solo l'audio, registra dentro una nota dell'app Note o guarda la trascrizione in Memo Vocali. Entrambe trascrivono su iPhone 12 o successivi, in una decina di lingue.
-  - Di' che stai registrando prima di iniziare, e perché. In molti posti basta il consenso di una persona, ma in altri devono essere d'accordo tutti, e chiedere costa una frase.
+  - Di' che stai registrando prima di iniziare, e perché.
 faq:
   - q: "Memo Vocali trascrive le riunioni?"
     a: Sì, su iPhone 12 o successivi e nelle lingue supportate come inglese, spagnolo, francese, tedesco, italiano, portoghese, giapponese, coreano e cinese. Puoi seguire la trascrizione mentre registri e copiarla dopo.
-  - q: "È legale registrare una riunione con l'iPhone senza dirlo a nessuno?"
-    a: Dipende da dove ti trovi. La legge federale degli Stati Uniti lo consente se partecipi alla conversazione, ma diversi stati, tra cui California, Florida, Illinois, Pennsylvania e Washington, richiedono il consenso di tutti. Fuori dagli Stati Uniti le regole cambiano ancora. L'abitudine sicura è chiedere prima.
   - q: "Dove metto l'iPhone per registrare una riunione?"
     a: Al centro del tavolo, a faccia in su e lontano da tazze, portatili e qualsiasi cosa ronzi. Se qualcuno parla piano, avvicinalo un po' a quella persona.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: come registrare una riunione con iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Per registrare una riunione in presenza con l'iPhone, **apri Memo Vocali, tocca Registra e lascia il telefono a faccia in su al centro del tavolo**. È tutto ciò che serve all'app. Quello che rende utile la registrazione dopo è tutto il resto: dove sta il telefono, se hai anche una trascrizione e il fatto di dire ad alta voce che stai registrando.
@@ -82,8 +76,6 @@ Se la riunione si svolge in una sala grande o qualcuno è in fondo a un tavolo l
 ## Bisogna dire che stai registrando?
 
 Sì. Anche dove la legge non lo richiede, registrare qualcuno senza dirglielo rompe la fiducia nel momento in cui lo scopre, e di solito lo scopre.
-
-Inoltre la legge cambia più di quanto si pensi. Negli Stati Uniti, la legge federale ti permette di registrare una conversazione a cui partecipi: il 18 U.S.C. § 2511(2)(d) lo consente quando sei una delle parti o una delle parti ha dato il consenso, a meno che la registrazione non serva a commettere un reato o un illecito civile. Ma diversi stati chiedono il consenso di tutti, tra cui California, Florida, Illinois, Maryland, Massachusetts, Pennsylvania e Washington, secondo la panoramica dei 50 stati di Justia. Altri paesi hanno regole proprie, e le leggi sulla protezione dei dati come il GDPR regolano anche cosa fai dopo con la registrazione.
 
 La risposta pratica è la stessa ovunque: **dillo all'inizio, di' perché e offri di non registrare**. Basta una frase: «Ti dispiace se registro? È per poterti ascoltare invece di scrivere».
 
