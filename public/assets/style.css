@@ -908,3 +908,8 @@ h1, h2, h3, h4, .cta-title, .bar-title, summary { font-family: var(--sans); font
 /* The orange band runs from edge to edge of the window; what is in it keeps to the edge of the sheet. */
 .cta.is-end { width: 100vw; margin-inline: calc(50% - 50vw); padding-block: clamp(3rem, 7vw, 5.5rem); padding-inline: calc((100vw - var(--sheet)) / 2); }
 html, body { overflow-x: clip; }
+
+/* The home opens like the head of the blog: the icon, the wordmark, the line and the label on one
+   centre line. */
+.hero { align-items: center; text-align: center; }
+.hero p.lede { margin-inline: auto; }
