@@ -904,3 +904,7 @@ h1, h2, h3, h4, .cta-title, .bar-title, summary { font-family: var(--sans); font
 .post .related { margin-top: 6rem; }
 .post .related > h2 { margin-bottom: 2rem; }
 .post .faq + .sources { border-top: 0; padding-top: 0; }
+
+/* The orange band runs from edge to edge of the window; what is in it keeps to the edge of the sheet. */
+.cta.is-end { width: 100vw; margin-inline: calc(50% - 50vw); padding-block: clamp(3rem, 7vw, 5.5rem); padding-inline: calc((100vw - var(--sheet)) / 2); }
+html, body { overflow-x: clip; }
