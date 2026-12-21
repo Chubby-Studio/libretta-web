@@ -81,4 +81,4 @@ draft: false
 
 能自动转写，让你可以读而不是听。能在文字里搜索词语，而不只是按日期查找。还有，语音笔记就放在你手写的内容旁边，而不是在一个只有录音时才打开的独立应用里。
 
-这正是我们做 Libretta 想实现的：[在同一篇笔记里写字和说话](/zh-hans/blog/ruhe-huiyi-luyin-bu-cuoguo-duihua/)，你的声音[在你的设备上](/zh-hans/blog/shenme-shi-sheben-zhuanxie/)变成文字，这样你说过的话，一搜就能找到。
+这正是我们做 Libretta 想实现的：[在同一篇笔记里写字和说话](/zh-hans/blog/ruhe-huiyi-luyin-bu-cuoguo-duihua/)，你的声音[在你的设备上](/zh-hans/blog/shenme-shi-shebei-duan-zhuanxie/)变成文字，这样你说过的话，一搜就能找到。
