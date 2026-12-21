@@ -634,12 +634,17 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem; font-stretch: 75%; font-weight: 500; font-size: 0.875rem; font-variant-numeric: tabular-nums; color: var(--fg-3, var(--grey-500)); }
 .meta > :not(.glyph) + *::before { content: "·"; margin-inline-end: 0.5rem; }
 .meta .category { color: var(--fg-2, var(--grey-700)); }
-/* The symbol of the category leads the line, drawn like the app's own symbols: one round stroke,
-   the ink of the text, one orange dot. */
+/* The symbol of the category leads the line: a filled symbol in the ink of the text, its details cut
+   out in the colour of the page, one orange dot. */
 .meta .glyph { margin-inline-end: 0.1rem; }
-.glyph { flex: none; width: 1.25rem; height: 1.25rem; overflow: visible; fill: none; stroke: var(--fg, var(--ink)); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.glyph { flex: none; width: 1.25rem; height: 1.25rem; overflow: visible; fill: var(--fg, var(--ink)); stroke: none; }
 .glyph.is-l { width: 4.5rem; height: 4.5rem; }
-.glyph .dot { fill: var(--voice); stroke: none; }
+.glyph :is(.s, .k) { fill: none; stroke: var(--fg, var(--ink)); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.glyph .k { stroke: var(--ground, var(--paper)); stroke-width: 1.75; }
+.glyph .kd { fill: var(--ground, var(--paper)); }
+.glyph .cut { stroke: var(--ground, var(--paper)); stroke-width: 1.75; paint-order: stroke; }
+.glyph-journaling .ring { stroke: var(--ground, var(--paper)); stroke-width: 1; paint-order: stroke; }
+.glyph .dot { fill: var(--voice); }
 
 .posts { list-style: none; padding: 0; margin: 0; display: grid; gap: 3.5rem 2.5rem; }
 @media (min-width: 40rem) { .posts { grid-template-columns: repeat(2, 1fr); } }
