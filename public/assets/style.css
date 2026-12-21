@@ -723,7 +723,7 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 
 /* Lists of posts: a category, a tag, an author. */
 .listing > .posts, .listing > .all { grid-column: 1 / -1; }
-.listing > .glyph { margin-top: 3.5rem; }
+.listing > .glyph { margin-top: 3.5rem; margin-inline-start: -0.375rem; }
 .listing > .glyph + h1 { margin-top: 1.25rem; }
 .listing h1 { margin-top: 3.5rem; font-size: clamp(2.5rem, 7vw, 4rem); }
 .listing .standfirst { margin-bottom: 3.5rem; }
