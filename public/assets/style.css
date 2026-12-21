@@ -643,7 +643,8 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .glyph .k { stroke: var(--ground, var(--paper)); stroke-width: 1.75; }
 .glyph .kd { fill: var(--ground, var(--paper)); }
 .glyph .cut { stroke: var(--ground, var(--paper)); stroke-width: 1.75; paint-order: stroke; }
-.glyph-journaling .ring { stroke: var(--ground, var(--paper)); stroke-width: 1; paint-order: stroke; }
+.glyph-journaling .ring { stroke-width: 1.3; }
+.glyph-privacy .s { stroke-width: 2.25; }
 .glyph .dot { fill: var(--voice); }
 
 .posts { list-style: none; padding: 0; margin: 0; display: grid; gap: 3.5rem 2.5rem; }
