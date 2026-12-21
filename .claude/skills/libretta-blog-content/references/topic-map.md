@@ -42,7 +42,7 @@ Firma: Asier (`asier`) o Patricia (`patricia`), alternando. Donde pone «cualqui
 | 30 | mar 12 ene | Estudio | `concentrate-studying` | Can't concentrate when you study? Eight causes and what to do | global | A | Patricia | pendiente |
 | 31 | mié 13 ene | Mente clara | `know-yourself` | How to know yourself better: questions to answer out loud | global | A | Patricia | pendiente |
 | 32 | jue 14 ene | Productividad | `autonomy-at-work` | How to be more autonomous at work | global | A | Asier | pendiente |
-| 33 | vie 15 ene | Privacidad | `one-party-vs-all-party` | One-party vs all-party consent, explained | global | A | Asier | pendiente |
+| 33 | vie 15 ene | Reuniones | `adhd-meetings` | ADHD in meetings: stop taking notes and actually listen | global | A | Patricia | pendiente |
 | 34 | sáb 16 ene | Ideas | `ideas-on-a-walk` | Walk to think: why ideas come on a walk, and how to keep them | global | A | Patricia | pendiente |
 | 35 | dom 17 ene | Estudio | `write-less-understand-more` | Write less, understand more: what note-taking research says | global | A | Patricia | pendiente |
 | 36 | lun 18 ene | Reuniones | `client-meeting-notes` | Client meeting notes for freelancers: what to capture | global | A | Patricia | pendiente |
@@ -56,7 +56,7 @@ Firma: Asier (`asier`) o Patricia (`patricia`), alternando. Donde pone «cualqui
 | 44 | mar 26 ene | Estudio | `oposiciones-grabar-temas` | Grabarte los temas de la oposición: método paso a paso | local:es | A | Patricia | pendiente |
 | 45 | mié 27 ene | Mente clara | `switch-off-after-work` | How to switch off from work when you get home | global | A | Asier | pendiente |
 | 46 | jue 28 ene | Productividad | `gtd-capture` | Getting Things Done in ten minutes: start with capture | global | A | Asier | pendiente |
-| 47 | vie 29 ene | Privacidad | `legal-record-us` | Is it legal to record a conversation? State by state | local:us | A | Asier | pendiente |
+| 47 | vie 29 ene | Reuniones | `one-on-one-prep` | Your 1:1 with your manager: what to bring and what to write down | global | A | Asier | pendiente |
 | 48 | sáb 30 ene | Ideas | `be-more-creative` | How to be more creative at work | global | A | Patricia | pendiente |
 | 49 | dom 31 ene | Notas e IA | `obsidian-voice-notes` | How to add voice notes to Obsidian | global | A | Asier | pendiente |
 | 50 | lun 1 feb | Reuniones | `meeting-notes-no-cloud` | Meeting notes that never leave your device | global | A | Asier | pendiente |
@@ -84,21 +84,21 @@ Firma: Asier (`asier`) o Patricia (`patricia`), alternando. Donde pone «cualqui
 | 72 | mar 23 feb | Estudio | `notes-at-university` | How to take notes at university (and not miss the class) | global | A | Patricia | pendiente |
 | 73 | mié 24 feb | Mente clara | `talk-to-yourself-third-person` | Talk to yourself by name: distanced self-talk | global | B | Patricia | pendiente |
 | 74 | jue 25 feb | Productividad | `morning-routine` | A morning routine you will actually keep | global | B | Patricia | pendiente |
-| 75 | vie 26 feb | Privacidad | `legal-record-de` | Ist es erlaubt, ein Gespräch aufzunehmen? | local:de | A | Asier | pendiente |
+| 75 | vie 26 feb | Reuniones | `founder-meeting-notes` | Meeting notes for founders: what to keep from every call | global | A | Asier | pendiente |
 | 76 | sáb 27 feb | Ideas | `first-draft-by-talking` | Write a first draft by talking | global | A | Patricia | pendiente |
 | 77 | dom 28 feb | Notas e IA | `notes-context-ai-agent` | Give your AI agent the context: notes as files | global | A | Asier | pendiente |
-| 78 | lun 1 mar | Reuniones | `record-doctor-appointment` | Can you record a doctor's appointment? How to ask and what to note | global | A | Patricia | pendiente |
+| 78 | lun 1 mar | Reuniones | `back-to-back-meetings` | Back-to-back meetings? How to remember what each one decided | global | A | Patricia | pendiente |
 | 79 | mar 2 mar | Estudio | `study-notes-adhd` | Study notes with ADHD: capture first, organize later | global | A | Patricia | pendiente |
 | 80 | mié 3 mar | Ideas | `brain-dump-adhd` | Brain dump for ADHD: a voice routine that sticks | global | A | Patricia | pendiente |
 | 81 | jue 4 mar | Productividad | `be-more-disciplined` | Discipline is a system, not willpower | global | B | Asier | pendiente |
 | 82 | vie 5 mar | Guías de Apple | `watch-voice-notes` | Voice notes on Apple Watch: what works | global | A | Asier | pendiente |
 | 83 | sáb 6 mar | Diario | `work-log` | Keep a work log: five minutes at the end of the day | global | A | Asier | pendiente |
-| 84 | dom 7 mar | Entrevistas | `protect-your-sources` | Recording interviews without exposing your sources | global | A | Asier | pendiente |
+| 84 | dom 7 mar | Ideas | `adhd-voice-notes` | Typing or talking? Why voice notes work for ADHD brains | global | A | Patricia | pendiente |
 | 85 | lun 8 mar | Comunicación | `remember-names` | How to remember names and faces | global | A | Patricia | pendiente |
 | 86 | mar 9 mar | Estudio | `record-online-class` | How to record an online class on Zoom, Meet or Teams | global | A | cualquiera | pendiente |
 | 87 | mié 10 mar | Mente clara | `think-clearly-under-pressure` | How to think clearly under pressure | global | B | Asier | pendiente |
 | 88 | jue 11 mar | Productividad | `pomodoro` | The Pomodoro technique, honestly | global | B | cualquiera | pendiente |
-| 89 | vie 12 mar | Privacidad | `ai-notetaker-lawsuits` | The AI notetaker lawsuits, explained (Otter, Granola) | global | A | Asier | pendiente |
+| 89 | vie 12 mar | Productividad | `ceo-thinking-time` | Thinking time: why CEOs block it and what to do with it | global | A | Asier | pendiente |
 | 90 | sáb 13 mar | Diario | `own-your-journal` | Own your journal: why your entries should be files | global | A | Asier | pendiente |
 
 Un hueco se puede cambiar por un tema más fresco (lo decide la tarea de palabras clave y lo apunta abajo), nunca saltar.
@@ -110,6 +110,8 @@ Los añaden la escucha (lunes) y las palabras clave (miércoles). Formato: `- [A
 ## Cambios en el calendario
 
 Una línea por cambio: fecha, día cambiado, qué sale, qué entra y por qué.
+
+- 21 dic, Patricia: fuera los temas legales (legalidad de grabar, consentimiento, demandas), porque nos pueden caer encima. Salen 33 `one-party-vs-all-party`, 47 `legal-record-us`, 75 `legal-record-de`, 78 `record-doctor-appointment`, 84 `protect-your-sources` y 89 `ai-notetaker-lawsuits`; entran 33 `adhd-meetings`, 47 `one-on-one-prep`, 75 `founder-meeting-notes`, 78 `back-to-back-meetings`, 84 `adhd-voice-notes` y 89 `ceo-thinking-time`, de lo que más se busca en `docs/marketing/blog.md` y `palabras-clave.md` (TDAH y volcado mental, reuniones vistas desde la persona, 1:1, emprendedores). Ese día también se cambian los títulos de los días 14, 15, 16, 18, 20, 22, 23, 27, 28 y 30 para variar el formato.
 
 - 17 dic, optimizador (sin Search Console ni Bing Webmaster; `site:libretta.app` no devuelve nada, así que aún no hay nada indexado que medir). Solo es:
   - `notas-de-voz`: estaba huérfano. Entran enlaces desde `grabar-reuniones` y `record-meeting-iphone` (es), y sale uno nuevo a `grabar-reuniones`. Medir: impresiones de «notas de voz».

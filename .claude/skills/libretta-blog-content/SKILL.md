@@ -15,6 +15,10 @@ Esta skill es lo que comparten las siete tareas programadas del blog (escucha, p
 
 Decidido por Patricia el 16 de diciembre de 2026: los artículos se publican sin que quien firma apruebe el borrador. El flujo es redactor, traductor y publicador, uno detrás de otro, sin esperar a nadie. La firma sigue alternándose entre Asier y Patricia. Lo que sigue en pie son las comprobaciones de cada paso: fuentes verificadas abriendo la URL, taxonomía cerrada, `npm run build` sin errores y nada que contradiga la estrategia.
 
+## Sin temas legales
+
+Decidido por Patricia el 21 de diciembre de 2026, y manda sobre la estrategia: no se escriben artículos sobre si algo es legal, consentimiento, normativa o demandas, en ningún país, porque nos pueden caer encima. Los huecos van a lo que más se busca según la investigación de palabras clave: TDAH, reuniones vistas desde la persona, emprendedores y dirección, estudio y los temas humanos. La escucha y las palabras clave no proponen candidatos legales. Lo ya publicado no se toca.
+
 ## Cómo viaja un artículo
 
 Un artículo es una rama `blog/<key>` y una PR suya contra `main`, con el original y, después, sus traducciones. El estado se lee de las etiquetas de la PR y de `topic-map.md`. Como el mapa de una rama solo llega a main al publicar, el estado real de un `key` es el de `origin/main` corregido por las PR abiertas `blog/*`: un `key` con PR abierta ya está cogido.
