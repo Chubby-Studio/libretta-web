@@ -10,7 +10,7 @@ import Cta from "../../../components/Cta.astro";
 import Split from "../../../components/Split.astro";
 import { SITE, language, localized, routeParam, texts } from "../../../lib/i18n";
 import Glyph from "../../../components/Glyph.astro";
-import { authorPath, categoryId, categoryPath, head, posts, readingMinutes, related, sectionStarts, shortDate, tagPath, translations, wave, wordCount, type Post } from "../../../lib/blog";
+import { authorPath, categoryId, categoryPath, head, posts, readingMinutes, related, sectionStarts, shortDate, tagPath, translations, wordCount, type Post } from "../../../lib/blog";
 import { author as authorOf } from "../../../lib/authors";
 import { breadcrumbs, organization } from "../../../lib/schema";
 
@@ -147,8 +147,7 @@ const jsonLd = {
       )}
     </header>
 
-    {kind !== "wave" && <Dial code={code} minutes={minutes} sections={sections} />}
-    {kind === "wave" && <Dial code={code} minutes={minutes} sections={sections} bars={wave(post)} />}
+    <Dial code={code} minutes={minutes} sections={sections} />
   </div>
 
   <article class="post">

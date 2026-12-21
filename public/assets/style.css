@@ -573,14 +573,10 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 }
 .cta.is-mid { margin: 4.5rem 0; padding: 1.5rem 1.75rem 1.6rem; background: var(--niebla); color: var(--ink); }
 .cta.is-mid .cta-title { font-size: 1.375rem; color: var(--ink); letter-spacing: -0.02em; }
-/* In the middle of a post the call is one line of the app: its icon, with the orange dot that beats
-   while it records, the title and the button. */
+/* In the middle of a post the call is one line of the app: its icon, the title and the button. */
 .cta.is-mid { display: grid; grid-template-columns: auto 1fr; gap: 0 1.25rem; align-items: center; }
 .cta.is-mid .cta-icon { width: 3.5rem; height: 3.5rem; border-radius: 22.5%; box-shadow: 0 0 0 1px oklch(0 0 0 / 0.06); }
 @media (max-width: 39.99rem) { .cta.is-mid { align-items: start; } }
-.cta.is-mid .cta-title::after { content: ""; display: inline-block; width: 0.5rem; height: 0.5rem; margin-inline-start: 0.6rem; border-radius: 50%; background: var(--voice); vertical-align: 0.2em; }
-@media (prefers-reduced-motion: no-preference) { .cta.is-mid .cta-title::after { animation: beat 1.6s cubic-bezier(0.45, 0, 0.55, 1) infinite; } }
-@keyframes beat { 0%, 100% { opacity: 1; scale: 1; } 50% { opacity: 0.35; scale: 0.7; } }
 @media (min-width: 40rem) {
   .cta.is-mid:has(.go) { grid-template-columns: auto 1fr auto; }
   .cta.is-mid:has(.go) .cta-copy { display: contents; }
@@ -653,6 +649,7 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 }
 @keyframes settle { from { transform: var(--off); } }
 @keyframes talk { to { transform: scaleY(0.4); } }
+@keyframes beat { 0%, 100% { opacity: 1; scale: 1; } 50% { opacity: 0.35; scale: 0.7; } }
 
 .posts { list-style: none; padding: 0; margin: 0; display: grid; gap: 3.5rem 2.5rem; }
 @media (min-width: 40rem) { .posts { grid-template-columns: repeat(2, 1fr); } }
@@ -660,11 +657,7 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .posts li { margin: 0; display: flex; flex-direction: column; gap: 0.6rem; --fg: var(--ink); --fg-2: var(--grey-700); --fg-3: var(--grey-500); }
 .posts .thumb, .featured .photo { display: block; overflow: hidden; }
 .posts .thumb { margin-bottom: 0.65rem; }
-/* Pointed at, the photo leans in a little, as if picked up. */
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  :is(.posts .thumb, .featured .photo) img { transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
-  :is(.posts li, .featured):hover :is(.thumb, .photo) img { transform: scale(1.035); }
-}
+
 .posts .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .posts :is(h2, h3) { margin: 0; color: var(--ink); font-weight: 600; font-size: 1.375rem; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
 .posts p { margin: 0; color: var(--grey-700); font-size: 1rem; line-height: 1.5; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
