@@ -99,6 +99,6 @@ draft: false
 
 有些人更喜歡說出來而不是寫下來：合上書，用一分鐘講講剛讀的內容，然後把錄音留下。這是同樣的回想，只是阻力更小，而這正是我們做 Libretta 的原因。你開口說，它在你的 iPhone 上完成轉錄，筆記就是你自己資料夾裏一個普通的 Markdown 檔案，等你回到這本書時隨時可以重讀。用筆記簿也一樣好；重要的是，字句來自你的記憶，而不是書頁。
 
-開會之後也是一樣：花幾分鐘回想作出了甚麼決定，比錄音本身更有價值，我們在[如何用 iPhone 錄下會議](/zh-hk/blog/iphone-wui-luk-yam/)裏講過這一點。如果腦袋滿到甚麼都裝不下，就先[整理思緒](/zh-hk/blog/dim-joeng-zing-lei-si-syu/)。如果讀讀下就走神，就喺手邊放[一張清單，裝晒所有令你分心嘅嘢](/zh-hk/blog/dim-joeng-zyun-zyu-di/)。
+開會之後也是一樣：花幾分鐘回想作出了甚麼決定，比錄音本身更有價值，我們在[如何用 iPhone 錄下會議](/zh-hk/blog/iphone-wui-luk-yam/)裏講過這一點。如果腦袋滿到甚麼都裝不下，就先[整理思緒](/zh-hk/blog/dim-joeng-zing-lei-si-syu/)。如果讀讀下就走神，就喺手邊放[一張清單，裝晒所有令你分心嘅嘢](/zh-hk/blog/dim-joeng-zyun-zyu-di/)。語音筆記也是一樣：只有[再讀一遍](/zh-hk/blog/nei-zan-dik-wui-zoi-hon-dik-jyu-jam-bat-gei/)，它才有用。
 
 不論用甚麼工具，規則都一樣：打開的書用來讀，合上的書用來記。
