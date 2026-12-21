@@ -1,7 +1,7 @@
 ---
 key: grabar-reuniones
 title: "Näin nauhoitat kokouksen menettämättä keskustelua"
-description: "Muistiinpanot ja kuunteleminen yhtä aikaa eivät onnistu. Näin valmistelet, nauhoitat ja käyt läpi kokouksen, jotta lähdet päätösten kanssa etkä tunnin äänitteen."
+description: "Muistiinpanot ja kuunteleminen yhtä aikaa eivät onnistu. Näin valmistelet, nauhoitat ja käyt läpi kokouksen ja lähdet päätösten etkä tunnin äänitteen kanssa."
 date: 2026-11-23
 image: ../../../assets/blog/equipo-silla-vacia.png
 imageAlt: "Neljä ihmistä työskentelee hiljaa pitkän pöydän ääressä suurin ikkunoin varustetussa huoneessa; etualalla tyhjä oranssi tuoli."
