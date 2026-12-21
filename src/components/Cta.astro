@@ -23,6 +23,7 @@ const form = signupURL && !appStoreURL;
 const title = form ? t.cta_title : appStoreURL ? t.post_cta : t.home_soon;
 ---
 <aside class:list={["cta", compact ? "is-mid" : "is-end"]} aria-labelledby={`${id}-title`}>
+  {compact && <img class="cta-icon" src="/assets/icon-512.png" alt="" width="56" height="56" loading="lazy">}
   <div class="cta-copy">
     <h2 class="cta-title" id={`${id}-title`}>{title}</h2>
     {!compact && <p class="cta-lede" set:html={t.home_lede} />}

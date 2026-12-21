@@ -275,6 +275,9 @@ header.bar p.bar-title {
 .opening header.bar a:hover, .opening .crumbs a:hover { color: var(--fg); }
 
 header.bar .crumbs { font-size: 0.9375rem; }
+header.bar .crumbs a.crumb-category { display: inline-flex; align-items: center; gap: 0.4rem; }
+.crumbs .glyph { width: 1rem; height: 1rem; stroke: currentColor; }
+.crumbs .glyph-mind .bubble { fill: currentColor; }
 header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-block: 0.6rem; margin-block: -0.6rem; }
 .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 0 0.5rem; padding: 0; margin: 0; }
 .crumbs li { margin: 0; }
@@ -535,7 +538,7 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .sources a { color: var(--grey-500); text-decoration-color: var(--grey-300); overflow-wrap: anywhere; }
 .sources li { margin: 0.2rem 0; }
 
-.post .tail { display: block; margin-top: 1.5rem; padding: 0; border: 0; font-stretch: 100%; font-weight: 400; color: inherit; }
+.post .tail { display: block; width: auto; margin: 1.5rem 0 0; padding: 0; border: 0; font-stretch: 100%; font-weight: 400; color: inherit; }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 1.25rem 1.25rem; padding: 0; margin: 0; font-size: 0.875rem; }
 .tags li { margin: 0; }
 .tags a { color: var(--grey-700); text-decoration-color: var(--grey-300); }
@@ -571,6 +574,19 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 }
 .cta.is-mid { margin: 4.5rem 0; padding: 1.5rem 1.75rem 1.6rem; background: var(--niebla); color: var(--ink); }
 .cta.is-mid .cta-title { font-size: 1.375rem; color: var(--ink); letter-spacing: -0.02em; }
+/* In the middle of a post the call is one line of the app: its icon, with the orange dot that beats
+   while it records, the title and the button. */
+.cta.is-mid { display: grid; grid-template-columns: auto 1fr; gap: 0 1.25rem; align-items: center; }
+.cta.is-mid .cta-icon { width: 3.5rem; height: 3.5rem; border-radius: 22.5%; box-shadow: 0 0 0 1px oklch(0 0 0 / 0.06); }
+@media (max-width: 39.99rem) { .cta.is-mid { align-items: start; } }
+.cta.is-mid .cta-title::after { content: ""; display: inline-block; width: 0.5rem; height: 0.5rem; margin-inline-start: 0.6rem; border-radius: 50%; background: var(--voice); vertical-align: 0.2em; }
+@media (prefers-reduced-motion: no-preference) { .cta.is-mid .cta-title::after { animation: beat 1.6s cubic-bezier(0.45, 0, 0.55, 1) infinite; } }
+@keyframes beat { 0%, 100% { opacity: 1; scale: 1; } 50% { opacity: 0.35; scale: 0.7; } }
+@media (min-width: 40rem) {
+  .cta.is-mid:has(.go) { grid-template-columns: auto 1fr auto; }
+  .cta.is-mid:has(.go) .cta-copy { display: contents; }
+  .cta.is-mid .go { margin: 0; }
+}
 
 /* The control: a white pill with the field and the button inside it. */
 .signup, .cta .go { margin: 1.75rem 0 0; }
