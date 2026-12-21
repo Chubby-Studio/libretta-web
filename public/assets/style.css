@@ -629,12 +629,12 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .meta .category { color: var(--fg-2, var(--grey-700)); }
 /* The symbol of the category leads the line: a fine line in the ink of the text, its voice in orange. */
 .meta .glyph { margin-inline-end: 0.1rem; }
-.glyph { flex: none; width: 1.25rem; height: 1.25rem; overflow: visible; fill: none; stroke: var(--fg, var(--ink)); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.glyph { flex: none; width: 1.25rem; height: 1.25rem; overflow: visible; fill: none; stroke: var(--fg, var(--ink)); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .glyph.is-l { width: 4.5rem; height: 4.5rem; stroke-width: 0.9; }
 .glyph :is(.capsule, .rec) { fill: var(--voice); stroke: var(--voice); }
 .glyph-meetings .seat:nth-child(2) { fill: var(--voice); stroke: var(--voice); }
 .glyph-mind .bubble { fill: var(--fg, var(--ink)); stroke: none; }
-.glyph-communication .bar, .glyph-notes-ai .bar { stroke: var(--voice); }
+.glyph-communication .bar:nth-of-type(3), .glyph-notes-ai .bar:nth-of-type(2) { stroke: var(--voice); }
 .glyph-apple .rec { stroke: none; }
 
 /* Pointed at, the symbol does its one thing: the voice passes round the table, the bubble settles,
@@ -850,4 +850,24 @@ footer button.link:hover { color: var(--ink); text-decoration-color: var(--voice
 /* On wide screens the notices sit in the bottom corner, clear of the content and the footer. */
 @media (min-width: 48rem) {
   .notice { inset-inline: auto 1.5rem; bottom: 1.5rem; margin: 0; }
+}
+
+/* Between pages of the site the page crossfades and the new one settles in from just below, under a
+   bar that stays put. Where the browser cannot, pages
+   change as they always did; with reduced motion, they change at once. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+header.bar { view-transition-name: bar; }
+::view-transition-group(*) { animation-duration: 0.45s; animation-timing-function: cubic-bezier(0.32, 0.72, 0, 1); }
+::view-transition-old(root) { animation: 0.2s ease-out both leave; }
+::view-transition-new(root) { animation: 0.35s 0.05s cubic-bezier(0.23, 1, 0.32, 1) both arrive; }
+@keyframes leave { to { opacity: 0; } }
+@keyframes arrive { from { opacity: 0; transform: translateY(0.75rem); } }
+
+/* The answers of the questions open and close, instead of jumping. */
+:root { interpolate-size: allow-keywords; }
+@media (prefers-reduced-motion: no-preference) {
+  .faq details::details-content { block-size: 0; overflow: clip; transition: block-size 0.35s cubic-bezier(0.23, 1, 0.32, 1), content-visibility 0.35s allow-discrete; }
+  .faq details[open]::details-content { block-size: auto; }
 }
