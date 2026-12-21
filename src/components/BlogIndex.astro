@@ -92,7 +92,7 @@ const jsonLd = {
     </header>
     {sections.length > 1 && (
       <nav class="sections" aria-label={t.blog}>
-        <ul>{sections.map((g) => <li><a href={g.path}><Glyph id={categoryId(g.list[0])} />{g.name}</a></li>)}</ul>
+        <ul>{sections.map((g) => <li><a href={g.path}>{g.name}</a></li>)}</ul>
       </nav>
     )}
   </div>

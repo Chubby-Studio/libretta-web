@@ -139,9 +139,13 @@ const HEADS: Record<string, Head> = {
   ideas: "form",
 };
 
+// For now every post opens on white: one head, so the page has fewer things to look at. The map
+// above stays, to bring the black and the grey back if they are wanted again.
+export const HEADS_ON = false;
+
 export function head(post: Post): Head {
   const id = categoryId(post);
-  return (id && HEADS[id]) || "scale";
+  return (HEADS_ON && id && HEADS[id]) || "scale";
 }
 
 // The taxonomy is closed (docs/marketing/blog.md in the app repository): a post writes its
