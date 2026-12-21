@@ -657,23 +657,31 @@ header.bar .crumbs a, .sections a, .tags a { display: inline-block; padding-bloc
 .more.is-first { margin-top: 0; }
 .index h1 a { color: inherit; text-decoration: none; }
 
-/* The pages of the index: a ruled line under the grid, the numbers on it like ticks on a scale.
-   The current page is ink with the voice mark under it; the step that leads nowhere fades. */
-.pager { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem; margin-top: 4.5rem; padding-top: 1.25rem; border-top: 1px solid var(--grey-300); font-stretch: 75%; font-weight: 500; font-size: 1rem; font-variant-numeric: tabular-nums; }
-.pager ol { list-style: none; display: flex; gap: 0.25rem; padding: 0; margin: 0; }
+/* The pages of the index, as the dial of a post: one ink line, a tick per page, the current page
+   on the voice needle. Steps that lead nowhere leave their place empty. */
+.more > h2 .count { margin-inline-start: 0.75rem; color: var(--grey-500); font-stretch: 75%; font-weight: 500; font-size: 1rem; letter-spacing: 0; font-variant-numeric: tabular-nums; vertical-align: 0.9em; }
+.pager { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 1rem; margin-top: 4.5rem; border-bottom: 1px solid var(--ink); font-stretch: 75%; font-weight: 500; font-size: 1.125rem; font-variant-numeric: tabular-nums; }
+.pager ol { list-style: none; display: flex; padding: 0; margin: 0; }
 .pager li { margin: 0; }
-.pager ol :is(a, span) { display: grid; place-items: center; min-width: 2.75rem; height: 2.75rem; padding-inline: 0.5rem; color: var(--grey-500); text-decoration: none; }
+.pager ol :is(a, span) { position: relative; display: flex; justify-content: center; align-items: start; min-width: 3.5rem; height: 3.5rem; padding-top: 0.25rem; color: var(--grey-500); text-decoration: none; }
+.pager ol :is(a, span)::before { content: ""; position: absolute; bottom: 0; inset-inline-start: 50%; width: 1px; height: 0.75rem; background: var(--grey-500); }
 .pager ol a:hover { color: var(--ink); }
-.pager [aria-current] { position: relative; color: var(--ink); font-weight: 600; }
-.pager [aria-current]::after { content: ""; position: absolute; inset: auto 0.75rem 0.35rem; height: 2px; background: var(--voice); }
-.pager .gap { display: grid; place-items: center; min-width: 1.5rem; color: var(--grey-500); }
-.pager .step { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; color: var(--ink); text-decoration: none; }
-.pager .step:hover { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--voice); text-underline-offset: 0.2em; }
-.pager span.step { color: var(--grey-300); }
-.pager .older { justify-self: end; }
-.pager .arrow { display: inline-block; }
+.pager ol a:hover::before { background: var(--ink); }
+.pager [aria-current] { color: var(--ink); font-weight: 600; }
+.pager [aria-current]::before { width: 3px; height: 1.75rem; margin-inline-start: -1px; background: var(--voice); }
+.pager .gap { display: flex; justify-content: center; min-width: 2rem; height: 3.5rem; padding-top: 0.25rem; color: var(--grey-500); }
+.pager .step { position: relative; display: inline-flex; align-items: center; gap: 0.5rem; min-width: 2.75rem; min-height: 2.75rem; margin-bottom: 0.5rem; color: var(--ink); text-decoration: none; }
+.pager a.step:hover .word { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--voice); text-underline-offset: 0.2em; }
+.pager .older { justify-self: end; justify-content: flex-end; }
+.pager .arrow { flex: none; width: 1.125rem; height: 1.125rem; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 [dir="rtl"] .pager .arrow { transform: scaleX(-1); }
-@media (max-width: 30rem) { .pager .step { font-size: 0; gap: 0; } .pager .arrow { font-size: 1.25rem; } }
+.pager a:focus-visible { outline: 2px solid var(--voice); outline-offset: 2px; color: var(--ink); }
+@media (max-width: 30rem) {
+  .pager { gap: 0; }
+  .pager .word { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .pager .arrow { width: 1.375rem; height: 1.375rem; }
+  .pager ol :is(a, span) { min-width: 2.75rem; }
+}
 
 /* Lists of posts: a category, a tag, an author. */
 .listing > .posts, .listing > .all { grid-column: 1 / -1; }
