@@ -155,5 +155,7 @@
     "decisions": "Odluke",
     "career": "Karijera",
     "public-speaking": "Javni nastup"
-  }
+  },
+  "blog_search": "Pretraži",
+  "blog_search_none": "Nema rezultata"
 }

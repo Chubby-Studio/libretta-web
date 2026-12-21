@@ -155,5 +155,7 @@
     "decisions": "การตัดสินใจ",
     "career": "อาชีพ",
     "public-speaking": "การพูดในที่สาธารณะ"
-  }
+  },
+  "blog_search": "ค้นหา",
+  "blog_search_none": "ไม่พบผลลัพธ์"
 }

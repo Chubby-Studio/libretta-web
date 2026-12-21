@@ -155,5 +155,7 @@
     "decisions": "Kararlar",
     "career": "Kariyer",
     "public-speaking": "Topluluk önünde konuşma"
-  }
+  },
+  "blog_search": "Ara",
+  "blog_search_none": "Sonuç yok"
 }

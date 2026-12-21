@@ -155,5 +155,7 @@
     "decisions": "决策",
     "career": "职业发展",
     "public-speaking": "公开演讲"
-  }
+  },
+  "blog_search": "搜索",
+  "blog_search_none": "无结果"
 }

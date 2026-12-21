@@ -155,5 +155,7 @@
     "decisions": "의사결정",
     "career": "커리어",
     "public-speaking": "발표"
-  }
+  },
+  "blog_search": "검색",
+  "blog_search_none": "결과 없음"
 }

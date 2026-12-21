@@ -155,5 +155,7 @@
     "decisions": "القرارات",
     "career": "المسار المهني",
     "public-speaking": "التحدث أمام الجمهور"
-  }
+  },
+  "blog_search": "بحث",
+  "blog_search_none": "لا توجد نتائج"
 }

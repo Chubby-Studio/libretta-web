@@ -676,7 +676,12 @@ header.bar .crumbs a, .tags a { display: inline-block; padding-block: 0.5rem; ma
    colour of its head; the rest in the grid; the launch list to close. */
 /* The head of the index, as a screen of the app: the large title, its subtitle close under it in
    grey, and the categories as capsules. */
-.index .lead { gap: 0.75rem; padding: 4rem 0 2rem; }
+.index .lead { gap: 0.75rem; padding: 4.5rem 0 2rem; justify-items: center; text-align: center; }
+.index .lead .standfirst { max-width: 32rem; }
+.index .sections ul { justify-content: center; }
+/* The title ends as the wordmark does, on the orange point. */
+.index h1 .stop { color: var(--voice); }
+@media (max-width: 40rem) { .index .sections ul { justify-content: flex-start; } }
 .index h1 { font-size: clamp(3.5rem, 11vw, 6rem); }
 .index .lead .standfirst { margin: 0; font-size: clamp(1.125rem, 2vw, 1.375rem); }
 @media (min-width: 60rem) { .index .lead { grid-template-columns: 1fr; } }
@@ -851,3 +856,27 @@ h1, h2, h3, h4, .cta-title, .bar-title, summary { font-family: var(--sans); font
 :is(.meta, .byline, .crumbs, .sections, .tags, .pager, footer, .dial, figcaption, .signup, .button, button, select) { font-family: var(--sans); }
 .byline .who { font-weight: 600; }
 .byline .when, .tags a, footer { font-weight: 500; }
+
+/* The search of the blog: one field in the middle of the head, on the grey of a card, with the
+   caret in the orange of the voice; what it finds takes the place of the posts. */
+.search { position: relative; width: min(34rem, 100%); margin: 1.25rem 0 0; }
+.search input { width: 100%; height: 3.25rem; padding: 0; padding-inline: 3rem 1.25rem; border: 0; border-radius: 999px; background: var(--grey-100); color: var(--ink); font: 500 1.0625rem/1 var(--sans); caret-color: var(--voice); outline: none; -webkit-appearance: none; appearance: none; transition: box-shadow 0.2s ease-out, background-color 0.2s ease-out; }
+.search input::placeholder { color: var(--grey-400); opacity: 1; }
+.search input:hover { background: color-mix(in srgb, var(--ink) 7%, var(--paper)); }
+.search input:focus-visible, .search input:focus { background: var(--paper); box-shadow: 0 0 0 1.5px var(--ink); }
+.search input::-webkit-search-cancel-button, .search input::-webkit-search-decoration { -webkit-appearance: none; appearance: none; }
+.search .lens { position: absolute; inset-block: 0; inset-inline-start: 1.125rem; width: 1.25rem; height: 100%; fill: none; stroke: var(--grey-500); stroke-width: 2; stroke-linecap: round; pointer-events: none; }
+.found { width: min(40rem, 100%); margin: 2rem 0 0; text-align: start; }
+.found ol { list-style: none; margin: 0; padding: 0; }
+.found li { margin: 0; }
+.found a { display: grid; gap: 0.25rem; padding: 1rem 0; border-top: 1px solid var(--grey-300); color: inherit; text-decoration: none; }
+.found li:last-child a { border-bottom: 1px solid var(--grey-300); }
+.found .meta { margin-bottom: 0.25rem; }
+.found .title { color: var(--ink); font-family: var(--sans); font-weight: 600; font-size: 1.25rem; line-height: 1.2; letter-spacing: -0.005em; }
+.found .desc { color: var(--grey-500); font-size: 1rem; line-height: 1.45; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.found a:hover .title { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--grey-400); text-underline-offset: 0.15em; }
+.found a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 2px; }
+.found mark { padding: 0; background: none; color: inherit; text-decoration: underline; text-decoration-color: var(--voice); text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+.found .desc mark { color: var(--ink); }
+.found .none { margin: 0; padding: 2rem 0; color: var(--grey-500); text-align: center; }
+.searching .index .sections, .searching .blog { display: none; }

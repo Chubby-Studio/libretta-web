@@ -8,6 +8,7 @@ import Byline from "./Byline.astro";
 import Cta from "./Cta.astro";
 import Glyph from "./Glyph.astro";
 import Pager from "./Pager.astro";
+import Search from "./Search.astro";
 import Sections from "./Sections.astro";
 import PostList from "./PostList.astro";
 import { author as authorOf } from "../lib/authors";
@@ -86,8 +87,9 @@ const jsonLd = {
   <div class="opening head-scale index">
     <Bar code={code} />
     <header class="lead">
-      {page === 1 ? <h1>{t.blog}</h1> : <h1><a href={blogPath}>{t.blog}</a></h1>}
+      {page === 1 ? <h1>{t.blog}<span class="stop" aria-hidden="true">.</span></h1> : <h1><a href={blogPath}>{t.blog}</a><span class="stop" aria-hidden="true">.</span></h1>}
       <p class="standfirst">{t.blog_description}</p>
+      <Search code={code} />
     </header>
     <Sections code={code} />
   </div>

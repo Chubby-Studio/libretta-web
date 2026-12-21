@@ -144,6 +144,87 @@ export const GET: APIRoute = () => {
     past();
   }
 
+  // The search of the blog: it fetches the posts of the language once, when the visitor starts to
+  // type, keeps the posts whose words hold every word typed, title first, and lists them in place
+  // of the page with the words found underlined. The query stays in the address, to share it.
+  var search = document.querySelector("[data-search]");
+  if (search) {
+    var field = search.querySelector("input");
+    var found = document.querySelector(".found");
+    var list = found.querySelector("ol");
+    var none = found.querySelector(".none");
+    var data = null, loading = null, timer = 0;
+    var fold = function (s) { return s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+    var load = function () {
+      return loading || (loading = fetch(search.getAttribute("data-search")).then(function (r) { return r.json(); }).then(function (d) {
+        data = d.map(function (x) { x.ft = fold(x.t); x.f = fold(x.t + " " + x.d + " " + x.k + " " + x.c); return x; });
+      }));
+    };
+    var marked = function (text, words) {
+      var span = document.createElement("span");
+      var low = fold(text);
+      if (low.length !== text.length) { span.textContent = text; return span; }
+      var hits = [];
+      words.forEach(function (w) { var i = low.indexOf(w); while (i > -1) { hits.push([i, i + w.length]); i = low.indexOf(w, i + w.length); } });
+      hits.sort(function (a, b) { return a[0] - b[0]; });
+      var at = 0;
+      hits.forEach(function (h) {
+        if (h[0] < at) return;
+        span.appendChild(document.createTextNode(text.slice(at, h[0])));
+        var m = document.createElement("mark");
+        m.textContent = text.slice(h[0], h[1]);
+        span.appendChild(m);
+        at = h[1];
+      });
+      span.appendChild(document.createTextNode(text.slice(at)));
+      return span;
+    };
+    var row = function (x, words) {
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = x.p;
+      var meta = document.createElement("span");
+      meta.className = "meta";
+      var glyph = found.querySelector('template[data-glyph="' + x.g + '"]');
+      if (glyph) meta.appendChild(glyph.content.cloneNode(true));
+      if (x.c) { var c = document.createElement("span"); c.className = "category"; c.textContent = x.c; meta.appendChild(c); }
+      var w = document.createElement("time"); w.textContent = x.w; meta.appendChild(w);
+      var title = marked(x.t, words); title.className = "title";
+      var desc = marked(x.d, words); desc.className = "desc";
+      a.appendChild(meta); a.appendChild(title); a.appendChild(desc);
+      li.appendChild(a);
+      return li;
+    };
+    var show = function () {
+      var q = field.value.trim();
+      var url = new URL(location.href);
+      if (q) url.searchParams.set("q", q); else url.searchParams.delete("q");
+      history.replaceState(null, "", url);
+      document.documentElement.classList.toggle("searching", !!q);
+      if (!q) { found.hidden = true; return; }
+      load().then(function () {
+        if (field.value.trim() !== q) return;
+        var words = fold(q).split(/\s+/).filter(Boolean);
+        var hits = data.filter(function (x) { return words.every(function (w) { return x.f.indexOf(w) > -1; }); });
+        hits.sort(function (a, b) { return words.filter(function (w) { return b.ft.indexOf(w) > -1; }).length - words.filter(function (w) { return a.ft.indexOf(w) > -1; }).length; });
+        list.textContent = "";
+        hits.slice(0, 24).forEach(function (x) { list.appendChild(row(x, words)); });
+        none.hidden = hits.length > 0;
+        found.hidden = false;
+      });
+    };
+    field.addEventListener("focus", load, { once: true });
+    field.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(show, 60); });
+    field.addEventListener("keydown", function (e) { if (e.key === "Escape") { field.value = ""; show(); } });
+    search.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var first = list.querySelector("a");
+      if (first && !found.hidden) location.href = first.href;
+    });
+    var asked = new URLSearchParams(location.search).get("q");
+    if (asked) { field.value = asked; show(); }
+  }
+
   // The dial of a post: the needle follows the reading, the stations move to where their sections
   // really start, the one being read is marked, and where the reader stopped is kept for next time.
   var dial = document.querySelector("[data-dial]");

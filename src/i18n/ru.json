@@ -155,5 +155,7 @@
     "decisions": "Решения",
     "career": "Карьера",
     "public-speaking": "Публичные выступления"
-  }
+  },
+  "blog_search": "Поиск",
+  "blog_search_none": "Нет результатов"
 }

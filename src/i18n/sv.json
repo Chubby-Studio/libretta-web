@@ -155,5 +155,7 @@
     "decisions": "Beslut",
     "career": "Karriär",
     "public-speaking": "Tala inför publik"
-  }
+  },
+  "blog_search": "Sök",
+  "blog_search_none": "Inga resultat"
 }

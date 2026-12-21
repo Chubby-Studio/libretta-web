@@ -155,5 +155,7 @@
     "decisions": "Päätökset",
     "career": "Ura",
     "public-speaking": "Esiintyminen"
-  }
+  },
+  "blog_search": "Hae",
+  "blog_search_none": "Ei tuloksia"
 }
