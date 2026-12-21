@@ -1,0 +1,38 @@
+---
+// Every post of the language as one recording, oldest first: each post is a stretch of the wave as
+// long as the post, drawn with the post's own wave, and a short silence parts one from the next.
+// The newest sits under the needle. Pointed at, a bar takes the needle and the readout says which
+// post it is; each bar is the link to its post. It draws itself in when the page opens, left to
+// right, as a voice does.
+import { postsIn, shortDate, wave, wordCount } from "../lib/blog";
+import { texts } from "../lib/i18n";
+
+interface Props {
+  code: string;
+}
+
+const { code } = Astro.props;
+const t = texts(code);
+// The newest 120: past that, a bar would be narrower than a hairline.
+const list = (await postsIn(code)).slice(0, 120).reverse();
+const counts = list.map(wordCount);
+const total = counts.reduce((a, b) => a + b, 0) || 1;
+// About 260 bars in all, shared by length, never fewer than four for a post.
+const bars = (n: number) => Math.max(4, Math.round((260 * n) / total));
+const newest = list[list.length - 1];
+---
+{list.length > 1 && (
+  <nav class="tape" aria-label={t.blog_all} data-tape style={`--n:${list.length}`}>
+    <ol>
+      {list.map((p, i) => (
+        <li style={`flex-grow:${bars(counts[i])}`} aria-current={p === newest ? "true" : undefined}>
+          <span class="bars" aria-hidden="true">{wave(p, bars(counts[i])).map((h) => <i style={`--h:${h}%`}></i>)}</span>
+          <a href={p.path} data-date={shortDate(code, p.entry.data.date)}>{p.entry.data.title}</a>
+        </li>
+      ))}
+    </ol>
+    <span class="needle" aria-hidden="true"></span>
+    <p class="readout" aria-hidden="true"><span class="title">{newest.entry.data.title}</span><time>{shortDate(code, newest.entry.data.date)}</time></p>
+    <span class="ends" aria-hidden="true"><time>{shortDate(code, list[0].entry.data.date)}</time><time>{shortDate(code, newest.entry.data.date)}</time></span>
+  </nav>
+)}

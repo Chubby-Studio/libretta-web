@@ -8,6 +8,7 @@ import Byline from "./Byline.astro";
 import Cta from "./Cta.astro";
 import Glyph from "./Glyph.astro";
 import Pager from "./Pager.astro";
+import Tape from "./Tape.astro";
 import PostList from "./PostList.astro";
 import { author as authorOf } from "../lib/authors";
 import { SITE, language, localized, texts } from "../lib/i18n";
@@ -90,6 +91,7 @@ const jsonLd = {
       {page === 1 ? <h1>{t.blog}</h1> : <h1><a href={blogPath}>{t.blog}</a></h1>}
       <p class="standfirst">{t.blog_description}</p>
     </header>
+    {page === 1 && <Tape code={code} />}
     {sections.length > 1 && (
       <nav class="sections" aria-label={t.blog}>
         <ul>{sections.map((g) => <li><a href={g.path}><Glyph id={categoryId(g.list[0])} />{g.name}</a></li>)}</ul>
