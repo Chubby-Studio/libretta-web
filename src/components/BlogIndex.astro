@@ -8,10 +8,11 @@ import Byline from "./Byline.astro";
 import Cta from "./Cta.astro";
 import Glyph from "./Glyph.astro";
 import Pager from "./Pager.astro";
+import Sections from "./Sections.astro";
 import PostList from "./PostList.astro";
 import { author as authorOf } from "../lib/authors";
 import { SITE, language, localized, texts } from "../lib/i18n";
-import { blogLanguages, blogPagePath, blogPages, categoriesIn, categoryId, head } from "../lib/blog";
+import { blogLanguages, blogPagePath, blogPages, categoryId, head } from "../lib/blog";
 import { breadcrumbs, organization } from "../lib/schema";
 
 interface Props {
@@ -24,7 +25,6 @@ const t = texts(code);
 const pages = await blogPages(code);
 const list = pages[page - 1];
 const [first, ...rest] = page === 1 ? list : [undefined, ...list];
-const sections = await categoriesIn(code);
 const by = first ? authorOf(first.entry.data.author, t.post_team, code) : undefined;
 const inLanguage = language(code).hreflang;
 const blogPath = localized(code, "blog/");
@@ -89,11 +89,7 @@ const jsonLd = {
       {page === 1 ? <h1>{t.blog}</h1> : <h1><a href={blogPath}>{t.blog}</a></h1>}
       <p class="standfirst">{t.blog_description}</p>
     </header>
-    {sections.length > 1 && (
-      <nav class="sections" aria-label={t.blog}>
-        <ul>{sections.map((g) => <li><a href={g.path}>{g.name}</a></li>)}</ul>
-      </nav>
-    )}
+    <Sections code={code} />
   </div>
 
   <article class="blog">
