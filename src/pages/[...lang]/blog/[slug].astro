@@ -128,7 +128,7 @@ const jsonLd = {
       <div class="title">
         <h1>{title}</h1>
         <p class="standfirst">{description}</p>
-        {kind === "scale" && <Byline code={code} by={by} date={date} revised={revised} />}
+        {kind === "scale" && <Byline code={code} by={by} date={date} revised={revised} minutes={minutes} />}
       </div>
       {kind === "wave" ? (
         <div class="clock">

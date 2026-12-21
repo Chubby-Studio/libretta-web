@@ -29,7 +29,6 @@ const by = first ? authorOf(first.entry.data.author, t.post_team, code) : undefi
 const inLanguage = language(code).hreflang;
 const blogPath = localized(code, "blog/");
 const path = blogPagePath(code, page);
-const figures = new Intl.NumberFormat(inLanguage);
 const numbered = page > 1 ? ` · ${t.blog_page.replace("{n}", String(page))}` : "";
 const description = t.blog_description + numbered;
 // Each language has as many pages as its posts fill, so a page's alternates are the languages that reach it.
@@ -116,7 +115,7 @@ const jsonLd = {
 
     {rest.length > 0 && (
       <section class:list={["more", { "is-first": page > 1 }]} aria-labelledby="more">
-        <h2 id="more">{t.blog_all}{page > 1 && <span class="count">{figures.format(page)} / {figures.format(pages.length)}</span>}</h2>
+        <h2 id="more">{t.blog_all}</h2>
         <PostList list={rest} level="h3" />
         {pages.length > 1 && <Pager code={code} page={page} count={pages.length} />}
       </section>
