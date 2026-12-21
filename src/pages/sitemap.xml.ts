@@ -1,7 +1,7 @@
 // Every indexable page with its language alternates, as Google reads hreflang from a sitemap.
 import type { APIRoute } from "astro";
 import { LANGUAGES, SITE, language, localized } from "../lib/i18n";
-import { authorPath, blogLanguages, categories, posts, tags, TAG_INDEX_MINIMUM } from "../lib/blog";
+import { authorPath, blogLanguages, blogPagePath, blogPages, categories, posts, tags, TAG_INDEX_MINIMUM } from "../lib/blog";
 
 interface Entry {
   code: string;
@@ -16,6 +16,12 @@ export const GET: APIRoute = async () => {
   ];
   const blogs = await blogLanguages();
   if (blogs.length) groups.push(blogs.map((c) => ({ code: c, path: localized(c, "blog/") })));
+  // The older pages of each index, grouped by number with the languages that reach it.
+  const counts = new Map<string, number>();
+  for (const c of blogs) counts.set(c, (await blogPages(c)).length);
+  for (let page = 2; page <= Math.max(0, ...counts.values()); page++) {
+    groups.push(blogs.filter((c) => counts.get(c)! >= page).map((c) => ({ code: c, path: blogPagePath(c, page) })));
+  }
   const byKey = new Map<string, Entry[]>();
   for (const p of await posts()) {
     const list = byKey.get(p.entry.data.key) ?? [];

@@ -38,6 +38,19 @@ export async function postsIn(code: string): Promise<Post[]> {
   return (await posts()).filter((p) => p.code === code);
 }
 
+// The blog index opens with the newest post and a grid of the next ones; older posts go on to
+// /blog/page/2/ and on, one grid a page.
+export const PAGE_SIZE = 12;
+
+export async function blogPages(code: string): Promise<Post[][]> {
+  const list = await postsIn(code);
+  const pages = [list.slice(0, PAGE_SIZE + 1)];
+  for (let i = PAGE_SIZE + 1; i < list.length; i += PAGE_SIZE) pages.push(list.slice(i, i + PAGE_SIZE));
+  return pages;
+}
+
+export const blogPagePath = (code: string, page: number) => localized(code, page === 1 ? "blog/" : `blog/page/${page}/`);
+
 // Languages that have at least one post: only they get a blog index, a feed and a footer link.
 export async function blogLanguages(): Promise<string[]> {
   const codes = new Set((await posts()).map((p) => p.code));

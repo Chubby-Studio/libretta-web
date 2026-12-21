@@ -1,0 +1,18 @@
+---
+// /blog/page/2/ and on: the older posts of the index. The first page stays at /blog/.
+import BlogIndex from "../../../../components/BlogIndex.astro";
+import { routeParam } from "../../../../lib/i18n";
+import { blogLanguages, blogPages } from "../../../../lib/blog";
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const code of await blogLanguages()) {
+    const count = (await blogPages(code)).length;
+    for (let page = 2; page <= count; page++) paths.push({ params: { lang: routeParam(code), page: String(page) }, props: { code, page } });
+  }
+  return paths;
+}
+
+const { code, page } = Astro.props as { code: string; page: number };
+---
+<BlogIndex code={code} page={page} />
