@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Deux personnes à une table en bois vues du dessus, seulement leurs mains et leurs avant-bras ; l'une écrit dans un carnet à spirale, l'autre tient une tasse de café, et entre elles un téléphone posé face contre la table, le seul élément en orange vif (image générée par IA).
 category: Réunions
-tags: [iPhone, Dictaphone, Transcription, Lois sur l'enregistrement]
+tags: [iPhone, Dictaphone, Transcription]
 author: patricia
 translatedFrom: en
 takeaways:
   - Pour enregistrer une réunion en présentiel avec votre iPhone, ouvrez Dictaphone, touchez Enregistrer et posez le téléphone écran vers le haut au milieu de la table, plus près de la personne qui parle le moins fort.
   - Si vous voulez les mots et pas seulement le son, enregistrez dans une note de l'app Notes ou consultez la transcription dans Dictaphone. Les deux transcrivent sur iPhone 12 ou ultérieur, dans une dizaine de langues.
-  - Dites que vous enregistrez avant de commencer, et pourquoi. Dans beaucoup d'endroits, le consentement d'une seule personne suffit, mais ailleurs tout le monde doit être d'accord, et demander ne coûte qu'une phrase.
+  - Dites que vous enregistrez avant de commencer, et pourquoi.
 faq:
   - q: "Dictaphone transcrit-il les réunions ?"
     a: Oui, sur iPhone 12 ou ultérieur et dans les langues prises en charge comme l'anglais, l'espagnol, le français, l'allemand, l'italien, le portugais, le japonais, le coréen et le chinois. Vous pouvez suivre la transcription pendant l'enregistrement et la copier ensuite.
-  - q: "Est-il légal d'enregistrer une réunion avec mon iPhone sans prévenir ?"
-    a: Cela dépend de l'endroit où vous êtes. La loi fédérale américaine l'autorise si vous participez à la conversation, mais plusieurs États, dont la Californie, la Floride, l'Illinois, la Pennsylvanie et l'État de Washington, exigent le consentement de tous. Hors des États-Unis, les règles changent encore. Le bon réflexe est de demander d'abord.
   - q: "Où poser l'iPhone pour enregistrer une réunion ?"
     a: Au milieu de la table, écran vers le haut, loin des tasses, des ordinateurs portables et de tout ce qui bourdonne. Si quelqu'un parle doucement, rapprochez un peu le téléphone de cette personne.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: enregistrer une réunion avec iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Pour enregistrer une réunion en présentiel avec votre iPhone, **ouvrez Dictaphone, touchez Enregistrer et laissez le téléphone écran vers le haut au milieu de la table**. C'est tout ce dont l'app a besoin. Ce qui rend l'enregistrement utile ensuite, c'est tout le reste : où se trouve le téléphone, si vous avez aussi une transcription, et le fait de dire à voix haute que vous enregistrez.
@@ -82,8 +76,6 @@ Si la réunion a lieu dans une grande salle ou si quelqu'un est au bout d'une lo
 ## Faut-il prévenir que vous enregistrez ?
 
 Oui. Même là où la loi ne l'exige pas, enregistrer quelqu'un sans le lui dire brise la confiance dès qu'il l'apprend, et il finit généralement par l'apprendre.
-
-La loi varie aussi plus qu'on ne le croit. Aux États-Unis, la loi fédérale permet d'enregistrer une conversation à laquelle vous participez : le 18 U.S.C. § 2511(2)(d) l'autorise lorsque vous êtes partie à la conversation ou qu'une des parties a consenti, sauf si l'enregistrement sert à commettre un crime ou un délit civil. Mais plusieurs États demandent le consentement de tous, parmi lesquels la Californie, la Floride, l'Illinois, le Maryland, le Massachusetts, la Pennsylvanie et l'État de Washington, selon le panorama des 50 États de Justia. D'autres pays ont leurs propres règles, et les lois sur la protection des données comme le RGPD encadrent aussi ce que vous faites de l'enregistrement ensuite.
 
 La réponse pratique est la même partout : **dites-le au début, dites pourquoi et proposez de ne pas enregistrer**. Une phrase suffit : « Ça vous dérange si j'enregistre ? C'est pour pouvoir écouter au lieu de taper. »
 

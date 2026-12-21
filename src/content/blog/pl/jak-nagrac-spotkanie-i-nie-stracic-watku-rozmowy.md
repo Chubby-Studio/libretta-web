@@ -15,8 +15,6 @@ takeaways:
   - "Transkrypcja nie zastępuje notatek. Pozwala wrócić do dokładnego momentu, w którym coś zostało powiedziane."
   - "Przejrzyj notatkę tego samego dnia i sprowadź ją do decyzji, zadań z osobą odpowiedzialną i otwartych pytań."
 faq:
-  - q: "Czy nagrywanie spotkania jest legalne?"
-    a: "To zależy od kraju i od tego, do czego wykorzystasz nagranie. Najrozsądniej jest w każdym przypadku uprzedzić wszystkich uczestników przed rozpoczęciem i nagrywać tylko wtedy, gdy się zgodzą."
   - q: "Czy do transkrypcji potrzebny jest internet?"
     a: "Nie, jeśli transkrypcja odbywa się na samym urządzeniu. Libretta transkrybuje na Twoim iPhonie, iPadzie lub Macu, więc dźwięk nie opuszcza go, żeby stać się tekstem."
   - q: "Co zrobić z godzinnym nagraniem?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: jak nagrać spotkanie
 # scope: global

@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Żewġ persuni madwar mejda tal-injam meqjusa minn fuq, jidhru biss idejhom u dirgħajhom; waħda tikteb f'kwadern bl-ispirali, l-oħra żżomm kikkra kafè, u bejniethom hemm telefon wiċċu 'l isfel, l-uniku ħaġa oranġjo qawwi (stampa ġġenerata bl-IA).
 category: Laqgħat
-tags: [iPhone, Memos tal-Vuċi, Traskrizzjoni, Liġijiet dwar ir-reġistrazzjoni]
+tags: [iPhone, Memos tal-Vuċi, Traskrizzjoni]
 author: patricia
 translatedFrom: en
 takeaways:
   - Biex tirrekordja laqgħa wiċċ imb'wiċċ bl-iPhone, iftaħ Memos tal-Vuċi (Voice Memos), agħfas Record u poġġi t-telefon wiċċu 'l fuq f'nofs il-mejda, eqreb lejn min jitkellem l-aktar bil-mod.
   - Jekk trid il-kliem u mhux il-ħoss biss, irrekordja ġo nota fl-app Notes jew ara t-traskrizzjoni f'Memos tal-Vuċi. It-tnejn jagħmlu t-traskrizzjoni fuq iPhone 12 jew aktar ġodda, f'madwar għaxar lingwi.
-  - Qabel tibda, għid li qed tirrekordja, u għaliex. F'ħafna postijiet il-kunsens ta' persuna waħda huwa biżżejjed, iżda f'oħrajn iridu jaqblu kulħadd, u li tistaqsi jiswa sentenza waħda.
+  - Qabel tibda, għid li qed tirrekordja, u għaliex.
 faq:
   - q: "Memos tal-Vuċi jagħmel traskrizzjoni tal-laqgħat?"
     a: Iva, fuq iPhone 12 jew aktar ġodda u f'lingwi appoġġjati bħall-Ingliż, l-Ispanjol, il-Franċiż, il-Ġermaniż, it-Taljan, il-Portugiż, il-Ġappuniż, il-Korean u ċ-Ċiniż. Tista' ssegwi t-traskrizzjoni waqt li qed tirrekordja u tikkopjaha wara.
-  - q: "Huwa legali li nirrekordja laqgħa bl-iPhone mingħajr ma ngħid lil ħadd?"
-    a: Jiddependi fejn int. Il-liġi federali tal-Istati Uniti tippermettih jekk qed tieħu sehem fil-konversazzjoni, iżda diversi stati, fosthom California, Florida, Illinois, Pennsylvania u Washington, jitolbu l-kunsens ta' kulħadd. Barra l-Istati Uniti r-regoli jerġgħu jinbidlu. Il-vizzju sigur huwa li tistaqsi qabel.
   - q: "Fejn għandi npoġġi l-iPhone biex nirrekordja laqgħa?"
     a: F'nofs il-mejda, wiċċu 'l fuq u 'l bogħod minn kikkri, laptops u kull ħaġa li żżanżan. Jekk xi ħadd jitkellem bil-mod, ressaq it-telefon ftit eqreb lejh.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: kif tirrekordja laqgħa bl-iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Biex tirrekordja laqgħa wiċċ imb'wiċċ bl-iPhone, **iftaħ Memos tal-Vuċi (Voice Memos), agħfas Record u ħalli t-telefon wiċċu 'l fuq f'nofs il-mejda**. Dak hu kulma teħtieġ l-app. Dak li jagħmel ir-reġistrazzjoni utli wara huwa kull ma hemm madwarha: fejn jinsab it-telefon, jekk għandekx ukoll traskrizzjoni, u jekk tgħidx b'leħen għoli li qed tirrekordja.
@@ -82,8 +76,6 @@ Jekk il-laqgħa ssir f'kamra kbira jew xi ħadd ikun bilqiegħda fit-tarf l-ieħ
 ## Għandek tgħid li qed tirrekordja?
 
 Iva. Anke fejn il-liġi ma titlobx, li tirrekordja lil xi ħadd mingħajr ma tgħidlu tkisser il-fiduċja mal-ewwel li jsir jaf, u ġeneralment isir jaf.
-
-Il-liġi tvarja wkoll aktar milli jaħsbu n-nies. Fl-Istati Uniti, il-liġi federali tħallik tirrekordja konversazzjoni li qed tieħu sehem fiha: 18 U.S.C. § 2511(2)(d) jippermetti dan meta tkun parti mill-konversazzjoni jew waħda mill-partijiet tkun tat il-kunsens, sakemm ir-reġistrazzjoni ma ssirx biex jitwettaq reat jew delitt ċivili. Iżda diversi stati jitolbu l-kunsens ta' kulħadd, fosthom California, Florida, Illinois, Maryland, Massachusetts, Pennsylvania u Washington, skont l-istħarriġ ta' Justia dwar il-50 stat. Pajjiżi oħra għandhom ir-regoli tagħhom, u liġijiet dwar il-protezzjoni tad-data bħall-GDPR jirregolaw ukoll x'tagħmel bir-reġistrazzjoni wara.
 
 It-tweġiba prattika hija l-istess kullimkien: **għidha fil-bidu, għid għaliex, u offri li ma tirrekordjax**. Sentenza waħda hija biżżejjed: "Jiddejjaqek jekk nirrekordja? Biex inkun nista' nisma' minflok nittajpja."
 

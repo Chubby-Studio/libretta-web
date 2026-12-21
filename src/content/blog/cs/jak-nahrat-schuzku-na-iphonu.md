@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dva lidé u dřevěného stolu viděni shora, jen jejich ruce a předloktí; jeden píše do kroužkového bloku, druhý drží šálek kávy a mezi nimi leží telefon displejem dolů, jediná věc v sytě oranžové (obrázek vytvořený AI).
 category: Schůzky
-tags: [iPhone, Diktafon, Přepis, Zákony o nahrávání]
+tags: [iPhone, Diktafon, Přepis]
 author: patricia
 translatedFrom: en
 takeaways:
   - Chcete-li nahrát osobní schůzku na iPhonu, otevřete Diktafon, klepněte na Nahrát a položte telefon displejem nahoru doprostřed stolu, blíž k tomu, kdo mluví nejtišeji.
   - Pokud chcete slova, a ne jen zvuk, nahrávejte v poznámce v aplikaci Poznámky nebo se podívejte na přepis v Diktafonu. Obě aplikace přepisují na iPhonu 12 a novějším, asi v deseti jazycích.
-  - Než začnete, řekněte, že nahráváte, a proč. Na mnoha místech stačí souhlas jednoho člověka, jinde ale musí souhlasit všichni, a zeptat se stojí jednu větu.
+  - Než začnete, řekněte, že nahráváte, a proč.
 faq:
   - q: "Přepisuje Diktafon schůzky?"
     a: Ano, na iPhonu 12 a novějším a v podporovaných jazycích, jako je angličtina, španělština, francouzština, němčina, italština, portugalština, japonština, korejština a čínština. Přepis můžete sledovat během nahrávání a potom ho zkopírovat.
-  - q: "Je legální nahrát schůzku na iPhonu, aniž bych to někomu řekl?"
-    a: Záleží na tom, kde jste. Federální zákon USA to dovoluje, pokud se rozhovoru účastníte, ale několik států, například Kalifornie, Florida, Illinois, Pensylvánie a Washington, vyžaduje souhlas všech. Mimo USA platí zase jiná pravidla. Bezpečný zvyk je zeptat se předem.
   - q: "Kam položit iPhone, když nahrávám schůzku?"
     a: Doprostřed stolu, displejem nahoru a dál od hrnků, notebooků a všeho, co bzučí. Pokud někdo mluví potichu, posuňte telefon trochu k němu.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: jak nahrát schůzku na iphonu
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Chcete-li nahrát osobní schůzku na iPhonu, **otevřete Diktafon, klepněte na Nahrát a nechte telefon ležet displejem nahoru uprostřed stolu**. Víc aplikace nepotřebuje. Užitečnou nahrávku z ní později dělá všechno okolo: kde telefon leží, jestli máte i přepis a jestli nahlas řeknete, že nahráváte.
@@ -82,8 +76,6 @@ Pokud je schůzka ve velké místnosti nebo někdo sedí na druhém konci dlouh�
 ## Musíte říct, že nahráváte?
 
 Ano. I tam, kde to zákon nevyžaduje, nahrávání bez upozornění naruší důvěru ve chvíli, kdy se to dotyčný dozví, a obvykle se to dozví.
-
-Zákony se navíc liší víc, než si lidé myslí. V USA federální zákon dovoluje nahrávat rozhovor, kterého se účastníte: 18 U.S.C. § 2511(2)(d) to povoluje, pokud jste stranou rozhovoru nebo jedna ze stran souhlasila, ledaže by nahrávka sloužila ke spáchání trestného činu nebo občanskoprávního deliktu. Několik států ale vyžaduje souhlas všech, mezi nimi Kalifornie, Florida, Illinois, Maryland, Massachusetts, Pensylvánie a Washington, podle přehledu všech 50 států na webu Justia. Jiné země mají svá vlastní pravidla a zákony o ochraně údajů, jako je GDPR, navíc upravují, co s nahrávkou děláte potom.
 
 Praktická odpověď je všude stejná: **řekněte to na začátku, řekněte proč a nabídněte, že nahrávat nebudete**. Stačí jedna věta: „Vadilo by vám, kdybych si to nahrál? Ať můžu poslouchat, místo abych psal.“
 

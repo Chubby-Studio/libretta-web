@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Două persoane la o masă de lemn văzute de sus, doar mâinile și antebrațele lor; una scrie într-un caiet cu spirală, cealaltă ține o ceașcă de cafea, iar între ele stă un telefon cu ecranul în jos, singurul obiect portocaliu aprins (imagine generată de AI).
 category: Întâlniri
-tags: [iPhone, Dictafon, Transcriere, Legi privind înregistrarea]
+tags: [iPhone, Dictafon, Transcriere]
 author: patricia
 translatedFrom: en
 takeaways:
   - Ca să înregistrezi o ședință față în față pe iPhone, deschide Dictafon, atinge Înregistrează și pune telefonul cu ecranul în sus în mijlocul mesei, mai aproape de cine vorbește cel mai încet.
   - Dacă vrei cuvintele, nu doar sunetul, înregistrează într-o notiță din aplicația Notițe sau uită-te la transcrierea din Dictafon. Amândouă transcriu pe iPhone 12 sau mai nou, în vreo zece limbi.
-  - Spune că înregistrezi înainte să începi, și de ce. În multe locuri ajunge acordul unei singure persoane, dar în altele trebuie să fie toată lumea de acord, iar a întreba costă o propoziție.
+  - Spune că înregistrezi înainte să începi, și de ce.
 faq:
   - q: "Dictafon transcrie ședințele?"
     a: Da, pe iPhone 12 sau mai nou și în limbile acceptate, cum ar fi engleza, spaniola, franceza, germana, italiana, portugheza, japoneza, coreeana și chineza. Poți urmări transcrierea în timp ce înregistrezi și o poți copia după aceea.
-  - q: "Este legal să înregistrez o ședință pe iPhone fără să spun nimănui?"
-    a: Depinde unde te afli. Legea federală din SUA permite asta dacă participi la conversație, dar mai multe state, printre care California, Florida, Illinois, Pennsylvania și Washington, cer acordul tuturor. În afara SUA regulile se schimbă din nou. Obiceiul sigur este să întrebi înainte.
   - q: "Unde pun iPhone-ul ca să înregistrez o ședință?"
     a: În mijlocul mesei, cu ecranul în sus și departe de căni, laptopuri și orice bâzâie. Dacă cineva vorbește încet, mută-l puțin mai aproape de persoana respectivă.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: cum înregistrezi o ședință pe iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Ca să înregistrezi o ședință față în față pe iPhone, **deschide Dictafon, atinge Înregistrează și lasă telefonul cu ecranul în sus în mijlocul mesei**. Asta e tot ce îi trebuie aplicației. Ce face înregistrarea utilă mai târziu este tot ce o înconjoară: unde stă telefonul, dacă ai și o transcriere și dacă spui cu voce tare că înregistrezi.
@@ -82,8 +76,6 @@ Dacă ședința are loc într-o sală mare sau cineva stă la celălalt capăt a
 ## Trebuie să spui că înregistrezi?
 
 Da. Chiar și acolo unde legea nu o cere, să înregistrezi pe cineva fără să-i spui strică încrederea în clipa în care află, iar de obicei află.
-
-Și legea diferă mai mult decât crede lumea. În SUA, legea federală îți permite să înregistrezi o conversație la care participi: 18 U.S.C. § 2511(2)(d) permite asta când ești parte la conversație sau una dintre părți și-a dat acordul, cu excepția cazului în care înregistrarea e făcută pentru a comite o infracțiune sau o faptă ilicită civilă. Dar mai multe state cer acordul tuturor, printre ele California, Florida, Illinois, Maryland, Massachusetts, Pennsylvania și Washington, potrivit sintezei Justia despre cele 50 de state. Alte țări au regulile lor, iar legile privind protecția datelor, precum GDPR, reglementează și ce faci ulterior cu înregistrarea.
 
 Răspunsul practic e același peste tot: **spune-o la început, spune de ce și oferă-te să nu înregistrezi**. O propoziție ajunge: „Te deranjează dacă înregistrez? E ca să pot asculta în loc să tastez.”
 

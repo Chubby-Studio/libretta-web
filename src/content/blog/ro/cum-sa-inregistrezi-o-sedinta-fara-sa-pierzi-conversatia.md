@@ -15,8 +15,6 @@ takeaways:
   - "O transcriere nu înlocuiește notițele. Te ajută să te întorci exact la momentul în care s-a spus ceva."
   - "Revezi nota în aceeași zi și redu-o la decizii, sarcini cu un responsabil și întrebări deschise."
 faq:
-  - q: "Este legal să înregistrezi o ședință?"
-    a: "Depinde de țară și de scopul pentru care folosești înregistrarea. În orice caz, prudent este să anunți toți participanții înainte de a începe și să înregistrezi doar dacă sunt de acord."
   - q: "Am nevoie de internet ca să transcriu?"
     a: "Nu, când transcrierea se face chiar pe dispozitiv. Libretta transcrie pe iPhone, iPad sau Mac, așa că sunetul nu părăsește dispozitivul ca să devină text."
   - q: "Ce fac cu o înregistrare de o oră?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: cum să înregistrezi o ședință
 # scope: global

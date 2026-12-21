@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dues persones en una taula de fusta vistes des de dalt, només les mans i els avantbraços; una escriu en una llibreta d'espiral, l'altra aguanta una tassa de cafè, i entre elles hi ha un mòbil de cara avall, l'únic element en taronja intens (imatge generada amb IA).
 category: Reunions
-tags: [iPhone, Notes de veu, Transcripció, Lleis d'enregistrament]
+tags: [iPhone, Notes de veu, Transcripció]
 author: patricia
 translatedFrom: en
 takeaways:
   - Per gravar una reunió presencial amb l'iPhone, obre Notes de veu, toca Grava i deixa el mòbil de cara amunt al centre de la taula, més a prop de qui parli més fluix.
   - Si vols les paraules i no només l'àudio, grava dins d'una nota de l'app Notes o mira la transcripció a Notes de veu. Totes dues transcriuen a l'iPhone 12 o posterior, en una desena d'idiomes.
-  - Digues que estàs gravant abans de començar, i per a què. En molts llocs n'hi ha prou amb el consentiment d'una persona, però en d'altres hi han d'estar d'acord tots, i preguntar costa una frase.
+  - Digues que estàs gravant abans de començar, i per a què.
 faq:
   - q: "Notes de veu transcriu les reunions?"
     a: Sí, a l'iPhone 12 o posterior i en idiomes compatibles com l'anglès, l'espanyol, el francès, l'alemany, l'italià, el portuguès, el japonès, el coreà i el xinès. Pots seguir la transcripció mentre graves i copiar-la després.
-  - q: "És legal gravar una reunió amb l'iPhone sense avisar ningú?"
-    a: Depèn d'on siguis. La llei federal dels Estats Units ho permet si participes en la conversa, però diversos estats, com Califòrnia, Florida, Illinois, Pennsilvània i Washington, exigeixen el consentiment de tothom. Fora dels Estats Units les normes tornen a canviar. El costum segur és preguntar abans.
   - q: "On poso l'iPhone per gravar una reunió?"
     a: Al centre de la taula, de cara amunt i lluny de tasses, portàtils i qualsevol cosa que brunzeixi. Si algú parla fluix, acosta-l'hi una mica.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: com gravar una reunió amb l'iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Per gravar una reunió presencial amb l'iPhone, **obre Notes de veu, toca Grava i deixa el mòbil de cara amunt al centre de la taula**. És tot el que necessita l'app. El que fa que la gravació serveixi després és tot el que l'envolta: on és el mòbil, si també tens una transcripció i dir en veu alta que estàs gravant.
@@ -82,8 +76,6 @@ Si la reunió és en una sala gran o algú és a l'altra punta d'una taula llarg
 ## Cal avisar que estàs gravant?
 
 Sí. Encara que la llei no ho exigeixi, gravar algú sense dir-li-ho trenca la confiança en el moment que se n'assabenta, i normalment se n'assabenta.
-
-A més, la llei varia més del que la gent es pensa. Als Estats Units, la llei federal et permet gravar una conversa en què participes: el 18 U.S.C. § 2511(2)(d) ho permet quan ets part de la conversa o una de les parts hi ha donat el consentiment, tret que la gravació es faci per cometre un delicte o un il·lícit civil. Però diversos estats demanen el consentiment de tothom, entre ells Califòrnia, Florida, Illinois, Maryland, Massachusetts, Pennsilvània i Washington, segons el recull dels 50 estats de Justia. Altres països tenen les seves pròpies normes, i les lleis de protecció de dades com el RGPD regulen a més el que fas després amb la gravació.
 
 La resposta pràctica és la mateixa a tot arreu: **digues-ho en començar, digues per a què i ofereix no gravar**. N'hi ha prou amb una frase: «Et fa res si ho gravo? És per poder escoltar-te en lloc d'anar teclejant».
 

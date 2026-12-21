@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: 從上方俯視一張木桌，只能看到兩個人的手和前臂；一人在線圈筆記本上寫字，另一人端著一杯咖啡，兩人之間有一部螢幕朝下的手機，是畫面裡唯一的亮橙色物體（AI 生成圖片）。
 category: 會議
-tags: [iPhone, 語音備忘錄, 轉錄, 錄音法規]
+tags: [iPhone, 語音備忘錄, 轉錄]
 author: patricia
 translatedFrom: en
 takeaways:
   - 要用 iPhone 錄實體會議，開啟語音備忘錄，點一下錄製，把手機螢幕朝上放在桌子中間，靠近說話聲音最小的人。
   - 如果你想要的不只是聲音，還有文字，就在備忘錄 App 的一條備忘錄裡錄音，或者在語音備忘錄裡檢視轉錄。兩者都能在 iPhone 12 或更新機型上轉錄，支援十種左右的語言。
-  - 開始之前說明你在錄音，以及為什麼錄。很多地方一個人同意就夠了，但有些地方需要所有人同意，而問一句只需要一句話。
+  - 開始之前說明你在錄音，以及為什麼錄。
 faq:
   - q: "語音備忘錄能轉錄會議內容嗎？"
     a: 能，在 iPhone 12 或更新機型上，並且使用受支援的語言，比如英語、西班牙語、法語、德語、義大利語、葡萄牙語、日語、韓語和中文。錄音時可以同步看轉錄，之後還能複製。
-  - q: "不告訴別人就用 iPhone 錄會議，合法嗎？"
-    a: 取決於你在哪裡。美國聯邦法律允許你錄下自己參與的對話，但加利福尼亞、佛羅里達、伊利諾、賓夕法尼亞和華盛頓等好幾個州要求所有人同意。美國以外的規定又不一樣。穩妥的習慣是先問一句。
   - q: "錄會議時 iPhone 應該放在哪裡？"
     a: 放在桌子中間，螢幕朝上，遠離杯子、筆記型電腦和任何會嗡嗡響的東西。如果有人說話很輕，就把手機往那個人那邊挪一點。
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: iphone 會議錄音
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 要用 iPhone 錄實體會議，**開啟語音備忘錄，點一下錄製，然後把手機螢幕朝上放在桌子中間**。App 需要的就這麼多。讓錄音日後真正有用的，是它周圍的那些事：手機放在哪裡，有沒有同時得到轉錄，以及有沒有說出你在錄音。
@@ -82,8 +76,6 @@ Apple 表示，備忘錄的音訊轉錄適用於 iPhone 12 及更新機型，支
 ## 需要告訴別人你在錄音嗎？
 
 需要。即使法律沒有要求，不打招呼就錄別人，一旦對方發現，信任就會破裂，而對方通常都會發現。
-
-法律的差別也比很多人想的大。在美國，聯邦法律允許你錄下自己參與的對話：18 U.S.C. § 2511(2)(d) 規定，只要你是對話一方或有一方同意即可錄音，除非錄音是為了實施犯罪或侵權行為。但根據 Justia 對 50 個州的整理，加利福尼亞、佛羅里達、伊利諾、馬里蘭、麻薩諸塞、賓夕法尼亞和華盛頓等好幾個州要求所有人同意。其他國家有各自的規定，而像 GDPR 這樣的資料保護法，還會約束你之後如何處理這段錄音。
 
 實際的做法在哪裡都一樣：**開頭就說，說明原因，並給對方不錄的選擇**。一句話就夠了：“我錄一下可以嗎？這樣我就能專心聽，不用一直打字。”
 

@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: 从上方俯视一张木桌，只能看到两个人的手和前臂；一人在线圈本上写字，另一人端着一杯咖啡，两人之间有一部屏幕朝下的手机，是画面里唯一的亮橙色物体（AI 生成图片）。
 category: 会议
-tags: [iPhone, 语音备忘录, 转写, 录音法规]
+tags: [iPhone, 语音备忘录, 转写]
 author: patricia
 translatedFrom: en
 takeaways:
   - 要用 iPhone 录线下会议，打开语音备忘录，轻点录制，把手机屏幕朝上放在桌子中间，靠近说话声音最小的人。
   - 如果你想要的不只是声音，还有文字，就在备忘录 App 的一条备忘录里录音，或者在语音备忘录里查看转写。两者都能在 iPhone 12 或更新机型上转写，支持十种左右的语言。
-  - 开始之前说明你在录音，以及为什么录。很多地方一个人同意就够了，但有些地方需要所有人同意，而问一句只需要一句话。
+  - 开始之前说明你在录音，以及为什么录。
 faq:
   - q: "语音备忘录能转写会议内容吗？"
     a: 能，在 iPhone 12 或更新机型上，并且使用受支持的语言，比如英语、西班牙语、法语、德语、意大利语、葡萄牙语、日语、韩语和中文。录音时可以同步看转写，之后还能拷贝。
-  - q: "不告诉别人就用 iPhone 录会议，合法吗？"
-    a: 取决于你在哪里。美国联邦法律允许你录下自己参与的对话，但加利福尼亚、佛罗里达、伊利诺伊、宾夕法尼亚和华盛顿等好几个州要求所有人同意。美国以外的规定又不一样。稳妥的习惯是先问一句。
   - q: "录会议时 iPhone 应该放在哪里？"
     a: 放在桌子中间，屏幕朝上，远离杯子、笔记本电脑和任何会嗡嗡响的东西。如果有人说话很轻，就把手机往那个人那边挪一点。
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: iphone 会议录音
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 要用 iPhone 录线下会议，**打开语音备忘录，轻点录制，然后把手机屏幕朝上放在桌子中间**。App 需要的就这么多。让录音日后真正有用的，是它周围的那些事：手机放在哪里，有没有同时得到转写，以及有没有说出你在录音。
@@ -82,8 +76,6 @@ Apple 表示，备忘录的音频转写适用于 iPhone 12 及更新机型，支
 ## 需要告诉别人你在录音吗？
 
 需要。即使法律没有要求，不打招呼就录别人，一旦对方发现，信任就会破裂，而对方通常都会发现。
-
-法律的差别也比很多人想的大。在美国，联邦法律允许你录下自己参与的对话：18 U.S.C. § 2511(2)(d) 规定，只要你是对话一方或有一方同意即可录音，除非录音是为了实施犯罪或侵权行为。但根据 Justia 对 50 个州的整理，加利福尼亚、佛罗里达、伊利诺伊、马里兰、马萨诸塞、宾夕法尼亚和华盛顿等好几个州要求所有人同意。其他国家有各自的规定，而像 GDPR 这样的数据保护法，还会约束你之后如何处理这段录音。
 
 实际的做法在哪里都一样：**开头就说，说明原因，并给对方不录的选择**。一句话就够了：“我录一下可以吗？这样我就能专心听，不用一直打字。”
 

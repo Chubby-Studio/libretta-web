@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Duas pessoas a uma mesa de madeira vistas de cima, só as mãos e os antebraços; uma escreve num caderno de argolas, a outra segura uma chávena de café, e entre elas está um telemóvel virado para baixo, a única coisa em laranja vivo (imagem gerada por IA).
 category: Reuniões
-tags: [iPhone, Gravador, Transcrição, Leis de gravação]
+tags: [iPhone, Gravador, Transcrição]
 author: patricia
 translatedFrom: en
 takeaways:
   - Para gravar uma reunião presencial no iPhone, abra o Gravador, toque em Gravar e pouse o telemóvel virado para cima no meio da mesa, mais perto de quem fala mais baixo.
   - Se quer as palavras e não só o áudio, grave dentro de uma nota da app Notas ou veja a transcrição no Gravador. Ambas transcrevem no iPhone 12 ou posterior, em cerca de dez línguas.
-  - Diga que está a gravar antes de começar, e porquê. Em muitos sítios basta o consentimento de uma pessoa, mas noutros todos têm de concordar, e perguntar custa uma frase.
+  - Diga que está a gravar antes de começar, e porquê.
 faq:
   - q: "O Gravador transcreve reuniões?"
     a: Sim, no iPhone 12 ou posterior e em línguas suportadas como inglês, espanhol, francês, alemão, italiano, português, japonês, coreano e chinês. Pode acompanhar a transcrição enquanto grava e copiá-la depois.
-  - q: "É legal gravar uma reunião no iPhone sem avisar ninguém?"
-    a: Depende de onde está. A lei federal dos Estados Unidos permite-o se participar na conversa, mas vários estados, como a Califórnia, a Florida, o Illinois, a Pensilvânia e Washington, exigem o consentimento de todos. Fora dos Estados Unidos as regras voltam a mudar. O hábito seguro é perguntar primeiro.
   - q: "Onde devo pôr o iPhone para gravar uma reunião?"
     a: No meio da mesa, virado para cima e longe de chávenas, portáteis e de tudo o que faça zumbido. Se alguém falar baixo, aproxime-o um pouco dessa pessoa.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: como gravar uma reunião no iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Para gravar uma reunião presencial no iPhone, **abra o Gravador, toque em Gravar e deixe o telemóvel virado para cima no meio da mesa**. É tudo o que a app precisa. O que torna a gravação útil mais tarde é o que está à volta: onde fica o telemóvel, se também tem uma transcrição e dizer em voz alta que está a gravar.
@@ -82,8 +76,6 @@ Se a reunião for numa sala grande ou alguém estiver na outra ponta de uma mesa
 ## Tem de avisar que está a gravar?
 
 Sim. Mesmo onde a lei não o exige, gravar alguém sem lhe dizer quebra a confiança no momento em que essa pessoa descobre, e normalmente descobre.
-
-A lei também varia mais do que se pensa. Nos Estados Unidos, a lei federal permite gravar uma conversa em que participa: o 18 U.S.C. § 2511(2)(d) autoriza-o quando é parte ou uma das partes consentiu, a não ser que a gravação seja feita para cometer um crime ou um ilícito civil. Mas vários estados pedem o consentimento de todos, entre eles a Califórnia, a Florida, o Illinois, Maryland, Massachusetts, a Pensilvânia e Washington, segundo o levantamento dos 50 estados da Justia. Outros países têm as suas próprias regras, e leis de proteção de dados como o RGPD regulam também o que faz depois com a gravação.
 
 A resposta prática é a mesma em todo o lado: **diga-o no início, diga porquê e ofereça-se para não gravar**. Basta uma frase: «Importa-se que eu grave? É para poder ouvir em vez de estar a escrever.»
 

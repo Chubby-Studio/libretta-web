@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Yukarıdan görülen ahşap bir masada iki kişinin yalnızca elleri ve önkolları; biri spiralli bir deftere yazıyor, diğeri bir fincan kahve tutuyor ve aralarında ekranı aşağı bakan bir telefon duruyor, canlı turuncu olan tek şey o (yapay zekâ ile üretilmiş görsel).
 category: Toplantılar
-tags: [iPhone, Ses Kayıtları, Transkripsiyon, Kayıt yasaları]
+tags: [iPhone, Ses Kayıtları, Transkripsiyon]
 author: patricia
 translatedFrom: en
 takeaways:
   - iPhone ile yüz yüze bir toplantıyı kaydetmek için Ses Kayıtları'nı açın, Kaydet'e dokunun ve telefonu ekranı yukarı bakacak şekilde masanın ortasına, en alçak sesle konuşan kişiye daha yakın koyun.
   - Yalnızca sesi değil sözleri de istiyorsanız Notlar uygulamasındaki bir notun içinde kayıt yapın ya da Ses Kayıtları'ndaki transkripte bakın. İkisi de iPhone 12 veya sonraki modellerde, on kadar dilde metne döker.
-  - Başlamadan önce kayıt yaptığınızı ve nedenini söyleyin. Birçok yerde tek bir kişinin onayı yeterlidir, ama bazı yerlerde herkesin kabul etmesi gerekir ve sormak tek bir cümleye mal olur.
+  - Başlamadan önce kayıt yaptığınızı ve nedenini söyleyin.
 faq:
   - q: "Ses Kayıtları toplantıları metne döker mi?"
     a: Evet, iPhone 12 veya sonraki modellerde ve İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca, Portekizce, Japonca, Korece ve Çince gibi desteklenen dillerde. Kayıt sırasında transkripti takip edebilir, sonra kopyalayabilirsiniz.
-  - q: "Kimseye söylemeden iPhone ile toplantı kaydetmek yasal mı?"
-    a: Nerede olduğunuza bağlı. ABD federal yasası, konuşmaya katılıyorsanız buna izin verir, ancak Kaliforniya, Florida, Illinois, Pensilvanya ve Washington gibi birçok eyalet herkesin onayını ister. ABD dışında kurallar yine değişir. Güvenli alışkanlık önce sormaktır.
   - q: "Toplantı kaydederken iPhone'u nereye koymalıyım?"
     a: Masanın ortasına, ekranı yukarı bakacak şekilde ve fincanlardan, dizüstü bilgisayarlardan ve uğuldayan her şeyden uzağa. Biri alçak sesle konuşuyorsa telefonu biraz ona yaklaştırın.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: iphone ile toplantı kaydetme
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 iPhone ile yüz yüze bir toplantıyı kaydetmek için **Ses Kayıtları'nı açın, Kaydet'e dokunun ve telefonu ekranı yukarı bakacak şekilde masanın ortasına bırakın**. Uygulamanın ihtiyacı bu kadar. Kaydı sonradan işe yarar kılan, çevresindeki her şeydir: telefonun nerede durduğu, bir transkriptiniz olup olmadığı ve kayıt yaptığınızı yüksek sesle söyleyip söylemediğiniz.
@@ -82,8 +76,6 @@ Toplantı büyük bir odadaysa ya da biri uzun bir masanın öbür ucunda oturuy
 ## Kayıt yaptığınızı söylemeniz gerekir mi?
 
 Evet. Yasanın gerektirmediği yerlerde bile, birini habersizce kaydetmek o kişi öğrendiği anda güveni yıkar ve genellikle öğrenir.
-
-Yasalar da sanıldığından daha fazla değişir. ABD'de federal yasa, katıldığınız bir konuşmayı kaydetmenize izin verir: 18 U.S.C. § 2511(2)(d), konuşmanın tarafıysanız ya da taraflardan biri onay verdiyse buna izin verir; kayıt bir suç ya da haksız fiil işlemek için yapılmıyorsa. Ama Justia'nın 50 eyalet derlemesine göre aralarında Kaliforniya, Florida, Illinois, Maryland, Massachusetts, Pensilvanya ve Washington'ın da bulunduğu birçok eyalet herkesin onayını ister. Başka ülkelerin kendi kuralları vardır ve GDPR gibi veri koruma yasaları, kayıtla sonradan ne yaptığınızı da düzenler.
 
 Pratik cevap her yerde aynıdır: **başta söyleyin, nedenini söyleyin ve kaydetmemeyi teklif edin**. Bir cümle yeter: "Kaydetmemin sakıncası var mı? Yazmak yerine dinleyebilmek için."
 

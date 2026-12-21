@@ -15,8 +15,6 @@ takeaways:
   - "En transkription ersätter inte anteckningar. Den tar dig tillbaka till exakt det ögonblick då något sades."
   - "Gå igenom anteckningen samma dag och koka ner den till beslut, uppgifter med ansvarig och öppna frågor."
 faq:
-  - q: "Är det lagligt att spela in ett möte?"
-    a: "Det beror på landet och på vad du ska använda inspelningen till. Det klokaste är i alla fall att säga till alla deltagare innan ni börjar och bara spela in om de går med på det."
   - q: "Behöver jag internet för att transkribera?"
     a: "Inte när transkriptionen görs på själva enheten. Libretta transkriberar på din iPhone, iPad eller Mac, så ljudet lämnar den aldrig för att bli text."
   - q: "Vad gör jag med en inspelning på en timme?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: spela in möte
 # scope: global

@@ -15,8 +15,6 @@ takeaways:
   - "Una transcripció no substitueix les notes. Serveix per tornar al moment exacte en què es va dir alguna cosa."
   - "Repassa la nota el mateix dia i redueix-la a decisions, tasques amb responsable i preguntes obertes."
 faq:
-  - q: "És legal gravar una reunió?"
-    a: "Depèn del país i de per a què facis servir la gravació. En qualsevol cas, el prudent és avisar tots els assistents abans de començar i gravar només si hi estan d'acord."
   - q: "Cal connexió a internet per transcriure?"
     a: "No, quan la transcripció es fa al mateix dispositiu. Libretta transcriu al teu iPhone, iPad o Mac, de manera que l'àudio no en surt per convertir-se en text."
   - q: "Què faig amb una gravació d'una hora?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: com gravar una reunió
 # scope: global

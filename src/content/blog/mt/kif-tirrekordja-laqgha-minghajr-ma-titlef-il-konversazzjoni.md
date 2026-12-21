@@ -15,8 +15,6 @@ takeaways:
   - "Traskrizzjoni ma tissostitwixxix in-noti. Isservi biex terġa' lura għall-mument eżatt meta ntqal xi ħaġa."
   - "Erġa' ara n-nota dakinhar stess u naqqasha għal deċiżjonijiet, kompiti b'persuna responsabbli u mistoqsijiet miftuħa."
 faq:
-  - q: "Huwa legali li tirrekordja laqgħa?"
-    a: "Jiddependi mill-pajjiż u minn għalfejn se tuża r-reġistrazzjoni. Fi kwalunkwe każ, l-aħjar hu li tgħarraf lill-parteċipanti kollha qabel tibda u tirrekordja biss jekk jaqblu."
   - q: "Għandi bżonn l-internet biex nittraskrivi?"
     a: "Le, meta t-traskrizzjoni ssir fuq l-apparat innifsu. Libretta tittraskrivi fuq l-iPhone, l-iPad jew il-Mac tiegħek, għalhekk il-ħoss ma joħroġx mill-apparat biex isir test."
   - q: "X'nagħmel b'reġistrazzjoni ta' siegħa?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: kif tirrekordja laqgħa
 # scope: global

@@ -15,8 +15,6 @@ takeaways:
   - "Transkrip tidak menggantikan catatan. Gunanya untuk kembali ke momen persis saat sesuatu diucapkan."
   - "Tinjau catatan pada hari yang sama dan ringkas menjadi keputusan, tugas dengan penanggung jawab, dan pertanyaan terbuka."
 faq:
-  - q: "Apakah merekam rapat itu legal?"
-    a: "Tergantung negaranya dan untuk apa rekaman itu dipakai. Bagaimanapun, yang bijak adalah memberi tahu semua peserta sebelum mulai dan hanya merekam jika mereka setuju."
   - q: "Apakah perlu internet untuk mentranskripsi?"
     a: "Tidak, jika transkripsi dilakukan di perangkat itu sendiri. Libretta mentranskripsi di iPhone, iPad, atau Mac kamu, jadi audio tidak keluar dari perangkat untuk menjadi teks."
   - q: "Apa yang harus dilakukan dengan rekaman satu jam?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: cara merekam rapat
 # scope: global

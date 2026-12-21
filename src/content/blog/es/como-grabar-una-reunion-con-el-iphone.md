@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dos personas en una mesa de madera vistas desde arriba, solo sus manos y antebrazos; una escribe en una libreta de espiral, la otra sujeta una taza de café, y entre ellas hay un móvil boca abajo, lo único en naranja intenso (imagen generada con IA).
 category: Reuniones
-tags: [iPhone, Notas de Voz, Transcripción, Leyes de grabación]
+tags: [iPhone, Notas de Voz, Transcripción]
 author: patricia
 translatedFrom: en
 takeaways:
   - Para grabar una reunión presencial con el iPhone, abre Notas de Voz, toca Grabar y deja el móvil boca arriba en el centro de la mesa, más cerca de quien hable más bajo.
   - Si quieres las palabras y no solo el audio, graba dentro de una nota de la app Notas o mira la transcripción en Notas de Voz. Las dos transcriben en el iPhone 12 o posterior, en unos diez idiomas.
-  - Di que estás grabando antes de empezar, y para qué. En muchos sitios basta con el consentimiento de una persona, pero en otros tienen que estar de acuerdo todos, y preguntar cuesta una frase.
+  - Di que estás grabando antes de empezar, y para qué.
 faq:
   - q: "¿Notas de Voz transcribe las reuniones?"
     a: Sí, en el iPhone 12 o posterior y en idiomas compatibles como inglés, español, francés, alemán, italiano, portugués, japonés, coreano y chino. Puedes seguir la transcripción mientras grabas y copiarla después.
-  - q: "¿Es legal grabar una reunión con el iPhone sin avisar?"
-    a: Depende de dónde estés. La ley federal de Estados Unidos lo permite si participas en la conversación, pero varios estados, como California, Florida, Illinois, Pensilvania y Washington, exigen el consentimiento de todos. Fuera de Estados Unidos las normas vuelven a cambiar. La costumbre segura es preguntar antes.
   - q: "¿Dónde pongo el iPhone para grabar una reunión?"
     a: En el centro de la mesa, boca arriba y lejos de tazas, portátiles y cualquier cosa que zumbe. Si alguien habla bajo, acércalo un poco a esa persona.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: cómo grabar una reunión con el iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Para grabar una reunión presencial con el iPhone, **abre Notas de Voz, toca Grabar y deja el móvil boca arriba en el centro de la mesa**. Es todo lo que la app necesita. Lo que hace que la grabación sirva después es lo que la rodea: dónde está el móvil, si además tienes una transcripción y decir en voz alta que estás grabando.
@@ -82,8 +76,6 @@ Si la reunión es en una sala grande o alguien está en la otra punta de una mes
 ## ¿Hay que avisar de que estás grabando?
 
 Sí. Aunque la ley no lo exija, grabar a alguien sin decírselo rompe la confianza en cuanto se entera, y normalmente se entera.
-
-La ley, además, varía más de lo que la gente cree. En Estados Unidos, la ley federal te permite grabar una conversación en la que participas: el 18 U.S.C. § 2511(2)(d) lo permite cuando eres parte o una de las partes ha dado su consentimiento, salvo que la grabación se haga para cometer un delito o un ilícito civil. Pero varios estados piden el consentimiento de todos, entre ellos California, Florida, Illinois, Maryland, Massachusetts, Pensilvania y Washington, según la comparativa de los 50 estados de Justia. Otros países tienen sus propias normas, y las leyes de protección de datos como el RGPD regulan además lo que haces después con la grabación.
 
 La respuesta práctica es la misma en todas partes: **dilo al empezar, di para qué y ofrece no grabar**. Basta una frase: «¿Te importa si lo grabo? Es para poder escucharte en vez de ir tecleando».
 

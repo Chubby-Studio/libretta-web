@@ -15,8 +15,6 @@ takeaways:
   - "Prepis ne nadomesti zapiskov. Z njim se vrneš točno v trenutek, ko je bilo nekaj izrečeno."
   - "Zapis preglej še isti dan in ga skrči na odločitve, naloge z odgovorno osebo in odprta vprašanja."
 faq:
-  - q: "Ali je snemanje sestanka zakonito?"
-    a: "Odvisno od države in od tega, za kaj boš posnetek uporabil. Najpametneje je v vsakem primeru vse udeležence obvestiti pred začetkom in snemati samo, če se strinjajo."
   - q: "Ali za prepis potrebujem internet?"
     a: "Ne, če prepis poteka kar v napravi. Libretta prepisuje v tvojem iPhonu, iPadu ali Macu, zato zvok naprave ne zapusti, da bi postal besedilo."
   - q: "Kaj naj naredim z enournim posnetkom?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: kako posneti sestanek
 # scope: global

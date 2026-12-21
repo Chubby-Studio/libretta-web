@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: To personer ved et træbord set oppefra, kun deres hænder og underarme; den ene skriver i en spiralblok, den anden holder en kop kaffe, og mellem dem ligger en telefon med skærmen nedad, det eneste i kraftig orange (AI-genereret billede).
 category: Møder
-tags: [iPhone, Memoer, Transskription, Regler for optagelse]
+tags: [iPhone, Memoer, Transskription]
 author: patricia
 translatedFrom: en
 takeaways:
   - For at optage et fysisk møde på iPhone åbner du Memoer, trykker på Optag og lægger telefonen med skærmen opad midt på bordet, tættest på den, der taler mest lavt.
   - Hvis du vil have ordene og ikke kun lyden, så optag i en note i appen Noter, eller se transskriptionen i Memoer. Begge transskriberer på iPhone 12 eller nyere, på omkring ti sprog.
-  - Sig, at du optager, før du går i gang, og hvorfor. Mange steder er én persons samtykke nok, men andre steder skal alle sige ja, og at spørge koster én sætning.
+  - Sig, at du optager, før du går i gang, og hvorfor.
 faq:
   - q: "Kan Memoer transskribere møder?"
     a: Ja, på iPhone 12 eller nyere og på understøttede sprog som engelsk, spansk, fransk, tysk, italiensk, portugisisk, japansk, koreansk og kinesisk. Du kan følge transskriptionen, mens du optager, og kopiere den bagefter.
-  - q: "Er det lovligt at optage et møde på iPhone uden at sige det?"
-    a: Det afhænger af, hvor du er. Amerikansk føderal lov tillader det, hvis du selv deltager i samtalen, men flere delstater, herunder Californien, Florida, Illinois, Pennsylvania og Washington, kræver alles samtykke. Uden for USA gælder der igen andre regler. Den sikre vane er at spørge først.
   - q: "Hvor skal jeg lægge min iPhone, når jeg optager et møde?"
     a: Midt på bordet, med skærmen opad og væk fra kopper, bærbare og alt, der summer. Hvis nogen taler lavt, så ryk den lidt tættere på vedkommende.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: optag møde iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 For at optage et fysisk møde på iPhone **åbner du Memoer, trykker på Optag og lader telefonen ligge med skærmen opad midt på bordet**. Mere skal appen ikke bruge. Det, der gør optagelsen brugbar bagefter, er alt det omkring den: hvor telefonen ligger, om du også får en transskription, og at du siger højt, at du optager.
@@ -82,8 +76,6 @@ Hvis mødet foregår i et stort lokale, eller nogen sidder for enden af et langt
 ## Skal man sige, at man optager?
 
 Ja. Selv hvor loven ikke kræver det, ødelægger en hemmelig optagelse tilliden i det øjeblik, den anden finder ud af det, og det gør de som regel.
-
-Reglerne varierer også mere, end folk tror. I USA må du ifølge føderal lov optage en samtale, du selv deltager i: 18 U.S.C. § 2511(2)(d) tillader det, når du er part i samtalen, eller en af parterne har givet samtykke, medmindre optagelsen laves for at begå en forbrydelse eller en erstatningspådragende handling. Men flere delstater kræver alles samtykke, blandt dem Californien, Florida, Illinois, Maryland, Massachusetts, Pennsylvania og Washington, ifølge Justias oversigt over alle 50 delstater. Andre lande har deres egne regler, og databeskyttelseslove som GDPR bestemmer desuden, hvad du må gøre med optagelsen bagefter.
 
 Det praktiske svar er det samme overalt: **sig det fra starten, sig hvorfor, og tilbyd at lade være med at optage**. Én sætning er nok: "Er det i orden, at jeg optager det her? Så kan jeg lytte i stedet for at skrive."
 

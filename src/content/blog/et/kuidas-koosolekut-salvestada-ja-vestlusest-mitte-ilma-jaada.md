@@ -15,8 +15,6 @@ takeaways:
   - "Transkriptsioon ei asenda märkmeid. See aitab naasta täpselt sellesse hetke, kui midagi öeldi."
   - "Vaata märge samal päeval üle ja koonda see otsusteks, vastutajaga ülesanneteks ja lahtisteks küsimusteks."
 faq:
-  - q: "Kas koosoleku salvestamine on seaduslik?"
-    a: "See sõltub riigist ja sellest, milleks salvestist kasutad. Igal juhul on mõistlik teavitada kõiki osalejaid enne algust ja salvestada ainult siis, kui nad nõustuvad."
   - q: "Kas transkribeerimiseks on vaja internetti?"
     a: "Ei, kui transkribeerimine toimub seadmes endas. Libretta transkribeerib sinu iPhone'is, iPadis või Macis, nii et heli ei lahku seadmest, et saada tekstiks."
   - q: "Mida teha tunnise salvestisega?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: koosoleku salvestamine
 # scope: global

@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Kaks inimest puidust laua taga ülevalt vaadatuna, näha on ainult käed ja käsivarred; üks kirjutab spiraalkaustikusse, teine hoiab kohvitassi ja nende vahel lebab ekraaniga allapoole telefon, ainus erkoranž ese (tehisintellekti loodud pilt).
 category: Koosolekud
-tags: [iPhone, Häälmemod, Transkriptsioon, Salvestamise seadused]
+tags: [iPhone, Häälmemod, Transkriptsioon]
 author: patricia
 translatedFrom: en
 takeaways:
   - Silmast silma koosoleku salvestamiseks iPhone'iga ava Häälmemod, puuduta Salvesta ja pane telefon ekraaniga üles laua keskele, kõige vaiksemalt rääkijale lähemale.
   - Kui tahad sõnu, mitte ainult heli, salvesta rakenduse Märkmed märkme sees või vaata transkriptsiooni Häälmemodes. Mõlemad transkribeerivad iPhone 12-l ja uuematel umbes kümnes keeles.
-  - Enne alustamist ütle, et salvestad, ja miks. Paljudes kohtades piisab ühe inimese nõusolekust, kuid mujal peavad nõus olema kõik, ja küsimine võtab ühe lause.
+  - Enne alustamist ütle, et salvestad, ja miks.
 faq:
   - q: "Kas Häälmemod transkribeerib koosolekuid?"
     a: Jah, iPhone 12-l ja uuematel ning toetatud keeltes, näiteks inglise, hispaania, prantsuse, saksa, itaalia, portugali, jaapani, korea ja hiina keeles. Transkriptsiooni saad jälgida salvestamise ajal ja hiljem kopeerida.
-  - q: "Kas on seaduslik salvestada koosolekut iPhone'iga kellelegi ütlemata?"
-    a: Oleneb, kus sa oled. USA föderaalseadus lubab seda, kui osaled vestluses ise, kuid mitu osariiki, sealhulgas California, Florida, Illinois, Pennsylvania ja Washington, nõuavad kõigi nõusolekut. Väljaspool USA-d kehtivad jälle teised reeglid. Turvaline harjumus on enne küsida.
   - q: "Kuhu iPhone panna, kui salvestan koosolekut?"
     a: Laua keskele, ekraaniga üles ning eemale tassidest, sülearvutitest ja kõigest, mis suriseb. Kui keegi räägib vaikselt, nihuta telefoni veidi tema poole.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: koosoleku salvestamine iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Silmast silma koosoleku salvestamiseks iPhone'iga **ava Häälmemod, puuduta Salvesta ja jäta telefon ekraaniga üles laua keskele**. Rohkem rakendus ei vaja. Salvestise teeb hiljem kasulikuks kõik selle ümber: kus telefon on, kas sul on ka transkriptsioon ja kas sa ütlesid valjult, et salvestad.
@@ -82,8 +76,6 @@ Kui koosolek on suures saalis või keegi istub pika laua teises otsas, aitab vä
 ## Kas pead ütlema, et salvestad?
 
 Jah. Isegi seal, kus seadus seda ei nõua, rikub kellegi salvestamine ilma ütlemata usalduse hetkel, kui ta sellest teada saab, ja tavaliselt ta saab.
-
-Ka seadused erinevad rohkem, kui arvatakse. USA-s lubab föderaalseadus salvestada vestlust, milles osaled: 18 U.S.C. § 2511(2)(d) lubab seda, kui oled vestluse osapool või üks osapooltest on nõustunud, välja arvatud juhul, kui salvestis tehakse kuriteo või õigusvastase kahju tekitamise eesmärgil. Mitu osariiki nõuab aga kõigi nõusolekut, nende seas California, Florida, Illinois, Maryland, Massachusetts, Pennsylvania ja Washington, nagu näitab Justia ülevaade kõigist 50 osariigist. Teistel riikidel on oma reeglid ning andmekaitseseadused, nagu GDPR, reguleerivad ka seda, mida sa salvestisega hiljem teed.
 
 Praktiline vastus on kõikjal sama: **ütle seda alguses, ütle miks ja paku, et jätad salvestamata**. Piisab ühest lausest: „Kas tohin selle salvestada? Et saaksin kuulata, mitte trükkida.“
 

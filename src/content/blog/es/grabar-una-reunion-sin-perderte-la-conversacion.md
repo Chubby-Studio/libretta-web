@@ -15,8 +15,6 @@ takeaways:
   - Una transcripción no sustituye a las notas. Sirve para volver al momento exacto en que se dijo algo.
   - Repasa la nota el mismo día y redúcela a decisiones, tareas con responsable y preguntas abiertas.
 faq:
-  - q: ¿Es legal grabar una reunión?
-    a: Depende del país y de para qué vayas a usar la grabación. Lo prudente en cualquier caso es avisar a todos los asistentes antes de empezar y grabar solo si están de acuerdo.
   - q: ¿Hace falta conexión a internet para transcribir?
     a: No cuando la transcripción se hace en el propio dispositivo. Libretta transcribe en tu iPhone, iPad o Mac, así que el audio no sale de él para convertirse en texto.
   - q: ¿Qué hago con una grabación de una hora?
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: Agencia Española de Protección de Datos
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: cómo grabar una reunión
 # scope: global

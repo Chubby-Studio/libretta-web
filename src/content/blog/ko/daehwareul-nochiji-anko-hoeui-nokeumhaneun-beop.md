@@ -15,8 +15,6 @@ takeaways:
   - "녹취록은 메모를 대신하지 않습니다. 누군가 그 말을 한 정확한 순간으로 돌아가게 해 줄 뿐입니다."
   - "메모는 그날 안에 다시 보고, 결정 사항, 담당자가 정해진 할 일, 남은 질문으로 줄이세요."
 faq:
-  - q: "회의를 녹음해도 법적으로 괜찮나요?"
-    a: "나라와 녹음을 어디에 쓰는지에 따라 다릅니다. 어느 쪽이든 시작 전에 모두에게 알리고, 동의할 때만 녹음하는 것이 신중한 방법입니다."
   - q: "받아쓰기에 인터넷 연결이 필요한가요?"
     a: "받아쓰기가 기기 안에서 이루어진다면 필요 없습니다. Libretta는 iPhone, iPad, Mac 안에서 받아쓰기 때문에 음성이 텍스트가 되려고 밖으로 나가지 않습니다."
   - q: "한 시간짜리 녹음은 어떻게 하나요?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: 회의 녹음
 # scope: global

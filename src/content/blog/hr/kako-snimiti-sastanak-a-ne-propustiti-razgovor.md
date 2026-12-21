@@ -15,8 +15,6 @@ takeaways:
   - "Transkripcija ne zamjenjuje bilješke. Služi da se vratiš točno u trenutak kad je nešto izrečeno."
   - "Pregledaj bilješku isti dan i svedi je na odluke, zadatke s odgovornom osobom i otvorena pitanja."
 faq:
-  - q: "Je li snimanje sastanka zakonito?"
-    a: "Ovisi o zemlji i o tome za što ćeš koristiti snimku. U svakom slučaju, najrazumnije je obavijestiti sve sudionike prije početka i snimati samo ako se slažu."
   - q: "Treba li mi internet za transkripciju?"
     a: "Ne, kad se transkripcija radi na samom uređaju. Libretta transkribira na tvom iPhoneu, iPadu ili Macu, pa zvuk ne napušta uređaj da bi postao tekst."
   - q: "Što da radim sa snimkom od sat vremena?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: kako snimiti sastanak
 # scope: global

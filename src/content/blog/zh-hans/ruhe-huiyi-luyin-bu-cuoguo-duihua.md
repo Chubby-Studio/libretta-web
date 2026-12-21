@@ -15,8 +15,6 @@ takeaways:
   - "转写文字不能代替你的笔记。它让你能准确回到某句话被说出的那一刻。"
   - "当天就回看笔记，把它浓缩成决定、有负责人的任务和悬而未决的问题。"
 faq:
-  - q: "会议录音合法吗？"
-    a: "这取决于所在国家，也取决于录音的用途。无论如何，稳妥的做法是开始前告诉所有人，大家同意了才录。"
   - q: "转写需要联网吗？"
     a: "如果转写在设备本身完成，就不需要。Libretta 在你的 iPhone、iPad 或 Mac 上转写，音频无需离开设备就能变成文字。"
   - q: "一小时的录音该怎么处理？"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: 会议录音
 # scope: global

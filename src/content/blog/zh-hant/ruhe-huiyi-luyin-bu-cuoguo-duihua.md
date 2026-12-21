@@ -15,8 +15,6 @@ takeaways:
   - "轉錄文字不能代替你的筆記。它讓你能準確回到某句話被說出的那一刻。"
   - "當天就回看筆記，把它濃縮成決定、有負責人的任務和懸而未決的問題。"
 faq:
-  - q: "會議錄音合法嗎？"
-    a: "這取決於所在國家，也取決於錄音的用途。無論如何，穩妥的做法是開始前告訴所有人，大家同意了才錄。"
   - q: "轉錄需要連網嗎？"
     a: "如果轉錄在裝置本身完成，就不需要。Libretta 在你的 iPhone、iPad 或 Mac 上轉錄，音訊無需離開裝置就能變成文字。"
   - q: "一小時的錄音該怎麼處理？"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: 會議錄音
 # scope: global

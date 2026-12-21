@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Twee mensen aan een houten tafel van bovenaf gezien, alleen hun handen en onderarmen; de een schrijft in een spiraalschrift, de ander houdt een kop koffie vast, en tussen hen ligt een telefoon met het scherm naar beneden, het enige in fel oranje (door AI gegenereerde afbeelding).
 category: Vergaderingen
-tags: [iPhone, Dictafoon, Transcriptie, Opnamewetgeving]
+tags: [iPhone, Dictafoon, Transcriptie]
 author: patricia
 translatedFrom: en
 takeaways:
   - Om een fysieke vergadering op te nemen met je iPhone open je Dictafoon, tik je op Neem op en leg je de telefoon met het scherm omhoog midden op tafel, het dichtst bij wie het zachtst praat.
   - Wil je de woorden en niet alleen het geluid, neem dan op in een notitie van de Notities-app of bekijk de transcriptie in Dictafoon. Beide transcriberen op iPhone 12 of nieuwer, in zo'n tien talen.
-  - Zeg voordat je begint dat je opneemt, en waarom. Op veel plekken is de toestemming van één persoon genoeg, maar elders moet iedereen akkoord gaan, en vragen kost één zin.
+  - Zeg voordat je begint dat je opneemt, en waarom.
 faq:
   - q: "Transcribeert Dictafoon vergaderingen?"
     a: Ja, op iPhone 12 of nieuwer en in ondersteunde talen zoals Engels, Spaans, Frans, Duits, Italiaans, Portugees, Japans, Koreaans en Chinees. Je kunt de transcriptie volgen tijdens het opnemen en hem daarna kopiëren.
-  - q: "Mag ik een vergadering met mijn iPhone opnemen zonder het te zeggen?"
-    a: Dat hangt ervan af waar je bent. De Amerikaanse federale wet staat het toe als je zelf aan het gesprek deelneemt, maar verschillende staten, waaronder Californië, Florida, Illinois, Pennsylvania en Washington, eisen ieders toestemming. Buiten de Verenigde Staten gelden weer andere regels. De veilige gewoonte is eerst te vragen.
   - q: "Waar leg ik mijn iPhone neer om een vergadering op te nemen?"
     a: Midden op tafel, met het scherm omhoog en weg van kopjes, laptops en alles wat zoemt. Praat iemand zacht, schuif hem dan wat dichter naar die persoon.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: vergadering opnemen iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Om een fysieke vergadering op te nemen met je iPhone, **open je Dictafoon, tik je op Neem op en laat je de telefoon met het scherm omhoog midden op tafel liggen**. Meer heeft de app niet nodig. Wat de opname later bruikbaar maakt, is alles eromheen: waar de telefoon ligt, of je ook een transcriptie krijgt en dat je hardop zegt dat je opneemt.
@@ -82,8 +76,6 @@ Is de vergadering in een grote zaal of zit iemand aan het andere eind van een la
 ## Moet je zeggen dat je opneemt?
 
 Ja. Ook waar de wet het niet eist, breekt iemand opnemen zonder het te zeggen het vertrouwen op het moment dat diegene het ontdekt, en meestal ontdekt die het.
-
-De wet verschilt bovendien meer dan mensen denken. In de Verenigde Staten mag je volgens de federale wet een gesprek opnemen waaraan je deelneemt: 18 U.S.C. § 2511(2)(d) staat het toe als je zelf partij bent of een van de partijen toestemming heeft gegeven, tenzij de opname wordt gemaakt om een misdrijf of onrechtmatige daad te plegen. Maar verschillende staten vragen ieders toestemming, waaronder Californië, Florida, Illinois, Maryland, Massachusetts, Pennsylvania en Washington, volgens het overzicht van alle 50 staten van Justia. Andere landen hebben eigen regels, en privacywetten zoals de AVG bepalen daarnaast wat je achteraf met de opname doet.
 
 Het praktische antwoord is overal hetzelfde: **zeg het aan het begin, zeg waarom en bied aan om niet op te nemen**. Eén zin is genoeg: "Vind je het goed als ik dit opneem? Dan kan ik luisteren in plaats van typen."
 

@@ -15,8 +15,6 @@ takeaways:
   - "Transkrip tidak menggantikan nota. Ia membantu anda kembali ke detik tepat sesuatu diucapkan."
   - "Semak nota pada hari yang sama dan ringkaskan kepada keputusan, tugasan dengan orang bertanggungjawab dan soalan terbuka."
 faq:
-  - q: "Adakah sah untuk merakam mesyuarat?"
-    a: "Ia bergantung pada negara dan tujuan anda menggunakan rakaman itu. Walau apa pun, langkah bijak ialah memaklumkan semua peserta sebelum bermula dan merakam hanya jika mereka bersetuju."
   - q: "Adakah saya perlukan internet untuk transkripsi?"
     a: "Tidak, jika transkripsi dibuat pada peranti itu sendiri. Libretta membuat transkripsi pada iPhone, iPad atau Mac anda, jadi audio tidak keluar dari peranti untuk menjadi teks."
   - q: "Apa yang perlu dibuat dengan rakaman sejam?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: cara rakam mesyuarat
 # scope: global

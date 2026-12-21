@@ -15,8 +15,6 @@ takeaways:
   - "En transskription erstatter ikke noter. Den bringer dig tilbage til præcis det øjeblik, hvor noget blev sagt."
   - "Gennemgå noten samme dag, og kog den ned til beslutninger, opgaver med en ansvarlig og åbne spørgsmål."
 faq:
-  - q: "Er det lovligt at optage et møde?"
-    a: "Det afhænger af landet og af, hvad du vil bruge optagelsen til. Det klogeste er under alle omstændigheder at sige det til alle deltagere, før I begynder, og kun optage, hvis de er indforståede."
   - q: "Skal jeg have internet for at transskribere?"
     a: "Ikke når transskriptionen foregår på selve enheden. Libretta transskriberer på din iPhone, iPad eller Mac, så lyden forlader den ikke for at blive til tekst."
   - q: "Hvad gør jeg med en optagelse på en time?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: optag møde
 # scope: global

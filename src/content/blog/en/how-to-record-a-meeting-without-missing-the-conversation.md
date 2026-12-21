@@ -15,8 +15,6 @@ takeaways:
   - "A transcript doesn't replace your notes. It lets you go back to the exact moment something was said."
   - "Review the note the same day and boil it down to decisions, tasks with an owner and open questions."
 faq:
-  - q: "Is it legal to record a meeting?"
-    a: "It depends on the country and on what you'll use the recording for. Either way, the prudent thing is to tell everyone before you start and record only if they agree."
   - q: "Do I need an internet connection to transcribe?"
     a: "Not when the transcription happens on the device itself. Libretta transcribes on your iPhone, iPad or Mac, so the audio never leaves it to become text."
   - q: "What do I do with an hour-long recording?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: how to record a meeting
 # scope: global

@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Hai người ngồi bên bàn gỗ nhìn từ trên xuống, chỉ thấy bàn tay và cẳng tay; một người viết vào cuốn sổ lò xo, người kia cầm tách cà phê, và giữa họ là chiếc điện thoại úp mặt xuống, thứ duy nhất có màu cam đậm (ảnh do AI tạo).
 category: Cuộc họp
-tags: [iPhone, Ghi âm, Chép lời, Luật ghi âm]
+tags: [iPhone, Ghi âm, Chép lời]
 author: patricia
 translatedFrom: en
 takeaways:
   - Để ghi âm cuộc họp trực tiếp trên iPhone, hãy mở ứng dụng Ghi âm, chạm vào nút Ghi và đặt điện thoại ngửa màn hình ở giữa bàn, gần người nói nhỏ nhất.
   - Nếu bạn muốn có cả lời nói chứ không chỉ âm thanh, hãy ghi âm trong một ghi chú của ứng dụng Ghi chú hoặc xem bản chép lời trong ứng dụng Ghi âm. Cả hai đều chép lời trên iPhone 12 trở lên, bằng khoảng mười ngôn ngữ.
-  - Hãy nói rằng bạn đang ghi âm trước khi bắt đầu, và vì sao. Ở nhiều nơi, chỉ cần một người đồng ý là đủ, nhưng ở nơi khác thì mọi người đều phải đồng ý, và hỏi một câu chẳng tốn bao nhiêu.
+  - Hãy nói rằng bạn đang ghi âm trước khi bắt đầu, và vì sao.
 faq:
   - q: "Ứng dụng Ghi âm có chép lời cuộc họp không?"
     a: Có, trên iPhone 12 trở lên và với các ngôn ngữ được hỗ trợ như tiếng Anh, Tây Ban Nha, Pháp, Đức, Ý, Bồ Đào Nha, Nhật, Hàn và Trung. Bạn có thể theo dõi bản chép lời trong lúc ghi và sao chép lại sau đó.
-  - q: "Ghi âm cuộc họp bằng iPhone mà không báo ai có hợp pháp không?"
-    a: Tùy vào nơi bạn đang ở. Luật liên bang Hoa Kỳ cho phép nếu bạn tham gia cuộc trò chuyện, nhưng một số bang như California, Florida, Illinois, Pennsylvania và Washington yêu cầu sự đồng ý của tất cả mọi người. Ngoài Hoa Kỳ, quy định lại khác. Thói quen an toàn là hỏi trước.
   - q: "Nên đặt iPhone ở đâu khi ghi âm cuộc họp?"
     a: Ở giữa bàn, ngửa màn hình, tránh xa cốc chén, máy tính xách tay và bất cứ thứ gì kêu ù ù. Nếu có người nói nhỏ, hãy dịch điện thoại lại gần người đó một chút.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: cách ghi âm cuộc họp trên iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Để ghi âm cuộc họp trực tiếp trên iPhone, **hãy mở ứng dụng Ghi âm, chạm vào nút Ghi và để điện thoại ngửa màn hình ở giữa bàn**. Ứng dụng chỉ cần có thế. Điều làm cho bản ghi hữu ích về sau là mọi thứ xung quanh: điện thoại đặt ở đâu, bạn có thêm bản chép lời hay không, và bạn có nói thành lời rằng mình đang ghi âm hay không.
@@ -82,8 +76,6 @@ Nếu cuộc họp diễn ra trong phòng lớn hoặc có người ngồi ở �
 ## Có cần báo là bạn đang ghi âm không?
 
 Có. Ngay cả ở nơi luật không bắt buộc, ghi âm ai đó mà không nói sẽ làm mất lòng tin ngay khi họ phát hiện, và thường thì họ sẽ phát hiện.
-
-Luật pháp cũng khác nhau nhiều hơn người ta nghĩ. Ở Hoa Kỳ, luật liên bang cho phép bạn ghi âm cuộc trò chuyện mà bạn tham gia: 18 U.S.C. § 2511(2)(d) cho phép điều này khi bạn là một bên hoặc một trong các bên đã đồng ý, trừ khi bản ghi được thực hiện để phạm tội hoặc gây thiệt hại trái pháp luật. Nhưng theo bản tổng hợp 50 bang của Justia, một số bang yêu cầu sự đồng ý của tất cả mọi người, trong đó có California, Florida, Illinois, Maryland, Massachusetts, Pennsylvania và Washington. Các quốc gia khác có quy định riêng, và những luật bảo vệ dữ liệu như GDPR còn điều chỉnh cả việc bạn làm gì với bản ghi sau đó.
 
 Câu trả lời thực tế ở đâu cũng giống nhau: **nói ngay từ đầu, nói lý do và đề nghị không ghi âm nếu họ muốn**. Một câu là đủ: "Mình ghi âm lại được không? Để mình nghe thay vì phải gõ."
 

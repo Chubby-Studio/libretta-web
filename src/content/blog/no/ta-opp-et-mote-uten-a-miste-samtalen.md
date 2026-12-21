@@ -15,8 +15,6 @@ takeaways:
   - "En transkripsjon erstatter ikke notater. Den tar deg tilbake til akkurat det øyeblikket noe ble sagt."
   - "Gå gjennom notatet samme dag, og kok det ned til beslutninger, oppgaver med en ansvarlig og åpne spørsmål."
 faq:
-  - q: "Er det lov å ta opp et møte?"
-    a: "Det avhenger av landet og av hva du skal bruke opptaket til. Det klokeste er uansett å si fra til alle deltakerne før dere begynner, og bare ta opp hvis de er enige."
   - q: "Trenger jeg internett for å transkribere?"
     a: "Ikke når transkripsjonen skjer på selve enheten. Libretta transkriberer på iPhone, iPad eller Mac, så lyden forlater den ikke for å bli tekst."
   - q: "Hva gjør jeg med et opptak på en time?"
@@ -24,8 +22,6 @@ faq:
 sources:
   - title: "Apple Developer: Speech framework"
     url: https://developer.apple.com/documentation/speech
-  - title: "AEPD, Spanish Data Protection Agency"
-    url: https://www.aepd.es/
 draft: false
 # focusKeyword: ta opp møte
 # scope: global

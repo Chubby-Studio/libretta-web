@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: To personer ved et trebord sett ovenfra, bare hendene og underarmene; den ene skriver i en spiralblokk, den andre holder en kaffekopp, og mellom dem ligger en telefon med skjermen ned, det eneste i sterk oransje (KI-generert bilde).
 category: Møter
-tags: [iPhone, Taleopptak, Transkripsjon, Lover om opptak]
+tags: [iPhone, Taleopptak, Transkripsjon]
 author: patricia
 translatedFrom: en
 takeaways:
   - For å ta opp et fysisk møte på iPhone åpner du Taleopptak, trykker på Ta opp og legger telefonen med skjermen opp midt på bordet, nærmest den som snakker lavest.
   - Vil du ha ordene og ikke bare lyden, kan du ta opp i et notat i Notater-appen eller se transkripsjonen i Taleopptak. Begge transkriberer på iPhone 12 eller nyere, på rundt ti språk.
-  - Si at du tar opp før du begynner, og hvorfor. Mange steder holder det med samtykke fra én person, men andre steder må alle si ja, og å spørre koster én setning.
+  - Si at du tar opp før du begynner, og hvorfor.
 faq:
   - q: "Transkriberer Taleopptak møter?"
     a: Ja, på iPhone 12 eller nyere og på språk som støttes, som engelsk, spansk, fransk, tysk, italiensk, portugisisk, japansk, koreansk og kinesisk. Du kan følge transkripsjonen mens du tar opp, og kopiere den etterpå.
-  - q: "Er det lov å ta opp et møte på iPhone uten å si fra?"
-    a: Det kommer an på hvor du er. Amerikansk føderal lov tillater det hvis du selv deltar i samtalen, men flere delstater, blant dem California, Florida, Illinois, Pennsylvania og Washington, krever samtykke fra alle. Utenfor USA gjelder andre regler igjen. Den trygge vanen er å spørre først.
   - q: "Hvor bør jeg legge iPhone når jeg tar opp et møte?"
     a: Midt på bordet, med skjermen opp og unna kopper, bærbare og alt som durer. Hvis noen snakker lavt, flytt den litt nærmere den personen.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: ta opp møte iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 For å ta opp et fysisk møte på iPhone **åpner du Taleopptak, trykker på Ta opp og lar telefonen ligge med skjermen opp midt på bordet**. Mer trenger ikke appen. Det som gjør opptaket nyttig etterpå, er alt rundt: hvor telefonen ligger, om du også får en transkripsjon, og at du sier høyt at du tar opp.
@@ -82,8 +76,6 @@ Hvis møtet er i et stort rom eller noen sitter ytterst ved et langt bord, hjelp
 ## Må man si fra at man tar opp?
 
 Ja. Selv der loven ikke krever det, ødelegger et hemmelig opptak tilliten i det øyeblikket den andre finner det ut, og det gjør de som regel.
-
-Reglene varierer også mer enn folk tror. I USA lar føderal lov deg ta opp en samtale du selv deltar i: 18 U.S.C. § 2511(2)(d) tillater det når du er part i samtalen eller en av partene har samtykket, med mindre opptaket gjøres for å begå en forbrytelse eller en erstatningsbetingende handling. Men flere delstater krever samtykke fra alle, blant dem California, Florida, Illinois, Maryland, Massachusetts, Pennsylvania og Washington, ifølge Justias oversikt over alle 50 delstater. Andre land har egne regler, og personvernlover som GDPR styrer i tillegg hva du gjør med opptaket etterpå.
 
 Det praktiske svaret er det samme overalt: **si det i starten, si hvorfor, og tilby å la være å ta opp**. Én setning er nok: «Er det greit at jeg tar opp dette? Da kan jeg lytte i stedet for å skrive.»
 

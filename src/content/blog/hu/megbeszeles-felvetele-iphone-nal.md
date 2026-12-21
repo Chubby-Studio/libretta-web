@@ -6,18 +6,16 @@ date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Két ember egy faasztalnál felülről nézve, csak a kezük és az alkarjuk látszik; az egyik spirálfüzetbe ír, a másik egy csésze kávét tart, köztük pedig egy képernyővel lefelé fordított telefon fekszik, az egyetlen élénk narancssárga tárgy (MI által készített kép).
 category: Megbeszélések
-tags: [iPhone, Diktafon, Átírás, Felvételi szabályok]
+tags: [iPhone, Diktafon, Átírás]
 author: patricia
 translatedFrom: en
 takeaways:
   - Ha iPhone-nal szeretnél felvenni egy személyes megbeszélést, nyisd meg a Diktafont, koppints a Felvétel gombra, és tedd a telefont képernyővel felfelé az asztal közepére, ahhoz közelebb, aki a leghalkabban beszél.
   - Ha a szavakra is szükséged van, nem csak a hangra, a Jegyzetek app egyik jegyzetében vegyél fel, vagy nézd meg az átiratot a Diktafonban. Mindkettő átír iPhone 12-n vagy újabbon, nagyjából tíz nyelven.
-  - Mielőtt elkezded, mondd el, hogy felveszed, és miért. Sok helyen elég egy ember beleegyezése, máshol viszont mindenkinek bele kell egyeznie, és megkérdezni egyetlen mondat.
+  - Mielőtt elkezded, mondd el, hogy felveszed, és miért.
 faq:
   - q: "A Diktafon átírja a megbeszéléseket?"
     a: Igen, iPhone 12-n vagy újabbon és a támogatott nyelveken, például angolul, spanyolul, franciául, németül, olaszul, portugálul, japánul, koreaiul és kínaiul. Az átiratot követheted felvétel közben, és utána ki is másolhatod.
-  - q: "Legális iPhone-nal felvenni egy megbeszélést úgy, hogy nem szólok senkinek?"
-    a: Attól függ, hol vagy. Az amerikai szövetségi jog megengedi, ha részt veszel a beszélgetésben, de több állam, köztük Kalifornia, Florida, Illinois, Pennsylvania és Washington, mindenki beleegyezését kéri. Az Egyesült Államokon kívül megint más szabályok vannak. A biztonságos szokás az, hogy előbb megkérdezed.
   - q: "Hová tegyem az iPhone-t, ha megbeszélést veszek fel?"
     a: Az asztal közepére, képernyővel felfelé, távol a csészéktől, laptopoktól és mindentől, ami zúg. Ha valaki halkan beszél, told egy kicsit közelebb hozzá.
 sources:
@@ -25,15 +23,11 @@ sources:
     url: https://support.apple.com/en-jo/guide/iphone/iphbe11247b5/ios
   - title: "Apple Support: View a Voice Memos transcription on iPhone"
     url: https://support.apple.com/en-qa/guide/iphone/iph00953a982/26/ios/26
-  - title: "18 U.S. Code § 2511 (2)(d), Legal Information Institute, Cornell Law School"
-    url: https://law.cornell.edu/uscode/text/18/2511
-  - title: "Justia: Recording Phone Calls and Conversations, 50-State Survey"
-    url: https://justia.com/50-state-surveys/recording-phone-calls-and-conversations
 draft: false
 # focusKeyword: megbeszélés felvétele iphone
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», page Blog, frame how-to-record-a-meeting-on-iphone (gemini-3.1-flash-image, treated with tratamiento.py)
-# related: [record-call-mac-no-bot, meeting-summary, one-party-vs-all-party]
+# related: [record-call-mac-no-bot, meeting-summary]
 ---
 
 Ha iPhone-nal szeretnél felvenni egy személyes megbeszélést, **nyisd meg a Diktafont, koppints a Felvétel gombra, és hagyd a telefont képernyővel felfelé az asztal közepén**. Az appnak ennyi kell. Amitől a felvétel később hasznos lesz, az minden, ami körülötte van: hol fekszik a telefon, van-e átiratod is, és hogy hangosan kimondod-e, hogy felveszed.
@@ -82,8 +76,6 @@ Ha a megbeszélés nagy teremben van, vagy valaki egy hosszú asztal túlsó vé
 ## El kell mondanod, hogy felveszed?
 
 Igen. Még ott is, ahol a törvény nem írja elő, ha valakit szó nélkül veszel fel, az abban a pillanatban rombolja a bizalmat, amikor kiderül, és általában kiderül.
-
-A jog ráadásul jobban eltér, mint gondolnánk. Az Egyesült Államokban a szövetségi jog megengedi, hogy felvegyél egy beszélgetést, amelyben részt veszel: a 18 U.S.C. § 2511(2)(d) ezt akkor engedi, ha te magad fél vagy a beszélgetésben, vagy valamelyik fél beleegyezett, kivéve, ha a felvétel bűncselekmény vagy jogellenes károkozás elkövetésére készül. Több állam azonban mindenki beleegyezését kéri, köztük Kalifornia, Florida, Illinois, Maryland, Massachusetts, Pennsylvania és Washington, a Justia mind az 50 államot áttekintő összefoglalója szerint. Más országoknak saját szabályaik vannak, és az olyan adatvédelmi jogszabályok, mint a GDPR, azt is szabályozzák, mit kezdesz utána a felvétellel.
 
 A gyakorlati válasz mindenhol ugyanaz: **mondd el az elején, mondd el, miért, és ajánld fel, hogy nem veszed fel**. Egy mondat elég: „Nem bánod, ha felveszem? Így tudok figyelni ahelyett, hogy gépelnék.”
 
