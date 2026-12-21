@@ -121,3 +121,4 @@ Una línea por cambio: fecha, día cambiado, qué sale, qué entra y por qué.
   - `remember-what-you-read`: título es de 66 a 57, it de 68 a 54 y el de 69 a 58; descripción en de 165 a 160. Medir: CTR.
   - `record-meeting-iphone` (en): descripción de 169 a 153. Medir: CTR.
   - Pendiente para las próximas pasadas: quedan unas 85 descripciones de más de 160 caracteres en el resto de idiomas de esos tres artículos (las peores, id, ms, el, de y fr, pasan de 200).
+- 21 dic, a petición de Patricia: los tres artículos antiguos que solo estaban en es (`grabar-reuniones`, `notas-de-voz`, `transcribir-en-el-dispositivo`) se traducen a los otros 40 idiomas y se publican, con slug y palabra clave de cada idioma y `translatedFrom: es`. Fuera de es no llevan el enlace a `legal-record-es` (es local). Entra un enlace a `notas-de-voz` desde `remember-what-you-read` en los 40 idiomas. `legal-record-es` sigue solo en es. Medir: impresiones de los tres fuera de es.
