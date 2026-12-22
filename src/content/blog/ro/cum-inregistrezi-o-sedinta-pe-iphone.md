@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Cum înregistrezi o ședință pe iPhone, față în față
-description: Dictafon, Notițe sau o aplicație care ia notițe în locul tău. Cum înregistrezi o ședință față în față pe iPhone, unde pui telefonul și ce spui înainte să apeși pe înregistrare.
+description: "Cum înregistrezi o ședință față în față pe iPhone: Dictafon, Notițe sau o aplicație care ia notițe în locul tău, și unde pui telefonul."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Două persoane la o masă de lemn văzute de sus, doar mâinile și antebrațele lor; una scrie într-un caiet cu spirală, cealaltă ține o ceașcă de cafea, iar între ele stă un telefon cu ecranul în jos, singurul obiect portocaliu aprins (imagine generată de AI).

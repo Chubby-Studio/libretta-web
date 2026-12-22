@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
-title: Ein Meeting mit dem iPhone aufnehmen, vor Ort
-description: Sprachmemos, Notizen oder eine App, die für dich mitschreibt. So nimmst du ein Meeting vor Ort mit dem iPhone auf, so legst du das Handy hin und das sagst du, bevor du auf Aufnehmen tippst.
+title: "Meeting mit dem iPhone aufnehmen: so klappt es vor Ort"
+description: "So nimmst du ein Meeting vor Ort mit dem iPhone auf: mit Sprachmemos, Notizen oder einer App, die mitschreibt, und so liegt das Handy richtig."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Zwei Personen an einem Holztisch von oben gesehen, nur Hände und Unterarme; eine schreibt in ein Spiralheft, die andere hält eine Kaffeetasse, und zwischen ihnen liegt ein Handy mit dem Display nach unten, als Einziges in kräftigem Orange (KI-generiertes Bild).
@@ -51,7 +51,7 @@ Wenn du unsicher bist, fang mit Sprachmemos an. Es ist am einfachsten, und du ve
 3. Für eine Pause öffnest du die Aufnahme und tippst auf **Pause**; mit **Fortsetzen** geht es in derselben Datei weiter.
 4. Wenn das Meeting vorbei ist, tippe auf **Fertig**. Benenne die Aufnahme sofort nach Kunde oder Thema, solange du noch weißt, welche es war.
 
-Ab iPhone 12 schreibt Sprachmemos auch ein Transkript. Laut Apple kannst du zusehen, wie es während der Aufnahme entsteht, und danach die Aufnahme öffnen, auf **Mehr** tippen und **Transkript anzeigen** wählen, um einen Teil zu kopieren, oder **Transkript kopieren**, um alles zu kopieren. Das funktioniert auf Englisch, Spanisch, Französisch, Deutsch, Italienisch, Portugiesisch, Japanisch, Koreanisch und Chinesisch, allerdings nicht in jedem Land und jeder Region. Das Suchfeld in der Liste der Aufnahmen durchsucht auch die Transkripte, praktisch, wenn du dich nur an ein einziges Wort erinnerst, das jemand gesagt hat.
+Ab iPhone 12 schreibt Sprachmemos auch ein Transkript. Laut Apple kannst du zusehen, wie es während der Aufnahme entsteht, und danach die Aufnahme öffnen, auf **Mehr** tippen und **Transkript anzeigen** wählen, um einen Teil zu kopieren, oder **Transkript kopieren**, um alles zu kopieren. Das funktioniert auf Englisch, Spanisch, Französisch, Deutsch, Italienisch, Portugiesisch, Japanisch, Koreanisch und Chinesisch, allerdings nicht in jedem Land und jeder Region. Das Suchfeld in der Liste der Aufnahmen durchsucht auch die Transkripte, praktisch, wenn du dich nur an ein einziges Wort erinnerst, das jemand gesagt hat. Was sich ändert, wenn der Text direkt im Handy entsteht, liest du in [was Transkription auf dem Gerät bedeutet](/de/blog/transkription-auf-dem-geraet/).
 
 ## Wie nimmt man ein Meeting in der Notizen-App auf?
 
@@ -81,11 +81,11 @@ Die praktische Antwort ist überall dieselbe: **Sag es am Anfang, sag wozu und b
 
 ## Was macht man danach mit der Aufnahme?
 
-Eine Aufnahme, die niemand anhört, ist nur eine Datei. Der Wert liegt in den fünf Minuten nach dem Meeting:
+Eine Aufnahme, die niemand anhört, ist nur eine Datei. Der Wert liegt in den fünf Minuten nach dem Meeting (mehr dazu in [ein Meeting aufnehmen, ohne das Gespräch zu verpassen](/de/blog/meeting-aufnehmen-ohne-das-gespraech-zu-verpassen/)):
 
 1. **Schreib die Entscheidungen und nächsten Schritte auf**, solange sie frisch sind, auch wenn du das Transkript hast. Drei Zeilen genügen.
 2. **Nutze das Transkript zum Nachprüfen, nicht zum Nachlesen.** Such nach der Zahl, dem Datum oder dem Namen, bei dem du unsicher bist.
-3. **Bewahre die Aufnahme bei den Notizen auf.** Ein Meeting, das du wiederfindest, ist mehr wert als eines, das perfekt aufgenommen wurde.
+3. **Bewahre die Aufnahme bei den Notizen auf.** Ein Meeting, das du [wiederfindest](/de/blog/sprachnotizen-die-du-wirklich-wieder-liest/), ist mehr wert als eines, das perfekt aufgenommen wurde.
 
 Erst aus dem Gedächtnis zu schreiben ist kein Detail: Es ist dasselbe Abrufen, das dir hilft, dir [Gelesenes besser zu merken](/de/blog/gelesenes-besser-merken/), und was du selbst hervorholst, bleibt. Und wenn dir nach einem Meeting der Kopf voller offener Punkte ist, hilft es, die [Gedanken zu ordnen](/de/blog/gedanken-ordnen/). Wenn du im nächsten Meeting selbst sprechen musst, hilft es, vorher die [Gedanken vor dem Sprechen zu ordnen](/de/blog/gedanken-ordnen-vor-dem-sprechen/).
 

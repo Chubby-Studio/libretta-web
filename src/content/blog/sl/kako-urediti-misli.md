@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Kako urediti misli, ko imate v glavi zmedo"
-description: "Glava hkrati zadrži približno štiri stvari. Da bi uredili misli, vse spravite ven na papir ali na glas, razdelite na tri kupčke in vsaki odprti stvari dajte naslednji korak."
+description: "Da bi uredili misli, vse spravite ven na papir ali na glas, razdelite na tri kupčke in vsaki odprti stvari dajte naslednji korak."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "Oseba sedi na stolu v svetli, prazni sobi in bere, ob mizi z enim ročno napisanim listom zapiskov; list je edina stvar v živo oranžni barvi, v ozadju pa ob strani sedi še nekaj ljudi (slika, ustvarjena z UI)."

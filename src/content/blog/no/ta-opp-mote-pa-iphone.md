@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Slik tar du opp et møte på iPhone, når dere sitter sammen
-description: Taleopptak, Notater eller en app som tar notater for deg. Slik tar du opp et fysisk møte på iPhone, hvor du legger telefonen og hva du sier før du trykker på opptak.
+description: "Slik tar du opp et fysisk møte på iPhone: Taleopptak, Notater eller en app som tar notater for deg, og hvor du legger telefonen så alle høres."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: To personer ved et trebord sett ovenfra, bare hendene og underarmene; den ene skriver i en spiralblokk, den andre holder en kaffekopp, og mellom dem ligger en telefon med skjermen ned, det eneste i sterk oransje (KI-generert bilde).

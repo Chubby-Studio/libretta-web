@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Ako nahrať stretnutie na iPhone, keď sedíte pri jednom stole
-description: Diktafón, Poznámky, alebo aplikácia, ktorá si robí poznámky za vás. Ako nahrať osobné stretnutie na iPhone, kam položiť telefón a čo povedať, skôr než klepnete na nahrávanie.
+description: "Ako nahrať osobné stretnutie na iPhone: Diktafón, Poznámky alebo aplikácia, ktorá si robí poznámky za vás, a kam položiť telefón."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dvaja ľudia pri drevenom stole videní zhora, len ich ruky a predlaktia; jeden píše do krúžkového zošita, druhý drží šálku kávy a medzi nimi leží telefón displejom nadol, jediná vec v sýtej oranžovej (obrázok vytvorený AI).

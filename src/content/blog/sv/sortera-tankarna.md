@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Så sorterar du tankarna när huvudet är fullt"
-description: "Huvudet rymmer ungefär fyra saker åt gången. För att sortera tankarna får du ut allt på papper eller högt, delar upp det i tre högar och ger varje öppen fråga ett nästa steg."
+description: "För att sortera tankarna får du ut allt på papper eller högt, delar upp det i tre högar och ger varje öppen fråga ett nästa steg."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "En person sitter på en stol i ett ljust, avskalat rum och läser, bredvid ett bord med ett handskrivet anteckningsblad; bladet är det enda i stark orange, och i bakgrunden sitter några andra personer för sig själva (AI-genererad bild)."

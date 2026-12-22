@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: Comment retenir ce qu'on lit, selon la recherche sur la mémoire
-description: Relire et surligner donnent l'impression d'apprendre, mais aident peu. Pour retenir ce que vous lisez, fermez le livre, rappelez-vous le contenu avec vos mots et revenez-y quelques jours plus tard.
+description: "Pour retenir ce que vous lisez, fermez le livre, rappelez-vous le contenu avec vos mots et revenez-y quelques jours plus tard. Relire aide peu."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Une personne assise seule sur une chaise noire dans une pièce vide et lumineuse, jambes croisées, tient un carnet ouvert devant son visage ; le carnet est la seule chose en orange vif (image générée par IA).

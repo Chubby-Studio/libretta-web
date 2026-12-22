@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Miten järjestää ajatukset, kun pää on täynnä"
-description: "Pää pitää mielessä noin neljä asiaa kerrallaan. Järjestä ajatukset saamalla kaikki ulos paperille tai ääneen, jakamalla ne kolmeen kasaan ja antamalla jokaiselle avoimelle asialle seuraava askel."
+description: "Järjestä ajatukset näin: saa kaikki ulos paperille tai ääneen, jaa ne kolmeen kasaan ja anna jokaiselle avoimelle asialle seuraava askel."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "Ihminen istuu tuolilla valoisassa, pelkistetyssä huoneessa ja lukee pöydän vieressä, jolla on yksi käsin kirjoitettu muistiinpanoarkki; arkki on ainoa kirkkaan oranssi asia, ja taustalla muutama muu ihminen istuu erillään (tekoälyn luoma kuva)."

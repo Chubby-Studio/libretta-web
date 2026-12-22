@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Jak si utřídit myšlenky, když máte v hlavě zmatek"
-description: "Hlava udrží zhruba čtyři věci najednou. Chcete-li si utřídit myšlenky, dostaňte všechno ven na papír nebo nahlas, rozdělte to na tři hromádky a každé otevřené věci dejte další krok."
+description: "Chcete-li si utřídit myšlenky, dostaňte všechno ven na papír nebo nahlas, rozdělte to na tři hromádky a každé otevřené věci dejte další krok."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "Člověk sedí na židli ve světlé, prázdné místnosti a čte, vedle stolu s jedním ručně psaným listem poznámek; list je jediná věc v sytě oranžové a v pozadí sedí stranou několik dalších lidí (obrázek vytvořený umělou inteligencí)."

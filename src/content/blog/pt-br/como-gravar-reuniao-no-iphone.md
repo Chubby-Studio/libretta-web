@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Como gravar uma reunião no iPhone, presencialmente
-description: Gravador, Notas ou um app que faz as anotações por você. Como gravar uma reunião presencial no iPhone, onde deixar o celular e o que dizer antes de apertar gravar.
+description: "Como gravar uma reunião presencial no iPhone: Gravador, Notas ou um app que faz as anotações por você, e onde deixar o celular."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Duas pessoas em uma mesa de madeira vistas de cima, só as mãos e os antebraços; uma escreve em um caderno espiral, a outra segura uma xícara de café, e entre elas há um celular virado para baixo, a única coisa em laranja forte (imagem gerada por IA).
@@ -51,7 +51,7 @@ Se estiver em dúvida, comece pelo Gravador. É o mais simples, e você não per
 3. Para pausar num intervalo, abra a gravação e toque em **Pausar**; toque em **Retomar** para continuar no mesmo arquivo.
 4. Quando a reunião terminar, toque em **OK**. Renomeie a gravação na hora, com o cliente ou o assunto, enquanto ainda lembra qual era.
 
-No iPhone 12 ou posterior, o Gravador também escreve uma transcrição. Segundo a Apple, você pode vê-la aparecer enquanto grava e, depois, abrir a gravação, tocar em **Mais** e escolher **Ver Transcrição** para copiar um trecho ou **Copiar Transcrição** para copiar tudo. Funciona em inglês, espanhol, francês, alemão, italiano, português, japonês, coreano e chinês, mas não em todos os países ou regiões. O campo de busca da lista de gravações também procura dentro das transcrições, o que ajuda muito quando você só lembra de uma palavra que alguém disse.
+No iPhone 12 ou posterior, o Gravador também escreve uma transcrição. Segundo a Apple, você pode vê-la aparecer enquanto grava e, depois, abrir a gravação, tocar em **Mais** e escolher **Ver Transcrição** para copiar um trecho ou **Copiar Transcrição** para copiar tudo. Funciona em inglês, espanhol, francês, alemão, italiano, português, japonês, coreano e chinês, mas não em todos os países ou regiões. O campo de busca da lista de gravações também procura dentro das transcrições, o que ajuda muito quando você só lembra de uma palavra que alguém disse. Para saber o que muda quando o texto é feito dentro do celular, veja [o que significa transcrever no dispositivo](/pt-br/blog/transcricao-no-dispositivo/).
 
 ## Como gravar uma reunião no app Notas?
 
@@ -81,11 +81,11 @@ A resposta prática é a mesma em todo lugar: **avise no começo, diga por quê 
 
 ## O que fazer com a gravação depois?
 
-Uma gravação que ninguém escuta é só um arquivo. O valor está nos cinco minutos depois da reunião:
+Uma gravação que ninguém escuta é só um arquivo. O valor está nos cinco minutos depois da reunião (contamos com mais calma em [como gravar uma reunião sem perder a conversa](/pt-br/blog/como-gravar-uma-reuniao-sem-perder-a-conversa/)):
 
 1. **Anote as decisões e os próximos passos** enquanto estão frescos, mesmo tendo a transcrição. Três linhas bastam.
 2. **Use a transcrição para conferir, não para reler.** Procure o número, a data ou o nome de que você não tem certeza.
-3. **Guarde a gravação junto com as anotações.** Uma reunião que você consegue encontrar de novo vale mais do que uma gravada com perfeição.
+3. **Guarde a gravação junto com as anotações.** Uma reunião que você consegue [encontrar de novo](/pt-br/blog/notas-de-voz-que-voce-realmente-volta-a-ler/) vale mais do que uma gravada com perfeição.
 
 Escrever primeiro de memória não é detalhe: é a mesma evocação que ajuda você a [memorizar o que lê](/pt-br/blog/como-memorizar-o-que-le/), e o que você recupera sozinho é o que fica. E se uma reunião deixa a sua cabeça cheia de pontas soltas, veja [como organizar os pensamentos](/pt-br/blog/como-organizar-os-pensamentos/). Quando for a sua vez de falar na próxima reunião, ajuda [organizar as ideias antes de falar](/pt-br/blog/como-organizar-as-ideias-antes-de-falar/).
 

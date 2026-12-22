@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Cum să-ți ordonezi gândurile când ai haos în cap"
-description: "Mintea ține cam patru lucruri deodată. Ca să-ți ordonezi gândurile, scoate totul pe hârtie sau cu voce tare, împarte-l în trei grămezi și dă fiecărui lucru deschis un pas următor."
+description: "Ca să-ți ordonezi gândurile, scoate totul pe hârtie sau cu voce tare, împarte-l în trei grămezi și dă fiecărui lucru deschis un pas următor."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "O persoană stă pe un scaun într-o cameră luminoasă și goală și citește, lângă o masă cu o singură foaie de notițe scrise de mână; foaia este singurul lucru portocaliu aprins, iar în fundal câțiva alți oameni stau deoparte (imagine generată cu IA)."

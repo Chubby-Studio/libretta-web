@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: Kuidas loetut meelde jätta, mälu-uuringute põhjal
-description: Ülelugemine ja allajoonimine tunduvad õppimisena, kuid aitavad vähe. Et loetut meelde jätta, pane raamat kinni, meenuta sisu oma sõnadega ja tule selle juurde paari päeva pärast tagasi.
+description: "Et loetut meelde jätta, pane raamat kinni, meenuta sisu oma sõnadega ja tule selle juurde paari päeva pärast tagasi. Ülelugemine aitab vähe."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Inimene istub üksi mustal toolil tühjas valges ruumis, jalad üle põlve, ja hoiab avatud märkmikku näo ees; märkmik on ainus erkoranž asi (tehisintellekti loodud pilt).

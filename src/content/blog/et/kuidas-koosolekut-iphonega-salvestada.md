@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Kuidas salvestada silmast silma koosolekut iPhone'iga
-description: Häälmemod, Märkmed või rakendus, mis teeb märkmeid sinu eest. Kuidas salvestada silmast silma koosolekut iPhone'iga, kuhu telefon panna ja mida öelda enne salvestamise vajutamist.
+description: "Kuidas salvestada silmast silma koosolekut iPhone'iga: Häälmemod, Märkmed või rakendus, mis teeb märkmeid sinu eest, ja kuhu telefon panna."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Kaks inimest puidust laua taga ülevalt vaadatuna, näha on ainult käed ja käsivarred; üks kirjutab spiraalkaustikusse, teine hoiab kohvitassi ja nende vahel lebab ekraaniga allapoole telefon, ainus erkoranž ese (tehisintellekti loodud pilt).

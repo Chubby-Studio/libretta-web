@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: "Come ricordare quello che si legge, secondo la scienza"
-description: Rileggere ed evidenziare sembrano studio, ma aiutano poco. Per ricordare quello che leggi, chiudi il libro, richiamalo con parole tue e tornaci qualche giorno dopo.
+description: "Per ricordare quello che leggi, chiudi il libro, richiamalo con parole tue e tornaci qualche giorno dopo. Rileggere ed evidenziare aiutano poco."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Una persona seduta da sola su una sedia nera in una stanza vuota e luminosa, a gambe incrociate, tiene un quaderno aperto davanti al viso; il quaderno è l'unica cosa in arancione pieno (immagine generata con IA).

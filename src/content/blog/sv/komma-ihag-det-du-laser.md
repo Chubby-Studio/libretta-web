@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: Så kommer du ihåg det du läser, enligt minnesforskningen
-description: Att läsa om och stryka under känns som lärande men hjälper lite. För att komma ihåg det du läser, stäng boken, återkalla innehållet med egna ord och gå tillbaka till det några dagar senare.
+description: "För att komma ihåg det du läser, stäng boken, återkalla innehållet med egna ord och gå tillbaka till det några dagar senare. Att läsa om hjälper lite."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: En person sitter ensam på en svart stol i ett tomt, ljust rum, med benen i kors, och håller upp ett uppslaget anteckningsblock framför ansiktet; blocket är det enda i klar orange (AI-genererad bild).

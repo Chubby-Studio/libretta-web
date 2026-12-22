@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Så spelar du in ett möte med iPhone, på plats
-description: Röstmemon, Anteckningar eller en app som antecknar åt dig. Så spelar du in ett fysiskt möte med iPhone, var du lägger telefonen och vad du säger innan du trycker på inspelning.
+description: "Så spelar du in ett fysiskt möte med iPhone: Röstmemon, Anteckningar eller en app som antecknar åt dig, och var du lägger telefonen."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Två personer vid ett träbord sett ovanifrån, bara händer och underarmar syns; den ena skriver i ett spiralblock, den andra håller en kaffekopp, och mellan dem ligger en telefon med skärmen nedåt, det enda i klar orange (AI-genererad bild).

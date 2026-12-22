@@ -1,6 +1,6 @@
 ---
 key: transcribir-en-el-dispositivo
-title: "Cosa significa trascrivere sul dispositivo"
+title: "Trascrizione sul dispositivo: cosa significa"
 description: "Quando l'audio diventa testo dentro il telefono, nessun server lo riceve. Cosa cambia per te, che limiti ha e quando conviene il cloud."
 date: 2026-11-09
 image: ../../../assets/blog/mesa-iphone-cenital.png

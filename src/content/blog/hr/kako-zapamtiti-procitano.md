@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: Kako zapamtiti pročitano, prema istraživanjima pamćenja
-description: Ponovno čitanje i podcrtavanje izgledaju kao učenje, ali malo pomažu. Da biste zapamtili ono što čitate, zatvorite knjigu, prisjetite se sadržaja svojim riječima i vratite mu se nekoliko dana kasnije.
+description: "Da biste zapamtili pročitano, zatvorite knjigu, prisjetite se sadržaja svojim riječima i vratite mu se za nekoliko dana. Ponovno čitanje malo pomaže."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Osoba sjedi sama na crnoj stolici u praznoj, svijetloj prostoriji, prekriženih nogu, i drži otvorenu bilježnicu ispred lica; bilježnica je jedino u žarko narančastoj boji (slika generirana umjetnom inteligencijom).

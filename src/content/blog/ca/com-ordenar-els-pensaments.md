@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Com ordenar els pensaments quan tens el cap saturat"
-description: "El cap aguanta unes quatre coses alhora. Per ordenar els pensaments, treu-los tots en paper o en veu alta, reparteix-los en tres munts i dona a cada assumpte pendent un pas següent."
+description: "Per ordenar els pensaments, treu-los tots en paper o en veu alta, reparteix-los en tres munts i dona a cada assumpte pendent un pas següent."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "Una persona asseguda en una cadira en una sala lluminosa i gairebé buida, llegint, al costat d'una taula amb un full de notes escrites a mà; el full és l'únic en taronja intens, i al fons hi ha altres persones assegudes a part (imatge generada amb IA)."

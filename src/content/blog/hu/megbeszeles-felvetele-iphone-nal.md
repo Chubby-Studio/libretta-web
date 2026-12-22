@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Hogyan vegyél fel egy személyes megbeszélést iPhone-nal?
-description: Diktafon, Jegyzetek vagy egy app, amely jegyzetel helyetted. Így veszel fel egy személyes megbeszélést iPhone-nal, ide tedd a telefont, és ezt mondd, mielőtt megnyomod a felvételt.
+description: "Így veszel fel egy személyes megbeszélést iPhone-nal: Diktafon, Jegyzetek vagy egy app, amely jegyzetel helyetted, és hová tedd a telefont."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Két ember egy faasztalnál felülről nézve, csak a kezük és az alkarjuk látszik; az egyik spirálfüzetbe ír, a másik egy csésze kávét tart, köztük pedig egy képernyővel lefelé fordított telefon fekszik, az egyetlen élénk narancssárga tárgy (MI által készített kép).

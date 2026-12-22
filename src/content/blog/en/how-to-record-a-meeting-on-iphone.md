@@ -1,6 +1,6 @@
 ---
 key: record-meeting-iphone
-title: How to record a meeting on your iPhone, in person
+title: How to record a meeting on iPhone, in person
 description: "Voice Memos, Notes or an app that takes notes for you. How to record an in-person meeting on your iPhone and where to put the phone so everyone is heard."
 date: 2026-12-17
 image: ./how-to-record-a-meeting-on-iphone.png
@@ -50,7 +50,7 @@ If you are not sure, start with Voice Memos. It is the simplest, and nothing is 
 3. To pause during a break, open the recording and tap **Pause**; tap **Resume** to carry on in the same file.
 4. When the meeting ends, tap **Done**. Rename the recording straight away with the client or the topic, while you still remember which one it was.
 
-On iPhone 12 or later, Voice Memos also writes a transcript. According to Apple, you can watch it appear while you record and, afterwards, open the recording, tap **More** and choose **View Transcript** to copy a part or **Copy Transcript** to copy all of it. It works in English, Spanish, French, German, Italian, Portuguese, Japanese, Korean and Chinese, though not in every country or region. The search field in the list of recordings looks inside transcripts too, which is handy when you only remember one word that someone said.
+On iPhone 12 or later, Voice Memos also writes a transcript. According to Apple, you can watch it appear while you record and, afterwards, open the recording, tap **More** and choose **View Transcript** to copy a part or **Copy Transcript** to copy all of it. It works in English, Spanish, French, German, Italian, Portuguese, Japanese, Korean and Chinese, though not in every country or region. The search field in the list of recordings looks inside transcripts too, which is handy when you only remember one word that someone said. If you want to know what changes when the text is made inside the phone, here is [what on-device transcription means](/blog/what-on-device-transcription-means/).
 
 ## How do you record a meeting in the Notes app?
 
@@ -80,11 +80,11 @@ The practical answer is the same everywhere: **say it at the start, say why, and
 
 ## What do you do with the recording afterwards?
 
-A recording nobody listens to is just a file. The value is in the five minutes after the meeting:
+A recording nobody listens to is just a file. The value is in the five minutes after the meeting (more on that in [how to record a meeting without missing the conversation](/blog/how-to-record-a-meeting-without-missing-the-conversation/)):
 
 1. **Write the decisions and the next steps** while they are fresh, even if you have the transcript. Three lines are fine.
 2. **Use the transcript to check, not to reread.** Search for the number, the date or the name you are not sure about.
-3. **Keep the recording with the notes.** A meeting you can find again is worth more than one you recorded perfectly.
+3. **Keep the recording with the notes.** A meeting you can [find again](/blog/voice-notes-you-actually-read-again/) is worth more than one you recorded perfectly.
 
 Writing it from memory first is not a detail: it is the same recall that helps you [remember what you read](/blog/how-to-remember-what-you-read/), and what you bring back on your own is what stays. And if a meeting leaves your head full of loose ends, here is [how to organize your thoughts](/blog/how-to-organize-your-thoughts/). When you are the one who has to speak at the next meeting, it helps to [organize your thoughts before speaking](/blog/organize-your-thoughts-before-speaking/).
 
