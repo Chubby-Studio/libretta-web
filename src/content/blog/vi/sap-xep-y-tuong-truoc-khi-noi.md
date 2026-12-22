@@ -27,7 +27,7 @@ sources:
     url: https://link.springer.com/article/10.1007/s10648-018-9434-x
   - title: "MIT Communication Lab: cách tập một bài thuyết trình"
     url: https://mitcommlab.mit.edu/be/commkit/public-speaking-how-to-practice/
-draft: true
+draft: false
 # focusKeyword: sắp xếp ý tưởng trước khi nói
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-organizar-tus-ideas-antes-de-hablar (prompt en docs/marca/imagen/fotos/prompts.json)

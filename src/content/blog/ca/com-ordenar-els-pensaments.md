@@ -98,7 +98,7 @@ El que de debò facis. Els estudis anteriors van fer servir l'escriptura, però 
 
 Pots tenir totes dues coses. Fes el buidatge mental parlant al mòbil i després ordena la transcripció en lloc d'una pàgina en blanc. És el cicle per al qual vam fer Libretta: parles, ho transcriu al teu iPhone, i la nota és un fitxer Markdown normal a la teva pròpia carpeta, a punt per repartir-lo en munts. La gravació només és la matèria primera; ordenar continua sent cosa teva.
 
-Si ja captures converses així, l'hàbit és el mateix que expliquem a [com gravar una reunió amb l'iPhone](/ca/blog/com-gravar-una-reunio-amb-iphone/): primer apunta-ho, després decideix què importa. I si part del que t'omple el cap és el que has estat llegint, tancar el llibre i recordar-lo és el pas següent, com a [com recordar el que llegeixes](/ca/blog/com-recordar-el-que-llegeixes/). Perquè l'embolic no es torni a acumular mentre treballes, mira [com concentrar-te millor](/ca/blog/com-concentrar-se-millor/).
+Si ja captures converses així, l'hàbit és el mateix que expliquem a [com gravar una reunió amb l'iPhone](/ca/blog/com-gravar-una-reunio-amb-iphone/): primer apunta-ho, després decideix què importa. I si part del que t'omple el cap és el que has estat llegint, tancar el llibre i recordar-lo és el pas següent, com a [com recordar el que llegeixes](/ca/blog/com-recordar-el-que-llegeixes/). Perquè l'embolic no es torni a acumular mentre treballes, mira [com concentrar-te millor](/ca/blog/com-concentrar-se-millor/). I si el que has d'ordenar és una cosa que estàs a punt de dir, comença per [organitzar les idees abans de parlar](/ca/blog/organitzar-les-idees-abans-de-parlar/).
 
 ## Quan és més que un cap ocupat?
 

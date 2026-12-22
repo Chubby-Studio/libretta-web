@@ -98,7 +98,7 @@ Ce vei face cu adevărat. Studiile de mai sus au folosit scrisul, dar ce măsoar
 
 Poți avea ambele. Fă golirea minții vorbind în telefon, apoi ordonează transcrierea în loc de o pagină goală. Este ciclul pentru care am făcut Libretta: tu vorbești, ea transcrie pe iPhone-ul tău, iar notița e un simplu fișier Markdown în propriul tău dosar, gata de împărțit în grămezi. Înregistrarea e doar materia primă; ordonarea rămâne treaba ta.
 
-Dacă deja surprinzi conversațiile așa, e același obicei pe care îl descriem în [cum înregistrezi o ședință pe iPhone](/ro/blog/cum-inregistrezi-o-sedinta-pe-iphone/): mai întâi notezi, apoi decizi ce contează. Iar dacă o parte din ce îți umple mintea e ce ai citit, următorul pas e să închizi cartea și să-ți amintești, ca în [cum să reții ce citești](/ro/blog/cum-sa-retii-ce-citesti/). Ca haosul să nu se adune din nou cât lucrezi, vezi [cum să te concentrezi mai bine](/ro/blog/cum-sa-te-concentrezi-mai-bine/).
+Dacă deja surprinzi conversațiile așa, e același obicei pe care îl descriem în [cum înregistrezi o ședință pe iPhone](/ro/blog/cum-inregistrezi-o-sedinta-pe-iphone/): mai întâi notezi, apoi decizi ce contează. Iar dacă o parte din ce îți umple mintea e ce ai citit, următorul pas e să închizi cartea și să-ți amintești, ca în [cum să reții ce citești](/ro/blog/cum-sa-retii-ce-citesti/). Ca haosul să nu se adune din nou cât lucrezi, vezi [cum să te concentrezi mai bine](/ro/blog/cum-sa-te-concentrezi-mai-bine/). Iar dacă ce ai de ordonat e ceva ce urmează să spui, începe cu [cum să-ți ordonezi ideile înainte să vorbești](/ro/blog/ordoneaza-ti-ideile-inainte-sa-vorbesti/).
 
 ## Când e mai mult decât o minte ocupată?
 

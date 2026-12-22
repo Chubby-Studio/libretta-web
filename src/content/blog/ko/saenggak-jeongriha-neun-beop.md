@@ -98,7 +98,7 @@ draft: false
 
 둘 다 가질 수도 있습니다. 브레인 덤프를 휴대폰에 대고 말한 다음, 빈 페이지 대신 받아쓴 글을 정리하는 것입니다. 저희가 Libretta를 만든 것도 바로 이 흐름 때문입니다. 말하면 iPhone에서 바로 글로 옮겨지고, 메모는 내 폴더 안의 평범한 Markdown 파일이 되어 무더기로 나눌 준비가 됩니다. 녹음은 재료일 뿐이고, 정리는 여전히 당신의 몫입니다.
 
-이미 대화를 이렇게 기록하고 있다면, [iPhone으로 회의 녹음하는 방법](/ko/blog/iphone-hoeui-nokeum-bangbeop/)에서 설명한 습관과 같습니다. 먼저 적어 두고, 무엇이 중요한지는 나중에 정합니다. 머리를 채우는 것 중 일부가 읽은 내용이라면, 다음 단계는 책을 덮고 떠올려 보는 것으로, [읽은 내용 기억하는 법](/ko/blog/ilgeun-naeyong-gieokhaneun-beop/)에서 다룬 그대로입니다. 일하는 동안 생각이 다시 뒤엉키지 않도록 [집중력 높이는 법](/ko/blog/jipjungryeok-nopineun-beop/)도 참고하세요.
+이미 대화를 이렇게 기록하고 있다면, [iPhone으로 회의 녹음하는 방법](/ko/blog/iphone-hoeui-nokeum-bangbeop/)에서 설명한 습관과 같습니다. 먼저 적어 두고, 무엇이 중요한지는 나중에 정합니다. 머리를 채우는 것 중 일부가 읽은 내용이라면, 다음 단계는 책을 덮고 떠올려 보는 것으로, [읽은 내용 기억하는 법](/ko/blog/ilgeun-naeyong-gieokhaneun-beop/)에서 다룬 그대로입니다. 일하는 동안 생각이 다시 뒤엉키지 않도록 [집중력 높이는 법](/ko/blog/jipjungryeok-nopineun-beop/)도 참고하세요. 정리해야 할 것이 곧 해야 할 말이라면 [말하기 전에 생각을 정리하는 법](/ko/blog/malhagi-jeone-saenggak-jeongri/)부터 시작하세요.
 
 ## 단순히 바쁜 머리 이상일 때는?
 

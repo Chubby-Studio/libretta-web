@@ -87,7 +87,7 @@ Una registrazione che nessuno ascolta è solo un file. Il valore sta nei cinque 
 2. **Usa la trascrizione per verificare, non per rileggere.** Cerca il numero, la data o il nome di cui non sei sicuro.
 3. **Tieni la registrazione insieme agli appunti.** Una riunione che riesci a ritrovare vale più di una registrata alla perfezione.
 
-Scrivere prima a memoria non è un dettaglio: è lo stesso richiamo che ti aiuta a [ricordare quello che leggi](/it/blog/come-ricordare-quello-che-si-legge/), e ciò che recuperi da solo è ciò che resta. E se una riunione ti lascia la testa piena di cose in sospeso, ecco [come mettere ordine nei pensieri](/it/blog/come-mettere-ordine-nei-pensieri/).
+Scrivere prima a memoria non è un dettaglio: è lo stesso richiamo che ti aiuta a [ricordare quello che leggi](/it/blog/come-ricordare-quello-che-si-legge/), e ciò che recuperi da solo è ciò che resta. E se una riunione ti lascia la testa piena di cose in sospeso, ecco [come mettere ordine nei pensieri](/it/blog/come-mettere-ordine-nei-pensieri/). Quando alla prossima riunione toccherà a te parlare, aiuta [organizzare le idee prima di parlare](/it/blog/organizzare-le-idee-prima-di-parlare/).
 
 È per questa parte che stiamo costruendo Libretta: registri una riunione in presenza con l'iPhone, scrivi solo le poche parole che contano e, alla fine, Libretta unisce i tuoi appunti a quello che è stato detto, trascritto sul dispositivo, con le decisioni e le attività in cima. La nota resta nella tua cartella, come un semplice file Markdown.
 

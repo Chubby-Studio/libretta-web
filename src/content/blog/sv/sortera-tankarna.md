@@ -98,7 +98,7 @@ Det du faktiskt kommer att göra. Studierna ovan använde skrivande, men det de 
 
 Du kan få båda. Prata in din braindump i telefonen och sortera sedan transkriptionen i stället för ett tomt papper. Det är precis det flödet vi byggde Libretta för: du pratar, den transkriberar på din iPhone, och anteckningen är en vanlig Markdown-fil i din egen mapp, redo att delas upp i högar. Inspelningen är bara råmaterialet; sorteringen är fortfarande din.
 
-Om du redan fångar samtal på det här sättet är det samma vana som vi beskriver i [spela in ett möte med iPhone](/sv/blog/spela-in-mote-med-iphone/): få ner det först, bestäm sedan vad som är viktigt. Och om en del av det som fyller huvudet är det du har läst, är nästa steg att stänga boken och plocka fram det ur minnet, som i [komma ihåg det du läser](/sv/blog/komma-ihag-det-du-laser/). För att röran inte ska hopa sig igen medan du arbetar, läs om [bättre koncentration](/sv/blog/battre-koncentration/).
+Om du redan fångar samtal på det här sättet är det samma vana som vi beskriver i [spela in ett möte med iPhone](/sv/blog/spela-in-mote-med-iphone/): få ner det först, bestäm sedan vad som är viktigt. Och om en del av det som fyller huvudet är det du har läst, är nästa steg att stänga boken och plocka fram det ur minnet, som i [komma ihåg det du läser](/sv/blog/komma-ihag-det-du-laser/). För att röran inte ska hopa sig igen medan du arbetar, läs om [bättre koncentration](/sv/blog/battre-koncentration/). Och om det du behöver få ordning på är något du snart ska säga, börja med att [strukturera tankarna innan du pratar](/sv/blog/strukturera-tankarna-innan-du-pratar/).
 
 ## När är det mer än ett fullt huvud?
 

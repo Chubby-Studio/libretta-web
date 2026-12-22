@@ -87,7 +87,7 @@ Posnetek, ki ga nihče ne posluša, je le datoteka. Vrednost je v petih minutah 
 2. **Prepis uporabite za preverjanje, ne za ponovno branje.** Poiščite številko, datum ali ime, v katerega niste prepričani.
 3. **Posnetek hranite skupaj z zapiski.** Sestanek, ki ga lahko spet najdete, je vreden več kot popolno posnet.
 
-Najprej pisati po spominu ni podrobnost: to je isto priklicevanje, ki vam pomaga [zapomniti si prebrano](/sl/blog/kako-si-zapomniti-prebrano/), in ostane tisto, kar prikličete sami. In če vam sestanek pusti glavo polno nedokončanih stvari, preberite, [kako urediti misli](/sl/blog/kako-urediti-misli/).
+Najprej pisati po spominu ni podrobnost: to je isto priklicevanje, ki vam pomaga [zapomniti si prebrano](/sl/blog/kako-si-zapomniti-prebrano/), in ostane tisto, kar prikličete sami. In če vam sestanek pusti glavo polno nedokončanih stvari, preberite, [kako urediti misli](/sl/blog/kako-urediti-misli/). Ko boste na naslednjem sestanku govorili vi, pomaga [urediti misli, preden spregovorite](/sl/blog/uredite-misli-preden-spregovorite/).
 
 Prav za ta del delamo Libretto: posnamete sestanek v živo z iPhonom, zapišete le nekaj besed, ki so pomembne, in ko se konča, Libretta združi vaše zapiske s povedanim, prepisanim v napravi, z odločitvami in nalogami na vrhu. Beležka ostane v vaši lastni mapi kot navadna datoteka Markdown.
 

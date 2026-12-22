@@ -87,7 +87,7 @@ Nagranie, którego nikt nie słucha, to tylko plik. Wartość jest w pięciu min
 2. **Używaj transkrypcji do sprawdzania, nie do ponownego czytania.** Wyszukaj liczbę, datę albo nazwisko, których nie jesteś pewien.
 3. **Trzymaj nagranie razem z notatkami.** Spotkanie, które możesz znowu znaleźć, jest warte więcej niż idealnie nagrane.
 
-Pisanie najpierw z pamięci to nie szczegół: to samo przypominanie, które pomaga [zapamiętać to, co czytasz](/pl/blog/jak-zapamietac-to-co-czytasz/), a zostaje to, co wydobędziesz sam. A jeśli po spotkaniu masz w głowie mnóstwo niedokończonych spraw, zobacz, [jak uporządkować myśli](/pl/blog/jak-uporzadkowac-mysli/).
+Pisanie najpierw z pamięci to nie szczegół: to samo przypominanie, które pomaga [zapamiętać to, co czytasz](/pl/blog/jak-zapamietac-to-co-czytasz/), a zostaje to, co wydobędziesz sam. A jeśli po spotkaniu masz w głowie mnóstwo niedokończonych spraw, zobacz, [jak uporządkować myśli](/pl/blog/jak-uporzadkowac-mysli/). Gdy na następnym spotkaniu to ty masz mówić, pomaga [uporządkowanie myśli przed wypowiedzią](/pl/blog/jak-uporzadkowac-mysli-przed-wypowiedzia/).
 
 Właśnie dla tej części budujemy Libretta: nagrywasz spotkanie na żywo iPhonem, zapisujesz tylko kilka ważnych słów, a gdy się kończy, Libretta łączy twoje notatki z tym, co zostało powiedziane, przepisanym na urządzeniu, z decyzjami i zadaniami na górze. Notatka zostaje w twoim własnym folderze, jako zwykły plik Markdown.
 

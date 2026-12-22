@@ -27,7 +27,7 @@ sources:
     url: https://link.springer.com/article/10.1007/s10648-018-9434-x
   - title: "MIT Communication Lab: hogyan gyakorolj egy prezentációt"
     url: https://mitcommlab.mit.edu/be/commkit/public-speaking-how-to-practice/
-draft: true
+draft: false
 # focusKeyword: gondolatok rendezése beszéd előtt
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-organizar-tus-ideas-antes-de-hablar (prompt en docs/marca/imagen/fotos/prompts.json)

@@ -27,7 +27,7 @@ sources:
     url: https://link.springer.com/article/10.1007/s10648-018-9434-x
   - title: "MIT Communication Lab: प्रेज़ेंटेशन का अभ्यास कैसे करें"
     url: https://mitcommlab.mit.edu/be/commkit/public-speaking-how-to-practice/
-draft: true
+draft: false
 # focusKeyword: बोलने से पहले विचार व्यवस्थित करना
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-organizar-tus-ideas-antes-de-hablar (prompt en docs/marca/imagen/fotos/prompts.json)
