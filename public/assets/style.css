@@ -1044,10 +1044,10 @@ a.slab:active .glyph { scale: 0.94; }
 .featured[data-category="meetings"] { --room: 35.2%; }
 .featured[data-category="communication"] { --room: 31.6%; }
 .featured[data-category="interviews"] { --room: 46.5%; }
-.featured[data-category="mind"] { --room: 27.6%; }
+.featured[data-category="mind"] { --room: 36.6%; }
 .featured[data-category="productivity"] { --room: 33.9%; }
 .featured[data-category="study"] { --room: 24.3%; }
-.featured[data-category="ideas"] { --room: 46.8%; }
+.featured[data-category="ideas"] { --room: 45.3%; }
 .featured[data-category="journaling"] { --room: 43.3%; }
 .featured[data-category="privacy"] { --room: 46%; }
 .featured[data-category="notes-ai"] { --room: 34.8%; }
