@@ -1040,16 +1040,79 @@ a.slab:active .glyph { scale: 0.94; }
 .featured .piece h2 { overflow-wrap: break-word; text-wrap: balance; }
 .blog > .featured { align-items: stretch; }
 /* A symbol is drawn from the left of its box; read from the right, it moves over by the room it leaves. */
-[dir="rtl"] .featured .piece .glyph { translate: var(--room, 0) 0; }
-.featured[data-category="meetings"] { --room: 35.2%; }
-.featured[data-category="communication"] { --room: 31.6%; }
-.featured[data-category="interviews"] { --room: 46.5%; }
-.featured[data-category="mind"] { --room: 36.6%; }
-.featured[data-category="productivity"] { --room: 33.9%; }
-.featured[data-category="study"] { --room: 24.3%; }
-.featured[data-category="ideas"] { --room: 45.3%; }
-.featured[data-category="journaling"] { --room: 43.3%; }
-.featured[data-category="privacy"] { --room: 46%; }
-.featured[data-category="notes-ai"] { --room: 34.8%; }
-.featured[data-category="apple"] { --room: 55.7%; }
+[dir="rtl"] :is(.featured .piece, .wide .row) .glyph { translate: var(--room, 0) 0; }
+:is(.featured, .wide)[data-category="meetings"] { --room: 35.2%; }
+:is(.featured, .wide)[data-category="communication"] { --room: 31.6%; }
+:is(.featured, .wide)[data-category="interviews"] { --room: 46.5%; }
+:is(.featured, .wide)[data-category="mind"] { --room: 36.6%; }
+:is(.featured, .wide)[data-category="productivity"] { --room: 33.9%; }
+:is(.featured, .wide)[data-category="study"] { --room: 24.3%; }
+:is(.featured, .wide)[data-category="ideas"] { --room: 45.3%; }
+:is(.featured, .wide)[data-category="journaling"] { --room: 43.3%; }
+:is(.featured, .wide)[data-category="privacy"] { --room: 46%; }
+:is(.featured, .wide)[data-category="notes-ai"] { --room: 34.8%; }
+:is(.featured, .wide)[data-category="apple"] { --room: 55.7%; }
 @media (min-width: 52rem) { [dir="rtl"] .picker summary .glyph { translate: 34.6% 0; } }
+
+/* The list of the index has a rhythm: wide posts, a mass cut in two as the newest one, among plain ones. */
+@media (prefers-color-scheme: light) {
+  .posts .thumb { background: var(--grey-100); border-radius: var(--radius); }
+  .posts .thumb img { mix-blend-mode: multiply; outline: 0; }
+  @supports (corner-shape: squircle) { .posts .thumb { corner-shape: squircle; } }
+}
+.wide { position: relative; overflow: hidden; border-radius: 2rem; background: var(--grey-100); }
+@supports (corner-shape: squircle) { .wide { border-radius: 3.5rem; corner-shape: squircle; } }
+.posts .wide { gap: 0; }
+.wide .thumb, .wide .thumb img { border-radius: 0; }
+.wide .row { display: flex; flex-direction: column; align-items: flex-start; flex: 1; margin-top: -1.25rem; padding: 2.5rem 1.5rem 1.75rem; background: var(--mark); color: var(--on-mark); -webkit-mask: var(--cut-piece-below) center / 100% 100% no-repeat; mask: var(--cut-piece-below) center / 100% 100% no-repeat; }
+.wide .row::before { content: none; }
+.wide .glyph { width: 2.75rem; height: 2.75rem; margin-bottom: 1rem; }
+.posts .wide :is(h2, h3) { color: inherit; font-family: var(--sans); font-weight: 600; font-size: 1.5rem; line-height: 1.1; letter-spacing: -0.015em; overflow-wrap: break-word; }
+.posts .wide .meta { margin-top: 0.75rem; color: inherit; }
+.posts .wide h3 a { text-decoration: none; }
+.wide h3 a::after { content: ""; position: absolute; inset: 0; }
+.wide h3 a:focus-visible { outline: 0; }
+.wide:has(h3 a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
+@media (max-width: 39.99rem) {
+  .rhythm { gap: 1.25rem; }
+  .rhythm .wide { margin-block: 0.75rem; }
+  .rhythm .wide:first-child { margin-top: 0; }
+  .rhythm .wide .thumb img { aspect-ratio: 3 / 2; }
+  .rhythm li:not(.wide) { flex-direction: row; align-items: center; gap: 0.875rem; }
+  .rhythm li:not(.wide) .thumb { flex: none; width: 7rem; border-radius: 1.25rem; }
+  .rhythm li:not(.wide) .thumb img { aspect-ratio: 1; border-radius: 1.25rem; }
+  .rhythm li:not(.wide) .row { flex: 1; min-width: 0; }
+  @supports (corner-shape: squircle) { .rhythm li:not(.wide) :is(.thumb, .thumb img) { border-radius: 2rem; } }
+}
+@media (min-width: 40rem) and (max-width: 63.99rem) {
+  .rhythm .wide { grid-column: 1 / -1; }
+  .rhythm { grid-auto-flow: dense; }
+}
+@media (min-width: 40rem) {
+  .rhythm .wide { min-height: 21rem; }
+  .rhythm .wide .thumb { position: absolute; inset-block: 0; inset-inline: 0 auto; width: 68%; }
+  .rhythm .wide .thumb img { height: 100%; aspect-ratio: auto; }
+  .rhythm .wide .row { position: absolute; inset-block: 0; inset-inline: auto 0; width: 42%; margin: 0; padding: 2rem 1.5rem 1.875rem 2.75rem; -webkit-mask-image: var(--cut); mask-image: var(--cut); }
+  [dir="rtl"] .rhythm .wide .row { padding: 2rem 2.75rem 1.875rem 1.5rem; -webkit-mask-image: var(--cut-rtl); mask-image: var(--cut-rtl); }
+  .rhythm .wide .glyph { width: 4rem; height: 4rem; margin-bottom: auto; }
+}
+@media (min-width: 64rem) { .rhythm .wide { grid-column: span 2; } }
+@media (prefers-reduced-motion: no-preference) {
+  @media (hover: hover) { .posts .thumb { overflow: hidden; } .posts .thumb img { transition: scale 0.8s cubic-bezier(0.16, 1, 0.3, 1); } .posts li:hover .thumb img { scale: 1.025; } }
+  @supports (animation-timeline: view()) {
+    @media (min-width: 40rem) { .rhythm .wide .row { animation: piece linear backwards; animation-timeline: view(); animation-range: entry 0% entry 90%; } [dir="rtl"] .rhythm .wide .row { animation-name: piece-rtl; } }
+  }
+}
+
+/* The cookie notice, small, and on the side of the photograph: it leaves the title of the newest post in sight. */
+.notice.consent { max-width: 25rem; padding: 0.875rem; border-radius: 1.5rem; }
+.notice.consent p { margin: 0 0.25rem 0.625rem; font-size: 0.8125rem; line-height: 1.35; }
+.notice.consent button { padding: 0.4375rem 1rem; font-size: 0.875rem; }
+@supports (corner-shape: squircle) { .notice.consent { border-radius: 2.25rem; corner-shape: squircle; } }
+@media (max-width: 47.99rem) { .notice { inset-inline: 0.75rem; bottom: 0.75rem; } }
+@media (min-width: 48rem) { .notice { left: 1.5rem; right: auto; } [dir="rtl"] .notice { left: auto; right: 1.5rem; } }
+/* Beside a small cover the grey line keeps to one line: the date and the category. */
+@media (max-width: 39.99rem) { .rhythm li:not(.wide) .meta > :last-child:not(:nth-child(2)) { display: none; } }
+@media (max-width: 23.99rem) { .rhythm li:not(.wide) .thumb { width: 5.5rem; } }
+@media (min-width: 40rem) and (max-width: 47.99rem) { .rhythm .wide .glyph { width: 3.25rem; height: 3.25rem; } .posts.rhythm .wide h3 { font-size: 1.3125rem; } }
+@media (min-width: 64rem) and (max-width: 71.99rem) { .posts.rhythm .wide h3 { font-size: 1.375rem; } }

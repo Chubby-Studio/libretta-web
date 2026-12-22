@@ -112,7 +112,7 @@ const jsonLd = {
     {rest.length > 0 && (
       <section class:list={["more", { "is-first": page > 1 }]} aria-labelledby="more">
         <h2 id="more">{t.blog_all}</h2>
-        <PostList list={rest} level="h3" />
+        <PostList list={rest} level="h3" rhythm />
         {pages.length > 1 && <Pager code={code} page={page} count={pages.length} />}
       </section>
     )}
