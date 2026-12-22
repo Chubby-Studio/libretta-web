@@ -959,7 +959,7 @@ a.slab:active .glyph { scale: 0.94; }
 @media (max-width: 51.99rem) { [dir="rtl"] .sections a { gap: 0.625rem; } [dir="rtl"] .sections .glyph { margin: 0; translate: 0; } }
 
 /* The newest post, the one large image of the page: a single mass, the photo and a piece in the
-   colour of its category, parted by the curved cut. The piece arrives once, with a small rebound. */
+   colour of its category, parted by the curved cut. The piece arrives once and settles. */
 [data-category] { --on-mark: #FFFFFF; }
 :is([data-category="mind"], [data-category="ideas"]) { --on-mark: #0A0A0A; }
 .featured:is(.blog > *, .head > *) { position: relative; display: flex; flex-direction: column; gap: 0; padding: 0; overflow: hidden; border-radius: 2rem; background: var(--grey-100); }
@@ -992,7 +992,7 @@ a.slab:active .glyph { scale: 0.94; }
   .featured .piece .meta { margin-top: 1rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .featured .piece { animation: piece-below 0.7s 0.1s cubic-bezier(0.3, 1.3, 0.5, 1) backwards; }
+  .featured .piece { animation: piece-below 0.7s 0.1s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
   @media (min-width: 64rem) { .featured .piece { animation-name: piece; } [dir="rtl"] .featured .piece { animation-name: piece-rtl; } }
   @media (hover: hover) { .featured > img.photo { transition: scale 0.8s cubic-bezier(0.16, 1, 0.3, 1); } .featured:has(h2 a):hover > img.photo { scale: 1.025; } }
 }
@@ -1022,7 +1022,7 @@ a.slab:active .glyph { scale: 0.94; }
 [dir="rtl"] .picker .sections .glyph { margin: 0; translate: 0; }
 .picker .sections .name { flex: 1; min-width: 0; margin: 0; }
 .picker .sections .count { display: block; }
-@media (prefers-reduced-motion: no-preference) { .picker[open] .sections { animation: menu 0.32s cubic-bezier(0.3, 1.3, 0.5, 1); } }
+@media (prefers-reduced-motion: no-preference) { .picker[open] .sections { animation: menu 0.32s cubic-bezier(0.16, 1, 0.3, 1); } }
 @keyframes menu { from { opacity: 0; scale: 0.92; translate: 0 -0.5rem; } }
 @media (max-width: 51.99rem) {
   .tools { width: 100%; margin-top: 1rem; }
@@ -1132,7 +1132,7 @@ a.slab:active .glyph { scale: 0.94; }
   .band .glyph { width: 4rem; height: 4rem; margin-right: calc(var(--slack, 0) * -4rem); }
   [dir="rtl"] .band .glyph { margin-left: calc(var(--slack, 0) * -4rem); }
 }
-@media (prefers-reduced-motion: no-preference) { .band .glyph { animation: symbol 0.7s 0.05s cubic-bezier(0.3, 1.3, 0.5, 1) backwards; } }
+@media (prefers-reduced-motion: no-preference) { .band .glyph { animation: symbol 0.7s 0.05s cubic-bezier(0.16, 1, 0.3, 1) backwards; } }
 @keyframes symbol { from { scale: 0.8; opacity: 0; } }
 .picker .sections a[aria-current] { background: var(--selection); }
 @media (min-width: 40rem) { .listing > .posts.few { grid-template-columns: repeat(2, 1fr); } }
@@ -1170,3 +1170,8 @@ a.slab:active .glyph { scale: 0.94; }
 @media (min-width: 64rem) { .opening .head > .featured { height: clamp(25rem, 33vw, 29.5rem); } }
 @media (min-width: 76rem) { .post:has(> .contents) > .takeaways { grid-row: 1; } }
 @media (max-width: 39.99rem) { .head > .featured > img.photo { aspect-ratio: 4 / 3; } }
+
+/* Small links take a finger without looking any larger. */
+.wrap > footer :is(a, .link), .all a, .byline a.who, .signature .name a, .sources a { position: relative; }
+.wrap > footer :is(a, .link)::after, .all a::after, .byline a.who::after, .signature .name a::after { content: ""; position: absolute; inset: -0.75rem -0.5rem; }
+.sources li + li { margin-top: 0.625rem; }
