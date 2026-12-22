@@ -105,13 +105,6 @@ const jsonLd = {
 >
   <div class:list={["opening", `head-${kind}`]}>
     <Bar code={code} negative={kind === "wave"}>
-      <nav class="crumbs" aria-label="Breadcrumb">
-        <ol>
-          <li><a href={localized(code)}>Libretta</a></li>
-          <li><a href={blogPath}>{t.blog}</a></li>
-          {kind !== "scale" && category && <li><a href={categoryPath(code, category)}>{category}</a></li>}
-        </ol>
-      </nav>
       <p class="bar-title" aria-hidden="true">{title}</p>
     </Bar>
 

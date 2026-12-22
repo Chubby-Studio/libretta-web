@@ -133,12 +133,13 @@ export const GET: APIRoute = () => {
       .catch(function () { button.disabled = false; status.textContent = form.getAttribute("data-error"); });
   });
 
-  // The bar of the blog stays at the top: over the head it takes the head's colours, past it the page's.
+  // The bar stays at the top: it floats once the page moves and, past the head of a post, it takes its title.
   var opening = document.querySelector(".opening");
-  if (document.querySelector("[data-page=post] header.bar, [data-page=blog] header.bar")) {
+  if (document.querySelector("header.bar")) {
     var past = function () {
       var line = opening ? opening.offsetHeight - 68 : 8;
-      document.documentElement.classList.toggle("scrolled", scrollY > line);
+      document.documentElement.classList.toggle("scrolled", scrollY > 8);
+      document.documentElement.classList.toggle("reading", scrollY > line);
     };
     addEventListener("scroll", past, { passive: true });
     past();

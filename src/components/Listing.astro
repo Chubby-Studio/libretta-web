@@ -53,14 +53,7 @@ const jsonLd = {
 };
 ---
 <Base code={code} page="post" title={`${name} · ${t.blog} · Libretta`} description={description} path={path} alternates={alternates} noindex={noindex} jsonLd={jsonLd}>
-  <Bar code={code}>
-    <nav class="crumbs" aria-label="Breadcrumb">
-      <ol>
-        <li><a href={localized(code)}>Libretta</a></li>
-        <li><a href={blogPath}>{t.blog}</a></li>
-      </ol>
-    </nav>
-  </Bar>
+  <Bar code={code} />
   <Tools code={code} current={section} />
 
   <article class:list={["blog listing", { compact: !section }]}>

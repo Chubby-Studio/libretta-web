@@ -1,7 +1,8 @@
 ---
 // The document shell of every page: SEO head, header, footer with the language menu.
 import { LANGUAGES, SITE, language, texts, localized } from "../lib/i18n";
-import { blogLanguages } from "../lib/blog";
+import Glyph from "../components/Glyph.astro";
+import { blogLanguages, categoriesIn, categoryId } from "../lib/blog";
 import { APP_STORE_ID } from "../lib/store";
 import { GTM_ID } from "../lib/analytics";
 
@@ -35,6 +36,7 @@ const t = texts(code);
 const url = SITE + path;
 const xDefault = alternates.find((a) => a.code === "en");
 const hasBlog = (await blogLanguages()).includes(code);
+const sections = hasBlog ? await categoriesIn(code) : [];
 const absolute = (src: string) => (src.startsWith("http") ? src : SITE + src);
 ---
 <!doctype html>
@@ -77,15 +79,24 @@ const absolute = (src: string) => (src.startsWith("http") ? src : SITE + src);
   <div class="wrap">
     <slot />
 
-    <footer>
-      <span>© 2026 Chubby Studio</span>
-      {page !== "home" && <a href={localized(code)}>{t.home_link}</a>}
-      {hasBlog && page !== "blog" && <a href={localized(code, "blog/")}>{t.blog}</a>}
-      {page !== "privacy" && <a href={localized(code, "privacy/")}>{t.privacy_link}</a>}
-      {GTM_ID && <button type="button" class="link" onclick="librettaCookies()">{t.cookie_link}</button>}
-      <select class="lang" aria-label={t.language_label} onchange="librettaPick(this.value)">
-        {LANGUAGES.map((l) => <option value={l.code} lang={l.hreflang} selected={l.code === code}>{l.name}</option>)}
-      </select>
+    <footer class="foot">
+      <a class="brand" href={localized(code)}><picture><source srcset="/assets/wordmark-negativo.svg" media="(prefers-color-scheme: dark)"><img src="/assets/wordmark.svg" alt="Libretta" width="208" height="48" loading="lazy"></picture></a>
+      {sections.length > 1 && (
+        <nav class="topics" aria-label={t.blog_categories}>
+          <a class="all-topics" href={localized(code, "blog/")}>{t.blog}</a>
+          <ul>{sections.map((g) => <li><a href={g.path}><Glyph id={categoryId(g.list[0])} />{g.name}</a></li>)}</ul>
+        </nav>
+      )}
+      <div class="small">
+        <span>© 2026 Chubby Studio</span>
+        {page !== "home" && <a href={localized(code)}>{t.home_link}</a>}
+        {hasBlog && sections.length < 2 && <a href={localized(code, "blog/")}>{t.blog}</a>}
+        {page !== "privacy" && <a href={localized(code, "privacy/")}>{t.privacy_link}</a>}
+        {GTM_ID && <button type="button" class="link" onclick="librettaCookies()">{t.cookie_link}</button>}
+        <select class="lang" aria-label={t.language_label} onchange="librettaPick(this.value)">
+          {LANGUAGES.map((l) => <option value={l.code} lang={l.hreflang} selected={l.code === code}>{l.name}</option>)}
+        </select>
+      </div>
     </footer>
   </div>
 </body>
