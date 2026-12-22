@@ -17,7 +17,7 @@ const { list, level: Heading = "h2", rhythm = false } = Astro.props;
 // Rows of a wide post and a plain one, on alternate sides, with rows of three between them.
 const wide = (p: Post, i: number) => rhythm && !!p.entry.data.image && (i % 10 === 0 || i % 10 === 6);
 ---
-<ol class:list={["posts", { rhythm }]}>
+<ol class:list={["posts", { rhythm, few: list.length < 3 }]}>
   {list.map((p, i) => (
     <li class:list={[{ wide: wide(p, i) }]} data-category={categoryId(p)}>
       {p.entry.data.image && (

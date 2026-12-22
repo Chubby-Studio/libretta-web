@@ -1041,17 +1041,17 @@ a.slab:active .glyph { scale: 0.94; }
 .blog > .featured { align-items: stretch; }
 /* A symbol is drawn from the left of its box; read from the right, it moves over by the room it leaves. */
 [dir="rtl"] :is(.featured .piece, .wide .row) .glyph { translate: var(--room, 0) 0; }
-:is(.featured, .wide)[data-category="meetings"] { --room: 35.2%; }
-:is(.featured, .wide)[data-category="communication"] { --room: 31.6%; }
-:is(.featured, .wide)[data-category="interviews"] { --room: 46.5%; }
-:is(.featured, .wide)[data-category="mind"] { --room: 36.6%; }
-:is(.featured, .wide)[data-category="productivity"] { --room: 33.9%; }
-:is(.featured, .wide)[data-category="study"] { --room: 24.3%; }
-:is(.featured, .wide)[data-category="ideas"] { --room: 45.3%; }
-:is(.featured, .wide)[data-category="journaling"] { --room: 43.3%; }
-:is(.featured, .wide)[data-category="privacy"] { --room: 46%; }
-:is(.featured, .wide)[data-category="notes-ai"] { --room: 34.8%; }
-:is(.featured, .wide)[data-category="apple"] { --room: 55.7%; }
+:is(.featured, .wide, .band)[data-category="meetings"] { --room: 35.2%; }
+:is(.featured, .wide, .band)[data-category="communication"] { --room: 31.6%; }
+:is(.featured, .wide, .band)[data-category="interviews"] { --room: 46.5%; }
+:is(.featured, .wide, .band)[data-category="mind"] { --room: 36.6%; }
+:is(.featured, .wide, .band)[data-category="productivity"] { --room: 33.9%; }
+:is(.featured, .wide, .band)[data-category="study"] { --room: 24.3%; }
+:is(.featured, .wide, .band)[data-category="ideas"] { --room: 45.3%; }
+:is(.featured, .wide, .band)[data-category="journaling"] { --room: 43.3%; }
+:is(.featured, .wide, .band)[data-category="privacy"] { --room: 46%; }
+:is(.featured, .wide, .band)[data-category="notes-ai"] { --room: 34.8%; }
+:is(.featured, .wide, .band)[data-category="apple"] { --room: 55.7%; }
 @media (min-width: 52rem) { [dir="rtl"] .picker summary .glyph { translate: 34.6% 0; } }
 
 /* The list of the index has a rhythm: wide posts, a mass cut in two as the newest one, among plain ones. */
@@ -1116,3 +1116,31 @@ a.slab:active .glyph { scale: 0.94; }
 @media (max-width: 23.99rem) { .rhythm li:not(.wide) .thumb { width: 5.5rem; } }
 @media (min-width: 40rem) and (max-width: 47.99rem) { .rhythm .wide .glyph { width: 3.25rem; height: 3.25rem; } .posts.rhythm .wide h3 { font-size: 1.3125rem; } }
 @media (min-width: 64rem) and (max-width: 71.99rem) { .posts.rhythm .wide h3 { font-size: 1.375rem; } }
+
+/* A category opens with a mass of its colour: the name and its symbol, large. */
+body > .tools { margin: 1.5rem auto 0; }
+.listing:has(> .band) { padding-top: 0; }
+.listing > .band { grid-column: 1 / -1; display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; min-height: 9.5rem; margin: 1.25rem 0 2rem; padding: 1.5rem; overflow: hidden; border-radius: 2rem; background: var(--mark); color: var(--on-mark); }
+@supports (corner-shape: squircle) { .listing > .band { border-radius: 3.5rem; corner-shape: squircle; } }
+.listing > .band h1 { margin: 0; min-width: 0; color: inherit; font-size: clamp(2rem, 6vw, 4.5rem); line-height: 1; letter-spacing: -0.025em; overflow-wrap: break-word; }
+.band .glyph { align-self: center; width: clamp(6rem, 20vw, 16rem); height: clamp(6rem, 20vw, 16rem); }
+@media (min-width: 52rem) { html:not([dir="rtl"]) .band .glyph { translate: var(--room, 0) 0; } }
+@media (min-width: 52rem) { .listing > .band { min-height: 18rem; margin: 2.25rem 0 2.5rem; padding: 2.5rem 3rem; } }
+@media (prefers-reduced-motion: no-preference) { .band .glyph { animation: symbol 0.7s 0.05s cubic-bezier(0.3, 1.3, 0.5, 1) backwards; } }
+@keyframes symbol { from { scale: 0.8; opacity: 0; } }
+.picker .sections a[aria-current] { background: var(--selection); }
+@media (min-width: 40rem) { .listing > .posts.few { grid-template-columns: repeat(2, 1fr); } }
+/* On a phone the symbol goes above the name, so that a long word has the whole width. */
+@media (max-width: 51.99rem) {
+  .listing > .band { flex-direction: column-reverse; align-items: flex-start; justify-content: space-between; gap: 1.5rem; min-height: 11.5rem; }
+  .listing > .band h1 { max-width: 100%; hyphens: auto; font-size: clamp(1.75rem, 9vw, 3rem); }
+  .listing > .band .glyph { align-self: flex-start; width: 5rem; height: 5rem; }
+  [dir="rtl"] .listing > .band .glyph { translate: var(--room, 0) 0; }
+}
+/* A category with a single post shows it across, with its row beside the cover. */
+@media (min-width: 40rem) {
+  .listing > .posts.few li:only-child { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 2rem; }
+  .listing > .posts.few li:only-child .thumb { flex: none; width: calc(50% - 0.75rem); }
+  .listing > .posts.few li:only-child h2 { font-family: var(--sans); font-weight: 600; font-size: 1.75rem; line-height: 1.1; letter-spacing: -0.015em; }
+  .listing > .posts.few li:only-child .meta { margin-top: 0.75rem; }
+}

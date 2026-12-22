@@ -1,0 +1,23 @@
+---
+// The search of the blog and, beside it, its categories in a menu.
+import Glyph from "./Glyph.astro";
+import Search from "./Search.astro";
+import Sections from "./Sections.astro";
+import { texts } from "../lib/i18n";
+
+interface Props {
+  code: string;
+  // The slug of the category being looked at, to mark it in the menu.
+  current?: string;
+}
+
+const { code, current } = Astro.props;
+const t = texts(code);
+---
+<div class="tools">
+  <Search code={code} />
+  <details class="picker" data-picker>
+    <summary><Glyph id="grid" /><span>{t.blog_categories}</span></summary>
+    <Sections code={code} current={current} />
+  </details>
+</div>

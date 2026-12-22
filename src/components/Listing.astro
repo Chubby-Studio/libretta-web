@@ -2,10 +2,11 @@
 // A page that lists posts under a heading: a category, a tag or an author.
 import Base, { type Alternate } from "../layouts/Base.astro";
 import Bar from "./Bar.astro";
+import Glyph from "./Glyph.astro";
 import PostList from "./PostList.astro";
-import Sections from "./Sections.astro";
+import Tools from "./Tools.astro";
 import { SITE, language, localized, texts } from "../lib/i18n";
-import type { Post } from "../lib/blog";
+import { categoryId, type Post } from "../lib/blog";
 import { breadcrumbs, organization } from "../lib/schema";
 
 interface Props {
@@ -16,7 +17,7 @@ interface Props {
   list: Post[];
   alternates?: Alternate[];
   noindex?: boolean;
-  // On a category page, the slug of the category, to show the categories with this one chosen.
+  // On a category page, the slug of the category, to open with its colour and its symbol, under the search and the menu.
   section?: string;
   // Extra nodes for the structured data, and what the page is about.
   about?: object;
@@ -60,13 +61,22 @@ const jsonLd = {
       </ol>
     </nav>
   </Bar>
+  {section && <Tools code={code} current={section} />}
 
   <article class="blog listing">
     <slot name="head">
-      <h1>{name}</h1>
-      <p class="standfirst">{description}</p>
+      {section ? (
+        <header class="band" data-category={categoryId(list[0])}>
+          <h1>{name}</h1>
+          <Glyph id={categoryId(list[0])} />
+        </header>
+      ) : (
+        <>
+          <h1>{name}</h1>
+          <p class="standfirst">{description}</p>
+        </>
+      )}
     </slot>
-    {section && <Sections code={code} current={section} />}
     <PostList list={list} />
     <p class="all"><a href={blogPath}>{t.blog_all}</a></p>
   </article>
