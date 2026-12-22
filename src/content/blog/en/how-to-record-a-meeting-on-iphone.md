@@ -86,7 +86,7 @@ A recording nobody listens to is just a file. The value is in the five minutes a
 2. **Use the transcript to check, not to reread.** Search for the number, the date or the name you are not sure about.
 3. **Keep the recording with the notes.** A meeting you can find again is worth more than one you recorded perfectly.
 
-Writing it from memory first is not a detail: it is the same recall that helps you [remember what you read](/blog/how-to-remember-what-you-read/), and what you bring back on your own is what stays. And if a meeting leaves your head full of loose ends, here is [how to organize your thoughts](/blog/how-to-organize-your-thoughts/).
+Writing it from memory first is not a detail: it is the same recall that helps you [remember what you read](/blog/how-to-remember-what-you-read/), and what you bring back on your own is what stays. And if a meeting leaves your head full of loose ends, here is [how to organize your thoughts](/blog/how-to-organize-your-thoughts/). When you are the one who has to speak at the next meeting, it helps to [organize your thoughts before speaking](/blog/organize-your-thoughts-before-speaking/).
 
 This is the part we are building Libretta for: you record an in-person meeting on your iPhone, write only the few words that matter, and when it ends Libretta joins your notes with what was said, transcribed on the device, with the decisions and tasks on top. The note stays in your own folder, as a plain Markdown file.
 

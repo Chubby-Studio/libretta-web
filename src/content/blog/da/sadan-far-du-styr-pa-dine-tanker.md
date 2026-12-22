@@ -98,7 +98,7 @@ Det, du faktisk får gjort. Studierne ovenfor brugte skrivning, men det, de mål
 
 Du kan få begge dele. Indtal dit braindump på telefonen, og sortér så transskriptionen i stedet for en blank side. Det er netop det forløb, vi har bygget Libretta til: du taler, den transskriberer på din iPhone, og noten er en almindelig Markdown-fil i din egen mappe, klar til at blive delt i bunker. Optagelsen er kun råmaterialet; sorteringen er stadig din.
 
-Hvis du allerede optager samtaler på den måde, er det den samme vane, vi beskriver i [optag et møde på iPhone](/da/blog/optag-mode-pa-iphone/): få det ned først, og beslut bagefter, hvad der er vigtigt. Og hvis en del af det, der fylder i hovedet, er det, du har læst, er næste skridt at lukke bogen og genkalde det, som i [husk hvad du læser](/da/blog/husk-hvad-du-laeser/). Så rodet ikke hober sig op igen, mens du arbejder, kan du læse om [bedre koncentration](/da/blog/bedre-koncentration/).
+Hvis du allerede optager samtaler på den måde, er det den samme vane, vi beskriver i [optag et møde på iPhone](/da/blog/optag-mode-pa-iphone/): få det ned først, og beslut bagefter, hvad der er vigtigt. Og hvis en del af det, der fylder i hovedet, er det, du har læst, er næste skridt at lukke bogen og genkalde det, som i [husk hvad du læser](/da/blog/husk-hvad-du-laeser/). Så rodet ikke hober sig op igen, mens du arbejder, kan du læse om [bedre koncentration](/da/blog/bedre-koncentration/). Og hvis det, du skal have styr på, er noget, du snart skal sige, så begynd med at [strukturere dine tanker, før du taler](/da/blog/strukturer-dine-tanker-for-du-taler/).
 
 ## Hvornår er det mere end et travlt hoved?
 

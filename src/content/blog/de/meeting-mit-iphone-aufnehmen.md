@@ -87,7 +87,7 @@ Eine Aufnahme, die niemand anhört, ist nur eine Datei. Der Wert liegt in den f�
 2. **Nutze das Transkript zum Nachprüfen, nicht zum Nachlesen.** Such nach der Zahl, dem Datum oder dem Namen, bei dem du unsicher bist.
 3. **Bewahre die Aufnahme bei den Notizen auf.** Ein Meeting, das du wiederfindest, ist mehr wert als eines, das perfekt aufgenommen wurde.
 
-Erst aus dem Gedächtnis zu schreiben ist kein Detail: Es ist dasselbe Abrufen, das dir hilft, dir [Gelesenes besser zu merken](/de/blog/gelesenes-besser-merken/), und was du selbst hervorholst, bleibt. Und wenn dir nach einem Meeting der Kopf voller offener Punkte ist, hilft es, die [Gedanken zu ordnen](/de/blog/gedanken-ordnen/).
+Erst aus dem Gedächtnis zu schreiben ist kein Detail: Es ist dasselbe Abrufen, das dir hilft, dir [Gelesenes besser zu merken](/de/blog/gelesenes-besser-merken/), und was du selbst hervorholst, bleibt. Und wenn dir nach einem Meeting der Kopf voller offener Punkte ist, hilft es, die [Gedanken zu ordnen](/de/blog/gedanken-ordnen/). Wenn du im nächsten Meeting selbst sprechen musst, hilft es, vorher die [Gedanken vor dem Sprechen zu ordnen](/de/blog/gedanken-ordnen-vor-dem-sprechen/).
 
 Genau dafür bauen wir Libretta: Du nimmst ein Meeting vor Ort mit dem iPhone auf, schreibst nur die paar Worte mit, die zählen, und am Ende verbindet Libretta deine Notizen mit dem Gesagten, auf dem Gerät transkribiert, mit den Entscheidungen und Aufgaben ganz oben. Die Notiz bleibt in deinem eigenen Ordner, als einfache Markdown-Datei.
 

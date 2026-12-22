@@ -98,7 +98,7 @@ Tai, ką iš tikrųjų darysi. Minėtuose tyrimuose buvo naudojamas rašymas, ta
 
 Gali turėti abu. Išsakyk minčių iškrovimą į telefoną, o paskui rūšiuok transkripciją vietoj tuščio lapo. Būtent šiam ciklui sukūrėme Libretta: tu kalbi, ji paverčia tai tekstu tavo iPhone, o užrašas yra paprastas Markdown failas tavo paties aplanke, paruoštas padalyti į krūvas. Įrašas tėra žaliava; rūšiuoti vis tiek tau.
 
-Jei jau taip fiksuoji pokalbius, tai tas pats įprotis, kurį aprašome straipsnyje [kaip įrašyti susitikimą su iPhone](/lt/blog/kaip-irasyti-susitikima-su-iphone/): pirmiausia užfiksuok, paskui nuspręsk, kas svarbu. O jei dalis to, kas pildo tavo galvą, yra tai, ką skaitei, kitas žingsnis yra užversti knygą ir prisiminti, kaip straipsnyje [kaip įsiminti, ką skaitai](/lt/blog/kaip-isiminti-ka-skaitai/). Kad dirbant netvarka vėl nesikauptų, pažiūrėk, [kaip geriau susikaupti](/lt/blog/kaip-geriau-susikaupti/).
+Jei jau taip fiksuoji pokalbius, tai tas pats įprotis, kurį aprašome straipsnyje [kaip įrašyti susitikimą su iPhone](/lt/blog/kaip-irasyti-susitikima-su-iphone/): pirmiausia užfiksuok, paskui nuspręsk, kas svarbu. O jei dalis to, kas pildo tavo galvą, yra tai, ką skaitei, kitas žingsnis yra užversti knygą ir prisiminti, kaip straipsnyje [kaip įsiminti, ką skaitai](/lt/blog/kaip-isiminti-ka-skaitai/). Kad dirbant netvarka vėl nesikauptų, pažiūrėk, [kaip geriau susikaupti](/lt/blog/kaip-geriau-susikaupti/). O jei reikia susidėlioti tai, ką tuoj sakysi, pradėk nuo to, [kaip susidėlioti mintis prieš kalbant](/lt/blog/susideliok-mintis-pries-kalbedamas/).
 
 ## Kada tai daugiau nei užimta galva?
 
