@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Jak uporządkować myśli, gdy w głowie panuje chaos"
-description: "Głowa mieści naraz około czterech rzeczy. Żeby uporządkować myśli, wyrzuć wszystko na papier albo na głos, podziel na trzy stosy i każdej otwartej sprawie daj następny krok."
+description: "Żeby uporządkować myśli, wyrzuć wszystko na papier albo na głos, podziel na trzy stosy i każdej otwartej sprawie daj następny krok."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "Osoba siedzi na krześle w jasnym, pustym pokoju i czyta, obok stołu z jedną odręcznie zapisaną kartką notatek; kartka jest jedyną rzeczą w intensywnym pomarańczu, a w tle kilka innych osób siedzi osobno (obraz wygenerowany przez AI)."

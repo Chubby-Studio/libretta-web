@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: Miten muistaa lukemansa, muistitutkimuksen mukaan
-description: Uudelleenlukeminen ja alleviivaaminen tuntuvat oppimiselta, mutta auttavat vähän. Jotta muistat lukemasi, sulje kirja, palauta sisältö mieleen omin sanoin ja palaa siihen muutaman päivän päästä.
+description: "Jotta muistat lukemasi, sulje kirja, palauta sisältö mieleen omin sanoin ja palaa siihen muutaman päivän päästä. Uudelleenlukeminen auttaa vähän."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Ihminen istuu yksin mustalla tuolilla tyhjässä, valoisassa huoneessa jalat ristissä ja pitää avointa muistikirjaa kasvojensa edessä; muistikirja on ainoa kirkkaan oranssi asia (tekoälyn luoma kuva).

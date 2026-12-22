@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Sådan får du styr på dine tanker, når hovedet er fyldt"
-description: "Hovedet kan holde omkring fire ting ad gangen. For at få styr på dine tanker skal du få alt ud på papir eller højt, dele det i tre bunker og give hver åben opgave et næste skridt."
+description: "Få styr på dine tanker: få alt ud på papir eller højt, del det i tre bunker, og giv hver åben opgave et næste skridt. Hovedet rummer kun cirka fire ting."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "En person sidder på en stol i et lyst, enkelt rum og læser, ved siden af et bord med et håndskrevet notatark; arket er det eneste i kraftig orange, og i baggrunden sidder et par andre mennesker for sig selv (AI-genereret billede)."

@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: Cum să reții ce citești, potrivit cercetărilor despre memorie
-description: Recititul și sublinierea par învățare, dar ajută puțin. Ca să reții ce citești, închide cartea, amintește-ți conținutul cu cuvintele tale și revino la el peste câteva zile.
+description: "Ca să reții ce citești, închide cartea, amintește-ți conținutul cu cuvintele tale și revino la el peste câteva zile. Recititul ajută puțin."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: O persoană stă singură pe un scaun negru într-o cameră goală și luminoasă, cu picioarele încrucișate, și ține un caiet deschis în fața feței; caietul este singurul lucru portocaliu aprins (imagine generată cu IA).

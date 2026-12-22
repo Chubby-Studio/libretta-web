@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Kako posložiti misli kad vam je u glavi kaos"
-description: "Glava istodobno drži otprilike četiri stvari. Da biste posložili misli, izbacite sve na papir ili naglas, podijelite u tri hrpe i svakoj otvorenoj stvari dajte sljedeći korak."
+description: "Da biste posložili misli, izbacite sve na papir ili naglas, podijelite u tri hrpe i svakoj otvorenoj stvari dajte sljedeći korak."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "Osoba sjedi na stolici u svijetloj, praznoj sobi i čita, pokraj stola s jednim rukom pisanim listom bilješki; list je jedina stvar u jarko narančastoj boji, a u pozadini sa strane sjedi još nekoliko ljudi (slika generirana umjetnom inteligencijom)."

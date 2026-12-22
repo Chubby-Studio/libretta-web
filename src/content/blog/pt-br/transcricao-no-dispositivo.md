@@ -1,6 +1,6 @@
 ---
 key: transcribir-en-el-dispositivo
-title: "O que significa transcrever no dispositivo"
+title: "Transcrição no dispositivo: o que significa"
 description: "Quando o áudio vira texto dentro do seu celular, nenhum servidor o recebe. O que muda para você, quais são os limites e quando a nuvem faz sentido."
 date: 2026-11-09
 image: ../../../assets/blog/mesa-iphone-cenital.png

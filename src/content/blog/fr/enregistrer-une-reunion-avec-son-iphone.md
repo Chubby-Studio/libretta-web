@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Comment enregistrer une réunion avec son iPhone, en présentiel
-description: Dictaphone, Notes ou une app qui prend les notes pour vous. Comment enregistrer une réunion en présentiel avec l'iPhone, où poser le téléphone et quoi dire avant d'appuyer sur enregistrer.
+description: "Comment enregistrer une réunion en présentiel avec l'iPhone : Dictaphone, Notes ou une app qui prend les notes pour vous, et où poser le téléphone."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Deux personnes à une table en bois vues du dessus, seulement leurs mains et leurs avant-bras ; l'une écrit dans un carnet à spirale, l'autre tient une tasse de café, et entre elles un téléphone posé face contre la table, le seul élément en orange vif (image générée par IA).
@@ -51,7 +51,7 @@ Dans le doute, commencez par Dictaphone. C'est le plus simple, et vous ne perdez
 3. Pour faire une pause, ouvrez l'enregistrement et touchez **Pause** ; touchez **Reprendre** pour continuer dans le même fichier.
 4. À la fin de la réunion, touchez **OK**. Renommez tout de suite l'enregistrement avec le nom du client ou le sujet, tant que vous vous en souvenez.
 
-Sur iPhone 12 ou ultérieur, Dictaphone écrit aussi une transcription. Selon Apple, vous pouvez la voir apparaître pendant l'enregistrement puis, ensuite, ouvrir l'enregistrement, toucher **Plus** et choisir **Afficher la transcription** pour en copier une partie ou **Copier la transcription** pour tout copier. Cela fonctionne en anglais, espagnol, français, allemand, italien, portugais, japonais, coréen et chinois, mais pas dans tous les pays ou régions. Le champ de recherche de la liste des enregistrements cherche aussi dans les transcriptions, pratique quand vous ne vous souvenez que d'un mot prononcé par quelqu'un.
+Sur iPhone 12 ou ultérieur, Dictaphone écrit aussi une transcription. Selon Apple, vous pouvez la voir apparaître pendant l'enregistrement puis, ensuite, ouvrir l'enregistrement, toucher **Plus** et choisir **Afficher la transcription** pour en copier une partie ou **Copier la transcription** pour tout copier. Cela fonctionne en anglais, espagnol, français, allemand, italien, portugais, japonais, coréen et chinois, mais pas dans tous les pays ou régions. Le champ de recherche de la liste des enregistrements cherche aussi dans les transcriptions, pratique quand vous ne vous souvenez que d'un mot prononcé par quelqu'un. Pour savoir ce qui change quand le texte est créé dans le téléphone, lisez [ce que signifie la transcription sur l'appareil](/fr/blog/transcription-sur-l-appareil/).
 
 ## Comment enregistrer une réunion dans l'app Notes ?
 
@@ -81,11 +81,11 @@ La réponse pratique est la même partout : **dites-le au début, dites pourquoi
 
 ## Que faire de l'enregistrement ensuite ?
 
-Un enregistrement que personne n'écoute n'est qu'un fichier. La valeur est dans les cinq minutes qui suivent la réunion :
+Un enregistrement que personne n'écoute n'est qu'un fichier. La valeur est dans les cinq minutes qui suivent la réunion (nous en parlons dans [enregistrer une réunion sans perdre le fil](/fr/blog/enregistrer-une-reunion-sans-perdre-le-fil/)) :
 
 1. **Notez les décisions et les prochaines étapes** tant qu'elles sont fraîches, même si vous avez la transcription. Trois lignes suffisent.
 2. **Servez-vous de la transcription pour vérifier, pas pour relire.** Cherchez le chiffre, la date ou le nom dont vous n'êtes pas sûr.
-3. **Gardez l'enregistrement avec les notes.** Une réunion que vous retrouvez vaut mieux qu'une réunion parfaitement enregistrée.
+3. **Gardez l'enregistrement avec les notes.** Une réunion que vous [retrouvez](/fr/blog/notes-vocales-que-vous-relisez-vraiment/) vaut mieux qu'une réunion parfaitement enregistrée.
 
 Écrire d'abord de mémoire n'est pas un détail : c'est le même effort de rappel qui aide à [retenir ce qu'on lit](/fr/blog/comment-retenir-ce-qu-on-lit/), et ce que l'on retrouve par soi-même est ce qui reste. Et si une réunion vous laisse la tête pleine de points en suspens, voici comment [mettre de l'ordre dans vos pensées](/fr/blog/mettre-de-l-ordre-dans-ses-pensees/). Quand ce sera à vous de parler à la prochaine réunion, il est utile de [structurer vos idées avant de parler](/fr/blog/structurer-ses-idees-avant-de-parler/).
 

@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Gedanken ordnen, wenn der Kopf voll ist: so geht es"
-description: "Dein Kopf hält etwa vier Dinge gleichzeitig. Um deine Gedanken zu ordnen, hol alles auf Papier oder laut heraus, sortier es in drei Stapel und gib jeder offenen Sache einen nächsten Schritt."
+description: "Gedanken ordnen in drei Schritten: alles auf Papier oder laut herausholen, in drei Stapel sortieren und jeder offenen Sache einen nächsten Schritt geben."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "Eine Person sitzt auf einem Stuhl in einem hellen, kargen Raum und liest, neben einem Tisch mit einem handgeschriebenen Notizblatt; das Blatt ist das Einzige in kräftigem Orange, im Hintergrund sitzen ein paar andere Menschen abseits (KI-generiertes Bild)."

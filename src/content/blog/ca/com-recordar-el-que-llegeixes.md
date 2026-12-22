@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: Com recordar el que llegeixes, segons la recerca sobre la memòria
-description: Rellegir i subratllar semblen estudiar, però ajuden poc. Per recordar el que llegeixes, tanca el llibre, recorda'l amb les teves paraules i torna-hi uns dies després.
+description: "Per recordar el que llegeixes, tanca el llibre, recorda'l amb les teves paraules i torna-hi uns dies després. Rellegir i subratllar ajuden poc."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Una persona asseguda sola en una cadira negra en una sala buida i lluminosa, amb les cames creuades, sosté una llibreta oberta davant la cara; la llibreta és l'única cosa en taronja intens (imatge generada amb IA).

@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Jak nagrać spotkanie na iPhonie, na żywo
-description: Dyktafon, Notatki czy aplikacja, która robi notatki za ciebie. Jak nagrać spotkanie na żywo iPhonem, gdzie położyć telefon i co powiedzieć, zanim stukniesz nagrywanie.
+description: "Jak nagrać spotkanie na żywo iPhonem: Dyktafon, Notatki czy aplikacja, która robi notatki za ciebie, i gdzie położyć telefon."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dwie osoby przy drewnianym stole widziane z góry, tylko dłonie i przedramiona; jedna pisze w kołonotatniku, druga trzyma filiżankę kawy, a między nimi leży telefon ekranem w dół, jedyna rzecz w intensywnym pomarańczowym kolorze (obraz wygenerowany przez AI).

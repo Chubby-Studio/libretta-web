@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: Jak zapamiętać to, co czytasz, według badań nad pamięcią
-description: Ponowne czytanie i zakreślanie wyglądają na naukę, ale pomagają niewiele. Aby zapamiętać to, co czytasz, zamknij książkę, przypomnij sobie treść własnymi słowami i wróć do niej kilka dni później.
+description: "Aby zapamiętać to, co czytasz, zamknij książkę, przypomnij sobie treść własnymi słowami i wróć do niej po kilku dniach. Ponowne czytanie pomaga niewiele."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Osoba siedzi sama na czarnym krześle w pustym, jasnym pomieszczeniu, z nogą założoną na nogę, i trzyma otwarty notes przed twarzą; notes jest jedyną rzeczą w intensywnym pomarańczowym kolorze (obraz wygenerowany przez AI).

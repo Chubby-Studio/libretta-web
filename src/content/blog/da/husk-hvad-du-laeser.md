@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: Sådan husker du, hvad du læser, ifølge hukommelsesforskningen
-description: Genlæsning og overstregning føles som læring, men hjælper kun lidt. For at huske, hvad du læser, så luk bogen, genkald indholdet med dine egne ord og vend tilbage til det et par dage senere.
+description: "For at huske, hvad du læser, så luk bogen, genkald indholdet med dine egne ord, og vend tilbage et par dage senere. Genlæsning hjælper kun lidt."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: En person sidder alene på en sort stol i et tomt, lyst rum med benene over kors og holder en åben notesbog op foran ansigtet; notesbogen er det eneste i klar orange (AI-genereret billede).

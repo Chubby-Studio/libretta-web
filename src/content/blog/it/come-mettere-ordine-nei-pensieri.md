@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Come mettere ordine nei pensieri quando hai la testa piena"
-description: "La testa regge circa quattro cose alla volta. Per mettere ordine nei pensieri, tira fuori tutto su carta o ad alta voce, dividilo in tre mucchi e dai a ogni cosa in sospeso un prossimo passo."
+description: "Per mettere ordine nei pensieri, tira fuori tutto su carta o ad alta voce, dividilo in tre mucchi e dai a ogni cosa in sospeso un prossimo passo."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "Una persona seduta su una sedia in una stanza luminosa e spoglia, intenta a leggere, accanto a un tavolo con un foglio di appunti scritti a mano; il foglio è l'unica cosa in arancione pieno, e sullo sfondo altre persone siedono in disparte (immagine generata con IA)."

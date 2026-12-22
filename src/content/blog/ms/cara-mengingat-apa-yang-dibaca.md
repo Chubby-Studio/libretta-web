@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: Cara mengingat apa yang dibaca, menurut kajian tentang ingatan
-description: Membaca semula dan menyerlahkan teks terasa seperti belajar, tetapi kurang membantu. Untuk mengingat apa yang anda baca, tutup buku, ingat semula isinya dengan kata-kata sendiri dan kembali kepadanya beberapa hari kemudian.
+description: "Cara mengingat apa yang dibaca: tutup buku, ingat semula isinya dengan kata-kata sendiri dan kembali kepadanya beberapa hari kemudian."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Seseorang duduk bersendirian di atas kerusi hitam dalam bilik kosong yang terang, bersilang kaki, sambil memegang buku nota yang terbuka di hadapan muka; buku nota itu satu-satunya benda berwarna oren terang (imej dijana AI).

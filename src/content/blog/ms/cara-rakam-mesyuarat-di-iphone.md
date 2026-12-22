@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Cara merakam mesyuarat bersemuka di iPhone
-description: Memo Suara, Nota atau aplikasi yang mencatat untuk anda. Cara merakam mesyuarat bersemuka di iPhone, di mana hendak meletakkan telefon dan apa yang perlu dikatakan sebelum menekan rakam.
+description: "Cara merakam mesyuarat bersemuka di iPhone: Memo Suara, Nota atau aplikasi yang mencatat untuk anda, dan di mana hendak meletakkan telefon."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Dua orang di meja kayu dilihat dari atas, hanya tangan dan lengan bawah mereka; seorang menulis dalam buku nota berpilin, seorang lagi memegang cawan kopi, dan di antara mereka ada telefon yang diletakkan menelungkup, satu-satunya benda berwarna jingga terang (imej dijana AI).

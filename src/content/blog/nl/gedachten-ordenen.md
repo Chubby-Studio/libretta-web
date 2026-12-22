@@ -1,7 +1,7 @@
 ---
 key: organize-your-thoughts
 title: "Gedachten ordenen als je hoofd overvol zit"
-description: "Je hoofd houdt ongeveer vier dingen tegelijk vast. Om je gedachten te ordenen, haal je alles eruit op papier of hardop, verdeel je het over drie stapels en geef je elke open kwestie een volgende stap."
+description: "Gedachten ordenen doe je zo: haal alles eruit op papier of hardop, verdeel het over drie stapels en geef elke open kwestie een volgende stap."
 date: 2026-12-19
 image: ../en/how-to-organize-your-thoughts.png
 imageAlt: "Een persoon zit op een stoel in een lichte, kale ruimte te lezen, naast een tafel met één handgeschreven notitievel; het vel is het enige in fel oranje, en op de achtergrond zitten een paar andere mensen apart (door AI gegenereerde afbeelding)."

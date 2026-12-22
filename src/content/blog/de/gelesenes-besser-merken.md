@@ -1,7 +1,7 @@
 ---
 key: remember-what-you-read
 title: Gelesenes besser merken, so geht es laut Gedächtnisforschung
-description: Nochmal lesen und Markieren fühlen sich nach Lernen an, helfen aber wenig. Um dir Gelesenes zu merken, schließ das Buch, ruf den Inhalt in eigenen Worten ab und komm ein paar Tage später darauf zurück.
+description: "Um dir Gelesenes besser zu merken, schließ das Buch, ruf den Inhalt in eigenen Worten ab und wiederhole das Tage später. Nochmal lesen hilft wenig."
 date: 2026-12-18
 image: ../en/how-to-remember-what-you-read.png
 imageAlt: Eine Person sitzt allein auf einem schwarzen Stuhl in einem leeren, hellen Raum, die Beine übereinandergeschlagen, und hält ein aufgeschlagenes Notizbuch vor ihr Gesicht; das Notizbuch ist das Einzige in kräftigem Orange (KI-generiertes Bild).

@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Kā ierakstīt klātienes sanāksmi ar iPhone
-description: Balss piezīmes, Piezīmes vai lietotne, kas pieraksta jūsu vietā. Kā ierakstīt klātienes sanāksmi ar iPhone, kur nolikt telefonu un ko pateikt, pirms nospiežat ierakstu.
+description: "Kā ierakstīt klātienes sanāksmi ar iPhone: Balss piezīmes, Piezīmes vai lietotne, kas pieraksta jūsu vietā, un kur nolikt telefonu."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Divi cilvēki pie koka galda, skatoties no augšas, redzamas tikai rokas un apakšdelmi; viens raksta burtnīcā ar spirāli, otrs tur kafijas tasi, un starp viņiem guļ telefons ar ekrānu uz leju, vienīgais spilgti oranžais priekšmets (MI ģenerēts attēls).

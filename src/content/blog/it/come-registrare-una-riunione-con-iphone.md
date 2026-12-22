@@ -1,7 +1,7 @@
 ---
 key: record-meeting-iphone
 title: Come registrare una riunione con l'iPhone, in presenza
-description: Memo Vocali, Note o un'app che prende appunti per te. Come registrare una riunione in presenza con l'iPhone, dove mettere il telefono e cosa dire prima di premere registra.
+description: "Come registrare una riunione in presenza con l'iPhone: Memo Vocali, Note o un'app che prende appunti per te, e dove mettere il telefono."
 date: 2026-12-17
 image: ../en/how-to-record-a-meeting-on-iphone.png
 imageAlt: Due persone a un tavolo di legno viste dall'alto, solo mani e avambracci; una scrive su un quaderno a spirale, l'altra tiene una tazza di caffè, e tra loro c'è un telefono a faccia in giù, l'unica cosa in arancione pieno (immagine generata con IA).
@@ -51,7 +51,7 @@ Se non sei sicuro, inizia con Memo Vocali. È la più semplice, e non perdi nien
 3. Per mettere in pausa durante una pausa, apri la registrazione e tocca **Pausa**; tocca **Riprendi** per continuare nello stesso file.
 4. Quando la riunione finisce, tocca **Fine**. Rinomina subito la registrazione con il cliente o l'argomento, finché ricordi ancora qual era.
 
-Su iPhone 12 o successivi, Memo Vocali scrive anche una trascrizione. Secondo Apple, puoi vederla comparire mentre registri e, dopo, aprire la registrazione, toccare **Altro** e scegliere **Mostra trascrizione** per copiarne una parte o **Copia trascrizione** per copiarla tutta. Funziona in inglese, spagnolo, francese, tedesco, italiano, portoghese, giapponese, coreano e cinese, anche se non in tutti i paesi o regioni. Il campo di ricerca nell'elenco delle registrazioni cerca anche dentro le trascrizioni, comodo quando ricordi solo una parola detta da qualcuno.
+Su iPhone 12 o successivi, Memo Vocali scrive anche una trascrizione. Secondo Apple, puoi vederla comparire mentre registri e, dopo, aprire la registrazione, toccare **Altro** e scegliere **Mostra trascrizione** per copiarne una parte o **Copia trascrizione** per copiarla tutta. Funziona in inglese, spagnolo, francese, tedesco, italiano, portoghese, giapponese, coreano e cinese, anche se non in tutti i paesi o regioni. Il campo di ricerca nell'elenco delle registrazioni cerca anche dentro le trascrizioni, comodo quando ricordi solo una parola detta da qualcuno. Se vuoi sapere cosa cambia quando il testo nasce dentro il telefono, leggi [cosa significa trascrivere sul dispositivo](/it/blog/trascrizione-sul-dispositivo/).
 
 ## Come si registra una riunione nell'app Note?
 
@@ -81,11 +81,11 @@ La risposta pratica è la stessa ovunque: **dillo all'inizio, di' perché e offr
 
 ## Cosa fare con la registrazione dopo?
 
-Una registrazione che nessuno ascolta è solo un file. Il valore sta nei cinque minuti dopo la riunione:
+Una registrazione che nessuno ascolta è solo un file. Il valore sta nei cinque minuti dopo la riunione (ne parliamo in [come registrare una riunione senza perdere la conversazione](/it/blog/registrare-una-riunione-senza-perdere-la-conversazione/)):
 
 1. **Scrivi le decisioni e i prossimi passi** finché sono freschi, anche se hai la trascrizione. Bastano tre righe.
 2. **Usa la trascrizione per verificare, non per rileggere.** Cerca il numero, la data o il nome di cui non sei sicuro.
-3. **Tieni la registrazione insieme agli appunti.** Una riunione che riesci a ritrovare vale più di una registrata alla perfezione.
+3. **Tieni la registrazione insieme agli appunti.** Una riunione che riesci a [ritrovare](/it/blog/note-vocali-che-rileggi-davvero/) vale più di una registrata alla perfezione.
 
 Scrivere prima a memoria non è un dettaglio: è lo stesso richiamo che ti aiuta a [ricordare quello che leggi](/it/blog/come-ricordare-quello-che-si-legge/), e ciò che recuperi da solo è ciò che resta. E se una riunione ti lascia la testa piena di cose in sospeso, ecco [come mettere ordine nei pensieri](/it/blog/come-mettere-ordine-nei-pensieri/). Quando alla prossima riunione toccherà a te parlare, aiuta [organizzare le idee prima di parlare](/it/blog/organizzare-le-idee-prima-di-parlare/).
 
