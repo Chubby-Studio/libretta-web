@@ -67,8 +67,8 @@ const jsonLd = {
     <slot name="head">
       {section ? (
         <header class="band" data-category={categoryId(list[0])}>
-          <h1>{name}</h1>
           <Glyph id={categoryId(list[0])} />
+          <h1>{name}</h1>
         </header>
       ) : (
         <>
