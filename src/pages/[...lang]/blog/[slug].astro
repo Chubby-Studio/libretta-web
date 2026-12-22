@@ -4,6 +4,7 @@ import { getImage, Image } from "astro:assets";
 import Base from "../../../layouts/Base.astro";
 import Bar from "../../../components/Bar.astro";
 import Byline from "../../../components/Byline.astro";
+import Glyph from "../../../components/Glyph.astro";
 import Contents from "../../../components/Contents.astro";
 import PostList from "../../../components/PostList.astro";
 import Cta from "../../../components/Cta.astro";
@@ -123,11 +124,31 @@ const jsonLd = {
       </dl>
     )}
 
+    {kind === "scale" ? (
+      <header class="head">
+        <div class="featured" data-category={categoryId(post)}>
+          {entry.data.image && <Image class="photo" src={entry.data.image} alt={entry.data.imageAlt ?? ""} widths={[640, 960, 1440, 1920]} sizes="(min-width: 76rem) 50rem, 100vw" loading="eager" fetchpriority="high" />}
+          <div class="piece">
+            <Glyph id={categoryId(post)} />
+            <h1>{title}</h1>
+            {category && <p class="meta"><a href={categoryPath(code, category)}>{category}</a></p>}
+          </div>
+        </div>
+        <div class="under">
+          <Byline code={code} by={by} date={date} revised={revised} minutes={minutes} />
+          {entry.data.image && (
+            <p class="credit">
+              {entry.data.imageCaption && <span>{entry.data.imageCaption}</span>}
+              <span>{entry.data.imageCredit ?? t.post_ai_image} · <span class="owner">© Chubby Studio S.L.</span></span>
+            </p>
+          )}
+        </div>
+      </header>
+    ) : (
     <header class="lead">
       <div class="title">
         <h1>{title}</h1>
         <p class="standfirst">{description}</p>
-        {kind === "scale" && <Byline code={code} by={by} date={date} revised={revised} minutes={minutes} />}
       </div>
       {kind === "wave" ? (
         <div class="clock">
@@ -144,17 +165,18 @@ const jsonLd = {
         </section>
       )}
     </header>
+    )}
   </div>
 
   <article class="post" data-category={categoryId(post)}>
-    {kind === "wave" && takeaways.length > 0 && (
+    {kind !== "form" && takeaways.length > 0 && (
       <section class="takeaways across" aria-labelledby="takeaways">
         <h2 id="takeaways">{t.post_takeaways}</h2>
         <ul>{takeaways.map((item) => <li>{item}</li>)}</ul>
       </section>
     )}
 
-    {entry.data.image && (
+    {kind !== "scale" && entry.data.image && (
       <figure class="cover">
         <Image src={entry.data.image} alt={entry.data.imageAlt ?? ""} widths={[640, 960, 1440, 2160]} sizes="(min-width: 76rem) 72rem, calc(100vw - 2.5rem)" loading="eager" fetchpriority="high" />
         <figcaption>
