@@ -4,16 +4,14 @@
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import Bar from "./Bar.astro";
-import Byline from "./Byline.astro";
 import Cta from "./Cta.astro";
-import Glyph from "./Glyph.astro";
 import Pager from "./Pager.astro";
 import Search from "./Search.astro";
 import Sections from "./Sections.astro";
+import PostMeta from "./PostMeta.astro";
 import PostList from "./PostList.astro";
-import { author as authorOf } from "../lib/authors";
 import { SITE, language, localized, texts } from "../lib/i18n";
-import { blogLanguages, blogPagePath, blogPages, categoryId, head } from "../lib/blog";
+import { blogLanguages, blogPagePath, blogPages, categoryId } from "../lib/blog";
 import { breadcrumbs, organization } from "../lib/schema";
 
 interface Props {
@@ -26,7 +24,6 @@ const t = texts(code);
 const pages = await blogPages(code);
 const list = pages[page - 1];
 const [first, ...rest] = page === 1 ? list : [undefined, ...list];
-const by = first ? authorOf(first.entry.data.author, t.post_team, code) : undefined;
 const inLanguage = language(code).hreflang;
 const blogPath = localized(code, "blog/");
 const path = blogPagePath(code, page);
@@ -87,7 +84,7 @@ const jsonLd = {
   <div class="opening head-scale index">
     <Bar code={code} />
     <header class="lead">
-      {page === 1 ? <h1>{t.blog}<span class="stop" aria-hidden="true">.</span></h1> : <h1><a href={blogPath}>{t.blog}</a><span class="stop" aria-hidden="true">.</span></h1>}
+      {page === 1 ? <h1>{t.blog}</h1> : <h1><a href={blogPath}>{t.blog}</a></h1>}
       <p class="standfirst">{t.blog_description}</p>
       <Search code={code} />
     </header>
@@ -96,17 +93,18 @@ const jsonLd = {
 
   <article class="blog">
     {first && (
-      <section class={`featured head-${head(first)}`}>
+      <section class="featured" data-category={categoryId(first)}>
         {first.entry.data.image && (
           <a class="photo" href={first.path} tabindex="-1" aria-hidden="true">
             <Image src={first.entry.data.image} alt="" widths={[640, 960, 1440]} sizes="(min-width: 64rem) 44rem, 100vw" loading="eager" fetchpriority="high" />
           </a>
         )}
         <div class="text">
-          {first.entry.data.category && <span class="meta"><Glyph id={categoryId(first)} /><span class="category">{first.entry.data.category}</span></span>}
-          <h2><a href={first.path}>{first.entry.data.title}</a></h2>
+          <div class="row">
+            <h2><a href={first.path}>{first.entry.data.title}</a></h2>
+            <PostMeta post={first} />
+          </div>
           <p>{first.entry.data.description}</p>
-          {by && <Byline code={code} by={by} date={first.entry.data.date} />}
         </div>
       </section>
     )}

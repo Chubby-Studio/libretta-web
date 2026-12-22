@@ -4,12 +4,12 @@ import { getImage, Image } from "astro:assets";
 import Base from "../../../layouts/Base.astro";
 import Bar from "../../../components/Bar.astro";
 import Byline from "../../../components/Byline.astro";
-import Dial from "../../../components/Dial.astro";
+import Contents from "../../../components/Contents.astro";
 import PostList from "../../../components/PostList.astro";
 import Cta from "../../../components/Cta.astro";
 import Split from "../../../components/Split.astro";
 import { SITE, language, localized, routeParam, texts } from "../../../lib/i18n";
-import { authorPath, categoryPath, head, posts, readingMinutes, related, sectionStarts, shortDate, tagPath, translations, wordCount, type Post } from "../../../lib/blog";
+import { authorPath, categoryId, categoryPath, head, posts, readingMinutes, related, shortDate, tagPath, translations, wordCount, type Post } from "../../../lib/blog";
 import { author as authorOf } from "../../../lib/authors";
 import { breadcrumbs, organization } from "../../../lib/schema";
 
@@ -33,8 +33,7 @@ const more = await related(post);
 const words = wordCount(post);
 const figures = new Intl.NumberFormat(inLanguage);
 const kind = head(post);
-const starts = sectionStarts(post);
-const sections = headings.filter((h) => h.depth === 2).map((h, i) => ({ text: h.text, slug: h.slug, at: starts[i] ?? 0 }));
+const sections = headings.filter((h) => h.depth === 2).map((h) => ({ text: h.text, slug: h.slug }));
 const revised = updated && updated.getTime() > date.getTime() ? updated : undefined;
 
 const cover = entry.data.image ? await getImage({ src: entry.data.image, width: 1200, format: "jpg" }) : undefined;
@@ -145,11 +144,9 @@ const jsonLd = {
         </section>
       )}
     </header>
-
-    <Dial code={code} minutes={minutes} sections={sections} />
   </div>
 
-  <article class="post">
+  <article class="post" data-category={categoryId(post)}>
     {kind === "wave" && takeaways.length > 0 && (
       <section class="takeaways across" aria-labelledby="takeaways">
         <h2 id="takeaways">{t.post_takeaways}</h2>
@@ -166,6 +163,8 @@ const jsonLd = {
         </figcaption>
       </figure>
     )}
+
+    <Contents code={code} sections={sections} />
 
     <div class="prose" data-prose>
       <Split>

@@ -41,7 +41,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #0A0A0A;
+    --paper: #000000;
     --ink: #FFFFFF;
     --grey-700: #FFFFFF;
     --grey-500: #A1A1A6;
@@ -183,8 +183,7 @@ article li { margin: 0.5rem 0; }
 .summary ul { margin: 0; padding-inline-start: 1.25rem; }
 
 /* Blog. Every post opens with one of three heads, after the layers of the brand: white to read, the
-   grey of a form for what one writes for oneself, black to listen. The contents are the dial of a
-   radio in all three; the rest of the post is the same white page. Text on orange is ink, never
+   grey of a form for what one writes for oneself, black to listen. The rest of the post is the same white page. Text on orange is ink, never
    white, and the voice orange is never text. */
 
 html { overflow-x: clip; }
@@ -233,7 +232,7 @@ header.bar .wm-on-dark { display: none; }
 .scrolled .opening.head-wave header.bar .wm-on-page { display: block; }
 
 /* While a post is read the bar keeps its title: the wordmark and the crumbs give way to it, the
-   icon stays as the way home. It comes with the dial docking under the bar, as one gesture. */
+   icon stays as the way home. */
 header.bar p.bar-title {
   position: absolute;
   inset-block: 0;
@@ -341,128 +340,6 @@ header.bar .crumbs a, .tags a { display: inline-block; padding-block: 0.5rem; ma
 .clock dd { margin: 0.5rem 0 0; color: var(--fg); font-family: var(--sans); font-weight: 600; font-size: clamp(2.25rem, 4vw, 3rem); line-height: 1; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 @media (min-width: 60rem) { .head-wave .lead { grid-template-columns: 8fr 4fr; align-items: end; } }
 
-/* The dial. A scale from 0 to the reading time; each section is a station where it starts; the
-   needle follows the reader. It docks to the top of the window once the opening is gone. */
-.dial-slot { height: 5.5rem; margin-bottom: 1.5rem; }
-.dial-slot.wave { height: 8.5rem; margin-top: 2.5rem; }
-.dial { height: 100%; color: var(--fg-3); font-family: var(--sans); font-weight: 500; font-size: 0.9375rem; line-height: 1.2; }
-.dial .scale { position: relative; height: 100%; }
-.dial .track { position: absolute; inset: auto 0 0; height: 1.25rem; border-bottom: 1px solid var(--fg); }
-.dial .ticks { position: absolute; inset: auto 0 0; height: 0.5rem; background: repeating-linear-gradient(90deg, var(--rule) 0 1px, transparent 1px 1%); }
-.dial .ticks::after { content: ""; position: absolute; inset: auto 0 0; height: 1.25rem; background: repeating-linear-gradient(90deg, var(--fg-3) 0 1px, transparent 1px 10%); }
-[dir="rtl"] .dial .ticks, [dir="rtl"] .dial .ticks::after { transform: scaleX(-1); }
-.dial .needle { position: absolute; bottom: -0.5rem; inset-inline-start: var(--read, 0%); width: 3px; height: 3.5rem; margin-inline-start: -1px; background: var(--voice); transition: inset-inline-start 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
-.dial .left { position: absolute; bottom: 0; inset-inline-start: var(--left); width: 0; height: 2rem; border-inline-start: 1px dashed var(--voice); }
-.dial .end { position: absolute; bottom: -1.5rem; font-variant-numeric: tabular-nums; }
-.dial.docked .end { display: none; }
-.dial .start { inset-inline-start: 0; }
-.dial .stop { inset-inline-end: 0; }
-.dial ol { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
-.dial li { position: absolute; bottom: 0; inset-inline-start: var(--at); width: calc(var(--to) - 0.75rem); height: 100%; margin: 0; }
-.dial li.near-end { width: var(--to); }
-.dial li.near-end a { inset-inline: auto 0; width: max-content; max-width: 14rem; padding-inline: 0; text-align: end; }
-.dial li::before { content: ""; position: absolute; bottom: 0; inset-inline-start: 0; width: 1px; height: 2rem; background: var(--fg); }
-.dial li a { position: absolute; inset: auto 0 2.25rem; padding-inline-start: 0.5rem; color: var(--fg-3); text-decoration: none; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
-.dial li a:hover, .dial li[aria-current] a { color: var(--fg); }
-.dial li[aria-current]::before { width: 2px; }
-.dial li a:focus-visible { outline: 2px solid var(--voice); outline-offset: 2px; color: var(--fg); }
-.dial li.squeezed a { color: transparent; }
-
-/* The wave: the same dial drawn as the post's own waveform, orange on black, read in white. */
-.dial.is-wave .track { inset: 0 0 auto; height: 5.5rem; border: 0; }
-.dial .bars { position: absolute; inset: 0; display: flex; align-items: center; gap: 2px; }
-.dial .bars i { flex: 1; height: var(--h); min-height: 2px; background: var(--voice); border-radius: 0.5px; }
-/* On a phone, every other bar: the same wave at a width the eye can still tell apart. */
-@media (max-width: 40rem) { .dial .bars { gap: 1.5px; } .dial .bars i:nth-child(2n) { display: none; } }
-.dial .bars i.read { background: #FFFFFF; }
-.dial.is-wave .needle { bottom: auto; top: -0.5rem; height: 6.5rem; width: 2px; background: #FFFFFF; }
-.dial.is-wave .left { bottom: auto; top: 0; height: 5.5rem; }
-.dial.is-wave li a, .dial.is-wave .now { bottom: 0; }
-.dial.is-wave .end { bottom: auto; top: -1.75rem; }
-.dial.is-wave li::before { bottom: 0; height: 2.25rem; background: var(--rule); }
-.dial.is-wave li[aria-current]::before { background: var(--fg); }
-.dial.is-wave li a { inset-block: auto 0.1rem; }
-/* A last name pulled back to the end of the scale would sit across its own mark: the mark stops above it. */
-@media (min-width: 76rem) { .dial.is-wave:not(.docked) li.near-end::before { bottom: 1.5rem; height: 0.75rem; } }
-
-.dial.docked { position: fixed; z-index: 20; inset: var(--bar-h) 0 auto; height: 3.75rem; padding: 0 calc((100vw - var(--sheet)) / 2); background: var(--ground); }
-.dial.docked .ticks::after, .dial.docked li::before { height: 0.875rem; }
-.dial.docked .needle { height: 2rem; }
-.dial.docked li a, .dial.docked .now { bottom: 1.25rem; -webkit-line-clamp: 1; }
-.dial.is-wave.docked { height: 4.5rem; background: #0A0A0A; }
-.dial.is-wave.docked .track { inset: 0.5rem 0 auto; height: 2rem; }
-.dial.is-wave.docked .needle { top: 0.25rem; height: 2.5rem; }
-.dial.is-wave.docked li a, .dial.is-wave.docked .now { bottom: 0.5rem; }
-.dial.is-wave.docked li::before { height: 1.5rem; }
-/* On a phone (and a tablet) the stations keep their marks and only the one being read says its
-   name, under the ticks or over the wave. */
-.dial .now { display: none; }
-@media (max-width: 75.99rem) {
-  .dial li a, .dial li.near-end a, .dial li[aria-current] a, .dial li a:hover, .dial.docked li a, .dial.is-wave li a { inset: 0; width: auto; padding: 0; color: transparent; -webkit-line-clamp: 1; }
-  .dial li a:focus-visible { outline: 2px solid var(--voice); }
-  .dial .now { display: block; position: absolute; inset-inline: 0; bottom: 2.25rem; color: var(--fg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .dial.docked .now { bottom: 1.25rem; }
-  .dial.is-wave .now { bottom: 0; }
-  .dial.is-wave.docked .now { bottom: 0.5rem; }
-  /* On the wave the name runs under the marks: they stop above it rather than cross it. */
-  .dial.is-wave li::before { bottom: 1.5rem; height: 0.75rem; }
-  .dial.is-wave.docked li::before { bottom: 1.5rem; height: 0.5rem; }
-  .dial.docked { box-shadow: 0 1px 0 var(--rule); }
-}
-
-/* On a wide screen the docked dial stands down the left margin of the post, the scale running
-   from top to bottom, each section named beside its mark. Over the white page it reads in ink. */
-@media (min-width: 76rem) {
-  .dial.docked, .dial.is-wave.docked {
-    --fg: var(--ink); --fg-3: var(--grey-500); --rule: var(--grey-300);
-    inset-block: calc(var(--bar-h) + 3rem) auto;
-    inset-inline: calc((100vw - var(--sheet)) / 2) auto;
-    width: calc((var(--sheet) - var(--measure)) / 2 - 3rem);
-    height: min(34rem, 100vh - var(--bar-h) - 8rem);
-    padding: 0;
-    background: transparent;
-    border: 0;
-  }
-  .dial.docked .track, .dial.is-wave.docked .track { inset-block: 0; inset-inline: 0 auto; width: 1.25rem; height: auto; border: 0; border-inline-start: 1px solid var(--fg); }
-  .dial.docked .ticks { inset-block: 0; inset-inline: 0 auto; width: 0.5rem; height: auto; background: repeating-linear-gradient(180deg, var(--rule) 0 1px, transparent 1px 1%); transform: none; }
-  .dial.docked .ticks::after { inset-block: 0; inset-inline: 0 auto; width: 0.875rem; height: auto; background: repeating-linear-gradient(180deg, var(--fg-3) 0 1px, transparent 1px 10%); transform: none; }
-  .dial.docked .needle, .dial.is-wave.docked .needle { inset-block: var(--read, 0%) auto; inset-inline: -0.5rem auto; width: 2.25rem; height: 3px; margin: -1px 0 0; background: var(--voice); transition: top 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
-  .dial.docked .left, .dial.is-wave.docked .left { inset-block: var(--left) auto; inset-inline: 0 auto; width: 1.5rem; height: 0; border: 0; border-top: 1px dashed var(--voice); }
-  .dial.docked .end, .dial.docked .now { display: none; }
-  .dial.docked li, .dial.docked li.near-end { inset-block: var(--at) auto; inset-inline: 0; width: auto; height: var(--to); }
-  .dial.docked li::before, .dial.is-wave.docked li::before { inset-block: 0 auto; inset-inline: 0 auto; width: 1.75rem; height: 1px; background: var(--fg); }
-  .dial.docked li[aria-current]::before { height: 2px; }
-  .dial.docked li a, .dial.docked li.near-end a, .dial.is-wave.docked li a { inset-block: -0.6em auto; inset-inline: 2.5rem 0; width: auto; max-width: none; padding: 0; text-align: start; color: var(--fg-3); -webkit-line-clamp: 2; }
-  .dial.docked li.squeezed a { color: var(--fg-3); }
-  .dial.docked li:hover a, .dial.docked li[aria-current] a { color: var(--fg); }
-  /* The wave stands up too: each bar reaches right from the scale, read in ink. */
-  .dial.is-wave.docked .track { width: 4rem; }
-  .dial.is-wave.docked .bars { flex-direction: column; align-items: flex-start; gap: 1px; padding-inline-start: 0.25rem; }
-  .dial.is-wave.docked .bars i:nth-child(2n) { display: none; }
-  .dial.is-wave.docked .bars i { width: var(--h); height: auto; min-height: 1px; }
-  .dial.is-wave.docked .bars i.read { background: var(--ink); }
-  .dial.is-wave.docked li a { inset-inline-start: 5rem; }
-  .dial.is-wave.docked li::before { width: 4.5rem; background: var(--rule); }
-  .dial.is-wave.docked li[aria-current]::before { background: var(--fg); }
-}
-@media (prefers-reduced-motion: reduce) { .dial .needle { transition: none; } }
-/* The scale, quieter: no ruler of ticks and no end figures, only a hairline, a short mark where each
-   section starts (ink for the one being read) and the orange needle as the one accent. */
-.dial .ticks, .dial .end { display: none; }
-.dial .track { border-bottom-color: var(--rule); }
-.dial li::before, .dial.docked li::before { height: 0.75rem; background: var(--rule); }
-.dial li[aria-current]::before { width: 1px; background: var(--fg); }
-.dial .needle { bottom: -0.25rem; width: 2px; height: 1.25rem; }
-.dial.docked .needle { bottom: 0; height: 1rem; }
-.dial li a { bottom: 1.25rem; }
-.dial-slot { height: 4.5rem; }
-@media (max-width: 75.99rem) { .dial .now { bottom: 1.25rem; } .dial.docked .now { bottom: 1rem; } .dial.docked li::before { height: 0.5rem; } }
-@media (min-width: 76rem) {
-  .dial.docked .track { border-inline-start-color: var(--rule); }
-  .dial.docked li::before { width: 0.75rem; height: 1px; }
-  .dial.docked li a, .dial.docked li.near-end a { inset-inline-start: 1.5rem; }
-  .dial.docked .needle { inset-inline: -0.25rem auto; width: 1.25rem; height: 2px; }
-}
 /* On a dark page black meets black: a hairline keeps the black head and bands apart from it. */
 @media (prefers-color-scheme: dark) {
   .opening.head-wave { border-bottom: 1px solid #2C2C2E; }
@@ -530,8 +407,8 @@ header.bar .crumbs a, .tags a { display: inline-block; padding-block: 0.5rem; ma
 .prose pre { overflow-x: auto; padding: 1rem 1.25rem; font-size: 0.875rem; line-height: 1.5; }
 .prose pre code { background: none; padding: 0; }
 .prose hr { border: 0; border-top: 1px solid var(--grey-300); margin: 3rem 0; }
-/* Selection as in the app: the ink at 8 %. */
-::selection { background: color-mix(in srgb, var(--ink) 8%, transparent); color: inherit; }
+/* Selection as in the app: the ink at 9 %. */
+::selection { background: color-mix(in srgb, var(--ink) 9%, transparent); color: inherit; }
 
 .post .faq { margin-top: 6rem; }
 .post .faq > h2 { margin-top: 0; }
@@ -600,7 +477,7 @@ header.bar .crumbs a, .tags a { display: inline-block; padding-block: 0.5rem; ma
 .cta.is-mid .cta-title { font-size: 1.375rem; color: var(--ink); letter-spacing: -0.01em; }
 /* In the middle of a post the call is one line: the title and the button. */
 @media (min-width: 40rem) {
-  .cta.is-mid:has(.go) { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+  .cta.is-mid:has(.go) .cta-copy { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
   .cta.is-mid .go { margin: 0; flex: none; }
 }
 
@@ -611,7 +488,7 @@ header.bar .crumbs a, .tags a { display: inline-block; padding-block: 0.5rem; ma
 .signup .control { display: flex; align-items: center; gap: 0.25rem; max-width: 30rem; height: 3.5rem; padding: 0.25rem 0.25rem 0.25rem 1.25rem; background: #FFFFFF; border-radius: 999px; box-shadow: 0 0 0 1px rgb(10 10 10 / 0.08); transition: box-shadow 0.15s ease-out; }
 .cta.is-mid .signup .control { height: 3.25rem; }
 .signup .control:focus-within { box-shadow: 0 0 0 2px #0A0A0A; }
-.signup input[type="email"] { flex: 1; min-width: 0; height: 100%; font: inherit; font-size: 1.0625rem; color: #0A0A0A; caret-color: var(--voice); background: transparent; border: 0; padding: 0; outline: none; }
+.signup input[type="email"] { flex: 1; min-width: 0; height: 100%; font: inherit; font-size: 1.0625rem; color: #0A0A0A; background: transparent; border: 0; padding: 0; outline: none; }
 .signup input[type="email"]::placeholder { color: #6B6B70; }
 .signup button, .cta .button { flex: none; display: inline-flex; align-items: center; justify-content: center; height: 2.75rem; padding: 0 1.5rem; border: 0; border-radius: 999px; font: inherit; font-size: 1rem; font-weight: 600; text-decoration: none; cursor: pointer; background: #0A0A0A; color: #FFFFFF; }
 .cta.is-mid .signup button { height: 2.75rem; background: var(--ink); color: var(--paper); }
@@ -644,21 +521,6 @@ header.bar .crumbs a, .tags a { display: inline-block; padding-block: 0.5rem; ma
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem; font-family: var(--sans); font-weight: 500; font-size: 0.875rem; font-variant-numeric: tabular-nums; color: var(--fg-3, var(--grey-500)); }
 .meta > :not(.glyph) + *::before { content: "·"; margin-inline-end: 0.5rem; }
 .meta .category { color: var(--fg-2, var(--grey-700)); }
-/* The symbol of the category leads the line: a filled symbol in the ink of the text, its details cut
-   out in the colour of the page, one orange dot. */
-.meta .glyph { margin-inline-end: -0.05rem; }
-.glyph { flex: none; width: 1.25rem; height: 1.25rem; overflow: visible; fill: var(--fg, var(--ink)); stroke: none; }
-.glyph.is-l { width: 4.5rem; height: 4.5rem; }
-.glyph :is(.s, .k) { fill: none; stroke: var(--fg, var(--ink)); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.glyph .k { stroke: var(--ground, var(--paper)); stroke-width: 1.75; }
-.glyph .kd { fill: var(--ground, var(--paper)); }
-.glyph .cut { stroke: var(--ground, var(--paper)); stroke-width: 1.75; paint-order: stroke; }
-.glyph-journaling .ring { stroke-width: 1.3; }
-.glyph-privacy .s { stroke-width: 2.25; }
-.glyph .mic { stroke-width: 2.25; }
-.glyph .wave { stroke-width: 2.5; }
-.glyph .dot { fill: var(--voice); }
-
 .posts { list-style: none; padding: 0; margin: 0; display: grid; gap: 3.5rem 2.5rem; }
 @media (min-width: 40rem) { .posts { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 64rem) { .posts { grid-template-columns: repeat(3, 1fr); } }
@@ -678,30 +540,9 @@ header.bar .crumbs a, .tags a { display: inline-block; padding-block: 0.5rem; ma
    grey, and the categories as capsules. */
 .index .lead { gap: 0.75rem; padding: 4.5rem 0 2rem; justify-items: center; text-align: center; }
 .index .lead .standfirst { max-width: 32rem; }
-.index .sections ul { justify-content: center; }
-/* The title ends as the wordmark does, on the orange point. */
-.index h1 .stop { color: var(--voice); }
-@media (max-width: 40rem) { .index .sections ul { justify-content: flex-start; } }
 .index h1 { font-size: clamp(3.5rem, 11vw, 6rem); }
 .index .lead .standfirst { margin: 0; font-size: clamp(1.125rem, 2vw, 1.375rem); }
 @media (min-width: 60rem) { .index .lead { grid-template-columns: 1fr; } }
-.sections { padding: 0 0 3rem; }
-.sections ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 0; }
-.sections li { margin: 0; }
-.sections a { --ground: var(--grey-100); --fg: var(--ink); display: inline-flex; align-items: center; gap: 0.5rem; height: 2.25rem; padding: 0 0.875rem 0 0.625rem; border-radius: 999px; background: var(--ground); color: var(--ink); font-size: 0.9375rem; font-weight: 500; text-decoration: none; transition: background-color 0.2s ease-out, color 0.2s ease-out; }
-.sections .glyph { width: 1.125rem; height: 1.125rem; }
-.sections a:hover { --ground: color-mix(in srgb, var(--ink) 10%, var(--paper)); }
-.sections a[aria-current] { --ground: var(--ink); --fg: var(--paper); color: var(--paper); }
-.sections a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-.sections a:active { scale: 0.97; }
-/* On a phone the capsules run in one line that scrolls, fading out at its end. */
-@media (max-width: 40rem) {
-  .sections { margin-inline: calc(-1 * var(--edge)); }
-  .sections ul { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 0.25rem var(--edge); margin-block: -0.25rem; scroll-padding-inline: var(--edge); scroll-snap-type: x proximity; mask-image: linear-gradient(to var(--end, right), #000 calc(100% - 2.5rem), transparent); }
-  [dir="rtl"] .sections ul { --end: left; }
-  .sections ul::-webkit-scrollbar { display: none; }
-  .sections li { flex: none; scroll-snap-align: start; }
-}
 
 .blog { padding-top: 0; }
 .blog > .featured, .blog > .more, .blog > .cta { grid-column: 1 / -1; }
@@ -720,8 +561,8 @@ header.bar .crumbs a, .tags a { display: inline-block; padding-block: 0.5rem; ma
 .more.is-first { margin-top: 0; }
 .index h1 a { color: inherit; text-decoration: none; }
 
-/* The pages of the index, as the dial of a post: one ink line, a tick per page, the current page
-   on the voice needle. Steps that lead nowhere leave their place empty. */
+/* The pages of the index: the numbers and the way on, the current page in ink.
+   Steps that lead nowhere leave their place empty. */
 .more > h2 .count { margin-inline-start: 0.75rem; color: var(--grey-500); font-family: var(--sans); font-weight: 500; font-size: 1rem; letter-spacing: 0; font-variant-numeric: tabular-nums; vertical-align: 0.9em; }
 .pager { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem; margin-top: 4.5rem; padding-top: 1rem; border-top: 1px solid var(--grey-300); font-family: var(--sans); font-weight: 500; font-size: 1.125rem; font-variant-numeric: tabular-nums; }
 .pager ol { list-style: none; display: flex; padding: 0; margin: 0; }
@@ -747,8 +588,6 @@ header.bar .crumbs a, .tags a { display: inline-block; padding-block: 0.5rem; ma
 
 /* Lists of posts: a category, a tag, an author. */
 .listing > .posts, .listing > .all { grid-column: 1 / -1; }
-.listing > .glyph { margin-top: 3.5rem; margin-inline-start: -0.375rem; }
-.listing > .glyph + h1 { margin-top: 1.25rem; }
 .listing h1 { margin-top: 3.5rem; font-size: clamp(2.5rem, 7vw, 4rem); }
 .listing .standfirst { margin-bottom: 3.5rem; }
 .listing .standfirst:has(+ .sections) { margin-bottom: 2rem; }
@@ -853,19 +692,18 @@ header.bar { view-transition-name: bar; }
 /* The type of the app (LibrettaFont): titles in Instrument Sans SemiBold, tight and set close; labels,
    dates and controls in Instrument Sans Medium at its normal width; reading text in the system face. */
 h1, h2, h3, h4, .cta-title, .bar-title, summary { font-family: var(--sans); font-weight: 600; }
-:is(.meta, .byline, .crumbs, .sections, .tags, .pager, footer, .dial, figcaption, .signup, .button, button, select) { font-family: var(--sans); }
+:is(.meta, .byline, .crumbs, .sections, .tags, .pager, footer, figcaption, .signup, .button, button, select) { font-family: var(--sans); }
 .byline .who { font-weight: 600; }
 .byline .when, .tags a, footer { font-weight: 500; }
 
-/* The search of the blog: one field in the middle of the head, on the grey of a card, with the
-   caret in the orange of the voice; what it finds takes the place of the posts. */
+/* The search of the blog: one field in the middle of the head, on the grey of a card;
+   what it finds takes the place of the posts. */
 .search { position: relative; width: min(34rem, 100%); margin: 1.25rem 0 0; }
-.search input { width: 100%; height: 3.25rem; padding: 0; padding-inline: 3rem 1.25rem; border: 0; border-radius: 999px; background: var(--grey-100); color: var(--ink); font: 500 1.0625rem/1 var(--sans); caret-color: var(--voice); outline: none; -webkit-appearance: none; appearance: none; transition: box-shadow 0.2s ease-out, background-color 0.2s ease-out; }
+.search input { width: 100%; height: 3.25rem; padding: 0; padding-inline: 3rem 1.25rem; border: 0; border-radius: 999px; background: var(--grey-100); color: var(--ink); font: 500 1.0625rem/1 var(--sans); outline: none; -webkit-appearance: none; appearance: none; transition: box-shadow 0.2s ease-out, background-color 0.2s ease-out; }
 .search input::placeholder { color: var(--grey-400); opacity: 1; }
 .search input:hover { background: color-mix(in srgb, var(--ink) 7%, var(--paper)); }
 .search input:focus-visible, .search input:focus { background: var(--paper); box-shadow: 0 0 0 1.5px var(--ink); }
 .search input::-webkit-search-cancel-button, .search input::-webkit-search-decoration { -webkit-appearance: none; appearance: none; }
-.search .lens { position: absolute; inset-block: 0; inset-inline-start: 1.125rem; width: 1.25rem; height: 100%; fill: none; stroke: var(--grey-500); stroke-width: 2; stroke-linecap: round; pointer-events: none; }
 .found { width: min(40rem, 100%); margin: 2rem 0 0; text-align: start; }
 .found ol { list-style: none; margin: 0; padding: 0; }
 .found li { margin: 0; }
@@ -913,3 +751,111 @@ html, body { overflow-x: clip; }
    centre line. */
 .hero { align-items: center; text-align: center; }
 .hero p.lede { margin-inline: auto; }
+
+/* The line of the app, serious and chubby: one soft mass per piece, swollen corners, air instead of
+   hairlines, and colour only in the spine of a post, the notebook colour of its category. */
+:root {
+  --radius: 1.625rem;
+  --selection: rgb(0 0 0 / 0.09);
+  --navy: #0E2F57; --steel: #4E7A91; --forest: #4C7A4A; --tobacco: #8A5328; --coffee: #2B201B; --ice: #A9CFD3; --yellow: #FFC20E;
+}
+@media (prefers-color-scheme: dark) { :root { --selection: rgb(255 255 255 / 0.12); --navy: #1F67BE; --coffee: #816051; } }
+[data-category] { --mark: var(--grey-400); }
+:is([data-category="meetings"], [data-category="notes-ai"]) { --mark: var(--navy); }
+:is([data-category="communication"], [data-category="apple"]) { --mark: var(--steel); }
+[data-category="productivity"] { --mark: var(--forest); }
+:is([data-category="interviews"], [data-category="study"]) { --mark: var(--tobacco); }
+:is([data-category="journaling"], [data-category="privacy"]) { --mark: var(--coffee); }
+[data-category="mind"] { --mark: var(--ice); }
+[data-category="ideas"] { --mark: var(--yellow); }
+.glyph { display: block; flex: none; width: 1.25rem; height: 1.25rem; fill: currentColor; }
+
+:is(.thumb, .photo, .cover, .prose) img, .lead .takeaways, .takeaways.across, .cta.is-mid, .contents, .sections a, .prose pre, .prose blockquote:has(> p:first-child > strong:first-child) { border-radius: var(--radius); }
+@supports (corner-shape: squircle) {
+  :root { --radius: 2.25rem; }
+  :is(.thumb, .photo, .cover, .prose) img, .lead .takeaways, .takeaways.across, .cta.is-mid, .contents, .sections a, .prose pre, .prose blockquote:has(> p:first-child > strong:first-child) { corner-shape: squircle; }
+}
+
+/* The row of a post, as a note in the list of the app. */
+.row { position: relative; padding-inline-start: 1.25rem; }
+.row::before { content: ""; position: absolute; inset-block: 0.125rem; inset-inline-start: 0; width: 8px; background: var(--mark); -webkit-mask: url("/assets/spine.svg") center / 100% 100% no-repeat; mask: url("/assets/spine.svg") center / 100% 100% no-repeat; }
+[dir="rtl"] .row::before { transform: scaleX(-1); }
+.meta { display: flex; flex-wrap: wrap; gap: 0 0.375rem; font-family: var(--sans); font-weight: 500; font-size: 0.9375rem; line-height: 1.25; font-variant-numeric: tabular-nums; color: var(--grey-500); }
+.meta > * + *::before { content: "·"; margin-inline-end: 0.25rem; }
+.posts { gap: 3rem 1.5rem; }
+.posts li { gap: 1rem; }
+.posts .thumb { margin: 0; }
+.posts :is(h2, h3) { font-family: var(--system); font-weight: 500; font-size: 1.1875rem; line-height: 1.3; letter-spacing: 0; }
+.posts .meta { display: flex; margin-top: 0.25rem; color: var(--grey-500); font-size: 0.9375rem; line-height: 1.25; }
+.featured { gap: 1.5rem; padding: 0; }
+.featured .row { padding: 0; }
+.featured .row::before { content: none; }
+.featured h2 { margin: 0; }
+.featured .meta { margin-top: 0.75rem; font-size: 1rem; }
+.featured .text > p { margin-top: 1.25rem; color: var(--grey-500); }
+@media (min-width: 52rem) { .featured { gap: 2.5rem; } }
+.more { margin-top: 5rem; }
+.more > h2 { font-size: 1.75rem; letter-spacing: -0.015em; margin-bottom: 1.5rem; }
+
+/* The categories, as the squares that open the app. */
+.sections { padding-bottom: 3rem; }
+.sections ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 0.625rem; margin: 0; padding: 0; }
+.sections li { margin: 0; }
+.sections a { display: flex; flex-direction: column; height: 100%; min-height: 7.25rem; padding: 1rem; background: var(--grey-100); color: var(--ink); font-family: var(--sans); font-weight: 500; font-size: 0.9375rem; line-height: 1.25; text-decoration: none; transition: scale 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.sections .glyph { width: 2.375rem; height: 2.375rem; margin-block: -0.25rem auto; }
+[dir="rtl"] .sections .glyph { margin-inline-end: 0; translate: 0.625rem 0; }
+.sections .name { margin-top: 0.75rem; }
+.sections .count { color: var(--grey-500); font-variant-numeric: tabular-nums; }
+.sections a:is(:hover, [aria-current]) { background: linear-gradient(var(--selection), var(--selection)) var(--grey-100); }
+.sections a:active { scale: 0.96; transition-duration: 0.1s; }
+.sections a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+@media (max-width: 52rem) {
+  .sections { margin-inline: calc(-1 * var(--edge)); padding-bottom: 2rem; }
+  .sections ul { display: flex; overflow-x: auto; scrollbar-width: none; padding: 0.25rem var(--edge); scroll-padding-inline: var(--edge); scroll-snap-type: x proximity; }
+  .sections ul::-webkit-scrollbar { display: none; }
+  .sections li { flex: none; width: 8.25rem; scroll-snap-align: start; }
+}
+.search .glyph { position: absolute; inset-block: 0; margin-block: auto; inset-inline-start: 1.125rem; width: 1.625rem; height: 1.625rem; color: var(--grey-500); pointer-events: none; }
+.found ol { display: grid; gap: 1.75rem; }
+.found a.row { gap: 0; padding: 0; padding-inline-start: 1.25rem; border: 0; }
+.found li:last-child a { border: 0; }
+.found .title { font-family: var(--system); font-weight: 500; font-size: 1.1875rem; line-height: 1.3; letter-spacing: 0; }
+.found .meta { margin: 0.25rem 0 0; }
+.found .desc { margin-top: 0.5rem; }
+
+/* The post: the summary in a card, as the app keeps it, and the contents in the margin. */
+.lead .takeaways, .takeaways.across { padding: 1.5rem; background: var(--grey-100); }
+.lead .takeaways li { padding: 0; border: 0; font-size: 1.0625rem; }
+.lead .takeaways li + li { margin-top: 1rem; }
+.opening.head-scale:not(.index) { padding-bottom: 0; }
+.lead { padding-bottom: 3rem; }
+.contents { margin-top: 2rem; background: var(--grey-100); font-family: var(--sans); font-weight: 500; font-size: 0.9375rem; line-height: 1.3; }
+.contents summary { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; cursor: pointer; list-style: none; color: var(--ink); }
+.contents summary::-webkit-details-marker { display: none; }
+.contents summary::after { content: ""; width: 0.5rem; height: 0.5rem; margin-top: -0.25rem; border: solid var(--grey-500); border-width: 0 2.5px 2.5px 0; border-radius: 1px; rotate: 45deg; transition: rotate 0.2s ease-out; }
+.contents details[open] summary::after { rotate: 225deg; margin-top: 0.25rem; }
+.contents ol { list-style: none; margin: 0; padding: 0 1.5rem 1.25rem; }
+.contents li { margin: 0; }
+.contents a { position: relative; display: block; padding-block: 0.5rem; color: var(--grey-500); text-decoration: none; text-wrap: balance; }
+.contents a:is(:hover, [aria-current]) { color: var(--ink); }
+.contents a:focus-visible, .contents summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+.prose :is(h2, h3), .post section > h2 { scroll-margin-top: calc(var(--bar-h) + 2rem); }
+@media (min-width: 76rem) {
+  .post > .contents { grid-column: 1; grid-row: 2; margin: 3.5rem 0 0; background: none; border-radius: 0; }
+  .post:has(> .contents) > .cover { grid-row: 1; }
+  .post:has(> .contents) > .prose { grid-row: 2; }
+  .contents details { position: sticky; top: calc(var(--bar-h) + 2rem); max-width: 11.5rem; max-height: calc(100vh - var(--bar-h) - 4rem); overflow-y: auto; }
+  .contents summary { display: none; }
+  .contents ol { padding: 0; }
+  .contents a { padding-inline-start: 1.25rem; }
+  .contents a[aria-current]::before { content: ""; position: absolute; inset-block: 0.5rem; inset-inline-start: 0; width: 8px; background: var(--mark); -webkit-mask: url("/assets/spine.svg") center / 100% 100% no-repeat; mask: url("/assets/spine.svg") center / 100% 100% no-repeat; }
+  [dir="rtl"] .contents a[aria-current]::before { transform: scaleX(-1); }
+}
+@media (prefers-reduced-motion: reduce) { .sections a { transition: none; } .sections a:active { scale: none; } }
+.pager { border-top: 0; margin-top: 3rem; }
+[dir="rtl"] .search .glyph { translate: 0.375rem 0; }
+/* The band closes with the notebook of the app, large and solid. */
+.cta.is-end .glyph { width: 15rem; height: 15rem; justify-self: end; color: #0A0A0A; }
+@media (max-width: 51.99rem) { .cta.is-end .glyph { display: none; } }
+@media (min-width: 52rem) { .cta.is-end { grid-template-columns: 1fr auto; } .cta.is-end .glyph { margin-inline-end: -6.5rem; } }
+@media (min-width: 40rem) { .cta.is-mid .cta-copy > .go { margin: 0; } }

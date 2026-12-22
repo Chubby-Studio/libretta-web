@@ -1,7 +1,6 @@
 ---
-// The small line over a post in a list: the symbol of its category, the category and the date.
-import Glyph from "./Glyph.astro";
-import { categoryId, shortDate, type Post } from "../lib/blog";
+// The small line under the title of a post, as a note has it in the app: date, category, length.
+import { readingMinutes, shortDate, type Post } from "../lib/blog";
 
 interface Props {
   post: Post;
@@ -10,4 +9,4 @@ interface Props {
 const { post } = Astro.props;
 const { date, category } = post.entry.data;
 ---
-<span class="meta"><Glyph id={categoryId(post)} />{category && <span class="category">{category}</span>}<time datetime={date.toISOString()}>{shortDate(post.code, date)}</time></span>
+<p class="meta"><time datetime={date.toISOString()}>{shortDate(post.code, date)}</time>{category && <span>{category}</span>}<span>{readingMinutes(post)} min</span></p>

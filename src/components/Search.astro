@@ -1,11 +1,9 @@
 ---
-// The search of the blog, in the middle of its head: one field on the grey of a card, the caret
-// in the orange of the voice. It looks in every post of the language, title, description, tags and
+// The search of the blog, in the middle of its head: one field on the grey of a card. It looks in every post of the language, title, description, tags and
 // category, and lists what it finds in place of the posts, the words found underlined in orange as
 // the app marks them. The posts are fetched only when the visitor starts to type.
 import Glyph from "./Glyph.astro";
 import { localized, texts } from "../lib/i18n";
-import { categoriesIn, categoryId } from "../lib/blog";
 
 interface Props {
   code: string;
@@ -13,14 +11,12 @@ interface Props {
 
 const { code } = Astro.props;
 const t = texts(code);
-const ids = [...new Set((await categoriesIn(code)).map((g) => categoryId(g.list[0])))];
 ---
 <form class="search" role="search" action={localized(code, "blog/")} data-search={localized(code, "blog/search.json")}>
-  <svg class="lens" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5L20 20" /></svg>
+  <Glyph id="search" />
   <input type="search" name="q" placeholder={t.blog_search} aria-label={t.blog_search} autocomplete="off" spellcheck="false" enterkeyhint="search">
 </form>
 <section class="found" aria-live="polite" hidden>
   <ol></ol>
   <p class="none" hidden>{t.blog_search_none}</p>
-  {ids.map((id) => <template data-glyph={id}><Glyph id={id} /></template>)}
 </section>
