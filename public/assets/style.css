@@ -716,7 +716,7 @@ h1, h2, h3, h4, .cta-title, .bar-title, summary { font-family: var(--sans); font
 .found mark { padding: 0; background: none; color: inherit; text-decoration: underline; text-decoration-color: var(--voice); text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
 .found .desc mark { color: var(--ink); }
 .found .none { margin: 0; padding: 2rem 0; color: var(--grey-500); text-align: center; }
-.searching .index .sections, .searching .blog { display: none; }
+.searching .blog { display: none; }
 
 /* The end of a post in two movements. First what closes the text, in its column and on one rhythm:
    the questions, the sources as a quiet list, the tags as capsules, and who signs. Then the way out:
@@ -932,7 +932,7 @@ a.slab:active .glyph { scale: 0.94; }
 .meta { gap: 0; }
 .meta > * + *::before { margin-inline: 0.3125rem; }
 @media (max-width: 51.99rem) {
-  .index .lead { justify-items: start; text-align: start; gap: 0.125rem; padding: 0.75rem 0 0.75rem; }
+  .index .lead { justify-items: start; text-align: start; gap: 0.125rem; padding: 0.75rem 0 1.25rem; }
   .index .lead .standfirst { font-family: var(--sans); font-weight: 500; font-size: var(--label); line-height: 1.25; }
   .index .search { width: 100%; margin-top: 1rem; }
   .index .search input { height: 3rem; }
@@ -948,3 +948,70 @@ a.slab:active .glyph { scale: 0.94; }
 }
 @media (max-width: 23.99rem) { .sections a { font-size: 0.875rem; } }
 @media (max-width: 51.99rem) { [dir="rtl"] .sections a { gap: 0.625rem; } [dir="rtl"] .sections .glyph { margin: 0; translate: 0; } }
+
+/* The newest post, the one large image of the page: a single mass, the photo and a piece in the
+   colour of its category, parted by the curved cut. The piece arrives once, with a small rebound. */
+[data-category] { --on-mark: #FFFFFF; }
+:is([data-category="mind"], [data-category="ideas"]) { --on-mark: #0A0A0A; }
+.blog > .featured { position: relative; display: flex; flex-direction: column; gap: 0; padding: 0; overflow: hidden; border-radius: 2rem; background: var(--grey-100); }
+@supports (corner-shape: squircle) { .blog > .featured { border-radius: 3.5rem; corner-shape: squircle; } }
+.featured > img.photo { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 0; outline: 0; }
+.featured .piece { position: relative; display: flex; flex-direction: column; align-items: flex-start; margin-top: -3rem; padding: 2.5rem 1.5rem 1.75rem; background: var(--mark); color: var(--on-mark); -webkit-mask: url("/assets/piece-below.svg") center / 100% 100% no-repeat; mask: url("/assets/piece-below.svg") center / 100% 100% no-repeat; }
+.featured .piece .glyph { width: 3rem; height: 3rem; margin-bottom: 1.25rem; }
+.featured .piece h2 { margin: 0; color: inherit; font-size: 1.75rem; line-height: 1.05; letter-spacing: -0.02em; }
+.featured .piece h2 a { text-decoration: none; }
+.featured .piece h2 a::after { content: ""; position: absolute; inset: 0; }
+.featured .piece .meta { margin-top: 0.875rem; color: inherit; }
+.featured .piece h2 a:focus-visible { outline: 0; }
+.featured:has(a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
+.blog > .more { margin-top: 3.5rem; }
+@media (min-width: 52rem) {
+  .index .lead { padding: 2.5rem 0 2.25rem; }
+  .blog > .featured { height: clamp(26rem, 38vw, 34rem); }
+  .featured > img.photo { position: absolute; inset-block: 0; inset-inline: 0 auto; width: 66%; height: 100%; aspect-ratio: auto; }
+  .featured .piece { position: absolute; inset-block: 0; inset-inline: auto 0; width: 40%; margin: 0; padding: 3rem 2.5rem 2.75rem 4rem; -webkit-mask-image: url("/assets/slab.svg"); mask-image: url("/assets/slab.svg"); }
+  [dir="rtl"] .featured .piece { padding: 3rem 4rem 2.75rem 2.5rem; -webkit-mask-image: url("/assets/slab-rtl.svg"); mask-image: url("/assets/slab-rtl.svg"); }
+  .featured .piece .glyph { width: 7rem; height: 7rem; margin: 0 0 auto; }
+  .featured .piece h2 { font-size: clamp(2rem, 3.4vw, 3.25rem); }
+  .featured .piece .meta { margin-top: 1.25rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .featured .piece { animation: piece-below 0.7s 0.1s cubic-bezier(0.3, 1.3, 0.5, 1) backwards; }
+  @media (min-width: 52rem) { .featured .piece { animation-name: piece; } [dir="rtl"] .featured .piece { animation-name: piece-rtl; } }
+  @media (hover: hover) { .featured > img.photo { transition: scale 0.8s cubic-bezier(0.16, 1, 0.3, 1); } .featured:hover > img.photo { scale: 1.025; } }
+}
+@keyframes piece { from { translate: 13% 0; } }
+@keyframes piece-rtl { from { translate: -13% 0; } }
+@keyframes piece-below { from { translate: 0 1.75rem; } }
+
+/* The search and, beside it, the categories in a menu, so the page starts with its posts. */
+.tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; width: min(38rem, 100%); margin-top: 1.25rem; position: relative; z-index: 5; }
+.tools .search, .index .tools .search { flex: 1; width: auto; min-width: 0; margin: 0; }
+.tools .found { order: 3; flex: none; width: 100%; }
+.picker { position: static; }
+.picker summary { display: flex; align-items: center; gap: 0.25rem; height: 3.25rem; padding-inline: 1.125rem 1.25rem; border-radius: 999px; background: var(--grey-100); color: var(--ink); font-family: var(--sans); font-weight: 600; font-size: var(--label); cursor: pointer; list-style: none; user-select: none; -webkit-user-select: none; transition: scale 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.picker summary::-webkit-details-marker { display: none; }
+.picker summary .glyph { width: 1.625rem; height: 1.625rem; }
+.picker summary:hover, .picker[open] summary { background: linear-gradient(var(--selection), var(--selection)) var(--grey-100); }
+.picker summary:active { scale: 0.96; }
+.picker summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.picker .sections { position: absolute; inset-block-start: calc(100% + 0.5rem); inset-inline-end: 0; width: min(28rem, 100%); margin: 0; padding: 0.625rem; border-radius: 1.75rem; background: var(--paper); box-shadow: 0 0 0 1px var(--grey-300), 0 12px 32px -8px rgb(0 0 0 / 0.22); text-align: start; transform-origin: top right; }
+[dir="rtl"] .picker .sections { transform-origin: top left; }
+@supports (corner-shape: squircle) { .picker .sections { border-radius: 2.5rem; corner-shape: squircle; } }
+@media (prefers-color-scheme: dark) { .picker .sections { background: #1C1C1E; } }
+.picker .sections ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0.125rem; padding: 0; }
+.picker .sections a { flex-direction: row; align-items: center; gap: 0.5rem; min-height: 3rem; padding: 0.375rem 0.75rem; background: none; }
+.picker .sections a:hover { background: var(--selection); }
+.picker .sections .glyph { width: 1.875rem; height: 1.875rem; margin: 0 -0.375rem 0 0; }
+[dir="rtl"] .picker .sections .glyph { margin: 0; translate: 0; }
+.picker .sections .name { flex: 1; min-width: 0; margin: 0; }
+.picker .sections .count { display: block; }
+@media (prefers-reduced-motion: no-preference) { .picker[open] .sections { animation: menu 0.32s cubic-bezier(0.3, 1.3, 0.5, 1); } }
+@keyframes menu { from { opacity: 0; scale: 0.92; translate: 0 -0.5rem; } }
+@media (max-width: 51.99rem) {
+  .tools { width: 100%; margin-top: 1rem; }
+  .picker summary { width: 3rem; height: 3rem; padding: 0; justify-content: center; }
+  .picker summary span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .picker summary .glyph { margin-right: -0.375rem; }
+  .picker .sections .count { display: none; }
+}

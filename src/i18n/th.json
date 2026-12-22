@@ -157,5 +157,6 @@
     "public-speaking": "การพูดในที่สาธารณะ"
   },
   "blog_search": "ค้นหา",
-  "blog_search_none": "ไม่พบผลลัพธ์"
+  "blog_search_none": "ไม่พบผลลัพธ์",
+  "blog_categories": "หมวดหมู่"
 }

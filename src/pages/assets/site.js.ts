@@ -224,6 +224,14 @@ export const GET: APIRoute = () => {
     if (asked) { field.value = asked; show(); }
   }
 
+  // The categories of the blog open from a button, and close as a menu does.
+  var picker = document.querySelector("[data-picker]");
+  if (picker) {
+    document.addEventListener("pointerdown", function (e) { if (!picker.contains(e.target)) picker.open = false; });
+    picker.addEventListener("keydown", function (e) { if (e.key === "Escape" && picker.open) { picker.open = false; picker.querySelector("summary").focus(); } });
+    picker.addEventListener("focusout", function (e) { if (e.relatedTarget && !picker.contains(e.relatedTarget)) picker.open = false; });
+  }
+
   // The contents of a post: open in the margin of a wide screen, closed in its card on a narrow one,
   // with the section being read marked.
   var contents = document.querySelector("[data-contents]");

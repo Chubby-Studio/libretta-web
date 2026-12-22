@@ -157,5 +157,6 @@
     "public-speaking": "Esiintyminen"
   },
   "blog_search": "Hae",
-  "blog_search_none": "Ei tuloksia"
+  "blog_search_none": "Ei tuloksia",
+  "blog_categories": "Kategoriat"
 }

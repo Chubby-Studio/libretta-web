@@ -16,7 +16,7 @@ const sections = await categoriesIn(code);
 const figures = new Intl.NumberFormat(language(code).hreflang);
 ---
 {sections.length > 1 && (
-  <nav class="sections" aria-label={t.blog}>
+  <nav class="sections" aria-label={t.blog_categories}>
     <ul>
       {sections.map((g) => (
         <li><a href={g.path} aria-current={g.slug === current ? "page" : undefined}><Glyph id={categoryId(g.list[0])} /><span class="name">{g.name}</span><span class="count">{figures.format(g.list.length)}</span></a></li>

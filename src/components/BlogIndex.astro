@@ -5,6 +5,7 @@ import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import Bar from "./Bar.astro";
 import Cta from "./Cta.astro";
+import Glyph from "./Glyph.astro";
 import Pager from "./Pager.astro";
 import Search from "./Search.astro";
 import Sections from "./Sections.astro";
@@ -86,25 +87,24 @@ const jsonLd = {
     <header class="lead">
       {page === 1 ? <h1>{t.blog}</h1> : <h1><a href={blogPath}>{t.blog}</a></h1>}
       <p class="standfirst">{t.blog_description}</p>
-      <Search code={code} />
+      <div class="tools">
+        <Search code={code} />
+        <details class="picker" data-picker>
+          <summary><Glyph id="grid" /><span>{t.blog_categories}</span></summary>
+          <Sections code={code} />
+        </details>
+      </div>
     </header>
-    <Sections code={code} />
   </div>
 
   <article class="blog">
     {first && (
       <section class="featured" data-category={categoryId(first)}>
-        {first.entry.data.image && (
-          <a class="photo" href={first.path} tabindex="-1" aria-hidden="true">
-            <Image src={first.entry.data.image} alt="" widths={[640, 960, 1440]} sizes="(min-width: 64rem) 44rem, 100vw" loading="eager" fetchpriority="high" />
-          </a>
-        )}
-        <div class="text">
-          <div class="row">
-            <h2><a href={first.path}>{first.entry.data.title}</a></h2>
-            <PostMeta post={first} />
-          </div>
-          <p>{first.entry.data.description}</p>
+        {first.entry.data.image && <Image class="photo" src={first.entry.data.image} alt="" widths={[640, 960, 1440, 1920]} sizes="(min-width: 76rem) 50rem, 100vw" loading="eager" fetchpriority="high" />}
+        <div class="piece">
+          <Glyph id={categoryId(first)} />
+          <h2><a href={first.path}>{first.entry.data.title}</a></h2>
+          <PostMeta post={first} />
         </div>
       </section>
     )}
