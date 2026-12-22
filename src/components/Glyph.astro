@@ -1,0 +1,10 @@
+---
+// A symbol of the app, filled, in the ink of the text around it. They live in one file the browser
+// keeps, public/assets/symbols.svg, where each category has its own by its id.
+interface Props {
+  id?: string;
+}
+
+const { id } = Astro.props;
+---
+{id && <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href={`/assets/symbols.svg#${id}`} /></svg>}

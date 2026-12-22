@@ -155,5 +155,8 @@
     "decisions": "Quyết định",
     "career": "Sự nghiệp",
     "public-speaking": "Nói trước công chúng"
-  }
+  },
+  "blog_search": "Tìm kiếm",
+  "blog_search_none": "Không có kết quả",
+  "blog_categories": "Danh mục"
 }

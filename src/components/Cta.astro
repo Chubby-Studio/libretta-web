@@ -1,11 +1,9 @@
 ---
-// The call to join the launch list. At the end of a post and of the blog, the orange field with
-// the notebook drawn in white line: a title, one line on what Libretta is, the email field and
-// its button as one control, and the promise under it. In the middle of a long post, the same
-// control smaller, on the grey of a form. Until the Loops form is set, the control is a button to
-// the home page; once the app is out, to the App Store.
-import { Image } from "astro:assets";
-import notebook from "../assets/piezas/libreta.png";
+// The call to join the launch list, as the cards and widgets of the app: one mass with a single
+// curved cut, and the piece cut off is the button. At the end of a post and of the blog it is the
+// orange band, from edge to edge; in the middle of a long post, a grey card. With the Loops form set,
+// the form goes beside the text and the piece only carries the notebook.
+import Glyph from "./Glyph.astro";
 import { localized, texts } from "../lib/i18n";
 import { appStoreURL } from "../lib/store";
 import { signupURL } from "../lib/newsletter";
@@ -25,8 +23,8 @@ const title = form ? t.cta_title : appStoreURL ? t.post_cta : t.home_soon;
 <aside class:list={["cta", compact ? "is-mid" : "is-end"]} aria-labelledby={`${id}-title`}>
   <div class="cta-copy">
     <h2 class="cta-title" id={`${id}-title`}>{title}</h2>
-    {!compact && <p class="cta-lede" set:html={t.home_lede} />}
-    {form ? (
+    <p class="cta-lede" set:html={t.home_lede} />
+    {form && (
       <form class="signup" action={signupURL} method="post" data-done={t.cta_done} data-error={t.cta_error}>
         <div class="control">
           <label class="sr-only" for={id}>{t.cta_email}</label>
@@ -37,9 +35,9 @@ const title = form ? t.cta_title : appStoreURL ? t.post_cta : t.home_soon;
         </div>
         <p class="note" role="status">{t.cta_note} <a href={localized(code, "privacy/")}>{t.privacy_link}</a></p>
       </form>
-    ) : (
-      <p class="go"><a class="button" href={appStoreURL ?? localized(code)}>{t.post_cta}</a></p>
     )}
   </div>
-  {!compact && <Image class="piece" src={notebook} alt="" widths={[320, 640]} sizes="18rem" loading="lazy" />}
+  {form
+    ? <div class="slab" aria-hidden="true"><Glyph id="journaling" /></div>
+    : <a class="slab" href={appStoreURL ?? localized(code)}><Glyph id="journaling" /><span>{t.post_cta}</span></a>}
 </aside>

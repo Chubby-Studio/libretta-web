@@ -4,12 +4,13 @@ import { getImage, Image } from "astro:assets";
 import Base from "../../../layouts/Base.astro";
 import Bar from "../../../components/Bar.astro";
 import Byline from "../../../components/Byline.astro";
-import Dial from "../../../components/Dial.astro";
+import Glyph from "../../../components/Glyph.astro";
+import Contents from "../../../components/Contents.astro";
 import PostList from "../../../components/PostList.astro";
 import Cta from "../../../components/Cta.astro";
 import Split from "../../../components/Split.astro";
 import { SITE, language, localized, routeParam, texts } from "../../../lib/i18n";
-import { authorPath, categoryPath, head, posts, readingMinutes, related, sectionStarts, shortDate, tagPath, translations, wave, wordCount, type Post } from "../../../lib/blog";
+import { authorPath, categoryId, categoryPath, head, posts, readingMinutes, related, shortDate, tagPath, translations, wordCount, type Post } from "../../../lib/blog";
 import { author as authorOf } from "../../../lib/authors";
 import { breadcrumbs, organization } from "../../../lib/schema";
 
@@ -33,8 +34,7 @@ const more = await related(post);
 const words = wordCount(post);
 const figures = new Intl.NumberFormat(inLanguage);
 const kind = head(post);
-const starts = sectionStarts(post);
-const sections = headings.filter((h) => h.depth === 2).map((h, i) => ({ text: h.text, slug: h.slug, at: starts[i] ?? 0 }));
+const sections = headings.filter((h) => h.depth === 2).map((h) => ({ text: h.text, slug: h.slug }));
 const revised = updated && updated.getTime() > date.getTime() ? updated : undefined;
 
 const cover = entry.data.image ? await getImage({ src: entry.data.image, width: 1200, format: "jpg" }) : undefined;
@@ -105,13 +105,6 @@ const jsonLd = {
 >
   <div class:list={["opening", `head-${kind}`]}>
     <Bar code={code} negative={kind === "wave"}>
-      <nav class="crumbs" aria-label="Breadcrumb">
-        <ol>
-          <li><a href={localized(code)}>Libretta</a></li>
-          <li><a href={blogPath}>{t.blog}</a></li>
-          {category && <li><a href={categoryPath(code, category)}>{category}</a></li>}
-        </ol>
-      </nav>
       <p class="bar-title" aria-hidden="true">{title}</p>
     </Bar>
 
@@ -124,11 +117,31 @@ const jsonLd = {
       </dl>
     )}
 
+    {kind === "scale" ? (
+      <header class="head">
+        <div class="featured" data-category={categoryId(post)}>
+          {entry.data.image && <Image class="photo" src={entry.data.image} alt={entry.data.imageAlt ?? ""} widths={[640, 960, 1440, 1920]} sizes="(min-width: 76rem) 50rem, 100vw" loading="eager" fetchpriority="high" />}
+          <div class="piece">
+            <Glyph id={categoryId(post)} />
+            <h1>{title}</h1>
+            {category && <p class="meta"><a href={categoryPath(code, category)}>{category}</a></p>}
+          </div>
+        </div>
+        <div class="under">
+          <Byline code={code} by={by} date={date} revised={revised} minutes={minutes} />
+          {entry.data.image && (
+            <p class="credit">
+              {entry.data.imageCaption && <span>{entry.data.imageCaption}</span>}
+              <span>{entry.data.imageCredit ?? t.post_ai_image} · <span class="owner">© Chubby Studio S.L.</span></span>
+            </p>
+          )}
+        </div>
+      </header>
+    ) : (
     <header class="lead">
       <div class="title">
         <h1>{title}</h1>
         <p class="standfirst">{description}</p>
-        {kind === "scale" && <Byline code={code} by={by} date={date} revised={revised} />}
       </div>
       {kind === "wave" ? (
         <div class="clock">
@@ -145,20 +158,18 @@ const jsonLd = {
         </section>
       )}
     </header>
-
-    {kind !== "wave" && <Dial code={code} minutes={minutes} sections={sections} />}
-    {kind === "wave" && <Dial code={code} minutes={minutes} sections={sections} bars={wave(post)} />}
+    )}
   </div>
 
-  <article class="post">
-    {kind === "wave" && takeaways.length > 0 && (
+  <article class="post" data-category={categoryId(post)}>
+    {kind !== "form" && takeaways.length > 0 && (
       <section class="takeaways across" aria-labelledby="takeaways">
         <h2 id="takeaways">{t.post_takeaways}</h2>
         <ul>{takeaways.map((item) => <li>{item}</li>)}</ul>
       </section>
     )}
 
-    {entry.data.image && (
+    {kind !== "scale" && entry.data.image && (
       <figure class="cover">
         <Image src={entry.data.image} alt={entry.data.imageAlt ?? ""} widths={[640, 960, 1440, 2160]} sizes="(min-width: 76rem) 72rem, calc(100vw - 2.5rem)" loading="eager" fetchpriority="high" />
         <figcaption>
@@ -167,6 +178,8 @@ const jsonLd = {
         </figcaption>
       </figure>
     )}
+
+    <Contents code={code} sections={sections} />
 
     <div class="prose" data-prose>
       <Split>
@@ -220,6 +233,6 @@ const jsonLd = {
       </section>
     )}
 
-    <p class="all"><a href={blogPath}>{t.blog_all}</a></p>
+    <p class="all"><a href={blogPath}>{t.blog_all}<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg></a></p>
   </article>
 </Base>

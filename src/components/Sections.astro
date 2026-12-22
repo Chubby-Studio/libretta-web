@@ -1,0 +1,26 @@
+---
+// The categories of a language as the squares that open the app: the symbol, the name and how many
+// posts it holds. The one being looked at takes the app's selection. On a phone they run in one line.
+import Glyph from "./Glyph.astro";
+import { categoriesIn, categoryId } from "../lib/blog";
+import { language, texts } from "../lib/i18n";
+
+interface Props {
+  code: string;
+  current?: string;
+}
+
+const { code, current } = Astro.props;
+const t = texts(code);
+const sections = await categoriesIn(code);
+const figures = new Intl.NumberFormat(language(code).hreflang);
+---
+{sections.length > 1 && (
+  <nav class="sections" aria-label={t.blog_categories}>
+    <ul>
+      {sections.map((g) => (
+        <li><a href={g.path} aria-current={g.slug === current ? "page" : undefined}><Glyph id={categoryId(g.list[0])} /><span class="name">{g.name}</span><span class="count">{figures.format(g.list.length)}</span></a></li>
+      ))}
+    </ul>
+  </nav>
+)}

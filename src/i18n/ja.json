@@ -155,5 +155,8 @@
     "decisions": "意思決定",
     "career": "キャリア",
     "public-speaking": "人前で話す"
-  }
+  },
+  "blog_search": "検索",
+  "blog_search_none": "結果なし",
+  "blog_categories": "カテゴリー"
 }

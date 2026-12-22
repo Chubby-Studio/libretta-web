@@ -155,5 +155,8 @@
     "decisions": "Decisões",
     "career": "Carreira",
     "public-speaking": "Falar em público"
-  }
+  },
+  "blog_search": "Buscar",
+  "blog_search_none": "Nenhum resultado",
+  "blog_categories": "Categorias"
 }

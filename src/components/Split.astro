@@ -1,7 +1,20 @@
 ---
 // Renders the body of a post and drops the `middle` slot before the section heading closest to
 // its half, so a long post carries the app once in the middle. Short posts are left alone.
-const body = await Astro.slots.render("default");
+// On a phone the rows of a table stand as blocks, so every cell takes the name of its column with it,
+// and the roles keep it a table for a screen reader.
+const labelled = (table: string) => {
+  const names = [...table.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) => m[1].replace(/<[^>]+>/g, "").replace(/"/g, "&quot;").trim());
+  return table
+    .replace("<table", `<table role="table"${names.length > 2 ? " data-labels" : ""}`)
+    .replace(/<(thead|tbody)/g, '<$1 role="rowgroup"')
+    .replace(/<th(?=[\s>])/g, '<th role="columnheader"')
+    .replace(/<tr[^>]*>[\s\S]*?<\/tr>/g, (row) => {
+      let i = 0;
+      return row.replace("<tr", '<tr role="row"').replace(/<td(?=[\s>])/g, () => `<td role="cell" data-label="${names[i++] ?? ""}"`);
+    });
+};
+const body = (await Astro.slots.render("default")).replace(/<table[\s\S]*?<\/table>/g, labelled);
 const starts = [...body.matchAll(/<h2[\s>]/g)].map((m) => m.index!);
 let html = body;
 if (starts.length >= 4) {

@@ -155,5 +155,8 @@
     "decisions": "Rozhodování",
     "career": "Kariéra",
     "public-speaking": "Mluvení na veřejnosti"
-  }
+  },
+  "blog_search": "Hledat",
+  "blog_search_none": "Žádné výsledky",
+  "blog_categories": "Kategorie"
 }

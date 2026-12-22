@@ -10,4 +10,4 @@ export async function getStaticPaths() {
 const { group } = Astro.props as { group: Group };
 const t = texts(group.code);
 ---
-<Listing code={group.code} path={group.path} name={group.name} description={`${group.name}: ${t.blog_description}`} list={group.list} />
+<Listing code={group.code} path={group.path} name={group.name} description={`${group.name}: ${t.blog_description}`} list={group.list} section={group.slug} />

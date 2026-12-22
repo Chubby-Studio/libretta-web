@@ -155,5 +155,8 @@
     "decisions": "Decizii",
     "career": "Carieră",
     "public-speaking": "Vorbitul în public"
-  }
+  },
+  "blog_search": "Caută",
+  "blog_search_none": "Niciun rezultat",
+  "blog_categories": "Categorii"
 }

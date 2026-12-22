@@ -1,0 +1,21 @@
+---
+// The contents of a post. On a wide screen a quiet list down the left margin, the section being read
+// in ink beside the spine of the category; on a phone or tablet, a card that opens.
+import { texts } from "../lib/i18n";
+
+interface Props {
+  code: string;
+  sections: { text: string; slug: string }[];
+}
+
+const { code, sections } = Astro.props;
+const t = texts(code);
+---
+{sections.length >= 3 && (
+  <nav class="contents" aria-label={t.post_toc} data-contents>
+    <details>
+      <summary>{t.post_toc}</summary>
+      <ol>{sections.map((s) => <li><a href={`#${s.slug}`}>{s.text}</a></li>)}</ol>
+    </details>
+  </nav>
+)}

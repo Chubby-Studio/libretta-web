@@ -1,6 +1,6 @@
 ---
-// The small line over a post in a list: a square in the colour of its head, its category and date.
-import { shortDate, type Post } from "../lib/blog";
+// The small line under the title of a post, as a note has it in the app: date, category, length.
+import { readingMinutes, shortDate, type Post } from "../lib/blog";
 
 interface Props {
   post: Post;
@@ -9,4 +9,4 @@ interface Props {
 const { post } = Astro.props;
 const { date, category } = post.entry.data;
 ---
-<span class="meta">{category && <span class="category">{category}</span>}<time datetime={date.toISOString()}>{shortDate(post.code, date)}</time></span>
+<p class="meta"><time datetime={date.toISOString()}>{shortDate(post.code, date)}</time>{category && <span>{category}</span>}<span>{readingMinutes(post)} min</span></p>

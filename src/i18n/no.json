@@ -155,5 +155,8 @@
     "decisions": "Beslutninger",
     "career": "Karriere",
     "public-speaking": "Offentlige taler"
-  }
+  },
+  "blog_search": "Søk",
+  "blog_search_none": "Ingen resultater",
+  "blog_categories": "Kategorier"
 }

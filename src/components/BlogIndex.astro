@@ -4,13 +4,14 @@
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import Bar from "./Bar.astro";
-import Byline from "./Byline.astro";
 import Cta from "./Cta.astro";
+import Glyph from "./Glyph.astro";
 import Pager from "./Pager.astro";
+import Tools from "./Tools.astro";
+import PostMeta from "./PostMeta.astro";
 import PostList from "./PostList.astro";
-import { author as authorOf } from "../lib/authors";
 import { SITE, language, localized, texts } from "../lib/i18n";
-import { blogLanguages, blogPagePath, blogPages, categoriesIn, head } from "../lib/blog";
+import { blogLanguages, blogPagePath, blogPages, categoryId } from "../lib/blog";
 import { breadcrumbs, organization } from "../lib/schema";
 
 interface Props {
@@ -23,12 +24,9 @@ const t = texts(code);
 const pages = await blogPages(code);
 const list = pages[page - 1];
 const [first, ...rest] = page === 1 ? list : [undefined, ...list];
-const sections = await categoriesIn(code);
-const by = first ? authorOf(first.entry.data.author, t.post_team, code) : undefined;
 const inLanguage = language(code).hreflang;
 const blogPath = localized(code, "blog/");
 const path = blogPagePath(code, page);
-const figures = new Intl.NumberFormat(inLanguage);
 const numbered = page > 1 ? ` · ${t.blog_page.replace("{n}", String(page))}` : "";
 const description = t.blog_description + numbered;
 // Each language has as many pages as its posts fill, so a page's alternates are the languages that reach it.
@@ -88,35 +86,26 @@ const jsonLd = {
     <header class="lead">
       {page === 1 ? <h1>{t.blog}</h1> : <h1><a href={blogPath}>{t.blog}</a></h1>}
       <p class="standfirst">{t.blog_description}</p>
+      <Tools code={code} />
     </header>
-    {sections.length > 1 && (
-      <nav class="sections" aria-label={t.blog}>
-        <ul>{sections.map((g) => <li><a href={g.path}>{g.name}</a></li>)}</ul>
-      </nav>
-    )}
   </div>
 
   <article class="blog">
     {first && (
-      <section class={`featured head-${head(first)}`}>
-        {first.entry.data.image && (
-          <a class="photo" href={first.path} tabindex="-1" aria-hidden="true">
-            <Image src={first.entry.data.image} alt="" widths={[640, 960, 1440]} sizes="(min-width: 64rem) 44rem, 100vw" loading="eager" fetchpriority="high" />
-          </a>
-        )}
-        <div class="text">
-          {first.entry.data.category && <span class="meta"><span class="category">{first.entry.data.category}</span></span>}
+      <section class="featured" data-category={categoryId(first)}>
+        {first.entry.data.image && <Image class="photo" src={first.entry.data.image} alt="" widths={[640, 960, 1440, 1920]} sizes="(min-width: 76rem) 50rem, 100vw" loading="eager" fetchpriority="high" />}
+        <div class="piece">
+          <Glyph id={categoryId(first)} />
           <h2><a href={first.path}>{first.entry.data.title}</a></h2>
-          <p>{first.entry.data.description}</p>
-          {by && <Byline code={code} by={by} date={first.entry.data.date} />}
+          <PostMeta post={first} />
         </div>
       </section>
     )}
 
     {rest.length > 0 && (
       <section class:list={["more", { "is-first": page > 1 }]} aria-labelledby="more">
-        <h2 id="more">{t.blog_all}{page > 1 && <span class="count">{figures.format(page)} / {figures.format(pages.length)}</span>}</h2>
-        <PostList list={rest} level="h3" />
+        <h2 id="more">{t.blog_all}</h2>
+        <PostList list={rest} level="h3" rhythm />
         {pages.length > 1 && <Pager code={code} page={page} count={pages.length} />}
       </section>
     )}

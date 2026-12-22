@@ -155,5 +155,8 @@
     "decisions": "Döntések",
     "career": "Karrier",
     "public-speaking": "Nyilvános beszéd"
-  }
+  },
+  "blog_search": "Keresés",
+  "blog_search_none": "Nincs találat",
+  "blog_categories": "Kategóriák"
 }

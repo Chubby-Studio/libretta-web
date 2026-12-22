@@ -155,5 +155,8 @@
     "decisions": "Keputusan",
     "career": "Kerjaya",
     "public-speaking": "Pengucapan awam"
-  }
+  },
+  "blog_search": "Cari",
+  "blog_search_none": "Tiada hasil",
+  "blog_categories": "Kategori"
 }

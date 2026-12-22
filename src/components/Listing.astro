@@ -2,9 +2,11 @@
 // A page that lists posts under a heading: a category, a tag or an author.
 import Base, { type Alternate } from "../layouts/Base.astro";
 import Bar from "./Bar.astro";
+import Glyph from "./Glyph.astro";
 import PostList from "./PostList.astro";
+import Tools from "./Tools.astro";
 import { SITE, language, localized, texts } from "../lib/i18n";
-import type { Post } from "../lib/blog";
+import { categoryId, type Post } from "../lib/blog";
 import { breadcrumbs, organization } from "../lib/schema";
 
 interface Props {
@@ -15,12 +17,14 @@ interface Props {
   list: Post[];
   alternates?: Alternate[];
   noindex?: boolean;
+  // On a category page, the slug of the category, to open with its colour and its symbol, under the search and the menu.
+  section?: string;
   // Extra nodes for the structured data, and what the page is about.
   about?: object;
   graph?: object[];
 }
 
-const { code, path, name, description, list, noindex = false, about, graph = [] } = Astro.props;
+const { code, path, name, description, list, noindex = false, about, graph = [], section } = Astro.props;
 const alternates = Astro.props.alternates ?? [{ code, path }];
 const t = texts(code);
 const blogPath = localized(code, "blog/");
@@ -49,21 +53,21 @@ const jsonLd = {
 };
 ---
 <Base code={code} page="post" title={`${name} · ${t.blog} · Libretta`} description={description} path={path} alternates={alternates} noindex={noindex} jsonLd={jsonLd}>
-  <Bar code={code}>
-    <nav class="crumbs" aria-label="Breadcrumb">
-      <ol>
-        <li><a href={localized(code)}>Libretta</a></li>
-        <li><a href={blogPath}>{t.blog}</a></li>
-      </ol>
-    </nav>
-  </Bar>
+  <Bar code={code} />
+  <Tools code={code} current={section} />
 
-  <article class="blog listing">
+  <article class:list={["blog listing", { compact: !section }]}>
     <slot name="head">
-      <h1>{name}</h1>
-      <p class="standfirst">{description}</p>
+      {section ? (
+        <header class="band" data-category={categoryId(list[0])}>
+          <Glyph id={categoryId(list[0])} />
+          <h1>{name}</h1>
+        </header>
+      ) : (
+        <header class="band"><h1>{name}</h1></header>
+      )}
     </slot>
     <PostList list={list} />
-    <p class="all"><a href={blogPath}>{t.blog_all}</a></p>
+    <p class="all"><a href={blogPath}>{t.blog_all}<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg></a></p>
   </article>
 </Base>

@@ -1,28 +1,35 @@
 ---
-// A list of posts as a grid: the cover, the small line, the title and the description. The colour
-// of each post's head shows only as the square in its small line.
+// A list of posts as a grid: the cover and, under it, the row a note has in the app, with the spine
+// in the colour of its category, the title and one grey line. With rhythm, two of every ten are wide:
+// a single mass, as the newest post, with its piece in the colour of the category.
 import { Image } from "astro:assets";
+import Glyph from "./Glyph.astro";
 import PostMeta from "./PostMeta.astro";
-import { head, type Post } from "../lib/blog";
+import { categoryId, type Post } from "../lib/blog";
 
 interface Props {
   list: Post[];
   level?: "h2" | "h3";
+  rhythm?: boolean;
 }
 
-const { list, level: Heading = "h2" } = Astro.props;
+const { list, level: Heading = "h2", rhythm = false } = Astro.props;
+// Rows of a wide post and a plain one, on alternate sides, with rows of three between them.
+const wide = (p: Post, i: number) => rhythm && !!p.entry.data.image && (i % 10 === 0 || i % 10 === 6);
 ---
-<ol class="posts">
-  {list.map((p) => (
-    <li class={`head-${head(p)}`}>
+<ol class:list={["posts", { rhythm, few: list.length < 3 }]}>
+  {list.map((p, i) => (
+    <li class:list={[{ wide: wide(p, i) }]} data-category={categoryId(p)}>
       {p.entry.data.image && (
         <a class="thumb" href={p.path} tabindex="-1" aria-hidden="true">
-          <Image src={p.entry.data.image} alt="" widths={[400, 800]} sizes="(min-width: 64rem) 22rem, (min-width: 40rem) 45vw, 100vw" loading="lazy" />
+          <Image src={p.entry.data.image} alt="" widths={wide(p, i) ? [400, 800, 1200] : [400, 800]} sizes={wide(p, i) ? "(min-width: 64rem) 36rem, 100vw" : rhythm ? "(min-width: 64rem) 25rem, (min-width: 40rem) 45vw, 8rem" : "(min-width: 64rem) 22rem, (min-width: 40rem) 45vw, 100vw"} loading="lazy" />
         </a>
       )}
-      <PostMeta post={p} />
-      <Heading><a href={p.path}>{p.entry.data.title}</a></Heading>
-      <p>{p.entry.data.description}</p>
+      <div class="row">
+        {wide(p, i) && <Glyph id={categoryId(p)} />}
+        <Heading><a href={p.path}>{p.entry.data.title}</a></Heading>
+        <PostMeta post={p} />
+      </div>
     </li>
   ))}
 </ol>
