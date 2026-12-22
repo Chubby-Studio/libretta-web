@@ -87,7 +87,7 @@ Rakaman yang tidak didengar oleh sesiapa hanyalah sebuah fail. Nilainya terletak
 2. **Gunakan transkripsi untuk menyemak, bukan untuk membaca semula.** Cari nombor, tarikh atau nama yang anda kurang pasti.
 3. **Simpan rakaman bersama nota.** Mesyuarat yang boleh anda temui semula lebih bernilai daripada yang dirakam dengan sempurna.
 
-Menulis daripada ingatan dahulu bukan perkara kecil: ia proses mengingat semula yang sama yang membantu anda [mengingat apa yang dibaca](/ms/blog/cara-mengingat-apa-yang-dibaca/), dan apa yang anda ingat sendiri itulah yang kekal. Dan jika mesyuarat meninggalkan kepala anda penuh dengan perkara yang belum selesai, inilah [cara menyusun fikiran](/ms/blog/cara-menyusun-fikiran/).
+Menulis daripada ingatan dahulu bukan perkara kecil: ia proses mengingat semula yang sama yang membantu anda [mengingat apa yang dibaca](/ms/blog/cara-mengingat-apa-yang-dibaca/), dan apa yang anda ingat sendiri itulah yang kekal. Dan jika mesyuarat meninggalkan kepala anda penuh dengan perkara yang belum selesai, inilah [cara menyusun fikiran](/ms/blog/cara-menyusun-fikiran/). Apabila tiba giliran anda bercakap dalam mesyuarat seterusnya, ada baiknya [menyusun idea sebelum bercakap](/ms/blog/menyusun-idea-sebelum-bercakap/).
 
 Inilah bahagian yang menjadi sebab kami membina Libretta: anda merakam mesyuarat bersemuka di iPhone, menulis hanya beberapa perkataan yang penting, dan apabila tamat, Libretta menggabungkan nota anda dengan apa yang diperkatakan, ditranskripsi pada peranti, dengan keputusan dan tugasan di bahagian atas. Nota itu kekal dalam folder anda sendiri, sebagai fail Markdown biasa.
 

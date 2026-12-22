@@ -98,7 +98,7 @@ Tisto, kar boste dejansko naredili. Zgornje študije so uporabljale pisanje, ven
 
 Lahko imate oboje. Praznjenje misli izgovorite v telefon in nato namesto prazne strani razvrščajte prepis. Prav za ta krog smo naredili Libretto: govorite, ona prepiše na vašem iPhonu, zapisek pa je navadna datoteka Markdown v vaši lastni mapi, pripravljena za razdelitev na kupčke. Posnetek je le surovina; razvrščanje ostaja vaše.
 
-Če pogovore že zajemate tako, je to ista navada, ki jo opisujemo v članku [kako posneti sestanek z iPhonom](/sl/blog/kako-posneti-sestanek-z-iphonom/): najprej zapišite, nato se odločite, kaj je pomembno. In če je del tega, kar vam polni glavo, prebrano, je naslednji korak zapreti knjigo in se spomniti vsebine, kot v članku [kako si zapomniti prebrano](/sl/blog/kako-si-zapomniti-prebrano/). Da se zmeda med delom ne bi znova nakopičila, si oglejte, [kako se bolje zbrati](/sl/blog/kako-se-bolje-zbrati/).
+Če pogovore že zajemate tako, je to ista navada, ki jo opisujemo v članku [kako posneti sestanek z iPhonom](/sl/blog/kako-posneti-sestanek-z-iphonom/): najprej zapišite, nato se odločite, kaj je pomembno. In če je del tega, kar vam polni glavo, prebrano, je naslednji korak zapreti knjigo in se spomniti vsebine, kot v članku [kako si zapomniti prebrano](/sl/blog/kako-si-zapomniti-prebrano/). Da se zmeda med delom ne bi znova nakopičila, si oglejte, [kako se bolje zbrati](/sl/blog/kako-se-bolje-zbrati/). Če morate urediti nekaj, kar boste ravnokar povedali, začnite s tem, [kako urediti misli pred govorjenjem](/sl/blog/uredite-misli-preden-spregovorite/).
 
 ## Kdaj gre za več kot polno glavo?
 

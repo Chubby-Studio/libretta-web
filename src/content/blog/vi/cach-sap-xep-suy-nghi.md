@@ -98,7 +98,7 @@ Cách nào bạn thực sự sẽ làm. Các nghiên cứu trên dùng việc vi
 
 Bạn có thể có cả hai. Hãy xả suy nghĩ bằng cách nói vào điện thoại, rồi sắp xếp bản chép lời thay vì một trang trắng. Đó chính là vòng lặp mà chúng tôi tạo ra Libretta để phục vụ: bạn nói, ứng dụng chép lời ngay trên iPhone của bạn, và ghi chú là một tệp Markdown bình thường trong thư mục của chính bạn, sẵn sàng để chia thành các nhóm. Bản ghi âm chỉ là nguyên liệu thô; việc sắp xếp vẫn là của bạn.
 
-Nếu bạn đã ghi lại các cuộc trò chuyện theo cách này, thì đó là cùng một thói quen chúng tôi mô tả trong [cách ghi âm cuộc họp trên iPhone](/vi/blog/cach-ghi-am-cuoc-hop-tren-iphone/): ghi lại trước, quyết định điều gì quan trọng sau. Và nếu một phần những gì chiếm chỗ trong đầu bạn là những gì bạn đã đọc, bước tiếp theo là gấp sách lại và tự nhớ lại, như trong [cách nhớ những gì đã đọc](/vi/blog/cach-nho-nhung-gi-da-doc/). Để mớ hỗn độn không dồn lại khi làm việc, hãy xem [cách tập trung tốt hơn](/vi/blog/cach-tap-trung-tot-hon/).
+Nếu bạn đã ghi lại các cuộc trò chuyện theo cách này, thì đó là cùng một thói quen chúng tôi mô tả trong [cách ghi âm cuộc họp trên iPhone](/vi/blog/cach-ghi-am-cuoc-hop-tren-iphone/): ghi lại trước, quyết định điều gì quan trọng sau. Và nếu một phần những gì chiếm chỗ trong đầu bạn là những gì bạn đã đọc, bước tiếp theo là gấp sách lại và tự nhớ lại, như trong [cách nhớ những gì đã đọc](/vi/blog/cach-nho-nhung-gi-da-doc/). Để mớ hỗn độn không dồn lại khi làm việc, hãy xem [cách tập trung tốt hơn](/vi/blog/cach-tap-trung-tot-hon/). Còn nếu điều bạn cần sắp xếp là điều bạn sắp nói ra, hãy bắt đầu với [cách sắp xếp ý tưởng trước khi nói](/vi/blog/sap-xep-y-tuong-truoc-khi-noi/).
 
 ## Khi nào thì đó không chỉ là đầu óc bận rộn?
 

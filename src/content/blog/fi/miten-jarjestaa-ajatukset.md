@@ -98,7 +98,7 @@ Sen, minkä oikeasti teet. Yllä olevissa tutkimuksissa kirjoitettiin, mutta ne 
 
 Voit saada molemmat. Puhu aivotyhjennys puhelimeen ja lajittele sitten litterointi tyhjän sivun sijaan. Juuri tätä varten teimme Librettan: sinä puhut, se litteroi iPhonessasi, ja muistiinpano on tavallinen Markdown-tiedosto omassa kansiossasi valmiina jaettavaksi kasoihin. Äänitys on vain raaka-ainetta; lajittelu on edelleen sinun.
 
-Jos tallennat keskusteluja jo näin, tapa on sama, jota kuvaamme artikkelissa [palaverin nauhoitus iPhonella](/fi/blog/palaverin-nauhoitus-iphonella/): ensin talteen, sitten päätetään, mikä on tärkeää. Ja jos osa siitä, mikä täyttää pääsi, on lukemaasi, seuraava askel on sulkea kirja ja palauttaa se mieleen, kuten artikkelissa [miten muistaa lukemansa](/fi/blog/miten-muistaa-lukemansa/). Jotta sotku ei kasaantuisi uudelleen töiden aikana, katso, [miten keskittyä paremmin](/fi/blog/miten-keskittya-paremmin/).
+Jos tallennat keskusteluja jo näin, tapa on sama, jota kuvaamme artikkelissa [palaverin nauhoitus iPhonella](/fi/blog/palaverin-nauhoitus-iphonella/): ensin talteen, sitten päätetään, mikä on tärkeää. Ja jos osa siitä, mikä täyttää pääsi, on lukemaasi, seuraava askel on sulkea kirja ja palauttaa se mieleen, kuten artikkelissa [miten muistaa lukemansa](/fi/blog/miten-muistaa-lukemansa/). Jotta sotku ei kasaantuisi uudelleen töiden aikana, katso, [miten keskittyä paremmin](/fi/blog/miten-keskittya-paremmin/). Ja jos sinun pitää järjestää jotain, mitä olet kohta sanomassa, aloita siitä, [miten jäsennät ajatukset ennen puhumista](/fi/blog/jasenna-ajatukset-ennen-puhumista/).
 
 ## Milloin kyse on muustakin kuin kiireisestä päästä?
 

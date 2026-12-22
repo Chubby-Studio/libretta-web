@@ -87,7 +87,7 @@ Et opptak ingen hører på, er bare en fil. Verdien ligger i de fem minuttene et
 2. **Bruk transkripsjonen til å sjekke, ikke til å lese på nytt.** Søk etter tallet, datoen eller navnet du er usikker på.
 3. **Ta vare på opptaket sammen med notatene.** Et møte du finner igjen, er verdt mer enn et som er perfekt tatt opp.
 
-Å skrive det fra hukommelsen først er ingen detalj: det er den samme gjenkallingen som hjelper deg å [huske det du leser](/no/blog/huske-det-du-leser/), og det du henter fram selv, er det som blir sittende. Og hvis et møte etterlater hodet fullt av løse tråder, kan du lese hvordan du [rydder i tankene](/no/blog/rydde-i-tankene/).
+Å skrive det fra hukommelsen først er ingen detalj: det er den samme gjenkallingen som hjelper deg å [huske det du leser](/no/blog/huske-det-du-leser/), og det du henter fram selv, er det som blir sittende. Og hvis et møte etterlater hodet fullt av løse tråder, kan du lese hvordan du [rydder i tankene](/no/blog/rydde-i-tankene/). Når det er du som skal snakke i neste møte, hjelper det å [strukturere tankene før du snakker](/no/blog/strukturer-tankene-for-du-snakker/).
 
 Det er denne delen vi lager Libretta for: du tar opp et fysisk møte på iPhone, skriver bare de få ordene som betyr noe, og når det er over, slår Libretta sammen notatene dine med det som ble sagt, transkribert på enheten, med beslutninger og oppgaver øverst. Notatet blir liggende i din egen mappe, som en vanlig Markdown-fil.
 

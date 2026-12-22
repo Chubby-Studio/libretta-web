@@ -98,7 +98,7 @@ Ono što ćete stvarno učiniti. Gore navedena istraživanja koristila su pisanj
 
 Možete imati oboje. Izgovorite pražnjenje misli u mobitel, a zatim umjesto prazne stranice slažite transkript. Upravo smo za taj krug napravili Librettu: vi govorite, ona pretvara u tekst na vašem iPhoneu, a bilješka je obična Markdown datoteka u vašoj vlastitoj mapi, spremna za podjelu u hrpe. Snimka je samo sirovina; slaganje ostaje vaše.
 
-Ako razgovore već bilježite tako, to je ista navika koju opisujemo u članku [kako snimiti sastanak na iPhoneu](/hr/blog/kako-snimiti-sastanak-na-iphoneu/): najprije zabilježite, zatim odlučite što je važno. A ako je dio onoga što vam puni glavu ono što čitate, sljedeći korak je zatvoriti knjigu i prisjetiti se, kao u članku [kako zapamtiti pročitano](/hr/blog/kako-zapamtiti-procitano/). Da se zbrka tijekom rada ne bi ponovno nakupila, pogledajte [kako se bolje koncentrirati](/hr/blog/kako-se-bolje-koncentrirati/).
+Ako razgovore već bilježite tako, to je ista navika koju opisujemo u članku [kako snimiti sastanak na iPhoneu](/hr/blog/kako-snimiti-sastanak-na-iphoneu/): najprije zabilježite, zatim odlučite što je važno. A ako je dio onoga što vam puni glavu ono što čitate, sljedeći korak je zatvoriti knjigu i prisjetiti se, kao u članku [kako zapamtiti pročitano](/hr/blog/kako-zapamtiti-procitano/). Da se zbrka tijekom rada ne bi ponovno nakupila, pogledajte [kako se bolje koncentrirati](/hr/blog/kako-se-bolje-koncentrirati/). A ako trebate posložiti nešto što ćete uskoro reći, počnite od toga [kako posložiti misli prije govora](/hr/blog/kako-posloziti-misli-prije-govora/).
 
 ## Kada je to više od pune glave?
 

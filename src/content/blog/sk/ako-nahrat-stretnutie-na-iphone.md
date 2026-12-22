@@ -87,7 +87,7 @@ Nahrávka, ktorú nikto nepočúva, je len súbor. Hodnota je v piatich minútac
 2. **Prepis používajte na overenie, nie na opätovné čítanie.** Vyhľadajte číslo, dátum alebo meno, ktorým si nie ste istí.
 3. **Nahrávku majte pri poznámkach.** Stretnutie, ktoré znova nájdete, má väčšiu cenu ako to dokonale nahrané.
 
-Písať najprv spamäti nie je detail: je to to isté vybavovanie, ktoré vám pomáha [zapamätať si, čo čítate](/sk/blog/ako-si-zapamatat-co-citate/), a zostane to, čo si vybavíte sami. A ak vám po stretnutí ostane hlava plná nedoriešených vecí, tu je, [ako si usporiadať myšlienky](/sk/blog/ako-si-usporiadat-myslienky/).
+Písať najprv spamäti nie je detail: je to to isté vybavovanie, ktoré vám pomáha [zapamätať si, čo čítate](/sk/blog/ako-si-zapamatat-co-citate/), a zostane to, čo si vybavíte sami. A ak vám po stretnutí ostane hlava plná nedoriešených vecí, tu je, [ako si usporiadať myšlienky](/sk/blog/ako-si-usporiadat-myslienky/). Keď budete na ďalšom stretnutí hovoriť vy, pomôže [usporiadať si myšlienky, než prehovoríte](/sk/blog/ako-si-usporiadat-myslienky-pred-rozpravanim/).
 
 Práve pre túto časť robíme Libretta: nahráte osobné stretnutie na iPhone, zapíšete si len pár slov, na ktorých záleží, a keď skončí, Libretta spojí vaše poznámky s tým, čo zaznelo, prepísaným priamo v zariadení, s rozhodnutiami a úlohami navrchu. Poznámka zostane vo vašom vlastnom priečinku ako obyčajný súbor Markdown.
 

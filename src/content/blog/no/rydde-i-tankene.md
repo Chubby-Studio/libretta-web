@@ -98,7 +98,7 @@ Det du faktisk kommer til å gjøre. Studiene over brukte skriving, men det de m
 
 Du kan få begge deler. Snakk hjernedumpen inn på telefonen, og sorter så transkripsjonen i stedet for et blankt ark. Det er nettopp dette vi har laget Libretta for: du snakker, den transkriberer på iPhonen din, og notatet er en vanlig Markdown-fil i din egen mappe, klar til å deles i hauger. Opptaket er bare råmaterialet; sorteringen er fortsatt din.
 
-Hvis du allerede tar opp samtaler slik, er det samme vane som vi beskriver i [ta opp et møte på iPhone](/no/blog/ta-opp-mote-pa-iphone/): få det ned først, bestem etterpå hva som betyr noe. Og hvis noe av det som fyller hodet ditt er det du har lest, er neste steg å lukke boken og hente det frem fra hukommelsen, som i [huske det du leser](/no/blog/huske-det-du-leser/). For at rotet ikke skal hope seg opp igjen mens du jobber, kan du lese om [bedre konsentrasjon](/no/blog/bedre-konsentrasjon/).
+Hvis du allerede tar opp samtaler slik, er det samme vane som vi beskriver i [ta opp et møte på iPhone](/no/blog/ta-opp-mote-pa-iphone/): få det ned først, bestem etterpå hva som betyr noe. Og hvis noe av det som fyller hodet ditt er det du har lest, er neste steg å lukke boken og hente det frem fra hukommelsen, som i [huske det du leser](/no/blog/huske-det-du-leser/). For at rotet ikke skal hope seg opp igjen mens du jobber, kan du lese om [bedre konsentrasjon](/no/blog/bedre-konsentrasjon/). Og hvis det du må få orden på, er noe du snart skal si, kan du begynne med å [strukturere tankene før du snakker](/no/blog/strukturer-tankene-for-du-snakker/).
 
 ## Når er det mer enn et travelt hode?
 

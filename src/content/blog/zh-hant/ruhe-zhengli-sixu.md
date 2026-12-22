@@ -98,7 +98,7 @@ draft: false
 
 兩者可以兼得。對著手機把腦力傾倒說出來，然後整理逐字稿，而不是對著一張白紙。我們做 Libretta，正是為了這個循環：你說話，它在你的 iPhone 上轉成文字，筆記是你自己資料夾裡一個普通的 Markdown 檔案，隨時可以分堆。錄音只是原料，整理仍然由你來做。
 
-如果你已經這樣記錄談話，那和我們在[如何用 iPhone 錄製會議](/zh-hant/blog/iphone-shiti-huiyi-luyin/)裡講的是同一個習慣：先記下來，之後再決定什麼重要。如果讓你滿腦子的部分內容來自閱讀，下一步就是闔上書、回想內容，正如[如何記住讀過的內容](/zh-hant/blog/ruhe-jizhu-du-guo-de-neirong/)所說。想在工作時不讓思緒再次亂成一團，可以看看[如何提高專注力](/zh-hant/blog/ruhe-tigao-zhuanzhuli/)。
+如果你已經這樣記錄談話，那和我們在[如何用 iPhone 錄製會議](/zh-hant/blog/iphone-shiti-huiyi-luyin/)裡講的是同一個習慣：先記下來，之後再決定什麼重要。如果讓你滿腦子的部分內容來自閱讀，下一步就是闔上書、回想內容，正如[如何記住讀過的內容](/zh-hant/blog/ruhe-jizhu-du-guo-de-neirong/)所說。想在工作時不讓思緒再次亂成一團，可以看看[如何提高專注力](/zh-hant/blog/ruhe-tigao-zhuanzhuli/)。如果要整理的是你馬上要說的話，就從[說話前如何整理思路](/zh-hant/blog/shuohua-qian-zhengli-silu/)開始。
 
 ## 什麼時候不只是腦袋太滿？
 

@@ -98,7 +98,7 @@ To, co naprawdę zrobisz. Badania powyżej korzystały z pisania, ale mierzą wy
 
 Możesz mieć jedno i drugie. Zrób zrzut myśli, mówiąc do telefonu, a potem porządkuj transkrypcję zamiast pustej kartki. Właśnie dla takiego cyklu stworzyliśmy Libretta: mówisz, ona zamienia to na tekst na twoim iPhonie, a notatka jest zwykłym plikiem Markdown w twoim własnym folderze, gotowym do podziału na stosy. Nagranie to tylko surowiec; porządkowanie nadal należy do ciebie.
 
-Jeśli już tak zapisujesz rozmowy, to ten sam nawyk, który opisujemy w tekście [jak nagrać spotkanie na iPhonie](/pl/blog/jak-nagrac-spotkanie-na-iphonie/): najpierw zapisz, potem zdecyduj, co ważne. A jeśli część tego, co zapełnia ci głowę, to rzeczy, które czytasz, następnym krokiem jest zamknąć książkę i przypomnieć sobie treść, jak w tekście [jak zapamiętać to, co czytasz](/pl/blog/jak-zapamietac-to-co-czytasz/). Żeby chaos nie narastał znowu podczas pracy, zobacz, [jak się skupić](/pl/blog/jak-sie-skupic/).
+Jeśli już tak zapisujesz rozmowy, to ten sam nawyk, który opisujemy w tekście [jak nagrać spotkanie na iPhonie](/pl/blog/jak-nagrac-spotkanie-na-iphonie/): najpierw zapisz, potem zdecyduj, co ważne. A jeśli część tego, co zapełnia ci głowę, to rzeczy, które czytasz, następnym krokiem jest zamknąć książkę i przypomnieć sobie treść, jak w tekście [jak zapamiętać to, co czytasz](/pl/blog/jak-zapamietac-to-co-czytasz/). Żeby chaos nie narastał znowu podczas pracy, zobacz, [jak się skupić](/pl/blog/jak-sie-skupic/). A jeśli musisz uporządkować coś, co zaraz masz powiedzieć, zacznij od tego, [jak uporządkować myśli przed wypowiedzią](/pl/blog/jak-uporzadkowac-mysli-przed-wypowiedzia/).
 
 ## Kiedy to coś więcej niż zapracowana głowa?
 

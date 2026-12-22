@@ -98,7 +98,7 @@ Wat je echt gaat doen. De studies hierboven gebruikten schrijven, maar wat ze me
 
 Je kunt allebei hebben. Spreek je braindump in op je telefoon en sorteer daarna de uitgeschreven tekst in plaats van een leeg vel. Dat is precies waarvoor we Libretta hebben gemaakt: jij praat, het zet het om in tekst op je iPhone, en de notitie is een gewoon Markdown-bestand in je eigen map, klaar om over stapels te verdelen. De opname is alleen grondstof; het sorteren blijft aan jou.
 
-Leg je gesprekken al zo vast, dan is het dezelfde gewoonte die we beschrijven in [een vergadering opnemen met je iPhone](/nl/blog/vergadering-opnemen-met-iphone/): eerst vastleggen, dan beslissen wat telt. En als een deel van wat je hoofd vult komt van wat je gelezen hebt, is het boek dichtdoen en het je herinneren de volgende stap, zoals in [onthouden wat je leest](/nl/blog/onthouden-wat-je-leest/). Om te voorkomen dat de chaos zich tijdens het werk weer opstapelt, lees hoe je [beter kunt concentreren](/nl/blog/beter-concentreren/).
+Leg je gesprekken al zo vast, dan is het dezelfde gewoonte die we beschrijven in [een vergadering opnemen met je iPhone](/nl/blog/vergadering-opnemen-met-iphone/): eerst vastleggen, dan beslissen wat telt. En als een deel van wat je hoofd vult komt van wat je gelezen hebt, is het boek dichtdoen en het je herinneren de volgende stap, zoals in [onthouden wat je leest](/nl/blog/onthouden-wat-je-leest/). Om te voorkomen dat de chaos zich tijdens het werk weer opstapelt, lees hoe je [beter kunt concentreren](/nl/blog/beter-concentreren/). En als je iets moet ordenen dat je zo gaat zeggen, begin dan met [je gedachten ordenen voor je praat](/nl/blog/gedachten-ordenen-voor-je-praat/).
 
 ## Wanneer is het meer dan een druk hoofd?
 
