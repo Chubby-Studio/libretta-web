@@ -1074,15 +1074,15 @@ a.slab:active .glyph { scale: 0.94; }
 .wide h3 a:focus-visible { outline: 0; }
 .wide:has(h3 a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
 @media (max-width: 39.99rem) {
-  :is(.rhythm, .related .posts) { gap: 1.25rem; }
+  :is(.rhythm, .related .posts, .compact .posts) { gap: 1.25rem; }
   .rhythm .wide { margin-block: 0.75rem; }
   .rhythm .wide:first-child { margin-top: 0; }
   .rhythm .wide .thumb img { aspect-ratio: 3 / 2; }
-  :is(.rhythm, .related .posts) li:not(.wide) { flex-direction: row; align-items: center; gap: 0.875rem; }
-  :is(.rhythm, .related .posts) li:not(.wide) .thumb { flex: none; width: 7rem; border-radius: 1.25rem; }
-  :is(.rhythm, .related .posts) li:not(.wide) .thumb img { aspect-ratio: 1; border-radius: 1.25rem; }
-  :is(.rhythm, .related .posts) li:not(.wide) .row { flex: 1; min-width: 0; }
-  @supports (corner-shape: squircle) { :is(.rhythm, .related .posts) li:not(.wide) :is(.thumb, .thumb img) { border-radius: 2rem; } }
+  :is(.rhythm, .related .posts, .compact .posts) li:not(.wide) { flex-direction: row; align-items: center; gap: 0.875rem; }
+  :is(.rhythm, .related .posts, .compact .posts) li:not(.wide) .thumb { flex: none; width: 7rem; border-radius: 1.25rem; }
+  :is(.rhythm, .related .posts, .compact .posts) li:not(.wide) .thumb img { aspect-ratio: 1; border-radius: 1.25rem; }
+  :is(.rhythm, .related .posts, .compact .posts) li:not(.wide) .row { flex: 1; min-width: 0; }
+  @supports (corner-shape: squircle) { :is(.rhythm, .related .posts, .compact .posts) li:not(.wide) :is(.thumb, .thumb img) { border-radius: 2rem; } }
 }
 @media (min-width: 40rem) and (max-width: 63.99rem) {
   .rhythm .wide { grid-column: 1 / -1; }
@@ -1215,5 +1215,30 @@ a.slab:active .glyph { scale: 0.94; }
 }
 .post .related > h2 { margin-top: 0; }
 .prose th:first-child { white-space: nowrap; }
-@media (max-width: 39.99rem) { .related .posts .meta span:last-child { display: none; } }
+@media (max-width: 39.99rem) { .related .posts .meta span:last-child, .compact .posts .meta span:last-child { display: none; } }
 .prose blockquote:not(:has(> p:first-child > strong:first-child)) p { text-wrap: balance; }
+
+/* A tag has no colour of its own: its band is the grey of a card. Who writes opens the same way, with
+   the portrait, what they do and where to find them. */
+.band:not([data-category]) { --mark: var(--grey-100); --on-mark: var(--ink); }
+.listing > .profile { grid-column: 1 / -1; grid-template-columns: auto 1fr; gap: 0 1rem; align-items: center; margin: 1.25rem 0 1.5rem; padding: 1.5rem; border-radius: 2rem; background: var(--grey-100); }
+.listing:has(> .profile) { padding-top: 0; }
+@supports (corner-shape: squircle) { .listing > .profile { border-radius: 3.5rem; corner-shape: squircle; } }
+.listing > .profile img { width: 5rem; height: 5rem; }
+.listing > .profile h1 { margin: 0 0 0.25rem; font-size: 1.75rem; line-height: 1.05; letter-spacing: -0.02em; }
+.profile .role { font-family: var(--sans); font-weight: 500; font-size: var(--label); line-height: 1.3; }
+.listing > .profile .standfirst { margin: 1.25rem 0 0; max-width: 42rem; color: var(--ink); font-size: var(--body); line-height: 1.45; }
+.profile .links { gap: 0.5rem; margin: 1rem 0 0; }
+.profile .links a { display: inline-flex; align-items: center; height: 2.25rem; padding: 0 1rem; border-radius: 999px; background: var(--paper); color: var(--ink); font-family: var(--sans); font-weight: 500; font-size: var(--label); text-decoration: none; }
+.profile .links a:hover { background: color-mix(in srgb, var(--ink) 10%, var(--paper)); }
+@media (min-width: 52rem) {
+  .listing > .profile { gap: 0 2rem; margin: 2rem 0; padding: 2rem 2.5rem; }
+  .listing > .profile img { grid-row: 1 / span 3; width: 9rem; height: 9rem; }
+  .listing > .profile h1 { font-size: 2.5rem; }
+  .listing > .profile :is(.standfirst, .links) { grid-column: 2; }
+  .listing > .profile .standfirst { margin-top: 0.875rem; }
+}
+/* A biography still in English keeps its own direction inside a page read from the right. */
+[dir="rtl"] :is(.profile .standfirst, .profile .role, .signature p) { unicode-bidi: plaintext; text-align: right; }
+/* What is found keeps its distance from the foot of the page. */
+.tools .found { margin-bottom: 3.5rem; }

@@ -61,9 +61,9 @@ const jsonLd = {
       </ol>
     </nav>
   </Bar>
-  {section && <Tools code={code} current={section} />}
+  <Tools code={code} current={section} />
 
-  <article class="blog listing">
+  <article class:list={["blog listing", { compact: !section }]}>
     <slot name="head">
       {section ? (
         <header class="band" data-category={categoryId(list[0])}>
@@ -71,10 +71,7 @@ const jsonLd = {
           <h1>{name}</h1>
         </header>
       ) : (
-        <>
-          <h1>{name}</h1>
-          <p class="standfirst">{description}</p>
-        </>
+        <header class="band"><h1>{name}</h1></header>
       )}
     </slot>
     <PostList list={list} />
