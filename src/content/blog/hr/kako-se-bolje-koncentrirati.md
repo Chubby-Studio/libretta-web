@@ -79,7 +79,7 @@ Zapisivanje oslobađa glavu; plan sprječava da se misao vrati. Nijedno istraži
 
 U istim pokusima iz 2011. Masicampo i Baumeister dopustili su nekim sudionicima da napišu konkretan plan za nedovršeni zadatak: što će učiniti, kada i gdje. Kod njih je učinak nestao. Njihove nametljive misli i čitanje bili su isti kao kod ljudi koji nisu imali ništa nedovršeno, iako zadatak još nije bio obavljen. U kasnijem istraživanju zapisivanje popisa mogućih opcija bez odluke ni za jednu nije pomoglo na isti način.
 
-Popis je dakle prva polovica. Kad ga pregledavate, svakom zadatku dajte konkretan sljedeći korak i vrijeme: ne »srediti ono s bankom«, nego »sutra u devet nazvati banku«. Ako se popis stalno puni istim brigama, vrijedi dulje pogledati, a naš vodič [kako posložiti misli](/hr/blog/kako-posloziti-misli/) pokazuje kako punu glavu razvrstati na zadatke, odluke i osjećaje.
+Popis je dakle prva polovica. Kad ga pregledavate, svakom zadatku dajte konkretan sljedeći korak i vrijeme: ne »srediti ono s bankom«, nego »sutra u devet nazvati banku«. Ako se popis stalno puni istim brigama, vrijedi dulje pogledati, a naš vodič [kako posložiti misli](/hr/blog/kako-posloziti-misli/) pokazuje kako punu glavu razvrstati na zadatke, odluke i osjećaje. A ako vam nije teško nastaviti, nego početi, pročitajte [zašto odgađamo obveze](/hr/blog/zasto-odgadamo-obveze/).
 
 ## Što učiniti kad vas prekinu?
 

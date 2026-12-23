@@ -82,7 +82,7 @@ Għax pjan huwa biżżejjed biex moħħok iħallih, anki qabel ma jsir il-kompit
 - **Li telenka l-għażliet possibbli ma kienx biżżejjed.** Li tikteb diversi affarijiet li tista' tagħmel ma naqqasx il-ħsibijiet li jindaħlu. Li tintrabat ma' pjan speċifiku wieħed, iva.
 - **Il-pjan ma rranġax is-sentiment.** Dawk li ppjanaw baqgħu inkwetati dwar il-kompitu daqs qabel. Li nbidel kien li l-kompitu waqaf jinterrompihom.
 
-Għalhekk, għal kull ħaġa fil-munzell "x'tagħmel", ikteb il-pass fiżiku li jmiss, mhux il-għan. Mhux "nirranġa l-kwistjoni tal-karozza", imma "inċempel lill-garaxx it-Tnejn fid-disgħa". Għall-munzell "x'tiddeċiedi", il-pass li jmiss ħafna drabi huwa mistoqsija li trid twieġeb jew data sa meta se tiddeċiedi.
+Għalhekk, għal kull ħaġa fil-munzell "x'tagħmel", ikteb il-pass fiżiku li jmiss, mhux il-għan. Mhux "nirranġa l-kwistjoni tal-karozza", imma "inċempel lill-garaxx it-Tnejn fid-disgħa". Għall-munzell "x'tiddeċiedi", il-pass li jmiss ħafna drabi huwa mistoqsija li trid twieġeb jew data sa meta se tiddeċiedi. Jekk il-pass huwa ċar u xorta tibqa' tipposponih, aqra [għaliex nipposponu](/mt/blog/ghaliex-nipposponu/).
 
 L-istess ħaġa taħdem bil-lejl. Fi studju f'laboratorju tal-irqad tal-2018, Michael Scullin u l-kollegi tiegħu talbu lil 57 żagħżugħ adult jiktbu għal ħames minuti qabel jorqdu, jew lista ta' x'għandhom jagħmlu għall-ġranet ta' wara jew lista ta' dak li kienu diġà għamlu. Il-grupp tal-lista ta' x'għandhom jagħmlu raqad f'medja ta' madwar 16-il minuta, kontra madwar 25 għall-grupp l-ieħor. Jekk rasek timtela meta tmur torqod, ħames minuti mal-lista ta' għada huma l-irħas verżjoni ta' dan il-metodu kollu.
 

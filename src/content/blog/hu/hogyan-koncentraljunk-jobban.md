@@ -79,7 +79,7 @@ A leírás felszabadítja a fejed; a terv akadályozza meg, hogy visszatérjen. 
 
 Ugyanezekben a 2011-es kísérletekben Masicampo és Baumeister megengedte néhány résztvevőnek, hogy konkrét tervet írjon a befejezetlen feladatához: mit fog tenni, mikor és hol. Náluk a hatás eltűnt. Tolakodó gondolataik és olvasásuk ugyanolyan volt, mint azoké, akiknek nem volt semmi függőben, pedig a feladat még mindig nem volt elvégezve. Egy későbbi vizsgálatban a lehetséges opciók listájának leírása, elköteleződés nélkül, nem segített ugyanígy.
 
-A lista tehát az első fele. Amikor átnézed, adj minden feladatnak egy konkrét következő lépést és egy időpontot: ne azt, hogy „elintézni a bankos dolgot”, hanem hogy „holnap kilenckor felhívni a bankot”. Ha a lista újra és újra ugyanazokkal az aggodalmakkal telik meg, érdemes hosszabban ránézni, és az útmutatónk arról, [hogyan rendezzük a gondolatainkat](/hu/blog/hogyan-rendezzuk-a-gondolatainkat/), megmutatja, hogyan oszd fel a teli fejet feladatokra, döntésekre és érzésekre.
+A lista tehát az első fele. Amikor átnézed, adj minden feladatnak egy konkrét következő lépést és egy időpontot: ne azt, hogy „elintézni a bankos dolgot”, hanem hogy „holnap kilenckor felhívni a bankot”. Ha a lista újra és újra ugyanazokkal az aggodalmakkal telik meg, érdemes hosszabban ránézni, és az útmutatónk arról, [hogyan rendezzük a gondolatainkat](/hu/blog/hogyan-rendezzuk-a-gondolatainkat/), megmutatja, hogyan oszd fel a teli fejet feladatokra, döntésekre és érzésekre. Ha pedig nem a folytatás nehéz, hanem az elkezdés, olvasd el, [miért halogatunk](/hu/blog/miert-halogatunk/).
 
 ## Mit tegyél, ha megzavarnak?
 

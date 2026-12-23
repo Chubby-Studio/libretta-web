@@ -79,7 +79,7 @@ Opschrijven maakt je hoofd vrij; een plan zorgt dat het niet terugkomt. Geen enk
 
 In dezelfde experimenten uit 2011 lieten Masicampo en Baumeister sommige deelnemers een concreet plan voor hun onafgemaakte taak opschrijven: wat ze zouden doen, wanneer en waar. Bij hen verdween het effect. Hun opdringerige gedachten en hun lezen waren hetzelfde als bij mensen die niets openstaan hadden, ook al was de taak nog niet gedaan. In een latere studie hielp het op dezelfde manier niet om een lijst met mogelijke opties op te schrijven zonder voor één te kiezen.
 
-De lijst is dus de eerste helft. Geef bij het doorlopen elke taak een concrete volgende stap en een tijdstip: niet 'dat gedoe met de bank regelen', maar 'morgen om negen uur de bank bellen'. Loopt de lijst steeds vol met dezelfde zorgen, dan is een langere blik de moeite waard, en onze gids over [gedachten ordenen](/nl/blog/gedachten-ordenen/) laat zien hoe je een vol hoofd verdeelt over taken, beslissingen en gevoelens.
+De lijst is dus de eerste helft. Geef bij het doorlopen elke taak een concrete volgende stap en een tijdstip: niet 'dat gedoe met de bank regelen', maar 'morgen om negen uur de bank bellen'. Loopt de lijst steeds vol met dezelfde zorgen, dan is een langere blik de moeite waard, en onze gids over [gedachten ordenen](/nl/blog/gedachten-ordenen/) laat zien hoe je een vol hoofd verdeelt over taken, beslissingen en gevoelens. En als niet het volhouden maar het beginnen moeilijk is, lees dan [waarom we dingen uitstellen](/nl/blog/waarom-stellen-we-dingen-uit/).
 
 ## Wat doe je als je wordt onderbroken?
 

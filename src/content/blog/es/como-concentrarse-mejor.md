@@ -79,7 +79,7 @@ Escribirla te libera la cabeza; darle un plan es lo que hace que no vuelva. Ning
 
 En esos mismos experimentos de 2011, Masicampo y Baumeister dejaron que algunos participantes escribieran un plan concreto para su tarea pendiente: qué harían, cuándo y dónde. En ellos el efecto desapareció. Sus pensamientos intrusivos y su lectura quedaron igual que los de quienes no tenían nada pendiente, aunque la tarea siguiera sin hacer. En un estudio posterior, escribir una lista de opciones posibles sin comprometerse con ninguna no ayudó de la misma manera.
 
-Así que la lista es la primera mitad. Cuando la repases, da a cada tarea un siguiente paso concreto y una hora: no «arreglar lo del banco», sino «llamar al banco mañana a las nueve». Si la lista se llena una y otra vez con las mismas preocupaciones, merece una mirada más larga, y nuestra guía sobre [cómo ordenar tus pensamientos](/es/blog/como-ordenar-tus-pensamientos/) explica cómo repartir una cabeza llena en tareas, decisiones y sentimientos.
+Así que la lista es la primera mitad. Cuando la repases, da a cada tarea un siguiente paso concreto y una hora: no «arreglar lo del banco», sino «llamar al banco mañana a las nueve». Si la lista se llena una y otra vez con las mismas preocupaciones, merece una mirada más larga, y nuestra guía sobre [cómo ordenar tus pensamientos](/es/blog/como-ordenar-tus-pensamientos/) explica cómo repartir una cabeza llena en tareas, decisiones y sentimientos. Y si lo que te cuesta no es seguir, sino empezar, mira [por qué procrastinamos](/es/blog/por-que-procrastinamos/).
 
 ## ¿Qué hacer cuando te interrumpen?
 

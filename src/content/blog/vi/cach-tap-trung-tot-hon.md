@@ -79,7 +79,7 @@ Ghi lại giải phóng đầu óc; có kế hoạch mới ngăn nó quay lại.
 
 Trong cùng các thí nghiệm năm 2011, Masicampo và Baumeister cho một số người tham gia viết kế hoạch cụ thể cho việc chưa xong: sẽ làm gì, khi nào và ở đâu. Ở họ, hiệu ứng biến mất. Suy nghĩ xâm nhập và khả năng đọc của họ giống như những người không có việc gì dở dang, dù việc vẫn chưa được làm. Trong một nghiên cứu sau đó, viết ra danh sách các lựa chọn có thể mà không chọn cái nào thì không giúp được như vậy.
 
-Vậy danh sách là một nửa đầu. Khi xem lại, hãy cho mỗi việc một bước tiếp theo cụ thể và giờ giấc: không phải "giải quyết chuyện ngân hàng" mà là "gọi ngân hàng lúc chín giờ sáng mai". Nếu danh sách cứ đầy lên bởi cùng những nỗi lo, điều đó đáng để nhìn kỹ hơn, và hướng dẫn của chúng tôi về [cách sắp xếp suy nghĩ](/vi/blog/cach-sap-xep-suy-nghi/) chỉ cách chia một cái đầu quá tải thành việc cần làm, quyết định và cảm xúc.
+Vậy danh sách là một nửa đầu. Khi xem lại, hãy cho mỗi việc một bước tiếp theo cụ thể và giờ giấc: không phải "giải quyết chuyện ngân hàng" mà là "gọi ngân hàng lúc chín giờ sáng mai". Nếu danh sách cứ đầy lên bởi cùng những nỗi lo, điều đó đáng để nhìn kỹ hơn, và hướng dẫn của chúng tôi về [cách sắp xếp suy nghĩ](/vi/blog/cach-sap-xep-suy-nghi/) chỉ cách chia một cái đầu quá tải thành việc cần làm, quyết định và cảm xúc. Và nếu điều khó không phải là duy trì mà là bắt đầu, hãy đọc [tại sao chúng ta trì hoãn](/vi/blog/tai-sao-chung-ta-tri-hoan/).
 
 ## Nên làm gì khi bị gián đoạn?
 

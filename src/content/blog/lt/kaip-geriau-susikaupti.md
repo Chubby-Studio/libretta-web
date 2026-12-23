@@ -79,7 +79,7 @@ Užrašymas išlaisvina galvą; planas neleidžia minčiai grįžti. Joks tyrima
 
 Tuose pačiuose 2011 m. eksperimentuose Masicampo ir Baumeisteris leido kai kuriems dalyviams parašyti konkretų planą nebaigtai užduočiai: ką darys, kada ir kur. Jiems poveikis išnyko. Jų įkyrios mintys ir skaitymas buvo tokie patys kaip tų, kurie neturėjo nieko nebaigto, nors užduotis vis dar nebuvo atlikta. Vėlesniame tyrime galimų variantų sąrašo užrašymas, nė vieno nepasirinkus, nepadėjo taip pat.
 
-Taigi sąrašas yra pirmoji pusė. Peržiūrėdamas jį, kiekvienai užduočiai suteik konkretų kitą žingsnį ir laiką: ne „sutvarkyti tą reikalą su banku“, o „rytoj devintą paskambinti į banką“. Jei sąrašas vis pildosi tais pačiais rūpesčiais, verta pažiūrėti ilgiau, o mūsų gidas [kaip susidėlioti mintis](/lt/blog/kaip-susidelioti-mintis/) parodo, kaip pilną galvą išskirstyti į užduotis, sprendimus ir jausmus.
+Taigi sąrašas yra pirmoji pusė. Peržiūrėdamas jį, kiekvienai užduočiai suteik konkretų kitą žingsnį ir laiką: ne „sutvarkyti tą reikalą su banku“, o „rytoj devintą paskambinti į banką“. Jei sąrašas vis pildosi tais pačiais rūpesčiais, verta pažiūrėti ilgiau, o mūsų gidas [kaip susidėlioti mintis](/lt/blog/kaip-susidelioti-mintis/) parodo, kaip pilną galvą išskirstyti į užduotis, sprendimus ir jausmus. O jei sunku ne tęsti, o pradėti, paskaityk, [kodėl atidėliojame](/lt/blog/kodel-atideliojame/).
 
 ## Ką daryti, kai tave pertraukia?
 

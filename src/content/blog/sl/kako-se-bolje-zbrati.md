@@ -79,7 +79,7 @@ Zapis sprosti glavo; načrt poskrbi, da se misel ne vrne. Nobena študija ni pre
 
 V istih poskusih iz leta 2011 sta Masicampo in Baumeister nekaterim udeležencem dovolila, da za nedokončano nalogo zapišejo konkreten načrt: kaj bodo storili, kdaj in kje. Pri njih je učinek izginil. Njihove vsiljive misli in branje so bili enaki kot pri ljudeh, ki niso imeli ničesar nedokončanega, čeprav naloga še vedno ni bila opravljena. V poznejši študiji zapis seznama možnih možnosti brez odločitve za eno ni pomagal na enak način.
 
-Seznam je torej prva polovica. Ko ga pregledujete, vsaki nalogi določite konkreten naslednji korak in uro: ne »urediti tisto z banko«, ampak »jutri ob devetih poklicati banko«. Če se seznam vedno znova polni z istimi skrbmi, je vredno pogledati dlje, naš vodnik [kako urediti misli](/sl/blog/kako-urediti-misli/) pa pokaže, kako polno glavo razdelite na opravila, odločitve in občutke.
+Seznam je torej prva polovica. Ko ga pregledujete, vsaki nalogi določite konkreten naslednji korak in uro: ne »urediti tisto z banko«, ampak »jutri ob devetih poklicati banko«. Če se seznam vedno znova polni z istimi skrbmi, je vredno pogledati dlje, naš vodnik [kako urediti misli](/sl/blog/kako-urediti-misli/) pa pokaže, kako polno glavo razdelite na opravila, odločitve in občutke. Če pa ni težko vztrajati, ampak začeti, preberite, [zakaj odlašamo](/sl/blog/zakaj-odlasamo/).
 
 ## Kaj storiti, ko vas prekinejo?
 

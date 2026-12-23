@@ -82,7 +82,7 @@ Dua detail dari makalah itu berguna dalam praktik:
 - **Mendaftar pilihan yang mungkin tidak cukup.** Menulis beberapa hal yang bisa dilakukan tidak mengurangi pikiran yang mengganggu. Berkomitmen pada satu rencana spesifik, iya.
 - **Rencana tidak memperbaiki perasaan.** Orang yang membuat rencana tetap sama cemasnya soal tugas itu. Yang berubah adalah tugas itu berhenti menyela mereka.
 
-Jadi, untuk setiap butir di tumpukan "dikerjakan", tulis langkah fisik paling dekat, bukan tujuannya. Bukan "beresin urusan mobil", tetapi "telepon bengkel hari Senin jam sembilan". Untuk tumpukan "diputuskan", langkah berikutnya sering berupa pertanyaan yang perlu dijawab atau tanggal kapan kamu akan memutuskan.
+Jadi, untuk setiap butir di tumpukan "dikerjakan", tulis langkah fisik paling dekat, bukan tujuannya. Bukan "beresin urusan mobil", tetapi "telepon bengkel hari Senin jam sembilan". Untuk tumpukan "diputuskan", langkah berikutnya sering berupa pertanyaan yang perlu dijawab atau tanggal kapan kamu akan memutuskan. Kalau langkahnya sudah jelas tetapi masih kamu tunda, baca [kenapa kita menunda-nunda](/id/blog/kenapa-kita-menunda-nunda/).
 
 Hal yang sama berlaku di malam hari. Dalam studi laboratorium tidur tahun 2018, Michael Scullin dan rekan-rekannya meminta 57 orang dewasa muda menulis selama lima menit sebelum tidur, entah daftar tugas untuk beberapa hari ke depan atau daftar hal yang sudah mereka kerjakan. Kelompok daftar tugas tertidur rata-rata dalam sekitar 16 menit, dibandingkan sekitar 25 menit pada kelompok lain. Kalau kepalamu penuh menjelang tidur, lima menit dengan daftar untuk besok adalah versi termurah dari seluruh metode ini.
 

@@ -79,7 +79,7 @@ Yazmak kafanı boşaltır; ona bir plan vermek geri gelmesini engeller. Hiçbir 
 
 Aynı 2011 deneylerinde Masicampo ve Baumeister bazı katılımcıların bitmemiş işleri için somut bir plan yazmasına izin verdi: ne yapacaklarını, ne zaman ve nerede. Onlarda etki ortadan kalktı. İstenmeyen düşünceleri ve okumaları, bekleyen hiçbir işi olmayanlarınkiyle aynıydı, iş hâlâ yapılmamış olsa bile. Daha sonraki bir çalışmada, hiçbirine bağlanmadan olası seçeneklerin listesini yazmak aynı şekilde yardımcı olmadı.
 
-Yani liste ilk yarıdır. Gözden geçirirken her işe somut bir sonraki adım ve bir saat ver: “banka işini hallet” değil, “yarın saat dokuzda bankayı ara”. Liste tekrar tekrar aynı endişelerle doluyorsa daha uzun bir bakışı hak eder ve [düşünceleri toparlamak](/tr/blog/dusunceleri-toparlamak/) üzerine rehberimiz dolu bir kafayı işlere, kararlara ve duygulara nasıl ayıracağını anlatıyor.
+Yani liste ilk yarıdır. Gözden geçirirken her işe somut bir sonraki adım ve bir saat ver: “banka işini hallet” değil, “yarın saat dokuzda bankayı ara”. Liste tekrar tekrar aynı endişelerle doluyorsa daha uzun bir bakışı hak eder ve [düşünceleri toparlamak](/tr/blog/dusunceleri-toparlamak/) üzerine rehberimiz dolu bir kafayı işlere, kararlara ve duygulara nasıl ayıracağını anlatıyor. Zor olan sürdürmek değil de başlamaksa [neden ertelediğimizi](/tr/blog/neden-erteliyoruz/) oku.
 
 ## Bölündüğünde ne yapmalısın?
 

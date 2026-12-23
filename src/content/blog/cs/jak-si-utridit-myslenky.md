@@ -82,7 +82,7 @@ Dva detaily ze studie se hodí v praxi:
 - **Vypsat možné varianty nestačilo.** Zapsat si několik věcí, které by člověk mohl udělat, vtíravé myšlenky nesnížilo. Zavázat se k jednomu konkrétnímu plánu ano.
 - **Plán nespravil pocit.** Ti, kdo plánovali, se kvůli úkolu báli stejně jako předtím. Změnilo se to, že je úkol přestal vyrušovat.
 
-U každé položky z hromádky „udělat" si tedy zapište nejbližší fyzický krok, ne cíl. Ne „vyřešit to s autem", ale „v pondělí v devět zavolat do servisu". U hromádky „rozhodnout" je dalším krokem často otázka, kterou je třeba zodpovědět, nebo datum, do kdy se rozhodnete.
+U každé položky z hromádky „udělat" si tedy zapište nejbližší fyzický krok, ne cíl. Ne „vyřešit to s autem", ale „v pondělí v devět zavolat do servisu". U hromádky „rozhodnout" je dalším krokem často otázka, kterou je třeba zodpovědět, nebo datum, do kdy se rozhodnete. Když je krok jasný, a přesto ho odkládáte, podívejte se, [proč prokrastinujeme](/cs/blog/proc-prokrastinujeme/).
 
 Totéž funguje večer. Ve studii ze spánkové laboratoře z roku 2018 požádali Michael Scullin a kolegové 57 mladých dospělých, aby pět minut před spaním psali buď seznam úkolů na další dny, nebo seznam toho, co už udělali. Skupina se seznamem úkolů usnula v průměru asi za 16 minut, druhá skupina asi za 25. Pokud se vám hlava plní při usínání, pět minut se seznamem na zítřek je nejlevnější verze celé této metody.
 

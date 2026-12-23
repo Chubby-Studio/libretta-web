@@ -79,7 +79,7 @@ Aufschreiben macht den Kopf frei; ein Plan sorgt dafür, dass sie nicht wiederko
 
 In denselben Experimenten von 2011 ließen Masicampo und Baumeister einige Teilnehmende einen konkreten Plan für ihre unerledigte Aufgabe aufschreiben: was sie tun würden, wann und wo. Bei ihnen verschwand der Effekt. Ihre aufdringlichen Gedanken und ihr Lesen waren wie bei Menschen, die nichts offen hatten, obwohl die Aufgabe noch nicht erledigt war. In einer späteren Studie half es nicht auf dieselbe Weise, eine Liste möglicher Optionen aufzuschreiben, ohne sich für eine zu entscheiden.
 
-Die Liste ist also die erste Hälfte. Wenn du sie durchgehst, gib jeder Aufgabe einen konkreten nächsten Schritt und eine Uhrzeit: nicht „das mit der Bank klären“, sondern „morgen um neun die Bank anrufen“. Füllt sich die Liste immer wieder mit denselben Sorgen, lohnt sich ein längerer Blick, und unser Ratgeber [Gedanken ordnen, wenn der Kopf voll ist](/de/blog/gedanken-ordnen/) zeigt, wie du einen vollen Kopf in Aufgaben, Entscheidungen und Gefühle sortierst.
+Die Liste ist also die erste Hälfte. Wenn du sie durchgehst, gib jeder Aufgabe einen konkreten nächsten Schritt und eine Uhrzeit: nicht „das mit der Bank klären“, sondern „morgen um neun die Bank anrufen“. Füllt sich die Liste immer wieder mit denselben Sorgen, lohnt sich ein längerer Blick, und unser Ratgeber [Gedanken ordnen, wenn der Kopf voll ist](/de/blog/gedanken-ordnen/) zeigt, wie du einen vollen Kopf in Aufgaben, Entscheidungen und Gefühle sortierst. Und wenn dir nicht das Dranbleiben schwerfällt, sondern das Anfangen, lies, [warum wir prokrastinieren](/de/blog/warum-prokrastinieren-wir/).
 
 ## Was tun, wenn du unterbrochen wirst?
 

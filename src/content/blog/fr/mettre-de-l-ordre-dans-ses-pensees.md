@@ -82,7 +82,7 @@ Deux détails de l'article sont utiles en pratique :
 - **Lister des options ne suffisait pas.** Noter plusieurs choses que l'on pourrait faire n'a pas réduit les pensées intrusives. S'engager sur un plan précis, si.
 - **Le plan ne réglait pas le ressenti.** Les personnes qui avaient planifié restaient aussi anxieuses à propos de la tâche. Ce qui a changé, c'est que la tâche a cessé de les interrompre.
 
-Pour chaque élément de la pile « à faire », écrivez donc la toute prochaine action concrète, pas l'objectif. Pas « régler l'histoire de la voiture », mais « appeler le garage lundi à neuf heures ». Pour la pile « à décider », la prochaine étape est souvent une question à éclaircir ou une date à laquelle vous trancherez.
+Pour chaque élément de la pile « à faire », écrivez donc la toute prochaine action concrète, pas l'objectif. Pas « régler l'histoire de la voiture », mais « appeler le garage lundi à neuf heures ». Pour la pile « à décider », la prochaine étape est souvent une question à éclaircir ou une date à laquelle vous trancherez. Si l'étape est claire et que vous la repoussez quand même, voyez [pourquoi on procrastine](/fr/blog/pourquoi-procrastine-t-on/).
 
 Cela marche aussi le soir. Dans une étude en laboratoire du sommeil de 2018, Michael Scullin et ses collègues ont demandé à 57 jeunes adultes d'écrire pendant cinq minutes avant de se coucher, soit une liste de choses à faire pour les jours suivants, soit une liste de ce qu'ils avaient déjà fait. Le groupe de la liste à faire s'est endormi en 16 minutes environ en moyenne, contre 25 environ pour l'autre groupe. Si votre tête se remplit au coucher, cinq minutes avec la liste du lendemain sont la version la moins coûteuse de toute cette méthode.
 

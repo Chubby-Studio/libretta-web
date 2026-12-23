@@ -79,7 +79,7 @@ Scrisul îți eliberează mintea; planul o împiedică să revină. Niciun studi
 
 În aceleași experimente din 2011, Masicampo și Baumeister i-au lăsat pe unii participanți să scrie un plan concret pentru sarcina neterminată: ce vor face, când și unde. La ei efectul a dispărut. Gândurile intruzive și cititul lor au fost la fel ca ale celor care nu aveau nimic neterminat, deși sarcina tot nu era făcută. Într-un studiu ulterior, scrierea unei liste de opțiuni posibile fără a alege vreuna nu a ajutat la fel.
 
-Așadar lista e prima jumătate. Când treci prin ea, dă fiecărei sarcini un pas următor concret și o oră: nu „rezolv chestia cu banca”, ci „sun la bancă mâine la nouă”. Dacă lista se umple iar și iar cu aceleași griji, merită o privire mai lungă, iar ghidul nostru despre [cum să-ți ordonezi gândurile](/ro/blog/cum-sa-ti-ordonezi-gandurile/) arată cum împarți o minte plină în sarcini, decizii și sentimente.
+Așadar lista e prima jumătate. Când treci prin ea, dă fiecărei sarcini un pas următor concret și o oră: nu „rezolv chestia cu banca”, ci „sun la bancă mâine la nouă”. Dacă lista se umple iar și iar cu aceleași griji, merită o privire mai lungă, iar ghidul nostru despre [cum să-ți ordonezi gândurile](/ro/blog/cum-sa-ti-ordonezi-gandurile/) arată cum împarți o minte plină în sarcini, decizii și sentimente. Iar dacă greu nu e să continui, ci să începi, citește [de ce procrastinăm](/ro/blog/de-ce-procrastinam/).
 
 ## Ce faci când ești întrerupt?
 

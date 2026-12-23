@@ -79,7 +79,7 @@ Escriure-la et buida el cap; donar-li un pla és el que fa que no torni. Cap est
 
 En aquells mateixos experiments del 2011, Masicampo i Baumeister van deixar que alguns participants escrivissin un pla concret per a la tasca pendent: què farien, quan i on. En ells l'efecte va desaparèixer. Els pensaments intrusius i la lectura van quedar igual que els de qui no tenia res pendent, tot i que la tasca seguia sense fer. En un estudi posterior, escriure una llista d'opcions possibles sense comprometre's amb cap no va ajudar de la mateixa manera.
 
-Així doncs, la llista és la primera meitat. Quan la repassis, dona a cada tasca un pas següent concret i una hora: no «arreglar allò del banc», sinó «trucar al banc demà a les nou». Si la llista s'omple una vegada i una altra amb les mateixes preocupacions, mereix una mirada més llarga, i la nostra guia sobre [com ordenar els pensaments](/ca/blog/com-ordenar-els-pensaments/) explica com repartir un cap ple en tasques, decisions i sentiments.
+Així doncs, la llista és la primera meitat. Quan la repassis, dona a cada tasca un pas següent concret i una hora: no «arreglar allò del banc», sinó «trucar al banc demà a les nou». Si la llista s'omple una vegada i una altra amb les mateixes preocupacions, mereix una mirada més llarga, i la nostra guia sobre [com ordenar els pensaments](/ca/blog/com-ordenar-els-pensaments/) explica com repartir un cap ple en tasques, decisions i sentiments. I si el que et costa no és seguir, sinó començar, mira [per què procrastinem](/ca/blog/per-que-procrastinem/).
 
 ## Què fer quan t'interrompen?
 

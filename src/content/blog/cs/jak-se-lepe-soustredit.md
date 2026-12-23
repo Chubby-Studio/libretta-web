@@ -79,7 +79,7 @@ Zapsání uvolní hlavu; plán zajistí, že se myšlenka nevrátí. Samotný se
 
 Ve stejných experimentech z roku 2011 nechali Masicampo a Baumeister některé účastníky napsat konkrétní plán pro nedokončený úkol: co udělají, kdy a kde. U nich efekt zmizel. Jejich vtíravé myšlenky i čtení byly stejné jako u lidí, kteří nic rozdělaného neměli, přestože úkol pořád nebyl hotový. V pozdější studii nepomohlo stejně sepsat seznam možných variant bez rozhodnutí pro jednu z nich.
 
-Seznam je tedy první polovina. Když ho procházíte, dejte každému úkolu konkrétní další krok a čas: ne „vyřešit tu věc s bankou“, ale „zítra v devět zavolat do banky“. Pokud se seznam pořád plní stejnými starostmi, stojí to za delší pohled, a náš návod [jak si utřídit myšlenky](/cs/blog/jak-si-utridit-myslenky/) ukazuje, jak rozdělit plnou hlavu na úkoly, rozhodnutí a pocity.
+Seznam je tedy první polovina. Když ho procházíte, dejte každému úkolu konkrétní další krok a čas: ne „vyřešit tu věc s bankou“, ale „zítra v devět zavolat do banky“. Pokud se seznam pořád plní stejnými starostmi, stojí to za delší pohled, a náš návod [jak si utřídit myšlenky](/cs/blog/jak-si-utridit-myslenky/) ukazuje, jak rozdělit plnou hlavu na úkoly, rozhodnutí a pocity. A pokud je pro vás těžké spíš začít než vydržet, přečtěte si, [proč prokrastinujeme](/cs/blog/proc-prokrastinujeme/).
 
 ## Co dělat, když vás někdo vyruší?
 

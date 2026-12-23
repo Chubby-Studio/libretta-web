@@ -82,7 +82,7 @@ Dva detalja iz rada korisna su u praksi:
 - **Nabrajanje mogućih opcija nije bilo dovoljno.** Zapisivanje nekoliko stvari koje biste mogli učiniti nije smanjilo nametljive misli. Obvezivanje na jedan konkretan plan jest.
 - **Plan nije popravio osjećaj.** Oni koji su planirali bili su jednako zabrinuti zbog zadatka kao prije. Promijenilo se to što ih zadatak više nije prekidao.
 
-Zato za svaku stavku iz hrpe „napraviti" zapišite sljedeći fizički korak, ne cilj. Ne „srediti ono s autom", nego „u ponedjeljak u devet nazvati servis". Za hrpu „odlučiti" sljedeći korak često je pitanje na koje treba odgovoriti ili datum do kojeg ćete odlučiti.
+Zato za svaku stavku iz hrpe „napraviti" zapišite sljedeći fizički korak, ne cilj. Ne „srediti ono s autom", nego „u ponedjeljak u devet nazvati servis". Za hrpu „odlučiti" sljedeći korak često je pitanje na koje treba odgovoriti ili datum do kojeg ćete odlučiti. Ako je korak jasan, a svejedno ga odgađate, pročitajte [zašto odgađamo obveze](/hr/blog/zasto-odgadamo-obveze/).
 
 Isto funkcionira i navečer. U istraživanju u laboratoriju za spavanje iz 2018. Michael Scullin i suradnici zamolili su 57 mladih odraslih da pet minuta prije spavanja pišu ili popis zadataka za sljedeće dane ili popis onoga što su već napravili. Skupina s popisom zadataka u prosjeku je zaspala za oko 16 minuta, a druga skupina za oko 25. Ako vam se glava napuni pred spavanje, pet minuta s popisom za sutra najjeftinija je verzija cijele ove metode.
 

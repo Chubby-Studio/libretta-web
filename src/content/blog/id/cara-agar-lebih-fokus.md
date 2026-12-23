@@ -79,7 +79,7 @@ Menuliskannya membebaskan kepala; memberinya rencana yang mencegahnya kembali. B
 
 Dalam eksperimen 2011 yang sama, Masicampo dan Baumeister membiarkan sebagian peserta menulis rencana spesifik untuk tugas yang belum selesai: apa yang akan dilakukan, kapan, dan di mana. Pada mereka, efeknya hilang. Pikiran yang mengganggu dan kemampuan membaca mereka sama dengan orang yang tidak punya tugas tertunda, meski tugasnya masih belum dikerjakan. Dalam studi berikutnya, menulis daftar pilihan yang mungkin tanpa memutuskan salah satunya tidak membantu dengan cara yang sama.
 
-Jadi daftar adalah separuh pertama. Saat meninjaunya, beri setiap tugas langkah berikutnya yang konkret dan jamnya: bukan "urus soal bank", tetapi "telepon bank besok pukul sembilan". Jika daftar terus terisi kekhawatiran yang sama, itu layak dilihat lebih lama, dan panduan kami tentang [cara menata pikiran](/id/blog/cara-menata-pikiran/) menjelaskan cara memilah kepala yang penuh menjadi tugas, keputusan, dan perasaan.
+Jadi daftar adalah separuh pertama. Saat meninjaunya, beri setiap tugas langkah berikutnya yang konkret dan jamnya: bukan "urus soal bank", tetapi "telepon bank besok pukul sembilan". Jika daftar terus terisi kekhawatiran yang sama, itu layak dilihat lebih lama, dan panduan kami tentang [cara menata pikiran](/id/blog/cara-menata-pikiran/) menjelaskan cara memilah kepala yang penuh menjadi tugas, keputusan, dan perasaan. Dan kalau yang sulit itu memulai, bukan bertahan, baca [kenapa kita menunda-nunda](/id/blog/kenapa-kita-menunda-nunda/).
 
 ## Apa yang harus dilakukan saat disela?
 

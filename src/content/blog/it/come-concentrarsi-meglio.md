@@ -79,7 +79,7 @@ Scriverla libera la testa; darle un piano è ciò che le impedisce di tornare. N
 
 In quegli stessi esperimenti del 2011, Masicampo e Baumeister hanno fatto scrivere ad alcuni partecipanti un piano preciso per il loro compito in sospeso: cosa avrebbero fatto, quando e dove. In loro l'effetto spariva. I loro pensieri intrusivi e la loro lettura erano uguali a quelli di chi non aveva nulla in sospeso, anche se il compito restava da fare. In uno studio successivo, scrivere una lista di opzioni possibili senza impegnarsi su nessuna non aiutava allo stesso modo.
 
-La lista, quindi, è la prima metà. Quando la ripassi, dai a ogni compito un passo successivo concreto e un orario: non «sistemare la cosa della banca», ma «chiamare la banca domani alle nove». Se la lista si riempie sempre delle stesse preoccupazioni, vale la pena guardarci più a lungo, e la nostra guida su [come mettere ordine nei pensieri](/it/blog/come-mettere-ordine-nei-pensieri/) spiega come dividere una testa piena in compiti, decisioni e sentimenti.
+La lista, quindi, è la prima metà. Quando la ripassi, dai a ogni compito un passo successivo concreto e un orario: non «sistemare la cosa della banca», ma «chiamare la banca domani alle nove». Se la lista si riempie sempre delle stesse preoccupazioni, vale la pena guardarci più a lungo, e la nostra guida su [come mettere ordine nei pensieri](/it/blog/come-mettere-ordine-nei-pensieri/) spiega come dividere una testa piena in compiti, decisioni e sentimenti. E se la parte difficile non è continuare ma cominciare, leggi [perché procrastiniamo](/it/blog/perche-procrastiniamo/).
 
 ## Cosa fare quando ti interrompono?
 

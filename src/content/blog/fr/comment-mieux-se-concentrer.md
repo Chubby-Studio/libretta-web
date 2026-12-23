@@ -79,7 +79,7 @@ L'écrire libère la tête ; lui donner un plan l'empêche de revenir. Aucune é
 
 Dans ces mêmes expériences de 2011, Masicampo et Baumeister ont laissé certains participants écrire un plan précis pour leur tâche inachevée : ce qu'ils feraient, quand et où. Chez eux, l'effet disparaissait. Leurs pensées intrusives et leur lecture étaient les mêmes que celles des personnes qui n'avaient rien en suspens, alors que la tâche n'était toujours pas faite. Dans une étude ultérieure, écrire une liste d'options possibles sans s'engager sur aucune n'aidait pas de la même façon.
 
-La liste n'est donc que la première moitié. En la parcourant, donnez à chaque tâche une prochaine étape concrète et une heure : pas « régler le truc de la banque », mais « appeler la banque demain à neuf heures ». Si la liste se remplit encore et encore des mêmes soucis, cela mérite qu'on s'y arrête plus longuement, et notre guide pour [mettre de l'ordre dans ses pensées](/fr/blog/mettre-de-l-ordre-dans-ses-pensees/) explique comment répartir une tête pleine entre tâches, décisions et ressentis.
+La liste n'est donc que la première moitié. En la parcourant, donnez à chaque tâche une prochaine étape concrète et une heure : pas « régler le truc de la banque », mais « appeler la banque demain à neuf heures ». Si la liste se remplit encore et encore des mêmes soucis, cela mérite qu'on s'y arrête plus longuement, et notre guide pour [mettre de l'ordre dans ses pensées](/fr/blog/mettre-de-l-ordre-dans-ses-pensees/) explique comment répartir une tête pleine entre tâches, décisions et ressentis. Et si le plus dur n'est pas de continuer mais de commencer, lisez [pourquoi on procrastine](/fr/blog/pourquoi-procrastine-t-on/).
 
 ## Que faire quand on est interrompu ?
 

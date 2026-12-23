@@ -79,7 +79,7 @@ At skrive den ned frigør hovedet; at give den en plan er det, der forhindrer de
 
 I de samme forsøg fra 2011 lod Masicampo og Baumeister nogle deltagere skrive en konkret plan for deres ufærdige opgave: hvad de ville gøre, hvornår og hvor. Hos dem forsvandt effekten. Deres påtrængende tanker og deres læsning var de samme som hos folk, der ikke havde noget udestående, selv om opgaven stadig ikke var lavet. I et senere studie hjalp det ikke på samme måde at skrive en liste med mulige løsninger uden at lægge sig fast på én.
 
-Listen er altså første halvdel. Når du går den igennem, så giv hver opgave et konkret næste skridt og et tidspunkt: ikke "ordne det med banken", men "ringe til banken i morgen kl. ni". Hvis listen igen og igen fyldes med de samme bekymringer, er det værd at se nærmere på, og vores guide til [at få styr på dine tanker](/da/blog/sadan-far-du-styr-pa-dine-tanker/) viser, hvordan du deler et fuldt hoved op i opgaver, beslutninger og følelser.
+Listen er altså første halvdel. Når du går den igennem, så giv hver opgave et konkret næste skridt og et tidspunkt: ikke "ordne det med banken", men "ringe til banken i morgen kl. ni". Hvis listen igen og igen fyldes med de samme bekymringer, er det værd at se nærmere på, og vores guide til [at få styr på dine tanker](/da/blog/sadan-far-du-styr-pa-dine-tanker/) viser, hvordan du deler et fuldt hoved op i opgaver, beslutninger og følelser. Og hvis det svære er at komme i gang og ikke at holde fast, så læs [hvorfor vi udsætter ting](/da/blog/hvorfor-udsaetter-vi-ting/).
 
 ## Hvad gør du, når du bliver afbrudt?
 

@@ -82,7 +82,7 @@ Makaleden iki ayrıntı pratikte işe yarar:
 - **Olası seçenekleri sıralamak yetmedi.** Yapılabilecek birkaç şeyi yazmak istenmeyen düşünceleri azaltmadı. Tek bir somut plana bağlanmak azalttı.
 - **Plan duyguyu düzeltmedi.** Plan yapanlar iş konusunda eskisi kadar kaygılıydı. Değişen, işin onları bölmeyi bırakmasıydı.
 
-Bu yüzden "yapılacaklar" yığınındaki her madde için hedefi değil, bir sonraki somut adımı yaz. "Araba işini halletmek" değil, "pazartesi saat dokuzda servisi aramak". "Karar verilecekler" yığını için sonraki adım çoğu zaman cevaplanacak bir soru ya da karar vereceğin bir tarihtir.
+Bu yüzden "yapılacaklar" yığınındaki her madde için hedefi değil, bir sonraki somut adımı yaz. "Araba işini halletmek" değil, "pazartesi saat dokuzda servisi aramak". "Karar verilecekler" yığını için sonraki adım çoğu zaman cevaplanacak bir soru ya da karar vereceğin bir tarihtir. Adım belli olduğu halde hâlâ erteliyorsan [neden ertelediğimizi](/tr/blog/neden-erteliyoruz/) oku.
 
 Aynı şey gece de işe yarar. 2018'deki bir uyku laboratuvarı çalışmasında Michael Scullin ve meslektaşları 57 genç yetişkinden yatmadan önce beş dakika boyunca ya önümüzdeki günler için bir yapılacaklar listesi ya da zaten yaptıklarının listesini yazmalarını istedi. Yapılacaklar grubu ortalama yaklaşık 16 dakikada uykuya daldı, diğer grup ise yaklaşık 25 dakikada. Yatma saatinde kafan doluyorsa, yarının listesiyle geçen beş dakika bu yöntemin en ucuz hâlidir.
 

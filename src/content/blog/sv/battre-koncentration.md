@@ -79,7 +79,7 @@ Att skriva ner den frigör huvudet; att ge den en plan är det som hindrar den f
 
 I samma experiment från 2011 lät Masicampo och Baumeister några deltagare skriva en konkret plan för sin ogjorda uppgift: vad de skulle göra, när och var. Hos dem försvann effekten. Deras påträngande tankar och deras läsning blev desamma som hos dem som inte hade något ogjort, trots att uppgiften fortfarande inte var gjord. I en senare studie hjälpte det inte på samma sätt att skriva en lista med möjliga alternativ utan att bestämma sig för något.
 
-Listan är alltså första halvan. När du går igenom den, ge varje uppgift ett konkret nästa steg och en tid: inte "fixa det där med banken" utan "ringa banken i morgon klockan nio". Om listan gång på gång fylls av samma oro är det värt en längre titt, och vår guide om att [sortera tankarna](/sv/blog/sortera-tankarna/) visar hur du delar upp ett fullt huvud i uppgifter, beslut och känslor.
+Listan är alltså första halvan. När du går igenom den, ge varje uppgift ett konkret nästa steg och en tid: inte "fixa det där med banken" utan "ringa banken i morgon klockan nio". Om listan gång på gång fylls av samma oro är det värt en längre titt, och vår guide om att [sortera tankarna](/sv/blog/sortera-tankarna/) visar hur du delar upp ett fullt huvud i uppgifter, beslut och känslor. Och om det svåra är att börja, inte att hålla i, läs [varför vi skjuter upp saker](/sv/blog/varfor-skjuter-vi-upp-saker/).
 
 ## Vad gör du när du blir avbruten?
 

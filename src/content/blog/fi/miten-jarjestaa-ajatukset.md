@@ -82,7 +82,7 @@ Kaksi artikkelin yksityiskohtaa on käytännössä hyödyllisiä:
 - **Vaihtoehtojen luetteleminen ei riittänyt.** Useiden mahdollisten tekojen kirjaaminen ei vähentänyt tunkeilevia ajatuksia. Sitoutuminen yhteen konkreettiseen suunnitelmaan vähensi.
 - **Suunnitelma ei korjannut tunnetta.** Suunnitelman tehneet olivat tehtävästä yhtä huolissaan kuin ennenkin. Muutos oli se, että tehtävä lakkasi keskeyttämästä.
 
-Kirjoita siis jokaiselle "tehtävät"-kasan kohdalle seuraava fyysinen askel, ei tavoitetta. Ei "hoida auto-asia", vaan "soita korjaamolle maanantaina kello yhdeksän". "Päätettävät"-kasassa seuraava askel on usein kysymys, johon pitää vastata, tai päivä, johon mennessä päätät.
+Kirjoita siis jokaiselle "tehtävät"-kasan kohdalle seuraava fyysinen askel, ei tavoitetta. Ei "hoida auto-asia", vaan "soita korjaamolle maanantaina kello yhdeksän". "Päätettävät"-kasassa seuraava askel on usein kysymys, johon pitää vastata, tai päivä, johon mennessä päätät. Jos askel on selvä ja lykkäät sitä silti, lue, [miksi vitkuttelemme](/fi/blog/miksi-vitkuttelemme/).
 
 Sama toimii illalla. Vuonna 2018 tehdyssä unilaboratoriotutkimuksessa Michael Scullin kollegoineen pyysi 57:ää nuorta aikuista kirjoittamaan viisi minuuttia ennen nukkumaanmenoa joko tehtävälistan seuraaville päiville tai listan jo tehdyistä asioista. Tehtävälistaryhmä nukahti keskimäärin noin 16 minuutissa, toinen ryhmä noin 25 minuutissa. Jos pääsi täyttyy nukkumaan mennessä, viisi minuuttia huomisen listan parissa on tämän koko menetelmän halvin versio.
 

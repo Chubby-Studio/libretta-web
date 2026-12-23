@@ -79,7 +79,7 @@ Det er det enkleste verktøyet for alle tre problemene: ett sted utenfor hodet d
 
 I de samme forsøkene fra 2011 lot Masicampo og Baumeister noen deltakere skrive en konkret plan for den uferdige oppgaven: hva de skulle gjøre, når og hvor. Hos dem forsvant effekten. De påtrengende tankene og lesingen deres ble de samme som hos folk som ikke hadde noe uferdig, selv om oppgaven fortsatt ikke var gjort. I en senere studie hjalp det ikke på samme måte å skrive en liste med mulige alternativer uten å bestemme seg for ett.
 
-Listen er altså første halvdel. Når du går gjennom den, gi hver oppgave et konkret neste steg og et tidspunkt: ikke "ordne det med banken", men "ringe banken i morgen klokken ni". Fylles listen igjen og igjen med de samme bekymringene, er det verdt en lengre titt, og guiden vår om å [rydde i tankene](/no/blog/rydde-i-tankene/) viser hvordan du deler et fullt hode opp i oppgaver, beslutninger og følelser.
+Listen er altså første halvdel. Når du går gjennom den, gi hver oppgave et konkret neste steg og et tidspunkt: ikke "ordne det med banken", men "ringe banken i morgen klokken ni". Fylles listen igjen og igjen med de samme bekymringene, er det verdt en lengre titt, og guiden vår om å [rydde i tankene](/no/blog/rydde-i-tankene/) viser hvordan du deler et fullt hode opp i oppgaver, beslutninger og følelser. Og hvis det vanskelige er å begynne, ikke å fortsette, kan du lese [hvorfor vi prokrastinerer](/no/blog/hvorfor-prokrastinerer-vi/).
 
 ## Hva gjør du når du blir avbrutt?
 

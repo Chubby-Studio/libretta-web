@@ -79,7 +79,7 @@ Il-kitba tħeffef moħħok; il-pjan iżommha milli terġa' lura. L-ebda studju m
 
 Fl-istess esperimenti tal-2011, Masicampo u Baumeister ħallew lil xi parteċipanti jiktbu pjan speċifiku għax-xogħol mhux mitmum tagħhom: x'se jagħmlu, meta u fejn. Fihom l-effett għeb. Il-ħsibijiet li jindaħlu u l-qari tagħhom kienu l-istess bħal ta' nies li ma kellhom xejn pendenti, għalkemm ix-xogħol kien għadu ma sarx. Fi studju aktar tard, li tikteb lista ta' għażliet possibbli mingħajr ma tintrabat ma' waħda minnhom ma għenx bl-istess mod.
 
-Allura l-lista hija l-ewwel nofs. Meta tgħaddiha, agħti lil kull xogħol pass konkret li jmiss u ħin: mhux "insolvi l-ħaġa tal-bank", imma "ċempel lill-bank għada fid-disgħa". Jekk il-lista tibqa' timtela bl-istess inkwiet, ta' min tagħtiha ħarsa itwal, u l-gwida tagħna dwar [kif torganizza l-ħsibijiet tiegħek](/mt/blog/kif-torganizza-l-hsibijiet-tieghek/) turi kif taqsam moħħ mimli f'xogħlijiet, deċiżjonijiet u sentimenti.
+Allura l-lista hija l-ewwel nofs. Meta tgħaddiha, agħti lil kull xogħol pass konkret li jmiss u ħin: mhux "insolvi l-ħaġa tal-bank", imma "ċempel lill-bank għada fid-disgħa". Jekk il-lista tibqa' timtela bl-istess inkwiet, ta' min tagħtiha ħarsa itwal, u l-gwida tagħna dwar [kif torganizza l-ħsibijiet tiegħek](/mt/blog/kif-torganizza-l-hsibijiet-tieghek/) turi kif taqsam moħħ mimli f'xogħlijiet, deċiżjonijiet u sentimenti. U jekk id-diffiċli mhux li tkompli imma li tibda, aqra [għaliex nipposponu](/mt/blog/ghaliex-nipposponu/).
 
 ## X'tagħmel meta jinterrompuk?
 
