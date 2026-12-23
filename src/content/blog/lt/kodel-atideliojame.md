@@ -59,7 +59,7 @@ Reikšmės turėjo ir mažesnis stropumas bei organizuotumas. O ryšys su neurot
 
 2013 m. Fuschia Sirois ir Timothy Pychylas pasiūlė, kaip tai suprasti: atidėlioti reiškia **teikti pirmenybę tam, kad dabar jaustumeisi geriau**, o sąskaitą apmoka rytojaus tu. Vengi ne tiek užduoties, kiek to, ką ji verčia jausti.
 
-Taip pažiūrėjus klausimas pasikeičia. Užuot klausęs „kaip save priversti?“, pabandyk „ką tai verčia mane jausti ir kaip padaryti pradžią pakeliamesnę?“.
+Taip pažiūrėjus klausimas pasikeičia. Vietoj „kaip save priversti?“, pabandyk „ką tai verčia mane jausti ir kaip padaryti pradžią pakeliamesnę?“.
 
 ## Kaip nustoti atidėlioti? Penki dalykai, kurie padeda pradėti
 
