@@ -82,7 +82,7 @@ Dua butiran daripada kertas kajian itu berguna dalam amalan:
 - **Menyenaraikan pilihan yang mungkin tidak memadai.** Menulis beberapa perkara yang boleh dibuat tidak mengurangkan fikiran yang mengganggu. Komited kepada satu pelan khusus, ya.
 - **Pelan tidak membetulkan perasaan.** Mereka yang membuat pelan masih sama risau tentang tugasan itu. Yang berubah ialah tugasan itu berhenti mengganggu mereka.
 
-Jadi, bagi setiap butiran dalam longgokan "dibuat", tulis langkah fizikal yang paling hampir, bukan matlamatnya. Bukan "selesaikan hal kereta", tetapi "telefon bengkel pada hari Isnin pukul sembilan". Bagi longgokan "diputuskan", langkah seterusnya selalunya soalan yang perlu dijawab atau tarikh untuk anda membuat keputusan.
+Jadi, bagi setiap butiran dalam longgokan "dibuat", tulis langkah fizikal yang paling hampir, bukan matlamatnya. Bukan "selesaikan hal kereta", tetapi "telefon bengkel pada hari Isnin pukul sembilan". Bagi longgokan "diputuskan", langkah seterusnya selalunya soalan yang perlu dijawab atau tarikh untuk anda membuat keputusan. Jika langkahnya sudah jelas tetapi anda masih menangguhkannya, baca [kenapa kita suka bertangguh](/ms/blog/kenapa-kita-suka-bertangguh/).
 
 Perkara yang sama berkesan pada waktu malam. Dalam kajian makmal tidur pada 2018, Michael Scullin dan rakan-rakannya meminta 57 orang dewasa muda menulis selama lima minit sebelum tidur, sama ada senarai tugasan untuk beberapa hari akan datang atau senarai perkara yang sudah mereka buat. Kumpulan senarai tugasan tertidur dalam purata kira-kira 16 minit, berbanding kira-kira 25 minit bagi kumpulan lain. Jika kepala anda penuh menjelang tidur, lima minit dengan senarai untuk esok ialah versi paling murah bagi seluruh kaedah ini.
 

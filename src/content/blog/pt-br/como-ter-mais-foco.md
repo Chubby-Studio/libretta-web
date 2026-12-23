@@ -79,7 +79,7 @@ Anotar libera a cabeça; dar um plano é o que impede que volte. Nenhum estudo t
 
 Nesses mesmos experimentos de 2011, Masicampo e Baumeister deixaram alguns participantes escreverem um plano específico para a tarefa pendente: o que fariam, quando e onde. Neles o efeito sumiu. Os pensamentos intrusivos e a leitura ficaram iguais aos de quem não tinha nada pendente, mesmo com a tarefa ainda por fazer. Num estudo posterior, escrever uma lista de opções possíveis sem se comprometer com nenhuma não ajudou da mesma forma.
 
-Então a lista é a primeira metade. Quando for revisá-la, dê a cada tarefa um próximo passo concreto e um horário: não "resolver a coisa do banco", mas "ligar para o banco amanhã às nove". Se a lista se enche sempre das mesmas preocupações, vale um olhar mais longo, e nosso guia sobre [como organizar os pensamentos](/pt-br/blog/como-organizar-os-pensamentos/) mostra como separar uma cabeça cheia em tarefas, decisões e sentimentos.
+Então a lista é a primeira metade. Quando for revisá-la, dê a cada tarefa um próximo passo concreto e um horário: não "resolver a coisa do banco", mas "ligar para o banco amanhã às nove". Se a lista se enche sempre das mesmas preocupações, vale um olhar mais longo, e nosso guia sobre [como organizar os pensamentos](/pt-br/blog/como-organizar-os-pensamentos/) mostra como separar uma cabeça cheia em tarefas, decisões e sentimentos. E se o difícil não é continuar, mas começar, veja [por que procrastinamos](/pt-br/blog/por-que-procrastinamos/).
 
 ## O que fazer quando você é interrompido?
 

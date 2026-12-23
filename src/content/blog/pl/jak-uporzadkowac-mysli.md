@@ -82,7 +82,7 @@ Dwa szczegóły z artykułu przydają się w praktyce:
 - **Wypisanie możliwych opcji nie wystarczało.** Zapisanie kilku rzeczy, które można by zrobić, nie zmniejszało natrętnych myśli. Zobowiązanie się do jednego konkretnego planu tak.
 - **Plan nie naprawiał samopoczucia.** Osoby, które zaplanowały, nadal tak samo martwiły się zadaniem. Zmieniło się to, że zadanie przestało im przerywać.
 
-Dlatego przy każdym punkcie ze stosu „do zrobienia" zapisz najbliższy fizyczny krok, a nie cel. Nie „ogarnąć sprawę z samochodem", tylko „w poniedziałek o dziewiątej zadzwonić do warsztatu". Przy stosie „do decyzji" następnym krokiem jest często pytanie, na które trzeba odpowiedzieć, albo data, do której zdecydujesz.
+Dlatego przy każdym punkcie ze stosu „do zrobienia" zapisz najbliższy fizyczny krok, a nie cel. Nie „ogarnąć sprawę z samochodem", tylko „w poniedziałek o dziewiątej zadzwonić do warsztatu". Przy stosie „do decyzji" następnym krokiem jest często pytanie, na które trzeba odpowiedzieć, albo data, do której zdecydujesz. Jeśli krok jest jasny, a i tak go odkładasz, przeczytaj, [dlaczego prokrastynujemy](/pl/blog/dlaczego-prokrastynujemy/).
 
 To samo działa wieczorem. W badaniu w laboratorium snu z 2018 roku Michael Scullin i współpracownicy poprosili 57 młodych dorosłych, żeby przez pięć minut przed snem pisali albo listę zadań na kolejne dni, albo listę tego, co już zrobili. Grupa z listą zadań zasypiała średnio po około 16 minutach, druga grupa po około 25. Jeśli głowa zapełnia ci się przed snem, pięć minut z listą na jutro to najtańsza wersja całej tej metody.
 

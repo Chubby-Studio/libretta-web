@@ -78,7 +78,7 @@ Writing it down frees your head; giving it a plan is what stops it coming back. 
 
 In the same 2011 experiments, Masicampo and Baumeister let some participants write a specific plan for their unfinished task: what they would do, when and where. Those people no longer showed the effect. Their intrusive thoughts and their reading were the same as those of people with nothing pending, even though the task was still undone. In a later study, writing a list of possible options without committing to one did not help in the same way.
 
-So the list is the first half. When you go through it, give each task a concrete next step and a time: not "sort out the bank" but "call the bank tomorrow at nine". If the list keeps filling with the same worries, that is worth a longer look, and our guide on [how to organize your thoughts](/blog/how-to-organize-your-thoughts/) walks through sorting a full head into tasks, decisions and feelings.
+So the list is the first half. When you go through it, give each task a concrete next step and a time: not "sort out the bank" but "call the bank tomorrow at nine". If the list keeps filling with the same worries, that is worth a longer look, and our guide on [how to organize your thoughts](/blog/how-to-organize-your-thoughts/) walks through sorting a full head into tasks, decisions and feelings. And if the hard part is starting rather than staying on it, read [why we procrastinate](/blog/why-we-procrastinate/).
 
 ## What should you do when you get interrupted?
 

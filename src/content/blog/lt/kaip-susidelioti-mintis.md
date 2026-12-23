@@ -82,7 +82,7 @@ Dvi straipsnio detalės naudingos praktikoje:
 - **Išvardyti galimų variantų nepakako.** Užrašius kelis dalykus, kuriuos būtų galima padaryti, įkyrių minčių nesumažėjo. Įsipareigojus vienam konkrečiam planui, sumažėjo.
 - **Planas nepataisė jausmo.** Tie, kurie planavo, dėl užduoties nerimavo taip pat kaip anksčiau. Pasikeitė tai, kad užduotis nustojo trukdyti.
 
-Taigi kiekvienam krūvos „daryti" punktui užrašyk kitą fizinį žingsnį, o ne tikslą. Ne „sutvarkyti reikalą su mašina", o „pirmadienį devintą paskambinti į servisą". Krūvoje „nuspręsti" kitas žingsnis dažnai yra klausimas, į kurį reikia atsakyti, arba data, iki kurios nuspręsi.
+Taigi kiekvienam krūvos „daryti" punktui užrašyk kitą fizinį žingsnį, o ne tikslą. Ne „sutvarkyti reikalą su mašina", o „pirmadienį devintą paskambinti į servisą". Krūvoje „nuspręsti" kitas žingsnis dažnai yra klausimas, į kurį reikia atsakyti, arba data, iki kurios nuspręsi. Jei žingsnis aiškus, o tu vis tiek jį atidedi, paskaityk, [kodėl atidėliojame](/lt/blog/kodel-atideliojame/).
 
 Tas pats veikia ir vakare. 2018 m. miego laboratorijos tyrime Michaelas Scullinas su kolegomis paprašė 57 jaunų suaugusiųjų prieš miegą penkias minutes rašyti arba ateinančių dienų darbų sąrašą, arba sąrašą to, ką jau padarė. Darbų sąrašo grupė užmigo vidutiniškai per maždaug 16 minučių, kita grupė per maždaug 25. Jei tavo galva prisipildo einant miegoti, penkios minutės su rytojaus sąrašu yra pigiausia viso šio metodo versija.
 

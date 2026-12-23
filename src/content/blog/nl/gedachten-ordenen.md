@@ -82,7 +82,7 @@ Twee details uit het artikel zijn praktisch bruikbaar:
 - **Mogelijke opties opsommen was niet genoeg.** Een paar dingen opschrijven die je zou kunnen doen, verminderde de opdringerige gedachten niet. Je vastleggen op één concreet plan wel.
 - **Het plan loste het gevoel niet op.** Wie een plan maakte, was nog even ongerust over de taak. Wat veranderde, was dat de taak niet meer stoorde.
 
-Schrijf dus bij elk punt op de stapel "doen" de allereerste fysieke stap op, niet het doel. Niet "dat gedoe met de auto regelen", maar "maandag om negen uur de garage bellen". Bij de stapel "beslissen" is de volgende stap vaak een vraag die je moet beantwoorden of een datum waarop je beslist.
+Schrijf dus bij elk punt op de stapel "doen" de allereerste fysieke stap op, niet het doel. Niet "dat gedoe met de auto regelen", maar "maandag om negen uur de garage bellen". Bij de stapel "beslissen" is de volgende stap vaak een vraag die je moet beantwoorden of een datum waarop je beslist. Is de stap duidelijk en stel je hem toch uit, lees dan [waarom we dingen uitstellen](/nl/blog/waarom-stellen-we-dingen-uit/).
 
 Hetzelfde werkt 's avonds. In een slaaplaboratoriumstudie uit 2018 vroegen Michael Scullin en collega's 57 jongvolwassenen om vlak voor het slapengaan vijf minuten te schrijven: ofwel een takenlijst voor de komende dagen, ofwel een lijst van wat ze al gedaan hadden. De takenlijstgroep viel gemiddeld na zo'n 16 minuten in slaap, tegen zo'n 25 minuten voor de andere groep. Als je hoofd volloopt bij het slapengaan, zijn vijf minuten met de lijst voor morgen de goedkoopste versie van deze hele methode.
 

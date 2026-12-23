@@ -82,7 +82,7 @@ A tanulmány két részlete hasznos a gyakorlatban:
 - **A lehetséges opciók felsorolása nem volt elég.** Ha valaki több lehetséges teendőt írt le, a tolakodó gondolatok nem csökkentek. Ha egy konkrét terv mellett kötelezte el magát, igen.
 - **A terv nem javított az érzésen.** Akik terveztek, ugyanúgy aggódtak a feladat miatt, mint korábban. Az változott, hogy a feladat többé nem zavarta meg őket.
 
-Így a „teendő" kupac minden tételéhez írd le a következő fizikai lépést, ne a célt. Ne azt, hogy „elintézni az autós ügyet", hanem hogy „hétfőn kilenckor felhívni a szervizt". Az „eldöntendő" kupacnál a következő lépés gyakran egy megválaszolandó kérdés vagy egy dátum, ameddig döntesz.
+Így a „teendő" kupac minden tételéhez írd le a következő fizikai lépést, ne a célt. Ne azt, hogy „elintézni az autós ügyet", hanem hogy „hétfőn kilenckor felhívni a szervizt". Az „eldöntendő" kupacnál a következő lépés gyakran egy megválaszolandó kérdés vagy egy dátum, ameddig döntesz. Ha a lépés világos, és mégis halogatod, olvasd el, [miért halogatunk](/hu/blog/miert-halogatunk/).
 
 Ugyanez működik este is. Egy 2018-as alváslaboratóriumi vizsgálatban Michael Scullin és munkatársai 57 fiatal felnőttet kértek meg, hogy lefekvés előtt öt percig írjanak, vagy teendőlistát a következő napokra, vagy listát arról, amit már elvégeztek. A teendőlistás csoport átlagosan nagyjából 16 perc alatt aludt el, a másik csoport nagyjából 25 perc alatt. Ha lefekvéskor megtelik a fejed, öt perc a holnapi listával ennek az egész módszernek a legolcsóbb változata.
 

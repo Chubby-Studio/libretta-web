@@ -82,7 +82,7 @@ Dos detalles del artículo son útiles en la práctica:
 - **Hacer una lista de opciones no bastaba.** Apuntar varias cosas que podrías hacer no redujo los pensamientos intrusivos. Comprometerse con un plan concreto, sí.
 - **El plan no arreglaba la sensación.** Quienes planificaron seguían igual de inquietos por la tarea. Lo que cambió fue que la tarea dejó de interrumpirles.
 
-Así que, para cada elemento del montón de "hacer", escribe el siguiente paso físico, no el objetivo. No "arreglar lo del coche", sino "llamar al taller el lunes a las nueve". Para el montón de "decidir", el siguiente paso suele ser una pregunta que responder o una fecha en la que decidirás.
+Así que, para cada elemento del montón de "hacer", escribe el siguiente paso físico, no el objetivo. No "arreglar lo del coche", sino "llamar al taller el lunes a las nueve". Para el montón de "decidir", el siguiente paso suele ser una pregunta que responder o una fecha en la que decidirás. Si el paso está claro y aun así lo aplazas, te contamos [por qué procrastinamos](/es/blog/por-que-procrastinamos/).
 
 Lo mismo funciona por la noche. En un estudio de laboratorio del sueño de 2018, Michael Scullin y sus colegas pidieron a 57 jóvenes que escribieran cinco minutos antes de acostarse, o bien una lista de tareas para los próximos días, o bien una lista de lo que ya habían hecho. El grupo de la lista de tareas se durmió en unos 16 minutos de media, frente a unos 25 del otro grupo. Si se te llena la cabeza a la hora de dormir, cinco minutos con la lista de mañana son la versión más barata de todo este método.
 

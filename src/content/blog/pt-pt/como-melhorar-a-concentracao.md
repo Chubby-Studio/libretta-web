@@ -79,7 +79,7 @@ Escrevê-la liberta a cabeça; dar-lhe um plano é o que impede que volte. Nenhu
 
 Nessas mesmas experiências de 2011, Masicampo e Baumeister deixaram alguns participantes escrever um plano concreto para a tarefa pendente: o que fariam, quando e onde. Nessas pessoas o efeito desapareceu. Os pensamentos intrusivos e a leitura ficaram iguais aos de quem não tinha nada pendente, embora a tarefa continuasse por fazer. Num estudo posterior, escrever uma lista de opções possíveis sem se comprometer com nenhuma não ajudou da mesma maneira.
 
-A lista é, portanto, a primeira metade. Quando a rever, dê a cada tarefa um passo seguinte concreto e uma hora: não "tratar da coisa do banco", mas "ligar ao banco amanhã às nove". Se a lista se enche sempre das mesmas preocupações, merece um olhar mais demorado, e o nosso guia sobre [como organizar os pensamentos](/pt-pt/blog/como-organizar-os-pensamentos/) explica como separar uma cabeça cheia em tarefas, decisões e sentimentos.
+A lista é, portanto, a primeira metade. Quando a rever, dê a cada tarefa um passo seguinte concreto e uma hora: não "tratar da coisa do banco", mas "ligar ao banco amanhã às nove". Se a lista se enche sempre das mesmas preocupações, merece um olhar mais demorado, e o nosso guia sobre [como organizar os pensamentos](/pt-pt/blog/como-organizar-os-pensamentos/) explica como separar uma cabeça cheia em tarefas, decisões e sentimentos. E se o difícil não é continuar, mas começar, veja [porque procrastinamos](/pt-pt/blog/porque-procrastinamos/).
 
 ## O que fazer quando é interrompido?
 

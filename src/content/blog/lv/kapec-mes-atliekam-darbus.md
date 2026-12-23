@@ -33,7 +33,7 @@ sources:
     url: https://psychologytoday.com/blog/dont-delay/201002/forgive-yourself-stop-procrastinating
   - title: "NHS: UDHS pieaugušajiem, simptomi un palīdzība"
     url: https://www.nhs.uk/conditions/adhd-adults/
-draft: true
+draft: false
 # focusKeyword: kāpēc mēs atliekam darbus
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», página Blog, marco por-que-procrastinamos (prompt en docs/marca/imagen/fotos/prompts.json)

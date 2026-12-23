@@ -79,7 +79,7 @@ Kirjoittaminen vapauttaa pään; suunnitelma estää sitä palaamasta. Yksikää
 
 Samoissa vuoden 2011 kokeissa Masicampo ja Baumeister antoivat osan osallistujista kirjoittaa tarkan suunnitelman keskeneräiselle tehtävälleen: mitä he tekisivät, milloin ja missä. Heillä vaikutus katosi. Heidän tunkeilevat ajatuksensa ja lukemisensa olivat samanlaisia kuin niillä, joilla ei ollut mitään kesken, vaikka tehtävä oli yhä tekemättä. Myöhemmässä tutkimuksessa mahdollisten vaihtoehtojen listaaminen ilman sitoutumista mihinkään ei auttanut samalla tavalla.
 
-Lista on siis ensimmäinen puolikas. Kun käyt sitä läpi, anna jokaiselle tehtävälle konkreettinen seuraava askel ja kellonaika: ei "hoida se pankkijuttu" vaan "soita pankkiin huomenna yhdeksältä". Jos lista täyttyy kerta toisensa jälkeen samoista huolista, se kannattaa katsoa tarkemmin, ja oppaamme [miten järjestää ajatukset](/fi/blog/miten-jarjestaa-ajatukset/) näyttää, miten täyden pään saa jaettua tehtäviin, päätöksiin ja tunteisiin.
+Lista on siis ensimmäinen puolikas. Kun käyt sitä läpi, anna jokaiselle tehtävälle konkreettinen seuraava askel ja kellonaika: ei "hoida se pankkijuttu" vaan "soita pankkiin huomenna yhdeksältä". Jos lista täyttyy kerta toisensa jälkeen samoista huolista, se kannattaa katsoa tarkemmin, ja oppaamme [miten järjestää ajatukset](/fi/blog/miten-jarjestaa-ajatukset/) näyttää, miten täyden pään saa jaettua tehtäviin, päätöksiin ja tunteisiin. Ja jos vaikeinta ei ole jatkaminen vaan aloittaminen, lue, [miksi vitkuttelemme](/fi/blog/miksi-vitkuttelemme/).
 
 ## Mitä tehdä, kun sinut keskeytetään?
 

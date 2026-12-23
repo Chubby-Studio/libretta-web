@@ -33,7 +33,7 @@ sources:
     url: https://psychologytoday.com/blog/dont-delay/201002/forgive-yourself-stop-procrastinating
   - title: "NHS: СДВХ при възрастни, симптоми и помощ"
     url: https://www.nhs.uk/conditions/adhd-adults/
-draft: true
+draft: false
 # focusKeyword: защо отлагаме
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», página Blog, marco por-que-procrastinamos (prompt en docs/marca/imagen/fotos/prompts.json)

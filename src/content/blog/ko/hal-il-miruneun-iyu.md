@@ -33,7 +33,7 @@ sources:
     url: https://psychologytoday.com/blog/dont-delay/201002/forgive-yourself-stop-procrastinating
   - title: "NHS: 성인 ADHD, 증상과 지원"
     url: https://www.nhs.uk/conditions/adhd-adults/
-draft: true
+draft: false
 # focusKeyword: 할 일을 미루는 이유
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», página Blog, marco por-que-procrastinamos (prompt en docs/marca/imagen/fotos/prompts.json)

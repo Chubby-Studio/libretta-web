@@ -82,7 +82,7 @@ Dva detaily zo štúdie sa hodia v praxi:
 - **Vypísať možné varianty nestačilo.** Zapísať si niekoľko vecí, ktoré by sa dali urobiť, vtieravé myšlienky neznížilo. Zaviazať sa k jednému konkrétnemu plánu áno.
 - **Plán nenapravil pocit.** Tí, ktorí plánovali, sa kvôli úlohe obávali rovnako ako predtým. Zmenilo sa to, že ich úloha prestala vyrušovať.
 
-Pri každej položke z kôpky „urobiť" si teda zapíšte najbližší fyzický krok, nie cieľ. Nie „vyriešiť to s autom", ale „v pondelok o deviatej zavolať do servisu". Pri kôpke „rozhodnúť" je ďalším krokom často otázka, na ktorú treba odpovedať, alebo dátum, do ktorého sa rozhodnete.
+Pri každej položke z kôpky „urobiť" si teda zapíšte najbližší fyzický krok, nie cieľ. Nie „vyriešiť to s autom", ale „v pondelok o deviatej zavolať do servisu". Pri kôpke „rozhodnúť" je ďalším krokom často otázka, na ktorú treba odpovedať, alebo dátum, do ktorého sa rozhodnete. Ak je krok jasný, a predsa ho odkladáte, prečítajte si, [prečo prokrastinujeme](/sk/blog/preco-prokrastinujeme/).
 
 To isté funguje večer. V štúdii zo spánkového laboratória z roku 2018 požiadali Michael Scullin a kolegovia 57 mladých dospelých, aby päť minút pred spaním písali buď zoznam úloh na ďalšie dni, alebo zoznam toho, čo už urobili. Skupina so zoznamom úloh zaspala v priemere asi za 16 minút, druhá skupina asi za 25. Ak sa vám hlava plní pri zaspávaní, päť minút so zoznamom na zajtra je najlacnejšia verzia celej tejto metódy.
 

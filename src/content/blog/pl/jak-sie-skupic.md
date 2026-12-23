@@ -79,7 +79,7 @@ Zapisanie uwalnia głowę; plan sprawia, że myśl nie wraca. Żadne badanie nie
 
 W tych samych eksperymentach z 2011 roku Masicampo i Baumeister pozwolili części uczestników zapisać konkretny plan dla niedokończonego zadania: co zrobią, kiedy i gdzie. U nich efekt znikał. Ich natrętne myśli i czytanie wyglądały tak samo jak u osób, które nie miały nic niedokończonego, choć zadanie wciąż nie było zrobione. W późniejszym badaniu spisanie listy możliwych opcji bez wyboru żadnej nie pomagało w ten sam sposób.
 
-Lista to więc pierwsza połowa. Kiedy ją przeglądasz, nadaj każdemu zadaniu konkretny następny krok i godzinę: nie „ogarnąć sprawę z bankiem”, tylko „zadzwonić do banku jutro o dziewiątej”. Jeśli lista wciąż zapełnia się tymi samymi zmartwieniami, warto przyjrzeć się temu dłużej, a nasz poradnik [jak uporządkować myśli](/pl/blog/jak-uporzadkowac-mysli/) pokazuje, jak rozłożyć pełną głowę na zadania, decyzje i uczucia.
+Lista to więc pierwsza połowa. Kiedy ją przeglądasz, nadaj każdemu zadaniu konkretny następny krok i godzinę: nie „ogarnąć sprawę z bankiem”, tylko „zadzwonić do banku jutro o dziewiątej”. Jeśli lista wciąż zapełnia się tymi samymi zmartwieniami, warto przyjrzeć się temu dłużej, a nasz poradnik [jak uporządkować myśli](/pl/blog/jak-uporzadkowac-mysli/) pokazuje, jak rozłożyć pełną głowę na zadania, decyzje i uczucia. A jeśli trudne jest nie wytrwanie, tylko samo rozpoczęcie, przeczytaj, [dlaczego prokrastynujemy](/pl/blog/dlaczego-prokrastynujemy/).
 
 ## Co zrobić, kiedy ktoś ci przerwie?
 

@@ -79,7 +79,7 @@ Menulisnya membebaskan kepala; memberinya pelan menghalangnya daripada kembali. 
 
 Dalam eksperimen 2011 yang sama, Masicampo dan Baumeister membenarkan sebahagian peserta menulis pelan khusus untuk tugasan yang belum selesai: apa yang akan dilakukan, bila dan di mana. Pada mereka, kesannya hilang. Fikiran yang mengganggu dan pembacaan mereka sama seperti orang yang tiada urusan tertangguh, walaupun tugasan itu masih belum dibuat. Dalam kajian kemudian, menulis senarai pilihan yang mungkin tanpa memilih satu tidak membantu dengan cara yang sama.
 
-Jadi senarai ialah separuh pertama. Apabila menyemaknya, beri setiap tugasan langkah seterusnya yang konkrit dan masanya: bukan "uruskan hal bank", tetapi "telefon bank esok pukul sembilan". Jika senarai terus dipenuhi kebimbangan yang sama, ia patut dilihat dengan lebih lama, dan panduan kami tentang [cara menyusun fikiran](/ms/blog/cara-menyusun-fikiran/) menunjukkan cara membahagikan kepala yang penuh kepada tugasan, keputusan dan perasaan.
+Jadi senarai ialah separuh pertama. Apabila menyemaknya, beri setiap tugasan langkah seterusnya yang konkrit dan masanya: bukan "uruskan hal bank", tetapi "telefon bank esok pukul sembilan". Jika senarai terus dipenuhi kebimbangan yang sama, ia patut dilihat dengan lebih lama, dan panduan kami tentang [cara menyusun fikiran](/ms/blog/cara-menyusun-fikiran/) menunjukkan cara membahagikan kepala yang penuh kepada tugasan, keputusan dan perasaan. Dan jika yang sukar ialah bermula, bukan meneruskannya, baca [kenapa kita suka bertangguh](/ms/blog/kenapa-kita-suka-bertangguh/).
 
 ## Apa yang perlu dilakukan apabila diganggu?
 

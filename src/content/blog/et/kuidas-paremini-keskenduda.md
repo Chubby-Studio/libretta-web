@@ -79,7 +79,7 @@ See on kõige lihtsam tööriist kõigi kolme probleemi vastu: üks koht väljas
 
 Samades 2011. aasta katsetes lasid Masicampo ja Baumeister osal osalejatel kirjutada oma lõpetamata ülesande jaoks konkreetse plaani: mida nad teevad, millal ja kus. Nende puhul mõju kadus. Nende pealetükkivad mõtted ja lugemine olid samasugused nagu neil, kellel polnud midagi pooleli, kuigi ülesanne oli endiselt tegemata. Hilisemas uuringus ei aidanud samamoodi võimalike valikute nimekirja kirjutamine, ilma ühtki valimata.
 
-Nimekiri on seega esimene pool. Kui seda läbi vaatad, anna igale ülesandele konkreetne järgmine samm ja kellaaeg: mitte „ajada see pangaasi korda“, vaid „helistada homme kell üheksa pangale“. Kui nimekiri täitub ikka ja jälle samade muredega, tasub sellele pikemalt otsa vaadata, ja meie juhend [kuidas mõtteid korrastada](/et/blog/kuidas-motteid-korrastada/) näitab, kuidas täis pea jagada ülesanneteks, otsusteks ja tunneteks.
+Nimekiri on seega esimene pool. Kui seda läbi vaatad, anna igale ülesandele konkreetne järgmine samm ja kellaaeg: mitte „ajada see pangaasi korda“, vaid „helistada homme kell üheksa pangale“. Kui nimekiri täitub ikka ja jälle samade muredega, tasub sellele pikemalt otsa vaadata, ja meie juhend [kuidas mõtteid korrastada](/et/blog/kuidas-motteid-korrastada/) näitab, kuidas täis pea jagada ülesanneteks, otsusteks ja tunneteks. Ja kui raske pole mitte jätkata, vaid alustada, loe, [miks me asju edasi lükkame](/et/blog/miks-me-asju-edasi-lukkame/).
 
 ## Mida teha, kui sind segatakse?
 

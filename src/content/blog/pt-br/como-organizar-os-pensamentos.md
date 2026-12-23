@@ -82,7 +82,7 @@ Dois detalhes do artigo são úteis na prática:
 - **Listar opções possíveis não bastou.** Anotar várias coisas que você poderia fazer não reduziu os pensamentos intrusivos. Comprometer-se com um plano específico, sim.
 - **O plano não resolveu o sentimento.** Quem planejou continuou tão ansioso com a tarefa quanto antes. O que mudou foi que a tarefa parou de interromper.
 
-Então, para cada item da pilha "fazer", escreva o próximo passo físico, não o objetivo. Não "resolver o carro", mas "ligar para a oficina na segunda às nove". Para a pilha "decidir", o próximo passo muitas vezes é uma pergunta a responder ou uma data até a qual você vai decidir.
+Então, para cada item da pilha "fazer", escreva o próximo passo físico, não o objetivo. Não "resolver o carro", mas "ligar para a oficina na segunda às nove". Para a pilha "decidir", o próximo passo muitas vezes é uma pergunta a responder ou uma data até a qual você vai decidir. Se o passo está claro e mesmo assim você adia, leia [por que procrastinamos](/pt-br/blog/por-que-procrastinamos/).
 
 O mesmo funciona à noite. Num estudo de laboratório do sono de 2018, Michael Scullin e colegas pediram a 57 jovens adultos que escrevessem por cinco minutos antes de deitar, ou uma lista de tarefas para os próximos dias, ou uma lista do que já tinham feito. O grupo da lista de tarefas pegou no sono em cerca de 16 minutos em média, contra cerca de 25 do outro grupo. Se sua cabeça enche na hora de dormir, cinco minutos com a lista de amanhã são a versão mais barata de todo este método.
 

@@ -82,7 +82,7 @@ Zwei Details aus der Arbeit sind praktisch nützlich:
 - **Mögliche Optionen aufzulisten reichte nicht.** Mehrere Dinge aufzuschreiben, die man tun könnte, verringerte die aufdringlichen Gedanken nicht. Sich auf einen konkreten Plan festzulegen schon.
 - **Der Plan änderte das Gefühl nicht.** Wer geplant hatte, war wegen der Aufgabe genauso besorgt wie vorher. Was sich änderte: Die Aufgabe unterbrach nicht mehr.
 
-Schreib also für jeden Punkt auf dem Stapel „Erledigen“ den nächsten konkreten Handgriff auf, nicht das Ziel. Nicht „das mit dem Auto klären“, sondern „Montag um neun die Werkstatt anrufen“. Beim Stapel „Entscheiden“ ist der nächste Schritt oft eine Frage, die du klären musst, oder ein Datum, bis zu dem du entscheidest.
+Schreib also für jeden Punkt auf dem Stapel „Erledigen“ den nächsten konkreten Handgriff auf, nicht das Ziel. Nicht „das mit dem Auto klären“, sondern „Montag um neun die Werkstatt anrufen“. Beim Stapel „Entscheiden“ ist der nächste Schritt oft eine Frage, die du klären musst, oder ein Datum, bis zu dem du entscheidest. Ist der Schritt klar und du schiebst ihn trotzdem auf, lies, [warum wir prokrastinieren](/de/blog/warum-prokrastinieren-wir/).
 
 Dasselbe funktioniert abends. In einer Schlaflaborstudie von 2018 baten Michael Scullin und Kollegen 57 junge Erwachsene, vor dem Schlafengehen fünf Minuten lang zu schreiben, entweder eine To-do-Liste für die nächsten Tage oder eine Liste dessen, was sie bereits erledigt hatten. Die To-do-Gruppe schlief im Schnitt nach etwa 16 Minuten ein, die andere Gruppe nach etwa 25. Wenn sich dein Kopf beim Zubettgehen füllt, sind fünf Minuten mit der Liste für morgen die günstigste Version dieser ganzen Methode.
 

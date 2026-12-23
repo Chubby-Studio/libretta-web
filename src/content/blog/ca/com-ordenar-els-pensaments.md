@@ -82,7 +82,7 @@ Dos detalls de l'article són útils a la pràctica:
 - **Fer una llista d'opcions no n'hi havia prou.** Apuntar diverses coses que podries fer no va reduir els pensaments intrusius. Comprometre's amb un pla concret, sí.
 - **El pla no arreglava la sensació.** Qui va planificar continuava igual d'inquiet per la tasca. El que va canviar és que la tasca va deixar d'interrompre.
 
-Així doncs, per a cada element del munt "fer", escriu el pas físic següent, no l'objectiu. No "arreglar el tema del cotxe", sinó "trucar al taller dilluns a les nou". Per al munt "decidir", el pas següent sol ser una pregunta per respondre o una data en què decidiràs.
+Així doncs, per a cada element del munt "fer", escriu el pas físic següent, no l'objectiu. No "arreglar el tema del cotxe", sinó "trucar al taller dilluns a les nou". Per al munt "decidir", el pas següent sol ser una pregunta per respondre o una data en què decidiràs. Si el pas és clar i tot i així l'ajornes, llegeix [per què procrastinem](/ca/blog/per-que-procrastinem/).
 
 El mateix funciona a la nit. En un estudi de laboratori del son del 2018, Michael Scullin i els seus col·legues van demanar a 57 joves que escrivissin cinc minuts abans d'anar a dormir, o bé una llista de tasques per als dies següents, o bé una llista del que ja havien fet. El grup de la llista de tasques es va adormir en uns 16 minuts de mitjana, davant d'uns 25 de l'altre grup. Si se t'omple el cap a l'hora d'anar a dormir, cinc minuts amb la llista de demà són la versió més barata de tot aquest mètode.
 

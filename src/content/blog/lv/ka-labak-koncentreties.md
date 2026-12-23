@@ -79,7 +79,7 @@ Pierakstīšana atbrīvo galvu; plāns neļauj domai atgriezties. Neviens pētī
 
 Tajos pašos 2011. gada eksperimentos Masikampo un Baumeisters ļāva dažiem dalībniekiem uzrakstīt konkrētu plānu nepabeigtajam uzdevumam: ko viņi darīs, kad un kur. Viņiem efekts pazuda. Viņu uzbāzīgās domas un lasīšana bija tādas pašas kā tiem, kuriem nekas nebija nepabeigts, lai gan uzdevums joprojām nebija izdarīts. Vēlākā pētījumā iespējamo variantu saraksta uzrakstīšana, neizvēloties nevienu, nepalīdzēja tāpat.
 
-Saraksts tātad ir pirmā puse. Kad to izskati, dod katram uzdevumam konkrētu nākamo soli un laiku: nevis “nokārtot to lietu ar banku”, bet “rīt deviņos piezvanīt bankai”. Ja saraksts atkal un atkal piepildās ar tām pašām rūpēm, ir vērts paskatīties ilgāk, un mūsu ceļvedis par to, [kā sakārtot domas](/lv/blog/ka-sakartot-domas/), parāda, kā pilnu galvu sadalīt uzdevumos, lēmumos un jūtās.
+Saraksts tātad ir pirmā puse. Kad to izskati, dod katram uzdevumam konkrētu nākamo soli un laiku: nevis “nokārtot to lietu ar banku”, bet “rīt deviņos piezvanīt bankai”. Ja saraksts atkal un atkal piepildās ar tām pašām rūpēm, ir vērts paskatīties ilgāk, un mūsu ceļvedis par to, [kā sakārtot domas](/lv/blog/ka-sakartot-domas/), parāda, kā pilnu galvu sadalīt uzdevumos, lēmumos un jūtās. Un, ja grūti ir nevis turpināt, bet sākt, izlasi, [kāpēc mēs atliekam darbus](/lv/blog/kapec-mes-atliekam-darbus/).
 
 ## Ko darīt, kad tevi pārtrauc?
 

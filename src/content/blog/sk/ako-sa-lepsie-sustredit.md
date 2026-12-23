@@ -79,7 +79,7 @@ Zapísanie uvoľní hlavu; plán zaistí, že sa myšlienka nevráti. Samotný z
 
 V tých istých experimentoch z roku 2011 nechali Masicampo a Baumeister niektorých účastníkov napísať konkrétny plán pre nedokončenú úlohu: čo urobia, kedy a kde. U nich efekt zmizol. Ich vtieravé myšlienky aj čítanie boli rovnaké ako u ľudí, ktorí nič rozrobené nemali, hoci úloha stále nebola hotová. V neskoršej štúdii nepomohlo rovnako spísať zoznam možných variantov bez rozhodnutia pre jeden z nich.
 
-Zoznam je teda prvá polovica. Keď ho prechádzate, dajte každej úlohe konkrétny ďalší krok a čas: nie „vybaviť tú vec s bankou“, ale „zajtra o deviatej zavolať do banky“. Ak sa zoznam stále plní rovnakými starosťami, stojí to za dlhší pohľad, a náš návod [ako si usporiadať myšlienky](/sk/blog/ako-si-usporiadat-myslienky/) ukazuje, ako rozdeliť plnú hlavu na úlohy, rozhodnutia a pocity.
+Zoznam je teda prvá polovica. Keď ho prechádzate, dajte každej úlohe konkrétny ďalší krok a čas: nie „vybaviť tú vec s bankou“, ale „zajtra o deviatej zavolať do banky“. Ak sa zoznam stále plní rovnakými starosťami, stojí to za dlhší pohľad, a náš návod [ako si usporiadať myšlienky](/sk/blog/ako-si-usporiadat-myslienky/) ukazuje, ako rozdeliť plnú hlavu na úlohy, rozhodnutia a pocity. A ak je pre vás ťažšie začať než vydržať, prečítajte si, [prečo prokrastinujeme](/sk/blog/preco-prokrastinujeme/).
 
 ## Čo robiť, keď vás niekto vyruší?
 

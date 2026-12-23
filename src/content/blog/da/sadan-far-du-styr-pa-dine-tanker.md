@@ -82,7 +82,7 @@ To detaljer fra artiklen er nyttige i praksis:
 - **Det var ikke nok at liste mulige løsninger.** At skrive flere ting ned, man kunne gøre, mindskede ikke de påtrængende tanker. At forpligte sig til én konkret plan gjorde.
 - **Planen fjernede ikke følelsen.** Dem, der planlagde, var lige så bekymrede for opgaven som før. Det, der ændrede sig, var, at opgaven holdt op med at afbryde dem.
 
-Så for hvert punkt i bunken "gøre" skal du skrive det allernæste fysiske skridt, ikke målet. Ikke "ordne det med bilen", men "ringe til værkstedet mandag klokken ni". For bunken "beslutte" er næste skridt ofte et spørgsmål, der skal besvares, eller en dato, hvor du vil beslutte dig.
+Så for hvert punkt i bunken "gøre" skal du skrive det allernæste fysiske skridt, ikke målet. Ikke "ordne det med bilen", men "ringe til værkstedet mandag klokken ni". For bunken "beslutte" er næste skridt ofte et spørgsmål, der skal besvares, eller en dato, hvor du vil beslutte dig. Er skridtet klart, og udskyder du det alligevel, så læs [hvorfor vi udsætter ting](/da/blog/hvorfor-udsaetter-vi-ting/).
 
 Det samme virker om aftenen. I et søvnlaboratoriestudie fra 2018 bad Michael Scullin og kolleger 57 unge voksne om at skrive i fem minutter før sengetid, enten en to-do-liste for de kommende dage eller en liste over det, de allerede havde gjort. To-do-gruppen faldt i søvn efter omkring 16 minutter i gennemsnit mod omkring 25 for den anden gruppe. Hvis dit hoved fyldes op ved sengetid, er fem minutter med morgendagens liste den billigste udgave af hele denne metode.
 
