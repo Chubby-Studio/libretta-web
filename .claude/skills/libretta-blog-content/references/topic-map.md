@@ -26,7 +26,7 @@ Firma: Asier (`asier`) o Patricia (`patricia`), alternando. Donde pone «cualqui
 | 14 | mié 30 dic | Productividad | `set-goals-stick` | Goals that survive February: if-then plans | global | A | Patricia | pendiente |
 | 15 | jue 31 dic | Productividad | `make-decisions` | Hard decision? Five questions that make it easier | global | A | Asier | pendiente |
 | 16 | vie 1 ene | Diario | `journaling-benefits` | What journaling does for you, according to research | global | A | Patricia | pendiente |
-| 17 | sáb 2 ene | Notas e IA | `markdown-notes` | Why your notes should be plain Markdown files | global | A | Asier | pendiente |
+| 17 | sáb 2 ene | Productividad | `back-to-work-after-holidays` | Back to work after the holidays: a first-day plan to pick up where you left off | global | A | Asier | pendiente |
 | 18 | dom 3 ene | Comunicación | `better-listener` | 7 habits of good listeners (and how to remember what was said) | global | A | Patricia | pendiente |
 | 19 | lun 4 ene | Reuniones | `meeting-summary` | Meeting summary template: three examples you can copy | global | A | Patricia | pendiente |
 | 20 | mar 5 ene | Estudio | `memorize-for-exam` | Memorizing for an exam: six techniques that work, and two that don't | global | A | Patricia | pendiente |
@@ -100,12 +100,26 @@ Firma: Asier (`asier`) o Patricia (`patricia`), alternando. Donde pone «cualqui
 | 88 | dom 14 mar | Estudio | `record-a-lecture` | Is recording your lectures worth it? Yes, if you do this afterwards | global | A | Patricia | pendiente |
 | 89 | lun 15 mar | Mente clara | `stop-ruminating-conversations` | Replaying a conversation in your head? How to stop ruminating | global | A | Patricia | pendiente |
 | 90 | mar 16 mar | Ideas | `brain-dump-by-voice` | Brain dump by voice: a 10-minute template | global | A | Patricia | pendiente |
+| 91 | mié 17 mar | Notas e IA | `markdown-notes` | Why your notes should be plain Markdown files | global | A | Asier | pendiente |
 
 Un hueco se puede cambiar por un tema más fresco (lo decide la tarea de palabras clave y lo apunta abajo), nunca saltar.
 
 ## Candidatos
 
 Los añaden la escucha (lunes) y las palabras clave (miércoles). Formato: `- [A|B|C|?] key · título de trabajo · categoría · alcance · de dónde sale (cita y enlace) · fecha`.
+
+Marcados el 23 dic por las palabras clave con resultados de búsqueda, sin autocompletado (la red del entorno bloquea Google y Bing) y sin volúmenes. «Aparece en» dice en qué idiomas de los probados salen páginas que responden justo a esa búsqueda.
+
+- [A] `back-to-work-after-holidays` · Back to work after the holidays: a first-day plan · Productividad · global · principal: «back to work after the holidays» (es «volver al trabajo después de las vacaciones», de «erster Arbeitstag nach dem Urlaub», it «rientro al lavoro dopo le feste»). Aparece en en, es, de, it, pt y ja; en fr, flojo. Casi todo son notas de prensa con consejos genéricos; [CBS News](https://www.cbsnews.com/news/5-ways-to-ease-back-into-work-after-the-holidays), [Gi Group](https://www.gigroup.it/job-space-affrontare-il-rientro-al-lavoro-dopo-le-feste/). En el calendario, día 17 · 23 dic
+- [A] `forget-what-i-was-going-to-say` · Why do I forget what I was going to say? · Mente clara · global · principal: «why do I forget what I was going to say» (es «por qué se me olvida lo que iba a decir», pt-br «esquecer o que ia falar», it «dimentico quello che stavo per dire»). Aparece en en, es, pt e it; en de y fr sale sobre todo el olvido en general. Responden prensa y divulgación; [The Conversation](https://theconversation.com/curious-kids-why-do-i-sometimes-forget-what-i-was-just-going-to-say-116663), [Focus](https://www.focus.it/comportamento/psicologia/dimentichi-quello-che-stavi-per-dire-ecco-perche). Tiene que decir cuándo conviene consultarlo · 23 dic
+- [A] `stop-interrupting-people` · How to stop interrupting people (with ADHD too): write it down, then wait · Comunicación · global · principal: «how to stop interrupting people» (es «dejar de interrumpir a los demás», fr «arrêter de couper la parole»). Aparece en en y es; en fr, poco. En es se explica por qué pasa y casi nadie dice cómo dejarlo; [Life Skills Advocate](https://lifeskillsadvocate.com/blog/14-tips-for-overcoming-interrupting-with-adhd/), [¡Hola!](https://www.hola.com/estar-bien/20260211883251/personas-interrumpen-a-los-demas-psicologia/). No repetir `better-listener` · 23 dic
+- [B] `adhd-paralysis` · ADHD paralysis: getting started when you can't · Productividad · global · principal: «ADHD paralysis» (es «parálisis por TDAH»). Aparece en en, muy competido por webs de salud, y en es, con hueco; en de casi no hay páginas propias; [Cleveland Clinic](https://health.clevelandclinic.org/adhd-paralysis), [Child Mind](https://childmind.org/es/articulo/que-es-la-paralisis-por-tdah/). Se acerca a `procrastination-adhd` · 23 dic
+- [B] `self-evaluation-review` · Write your self-evaluation from your own notes · Comunicación · global · principal: «self evaluation examples» (es «autoevaluación laboral ejemplos», de «Selbsteinschätzung schreiben»). Aparece en en, es y de, con intención clara, pero lo copan webs de empleo y de recursos humanos; [Built In](https://builtin.com/articles/self-evaluation-examples), [Karrierebibel](https://karrierebibel.de/selbsteinschaetzung/) · 23 dic
+- [B] `word-of-the-year` · Choose a word for your year · Diario · global · principal: «how to choose a word of the year» (de «Jahresmotto»). Aparece en en, con muchos blogs; en pt y de, poco; en es se mezcla con la palabra del año de los diccionarios; [Gretchen Rubin](https://gretchenrubin.com/articles/your-one-word-theme-2026/), [Viva](https://viva.com.br/carreira-e-educacao/como-escolher-uma-palavra-para-guiar-seu-ano-de-2027.html). Solo vale a final de año, y ya están `year-end-review` y `set-goals-stick` · 23 dic
+- [B] `feedback-to-your-boss` · How to give your boss feedback · Comunicación · global · principal: «how to give feedback to your boss» (es «dar feedback a tu jefe»). Aparece en en, competido, y en es, con hueco; [Atlassian](https://www.atlassian.com/blog/communication/how-to-give-your-manager-feedback), [Adecco](https://www.adecco.com/es-es/encuentra-trabajo/orientacion-laboral/consejos-feedback-jefe). Ya estaba en §2.3 de la estrategia · 23 dic
+- [B] `prepare-for-a-meeting` · How to prepare for an important meeting · Reuniones · global · principal: «how to prepare for a meeting» (es «cómo preparar una reunión»). Aparece en en y es, con ClickUp en los dos y el enfoque de quien la organiza; el nuestro sería el de quien asiste; [ClickUp](https://clickup.com/es-ES/blog/161780/como-preparar-una-reunion) · 23 dic
+- [C] `weekly-review` · A weekly review in ten questions · Diario · global · principal: «weekly review» (es «revisión semanal»). En en y es mandan Todoist y Evernote, con la misma guía en varios idiomas; [Todoist](https://www.todoist.com/es/productivity-methods/weekly-review) · 23 dic
+- [C] `cornell-notes` · The Cornell method · Estudio · global · principal: «Cornell method». Solo probado en en: la primera página es casi entera de universidades; [Stanford](https://ctl.stanford.edu/students/cornell-method-taking-notes) · 23 dic
 
 ## Cambios en el calendario
 
@@ -133,3 +147,4 @@ Una línea por cambio: fecha, día cambiado, qué sale, qué entra y por qué.
   - `record-meeting-iphone` (en, de, fr, it, pt-br): entran los tres enlaces que solo tenía es, a `transcribir-en-el-dispositivo`, `grabar-reuniones` y `notas-de-voz`. Medir: indexación e impresiones de esos tres.
   - `transcribir-en-el-dispositivo` (it, pt-br): el título empieza ahora por la palabra clave. Medir: posición.
   - Pendiente para las próximas pasadas: esos tres enlaces desde `record-meeting-iphone` en los otros 35 idiomas.
+- 23 dic, palabras clave: el día 17 (2 ene) sale `markdown-notes` y entra `back-to-work-after-holidays`, que es de temporada: mucha gente vuelve al trabajo el lunes 4 y el artículo tiene que estar publicado antes. `markdown-notes` no caduca y pasa al final, día 91 (17 mar). Firma Asier en los dos, así que la alternancia no cambia. El resto de los próximos 14 días se queda igual.
