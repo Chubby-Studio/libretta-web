@@ -29,7 +29,7 @@ sources:
     url: https://sites.lifesci.ucla.edu/psych-sanlab/wp-content/uploads/sites/31/2016/03/Lieberman_2007_PsychScience.pdf
   - title: "Gollwitzer & Sheeran (2006): metaanalýza plánov typu „keď sa stane toto, urobím tamto“"
     url: https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f
-  - title: "Pychyl (2010), Psychology Today: zhrnutie jeho štúdie s Wohlom a Bennettom o tom, ako si odpustiť prokrastináciu"
+  - title: "Pychyl (2010), Psychology Today: zhrnutie jeho štúdie s Wohlom a Bennettovou o tom, ako si odpustiť prokrastináciu"
     url: https://psychologytoday.com/blog/dont-delay/201002/forgive-yourself-stop-procrastinating
   - title: "NHS: ADHD u dospelých, príznaky a pomoc"
     url: https://www.nhs.uk/conditions/adhd-adults/

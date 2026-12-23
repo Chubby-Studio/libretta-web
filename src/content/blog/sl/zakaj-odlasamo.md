@@ -29,7 +29,7 @@ sources:
     url: https://sites.lifesci.ucla.edu/psych-sanlab/wp-content/uploads/sites/31/2016/03/Lieberman_2007_PsychScience.pdf
   - title: "Gollwitzer & Sheeran (2006): metaanaliza načrtov tipa »če se zgodi to, naredim ono«"
     url: https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f
-  - title: "Pychyl (2010), Psychology Today: povzetek njegove študije z Wohlom in Bennettom o tem, kako si odpustiti odlašanje"
+  - title: "Pychyl (2010), Psychology Today: povzetek njegove študije z Wohlom in Bennett o tem, kako si odpustiti odlašanje"
     url: https://psychologytoday.com/blog/dont-delay/201002/forgive-yourself-stop-procrastinating
   - title: "NHS: ADHD pri odraslih, simptomi in pomoč"
     url: https://www.nhs.uk/conditions/adhd-adults/
