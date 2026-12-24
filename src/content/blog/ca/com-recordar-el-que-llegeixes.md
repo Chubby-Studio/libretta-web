@@ -91,7 +91,7 @@ Cada ronda porta minuts, no hores, i cadascuna és un record, no una relectura.
 
 Sí, en les parts que tries. En una sèrie d'experiments publicada el 2010, Colin MacLeod i els seus col·legues van trobar que les paraules llegides en veu alta es reconeixien entre 10 i 20 punts percentuals més que les llegides en silenci a la mateixa llista. En diuen **efecte de producció**. La pega és al mateix article: quan tot es llegia en veu alta, l'avantatge desapareixia, perquè el que ajuda és que les parts dites destaquin sobre la resta.
 
-Així que no llegeixis capítols sencers en veu alta. Llegeix en veu alta la definició, la xifra o la frase que més vulguis conservar, i la resta en silenci.
+Així que no llegeixis capítols sencers en veu alta. Llegeix en veu alta la definició, la xifra o la frase que més vulguis conservar, i la resta en silenci. Si estudies per a un examen, mira pas a pas [quan convé estudiar en veu alta i quan en silenci](/ca/blog/estudiar-en-veu-alta-o-en-silenci/).
 
 ## Com haurien de ser les teves notes de lectura?
 

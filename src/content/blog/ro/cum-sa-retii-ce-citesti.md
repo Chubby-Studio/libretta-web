@@ -91,7 +91,7 @@ Fiecare rundă durează minute, nu ore, și fiecare este o reamintire, nu o reci
 
 Da, pentru părțile pe care le alegi. Într-o serie de experimente publicată în 2010, Colin MacLeod și colegii săi au constatat că cuvintele citite cu voce tare erau recunoscute cu aproximativ 10 până la 20 de puncte procentuale mai des decât cele citite în gând din aceeași listă. Ei îl numesc **efectul de producție**. Șpilul e în același articol: când totul era citit cu voce tare, avantajul dispărea, pentru că ce ajută este ca părțile rostite să iasă în evidență față de rest.
 
-Deci nu citi capitole întregi cu voce tare. Citește cu voce tare definiția, cifra sau fraza pe care vrei cel mai mult s-o păstrezi, iar restul în gând.
+Deci nu citi capitole întregi cu voce tare. Citește cu voce tare definiția, cifra sau fraza pe care vrei cel mai mult s-o păstrezi, iar restul în gând. Dacă înveți pentru un examen, vezi pas cu pas [când să înveți cu voce tare și când în gând](/ro/blog/inveti-cu-voce-tare-sau-in-gand/).
 
 ## Cum ar trebui să arate notițele tale de lectură?
 

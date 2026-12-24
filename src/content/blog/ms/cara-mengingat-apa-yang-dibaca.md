@@ -91,7 +91,7 @@ Setiap pusingan mengambil beberapa minit, bukan berjam-jam, dan setiap satu iala
 
 Ya, untuk bahagian yang anda pilih. Dalam satu siri eksperimen yang diterbitkan pada 2010, Colin MacLeod dan rakan-rakannya mendapati perkataan yang dibaca dengan kuat dikenal pasti kira-kira 10 hingga 20 mata peratusan lebih kerap daripada perkataan yang dibaca dalam hati dalam senarai yang sama. Mereka menamakannya **kesan produksi**. Syaratnya ada dalam kertas yang sama: apabila semuanya dibaca dengan kuat, kelebihan itu hilang, kerana yang membantu ialah bahagian yang disebut menonjol berbanding yang lain.
 
-Jadi jangan baca seluruh bab dengan kuat. Baca dengan kuat definisi, angka atau ayat yang paling anda mahu simpan, dan selebihnya dalam hati.
+Jadi jangan baca seluruh bab dengan kuat. Baca dengan kuat definisi, angka atau ayat yang paling anda mahu simpan, dan selebihnya dalam hati. Jika anda belajar untuk peperiksaan, lihat langkah demi langkah [bila patut membaca kuat dan bila patut senyap](/ms/blog/belajar-dengan-kuat-atau-senyap/).
 
 ## Bagaimanakah rupa nota bacaan yang baik?
 

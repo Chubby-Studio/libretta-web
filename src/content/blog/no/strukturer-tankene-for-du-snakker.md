@@ -76,7 +76,7 @@ Bestem også hvordan du avslutter: konklusjonen igjen, med andre ord, eller den 
 
 ## Hjelper det å øve høyt, selv uten noen til stede?
 
-Ja, for det lurer deg å lese det inni hodet. Når du sier det høyt, merker du fort setningen som ikke er til å forstå, eller eksempelet som er overflødig. En oversikt over 64 studier (Bisra mfl., 2018) viste at **det å forklare ting for seg selv tydelig forbedrer læringen**, med en middels stor effekt. Det var studier av læring, ikke av møter eller av å snakke foran publikum, så se på det som et hint og ikke som et bevis: å forklare noe tvinger deg til å koble delene sammen.
+Ja, for det lurer deg å lese det inni hodet. Når du sier det høyt, merker du fort setningen som ikke er til å forstå, eller eksempelet som er overflødig. En oversikt over 64 studier (Bisra mfl., 2018) viste at **det å forklare ting for seg selv tydelig forbedrer læringen**, med en middels stor effekt. Det var studier av læring, ikke av møter eller av å snakke foran publikum, så se på det som et hint og ikke som et bevis: å forklare noe tvinger deg til å koble delene sammen. Er det en eksamen du forbereder deg til, kan du lese [hva det lønner seg å lese høyt](/no/blog/lese-hoyt-eller-stille-nar-du-studerer/).
 
 Communication Lab ved MIT anbefaler å filme deg selv mens du øver, i fem til ti minutter, og se på det etterpå. Virker det som mye, begynn med lyd, med mobilen på bordet. Når du hører deg selv, merker du straks hva som kan kuttes.
 

@@ -91,7 +91,7 @@ Cada ronda demora minutos, não horas, e cada uma é uma recordação, não uma 
 
 Sim, nas partes que escolher. Numa série de experiências publicada em 2010, Colin MacLeod e colegas verificaram que as palavras lidas em voz alta eram reconhecidas 10 a 20 pontos percentuais mais vezes do que as lidas em silêncio na mesma lista. Chamam-lhe **efeito de produção**. O senão está no mesmo artigo: quando tudo era lido em voz alta, a vantagem desaparecia, porque o que ajuda é que as partes ditas se destaquem do resto.
 
-Portanto, não leia capítulos inteiros em voz alta. Leia em voz alta a definição, o número ou a frase que mais quer guardar, e o resto em silêncio.
+Portanto, não leia capítulos inteiros em voz alta. Leia em voz alta a definição, o número ou a frase que mais quer guardar, e o resto em silêncio. Se está a estudar para um exame, veja passo a passo [quando estudar em voz alta e quando em silêncio](/pt-pt/blog/estudar-em-voz-alta-ou-em-silencio/).
 
 ## Como devem ser as suas notas de leitura?
 

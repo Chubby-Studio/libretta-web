@@ -76,7 +76,7 @@ Entscheide auch, wie du aufhörst: noch einmal das Fazit, mit anderen Worten, od
 
 ## Hilft lautes Proben, auch wenn niemand zuhört?
 
-Ja, denn im Kopf zu lesen täuscht. Laut gesprochen merkst du sofort, welchen Satz niemand versteht oder welches Beispiel überflüssig ist. Eine Übersicht über 64 Arbeiten (Bisra et al., 2018) ergab, dass **sich Dinge selbst zu erklären das Lernen deutlich verbessert**, mit einem mittleren Effekt. Untersucht wurde das Lernen, nicht Meetings oder öffentliches Reden, also nimm es als Hinweis und nicht als Beweis: Etwas zu erklären zwingt dich, die Teile zu verbinden.
+Ja, denn im Kopf zu lesen täuscht. Laut gesprochen merkst du sofort, welchen Satz niemand versteht oder welches Beispiel überflüssig ist. Eine Übersicht über 64 Arbeiten (Bisra et al., 2018) ergab, dass **sich Dinge selbst zu erklären das Lernen deutlich verbessert**, mit einem mittleren Effekt. Untersucht wurde das Lernen, nicht Meetings oder öffentliches Reden, also nimm es als Hinweis und nicht als Beweis: Etwas zu erklären zwingt dich, die Teile zu verbinden. Wenn du dich auf eine Prüfung vorbereitest, lies, [was du am besten laut lernst](/de/blog/laut-oder-leise-lernen/).
 
 Das Communication Lab des MIT empfiehlt, dich beim Proben fünf bis zehn Minuten zu filmen und es dir danach anzusehen. Wenn dir das zu viel ist, fang mit Audio an, das Handy auf dem Tisch. Beim Anhören merkst du sofort, was du streichen kannst.
 

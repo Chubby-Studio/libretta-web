@@ -76,7 +76,7 @@ Otsusta ka, kuidas lõpetad: uuesti järeldus teiste sõnadega või konkreetne p
 
 ## Kas valjusti harjutamisest on kasu, kui kedagi pole kuulamas?
 
-Jah, sest mõttes lugemine petab. Valjusti öeldes märkad kohe lauset, millest aru ei saa, või näidet, mis on üleliigne. 64 uuringu ülevaade (Bisra jt, 2018) leidis, et **asjade endale selgitamine parandab õppimist selgelt**, keskmise suurusega mõjuga. Need olid õppimise, mitte koosolekute ega avaliku esinemise uuringud, nii et võta seda vihje, mitte tõestusena: millegi selgitamine sunnib tükke omavahel ühendama.
+Jah, sest mõttes lugemine petab. Valjusti öeldes märkad kohe lauset, millest aru ei saa, või näidet, mis on üleliigne. 64 uuringu ülevaade (Bisra jt, 2018) leidis, et **asjade endale selgitamine parandab õppimist selgelt**, keskmise suurusega mõjuga. Need olid õppimise, mitte koosolekute ega avaliku esinemise uuringud, nii et võta seda vihje, mitte tõestusena: millegi selgitamine sunnib tükke omavahel ühendama. Kui valmistud eksamiks, loe, [mida tasub valjusti õppida](/et/blog/oppida-valjusti-voi-vaikselt/).
 
 MIT Communication Lab soovitab end harjutamise ajal viis kuni kümme minutit filmida ja seda pärast vaadata. Kui see tundub palju, alusta helist, telefon laual. Ennast kuulates on kohe selge, mida välja jätta.
 

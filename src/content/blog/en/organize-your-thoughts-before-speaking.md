@@ -76,7 +76,7 @@ Decide how you will finish too: the conclusion again, in other words, or the spe
 
 ## Does rehearsing out loud help, even with nobody there?
 
-Yes, because reading it in your head is misleading. Once you say it out loud, you quickly notice the sentence nobody will follow or the example you don't need. A review of 64 studies (Bisra et al., 2018) found that **explaining things to yourself clearly improves learning**, with a medium-sized effect. These were studies of learning, not of meetings or public speaking, so take it as a clue rather than proof: explaining something forces you to connect the pieces.
+Yes, because reading it in your head is misleading. Once you say it out loud, you quickly notice the sentence nobody will follow or the example you don't need. A review of 64 studies (Bisra et al., 2018) found that **explaining things to yourself clearly improves learning**, with a medium-sized effect. These were studies of learning, not of meetings or public speaking, so take it as a clue rather than proof: explaining something forces you to connect the pieces. If what you are preparing for is an exam, read [what is worth studying out loud](/blog/study-out-loud-or-silently/).
 
 The MIT Communication Lab recommends filming yourself while you rehearse, for five to ten minutes, and watching it back. If that feels like a lot, start with audio, with your phone on the table. When you listen to yourself, what to cut is obvious right away.
 

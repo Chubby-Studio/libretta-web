@@ -76,7 +76,7 @@ Izlem arī, kā beigsi: vēlreiz secinājums, citiem vārdiem, vai konkrēts lū
 
 ## Vai palīdz mēģināt skaļi, pat ja neviena nav klāt?
 
-Jā, jo lasīšana domās maldina. Pasakot skaļi, uzreiz pamani teikumu, ko nevar saprast, vai piemēru, kas ir lieks. 64 darbu apskatā (Bisra u. c., 2018) secināts, ka **lietu skaidrošana sev pašam skaidri uzlabo mācīšanos**, un efekts ir vidēji liels. Tie bija pētījumi par mācīšanos, nevis par sanāksmēm vai publisku uzstāšanos, tāpēc uztver to kā norādi, nevis kā pierādījumu: skaidrojot nākas savienot atsevišķās daļas.
+Jā, jo lasīšana domās maldina. Pasakot skaļi, uzreiz pamani teikumu, ko nevar saprast, vai piemēru, kas ir lieks. 64 darbu apskatā (Bisra u. c., 2018) secināts, ka **lietu skaidrošana sev pašam skaidri uzlabo mācīšanos**, un efekts ir vidēji liels. Tie bija pētījumi par mācīšanos, nevis par sanāksmēm vai publisku uzstāšanos, tāpēc uztver to kā norādi, nevis kā pierādījumu: skaidrojot nākas savienot atsevišķās daļas. Ja gatavojies eksāmenam, izlasi, [ko ir vērts mācīties skaļi](/lv/blog/macities-skali-vai-klusi/).
 
 MIT Communication Lab iesaka mēģinājuma laikā filmēt sevi piecas līdz desmit minūtes un pēc tam noskatīties. Ja tas šķiet daudz, sāc ar skaņu, telefonu noliekot uz galda. Klausoties sevi, uzreiz ir skaidrs, ko izmest.
 

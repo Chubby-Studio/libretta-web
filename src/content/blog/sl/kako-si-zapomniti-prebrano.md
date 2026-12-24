@@ -91,7 +91,7 @@ Vsak krog vzame minute, ne ur, in vsak je priklic, ne ponovno branje.
 
 Da, pri delih, ki jih izberete. V seriji poskusov, objavljeni leta 2010, so Colin MacLeod in sodelavci ugotovili, da so bile besede, prebrane na glas, prepoznane za približno 10 do 20 odstotnih točk pogosteje kot besede, prebrane potiho z istega seznama. Temu pravijo **učinek produkcije**. Zanka je v istem članku: ko se je vse bralo na glas, je prednost izginila, ker pomaga prav to, da izgovorjeni deli izstopajo iz preostalega.
 
-Zato ne berite celih poglavij na glas. Na glas preberite definicijo, številko ali stavek, ki si ga najbolj želite zapomniti, preostalo pa potiho.
+Zato ne berite celih poglavij na glas. Na glas preberite definicijo, številko ali stavek, ki si ga najbolj želite zapomniti, preostalo pa potiho. Če se učite za izpit, si korak za korakom oglejte, [kdaj se učiti na glas in kdaj potiho](/sl/blog/uciti-se-na-glas-ali-potiho/).
 
 ## Kakšni naj bodo vaši bralni zapiski?
 

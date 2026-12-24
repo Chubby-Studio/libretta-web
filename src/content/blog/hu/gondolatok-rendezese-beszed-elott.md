@@ -76,7 +76,7 @@ Azt is döntsd el, hogyan fejezed be: újra a következtetéssel, más szavakkal
 
 ## Segít a hangos próba, ha senki sem hallgat?
 
-Igen, mert a fejben olvasás megtéveszt. Hangosan kimondva azonnal észreveszed az érthetetlen mondatot vagy a felesleges példát. Egy 64 munkát összegző áttekintés (Bisra és mtsai, 2018) azt találta, hogy **ha magunknak magyarázunk el dolgokat, az egyértelműen javítja a tanulást**, közepes hatással. Ezek tanulásról szóló vizsgálatok voltak, nem megbeszélésekről vagy nyilvános beszédről, ezért vedd támpontnak, ne bizonyítéknak: ha elmagyarázol valamit, kénytelen vagy összekapcsolni a darabokat.
+Igen, mert a fejben olvasás megtéveszt. Hangosan kimondva azonnal észreveszed az érthetetlen mondatot vagy a felesleges példát. Egy 64 munkát összegző áttekintés (Bisra és mtsai, 2018) azt találta, hogy **ha magunknak magyarázunk el dolgokat, az egyértelműen javítja a tanulást**, közepes hatással. Ezek tanulásról szóló vizsgálatok voltak, nem megbeszélésekről vagy nyilvános beszédről, ezért vedd támpontnak, ne bizonyítéknak: ha elmagyarázol valamit, kénytelen vagy összekapcsolni a darabokat. Ha vizsgára készülsz, olvasd el, [mit érdemes hangosan tanulni](/hu/blog/hangosan-vagy-csendben-tanulni/).
 
 Az MIT Communication Labje azt ajánlja, hogy próba közben vedd fel magad videóra öt-tíz percig, és utána nézd vissza. Ha ez soknak tűnik, kezdd hanggal, a telefonnal az asztalon. Amikor visszahallgatod magad, azonnal kiderül, mit kell kihúzni.
 

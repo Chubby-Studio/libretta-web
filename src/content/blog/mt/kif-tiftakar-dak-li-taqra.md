@@ -91,7 +91,7 @@ Kull rawnd jieħu minuti, mhux sigħat, u kull wieħed huwa tifkira, mhux qari m
 
 Iva, fil-partijiet li tagħżel. F'serje ta' esperimenti ppubblikata fl-2010, Colin MacLeod u l-kollegi tiegħu sabu li l-kliem moqri b'leħen għoli ntgħaraf madwar 10 sa 20 punt perċentwali aktar spiss mill-kliem moqri fis-skiet fl-istess lista. Huma jsejħulu l-**effett tal-produzzjoni**. Il-qabda tinsab fl-istess artiklu: meta kollox inqara b'leħen għoli, il-vantaġġ għeb, għax dak li jgħin huwa li l-partijiet mitkellma joħorġu mill-bqija.
 
-Allura taqrax kapitli sħaħ b'leħen għoli. Aqra b'leħen għoli d-definizzjoni, in-numru jew is-sentenza li l-aktar trid iżżomm, u l-bqija fis-skiet.
+Allura taqrax kapitli sħaħ b'leħen għoli. Aqra b'leħen għoli d-definizzjoni, in-numru jew is-sentenza li l-aktar trid iżżomm, u l-bqija fis-skiet. Jekk qed tistudja għal eżami, ara pass pass [meta tistudja b'leħen għoli u meta fis-skiet](/mt/blog/tistudja-b-lehen-gholi-jew-fis-skiet/).
 
 ## Kif għandhom ikunu n-noti tal-qari tiegħek?
 

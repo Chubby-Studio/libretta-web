@@ -76,7 +76,7 @@ Bepaal ook hoe je eindigt: nog een keer de conclusie, in andere woorden, of het 
 
 ## Helpt hardop oefenen, ook als er niemand bij is?
 
-Ja, want in je hoofd lezen is misleidend. Hardop merk je meteen welke zin niet te volgen is of welk voorbeeld weg kan. Een overzicht van 64 onderzoeken (Bisra e.a., 2018) liet zien dat **dingen aan jezelf uitleggen het leren duidelijk verbetert**, met een middelgroot effect. Het ging om onderzoek naar leren, niet naar vergaderingen of spreken in het openbaar, dus zie het als een aanwijzing en niet als bewijs: iets uitleggen dwingt je om de stukjes te verbinden.
+Ja, want in je hoofd lezen is misleidend. Hardop merk je meteen welke zin niet te volgen is of welk voorbeeld weg kan. Een overzicht van 64 onderzoeken (Bisra e.a., 2018) liet zien dat **dingen aan jezelf uitleggen het leren duidelijk verbetert**, met een middelgroot effect. Het ging om onderzoek naar leren, niet naar vergaderingen of spreken in het openbaar, dus zie het als een aanwijzing en niet als bewijs: iets uitleggen dwingt je om de stukjes te verbinden. Bereid je een examen voor, lees dan [wat je het best hardop leert](/nl/blog/hardop-of-in-stilte-leren/).
 
 Het Communication Lab van MIT raadt aan jezelf te filmen terwijl je oefent, vijf tot tien minuten, en het daarna terug te kijken. Vind je dat veel, begin dan met audio, met je telefoon op tafel. Als je jezelf terughoort, merk je meteen wat eruit kan.
 

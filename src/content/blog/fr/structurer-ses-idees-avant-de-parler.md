@@ -76,7 +76,7 @@ Décidez aussi de votre façon de terminer : la conclusion encore une fois, avec
 
 ## Répéter à voix haute est-il utile, même sans public ?
 
-Oui, car lire dans sa tête est trompeur. À voix haute, vous remarquez tout de suite la phrase incompréhensible ou l'exemple en trop. Une synthèse de 64 travaux (Bisra et al., 2018) a montré que **s'expliquer les choses à soi-même améliore nettement l'apprentissage**, avec un effet moyen. Ces études portaient sur l'apprentissage, pas sur les réunions ni sur la prise de parole en public ; prenez-le donc comme un indice et non comme une preuve : expliquer quelque chose oblige à relier les morceaux.
+Oui, car lire dans sa tête est trompeur. À voix haute, vous remarquez tout de suite la phrase incompréhensible ou l'exemple en trop. Une synthèse de 64 travaux (Bisra et al., 2018) a montré que **s'expliquer les choses à soi-même améliore nettement l'apprentissage**, avec un effet moyen. Ces études portaient sur l'apprentissage, pas sur les réunions ni sur la prise de parole en public ; prenez-le donc comme un indice et non comme une preuve : expliquer quelque chose oblige à relier les morceaux. Si c'est un examen que vous préparez, lisez [ce qu'il vaut mieux réviser à voix haute](/fr/blog/apprendre-a-voix-haute-ou-en-silence/).
 
 Le Communication Lab du MIT recommande de se filmer pendant la répétition, entre cinq et dix minutes, puis de se regarder. Si cela vous paraît beaucoup, commencez par l'audio, avec le téléphone posé sur la table. En vous écoutant, vous saurez tout de suite quoi couper.
 

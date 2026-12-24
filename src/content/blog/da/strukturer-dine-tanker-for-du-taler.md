@@ -76,7 +76,7 @@ Beslut også, hvordan du slutter: konklusionen igen, med andre ord, eller den ko
 
 ## Hjælper det at øve sig højt, også når der ikke er nogen?
 
-Ja, for det snyder at læse det inde i hovedet. Når du siger det højt, opdager du hurtigt den sætning, ingen forstår, eller det eksempel, der er for meget. En oversigt over 64 studier (Bisra m.fl., 2018) viste, at **det tydeligt forbedrer læringen at forklare ting for sig selv**, med en mellemstor effekt. Det var studier af læring, ikke af møder eller af at tale offentligt, så tag det som et fingerpeg og ikke som et bevis: at forklare noget tvinger dig til at forbinde delene.
+Ja, for det snyder at læse det inde i hovedet. Når du siger det højt, opdager du hurtigt den sætning, ingen forstår, eller det eksempel, der er for meget. En oversigt over 64 studier (Bisra m.fl., 2018) viste, at **det tydeligt forbedrer læringen at forklare ting for sig selv**, med en mellemstor effekt. Det var studier af læring, ikke af møder eller af at tale offentligt, så tag det som et fingerpeg og ikke som et bevis: at forklare noget tvinger dig til at forbinde delene. Er det en eksamen, du forbereder, så læs, [hvad det kan betale sig at læse højt](/da/blog/laese-hoejt-eller-stille-naar-du-studerer/).
 
 MIT's Communication Lab anbefaler, at du filmer dig selv, mens du øver, i fem til ti minutter, og ser det bagefter. Lyder det af meget, så begynd med lyd, med telefonen på bordet. Når du hører dig selv, kan du straks høre, hvad der skal skæres væk.
 

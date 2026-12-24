@@ -36,7 +36,7 @@ sources:
     url: https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/forrinmacleodmem18.pdf
   - title: "Karpicke and Roediger (2008), The critical importance of retrieval for learning, Science 319(5865)"
     url: https://www.brucehayes.org/Teaching/papers/2008_Roediger_Karpicke_Science.pdf
-draft: true
+draft: false
 # focusKeyword: uczyć się na głos czy po cichu
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», página Blog, marco estudiar-en-voz-alta-o-en-silencio

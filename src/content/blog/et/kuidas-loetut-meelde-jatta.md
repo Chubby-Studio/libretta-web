@@ -91,7 +91,7 @@ Iga ring võtab minuteid, mitte tunde, ja iga ring on meenutamine, mitte ülelug
 
 Jah, sinu valitud kohtades. 2010. aastal avaldatud katseseerias leidsid Colin MacLeod ja kolleegid, et valjusti loetud sõnu tunti ära umbes 10 kuni 20 protsendipunkti sagedamini kui samast nimekirjast vaikselt loetud sõnu. Nad nimetavad seda **tootmisefektiks**. Konks on samas artiklis: kui kõike loeti valjusti, eelis kadus, sest aitab just see, et välja öeldud kohad eristuvad ülejäänust.
 
-Seega ära loe valjusti terveid peatükke. Loe valjusti definitsioon, arv või lause, mida kõige rohkem tahad meelde jätta, ja ülejäänu vaikselt.
+Seega ära loe valjusti terveid peatükke. Loe valjusti definitsioon, arv või lause, mida kõige rohkem tahad meelde jätta, ja ülejäänu vaikselt. Kui õpid eksamiks, vaata samm-sammult, [millal õppida valjusti ja millal vaikselt](/et/blog/oppida-valjusti-voi-vaikselt/).
 
 ## Millised peaksid olema lugemismärkmed?
 

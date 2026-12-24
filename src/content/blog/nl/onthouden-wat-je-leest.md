@@ -91,7 +91,7 @@ Elke ronde kost minuten, geen uren, en elke ronde is ophalen, geen herlezen.
 
 Ja, voor de stukken die je kiest. In een reeks experimenten uit 2010 ontdekten Colin MacLeod en collega's dat hardop gelezen woorden 10 tot 20 procentpunten vaker werden herkend dan stil gelezen woorden uit dezelfde lijst. Ze noemen het het **productie-effect**. Het addertje staat in hetzelfde artikel: als alles hardop werd gelezen, verdween het voordeel, want wat helpt is dat de uitgesproken stukken afsteken tegen de rest.
 
-Lees dus geen hele hoofdstukken hardop. Lees de definitie, het getal of de zin die je het liefst wilt bewaren hardop, en de rest stil.
+Lees dus geen hele hoofdstukken hardop. Lees de definitie, het getal of de zin die je het liefst wilt bewaren hardop, en de rest stil. Leer je voor een examen, kijk dan stap voor stap [wanneer je hardop leert en wanneer in stilte](/nl/blog/hardop-of-in-stilte-leren/).
 
 ## Hoe zien goede leesaantekeningen eruit?
 

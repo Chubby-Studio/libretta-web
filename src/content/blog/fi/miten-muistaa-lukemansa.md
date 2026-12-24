@@ -91,7 +91,7 @@ Jokainen kierros vie minuutteja, ei tunteja, ja jokainen on mieleen palauttamist
 
 Kyllä, valitsemiesi kohtien osalta. Vuonna 2010 julkaistussa koesarjassa Colin MacLeod ja kollegat havaitsivat, että ääneen luetut sanat tunnistettiin 10:stä 20:een prosenttiyksikköä useammin kuin samalla listalla hiljaa luetut. He kutsuvat sitä **tuottamisvaikutukseksi**. Koukku on samassa artikkelissa: kun kaikki luettiin ääneen, etu katosi, koska apu syntyy siitä, että ääneen sanotut kohdat erottuvat muista.
 
-Älä siis lue kokonaisia lukuja ääneen. Lue ääneen se määritelmä, luku tai lause, jonka haluat eniten muistaa, ja loput hiljaa.
+Älä siis lue kokonaisia lukuja ääneen. Lue ääneen se määritelmä, luku tai lause, jonka haluat eniten muistaa, ja loput hiljaa. Jos luet kokeeseen, katso vaihe vaiheelta, [milloin kannattaa opiskella ääneen ja milloin hiljaa](/fi/blog/opiskella-aaneen-vai-hiljaa/).
 
 ## Millaisia lukumuistiinpanojen pitäisi olla?
 

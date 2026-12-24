@@ -91,7 +91,7 @@ Chaque passage prend quelques minutes, pas des heures, et chacun est un rappel, 
 
 Oui, pour les passages que vous choisissez. Dans une série d'expériences publiée en 2010, Colin MacLeod et ses collègues ont constaté que les mots lus à voix haute étaient reconnus 10 à 20 points de pourcentage plus souvent que les mots lus en silence dans la même liste. Ils appellent cela l'**effet de production**. Le revers se trouve dans le même article : quand tout était lu à voix haute, l'avantage disparaissait, parce que ce qui aide, c'est que les passages prononcés se distinguent du reste.
 
-Ne lisez donc pas des chapitres entiers à voix haute. Lisez à voix haute la définition, le chiffre ou la phrase que vous voulez le plus garder, et le reste en silence.
+Ne lisez donc pas des chapitres entiers à voix haute. Lisez à voix haute la définition, le chiffre ou la phrase que vous voulez le plus garder, et le reste en silence. Si vous révisez pour un examen, voyez étape par étape [quand réviser à voix haute et quand rester en silence](/fr/blog/apprendre-a-voix-haute-ou-en-silence/).
 
 ## À quoi doivent ressembler vos notes de lecture ?
 

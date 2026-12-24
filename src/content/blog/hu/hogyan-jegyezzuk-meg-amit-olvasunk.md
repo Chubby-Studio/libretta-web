@@ -91,7 +91,7 @@ Minden kör perceket vesz igénybe, nem órákat, és mindegyik felidézés, nem
 
 Igen, az általad kiválasztott részeknél. Egy 2010-ben megjelent kísérletsorozatban Colin MacLeod és munkatársai azt találták, hogy a hangosan olvasott szavakat 10 és 20 százalékponttal gyakrabban ismerték fel, mint ugyanannak a listának a némán olvasott szavait. Ezt **produkciós hatásnak** nevezik. A bökkenő ugyanabban a cikkben van: amikor mindent hangosan olvastak, az előny eltűnt, mert az segít, hogy a kimondott részek kiemelkednek a többi közül.
 
-Ne olvass tehát hangosan egész fejezeteket. A definíciót, a számot vagy azt a mondatot olvasd hangosan, amelyet a legjobban meg akarsz tartani, a többit pedig némán.
+Ne olvass tehát hangosan egész fejezeteket. A definíciót, a számot vagy azt a mondatot olvasd hangosan, amelyet a legjobban meg akarsz tartani, a többit pedig némán. Ha vizsgára tanulsz, nézd meg lépésről lépésre, [mikor érdemes hangosan és mikor csendben tanulni](/hu/blog/hangosan-vagy-csendben-tanulni/).
 
 ## Milyenek legyenek az olvasási jegyzeteid?
 

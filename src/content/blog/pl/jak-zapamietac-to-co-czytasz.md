@@ -91,7 +91,7 @@ Każda runda zajmuje minuty, nie godziny, i każda jest przypominaniem, a nie po
 
 Tak, w wybranych fragmentach. W serii eksperymentów opublikowanej w 2010 roku Colin MacLeod i współpracownicy odkryli, że słowa przeczytane na głos rozpoznawano o około 10 do 20 punktów procentowych częściej niż słowa przeczytane po cichu z tej samej listy. Nazywają to **efektem produkcji**. Haczyk jest w tym samym artykule: gdy wszystko czytano na głos, przewaga znikała, bo pomaga właśnie to, że wypowiedziane fragmenty odróżniają się od reszty.
 
-Nie czytaj więc na głos całych rozdziałów. Przeczytaj na głos definicję, liczbę albo zdanie, które najbardziej chcesz zapamiętać, a resztę po cichu.
+Nie czytaj więc na głos całych rozdziałów. Przeczytaj na głos definicję, liczbę albo zdanie, które najbardziej chcesz zapamiętać, a resztę po cichu. Jeśli uczysz się do egzaminu, zobacz krok po kroku, [kiedy uczyć się na głos, a kiedy po cichu](/pl/blog/uczyc-sie-na-glos-czy-po-cichu/).
 
 ## Jak powinny wyglądać twoje notatki z lektury?
 

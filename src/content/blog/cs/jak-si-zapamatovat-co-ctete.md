@@ -91,7 +91,7 @@ Každé kolo zabere minuty, ne hodiny, a každé je vybavováním, ne opakovaný
 
 Ano, u částí, které si vyberete. V sérii pokusů publikované v roce 2010 zjistili Colin MacLeod a kolegové, že slova čtená nahlas byla rozpoznána zhruba o 10 až 20 procentních bodů častěji než slova čtená potichu ze stejného seznamu. Říkají tomu **produkční efekt**. Háček je ve stejném článku: když se všechno četlo nahlas, výhoda zmizela, protože pomáhá právě to, že vyslovené části vyčnívají ze zbytku.
 
-Nečtěte tedy nahlas celé kapitoly. Nahlas si přečtěte definici, číslo nebo větu, kterou si chcete nejvíc uchovat, a zbytek potichu.
+Nečtěte tedy nahlas celé kapitoly. Nahlas si přečtěte definici, číslo nebo větu, kterou si chcete nejvíc uchovat, a zbytek potichu. Pokud se učíte na zkoušku, podívejte se krok za krokem, [kdy se učit nahlas a kdy potichu](/cs/blog/ucit-se-nahlas-nebo-potichu/).
 
 ## Jak by měly vypadat vaše poznámky ke čtení?
 
