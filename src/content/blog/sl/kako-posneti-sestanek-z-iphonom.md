@@ -51,7 +51,7 @@ Vaš iPhone že ima dve aplikaciji, ki dobro posnameta sestanek, in rešujeta ne
 3. Za premor med odmorom odprite posnetek in tapnite **Premor**; tapnite **Nadaljuj**, da nadaljujete v isti datoteki.
 4. Ko se sestanek konča, tapnite **Končano**. Posnetek takoj preimenujte po stranki ali temi, dokler se še spomnite, kateri je bil.
 
-Na iPhonu 12 ali novejšem Diktafon napiše tudi prepis. Po navedbah Appla lahko gledate, kako se pojavlja med snemanjem, pozneje pa odprete posnetek, tapnete **Več** in izberete **Pokaži prepis**, če želite kopirati del, ali **Kopiraj prepis**, če želite kopirati vse. Deluje v angleščini, španščini, francoščini, nemščini, italijanščini, portugalščini, japonščini, korejščini in kitajščini, čeprav ne v vseh državah ali regijah. Iskalno polje na seznamu posnetkov išče tudi po prepisih, kar pride prav, ko se spomnite le ene besede, ki jo je nekdo izrekel.
+Na iPhonu 12 ali novejšem Diktafon napiše tudi prepis. Po navedbah Appla lahko gledate, kako se pojavlja med snemanjem, pozneje pa odprete posnetek, tapnete **Več** in izberete **Pokaži prepis**, če želite kopirati del, ali **Kopiraj prepis**, če želite kopirati vse. Deluje v angleščini, španščini, francoščini, nemščini, italijanščini, portugalščini, japonščini, korejščini in kitajščini, čeprav ne v vseh državah ali regijah. Iskalno polje na seznamu posnetkov išče tudi po prepisih, kar pride prav, ko se spomnite le ene besede, ki jo je nekdo izrekel. Kaj se spremeni, ko besedilo nastane v samem telefonu, pojasnjujemo v članku [kaj pomeni prepis v napravi](/sl/blog/prepis-v-napravi/).
 
 ## Kako posneti sestanek v aplikaciji Beležke?
 
@@ -81,11 +81,11 @@ Praktični odgovor je povsod enak: **povejte na začetku, povejte zakaj in ponud
 
 ## Kaj s posnetkom potem?
 
-Posnetek, ki ga nihče ne posluša, je le datoteka. Vrednost je v petih minutah po sestanku:
+Posnetek, ki ga nihče ne posluša, je le datoteka. Vrednost je v petih minutah po sestanku (več v članku [kako posneti sestanek in ne zamuditi pogovora](/sl/blog/kako-posneti-sestanek-in-ne-zamuditi-pogovora/)):
 
 1. **Zapišite odločitve in naslednje korake**, dokler so sveži, tudi če imate prepis. Tri vrstice zadoščajo.
 2. **Prepis uporabite za preverjanje, ne za ponovno branje.** Poiščite številko, datum ali ime, v katerega niste prepričani.
-3. **Posnetek hranite skupaj z zapiski.** Sestanek, ki ga lahko spet najdete, je vreden več kot popolno posnet.
+3. **Posnetek hranite skupaj z zapiski.** Sestanek, ki ga lahko [spet najdete](/sl/blog/glasovni-zapiski-ki-jih-res-ponovno-preberes/), je vreden več kot popolno posnet.
 
 Najprej pisati po spominu ni podrobnost: to je isto priklicevanje, ki vam pomaga [zapomniti si prebrano](/sl/blog/kako-si-zapomniti-prebrano/), in ostane tisto, kar prikličete sami. In če vam sestanek pusti glavo polno nedokončanih stvari, preberite, [kako urediti misli](/sl/blog/kako-urediti-misli/). Ko boste na naslednjem sestanku govorili vi, pomaga [urediti misli, preden spregovorite](/sl/blog/uredite-misli-preden-spregovorite/).
 

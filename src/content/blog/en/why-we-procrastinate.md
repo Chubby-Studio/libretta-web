@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "Why we procrastinate: it's not laziness, it's avoiding a feeling"
+title: "Why we procrastinate (and it's not laziness)"
 description: "We procrastinate to escape how a task makes us feel, not out of laziness. What the research says, and five ways to make getting started easier."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png

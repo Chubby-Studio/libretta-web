@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "Waarom stellen we dingen uit? Uit onbehagen, niet uit luiheid"
+title: "Waarom stellen we dingen uit? Niet uit luiheid"
 description: "Waarom stellen we dingen uit? Om van het nare gevoel bij een taak af te zijn, niet uit luiheid. Wat onderzoek zegt en vijf manieren om makkelijker te beginnen."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png

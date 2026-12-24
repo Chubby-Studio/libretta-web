@@ -51,7 +51,7 @@ Ak si nie ste istí, začnite Diktafónom. Je najjednoduchší a nič nestratít
 3. Ak chcete nahrávanie počas prestávky pozastaviť, otvorte nahrávku a klepnite na **Pozastaviť**; klepnutím na **Pokračovať** nahrávate ďalej do toho istého súboru.
 4. Keď stretnutie skončí, klepnite na **Hotovo**. Nahrávku hneď premenujte podľa klienta alebo témy, kým si ešte pamätáte, ktorá to bola.
 
-Na iPhone 12 a novšom píše Diktafón aj prepis. Podľa Applu môžete sledovať, ako sa objavuje počas nahrávania, a potom nahrávku otvoriť, klepnúť na **Viac** a zvoliť **Zobraziť prepis**, ak chcete skopírovať časť, alebo **Kopírovať prepis**, ak chcete skopírovať celý. Funguje v angličtine, španielčine, francúzštine, nemčine, taliančine, portugalčine, japončine, kórejčine a čínštine, hoci nie vo všetkých krajinách a oblastiach. Vyhľadávacie pole v zozname nahrávok hľadá aj v prepisoch, čo sa hodí, keď si pamätáte len jedno slovo, ktoré niekto povedal.
+Na iPhone 12 a novšom píše Diktafón aj prepis. Podľa Applu môžete sledovať, ako sa objavuje počas nahrávania, a potom nahrávku otvoriť, klepnúť na **Viac** a zvoliť **Zobraziť prepis**, ak chcete skopírovať časť, alebo **Kopírovať prepis**, ak chcete skopírovať celý. Funguje v angličtine, španielčine, francúzštine, nemčine, taliančine, portugalčine, japončine, kórejčine a čínštine, hoci nie vo všetkých krajinách a oblastiach. Vyhľadávacie pole v zozname nahrávok hľadá aj v prepisoch, čo sa hodí, keď si pamätáte len jedno slovo, ktoré niekto povedal. Čo sa zmení, keď text vzniká priamo v telefóne, vysvetľujeme v článku [čo znamená prepis priamo v zariadení](/sk/blog/prepis-priamo-v-zariadeni/).
 
 ## Ako nahrať stretnutie v aplikácii Poznámky?
 
@@ -81,11 +81,11 @@ Praktická odpoveď je všade rovnaká: **povedzte to na začiatku, povedzte pre
 
 ## Čo s nahrávkou potom?
 
-Nahrávka, ktorú nikto nepočúva, je len súbor. Hodnota je v piatich minútach po stretnutí:
+Nahrávka, ktorú nikto nepočúva, je len súbor. Hodnota je v piatich minútach po stretnutí (viac v článku [ako nahrať stretnutie a neprísť pritom o rozhovor](/sk/blog/ako-nahrat-stretnutie-a-neprist-o-rozhovor/)):
 
 1. **Zapíšte si rozhodnutia a ďalšie kroky**, kým ich máte v čerstvej pamäti, aj keď máte prepis. Stačia tri riadky.
 2. **Prepis používajte na overenie, nie na opätovné čítanie.** Vyhľadajte číslo, dátum alebo meno, ktorým si nie ste istí.
-3. **Nahrávku majte pri poznámkach.** Stretnutie, ktoré znova nájdete, má väčšiu cenu ako to dokonale nahrané.
+3. **Nahrávku majte pri poznámkach.** Stretnutie, ktoré [znova nájdete](/sk/blog/hlasove-poznamky-ku-ktorym-sa-naozaj-vraciate/), má väčšiu cenu ako to dokonale nahrané.
 
 Písať najprv spamäti nie je detail: je to to isté vybavovanie, ktoré vám pomáha [zapamätať si, čo čítate](/sk/blog/ako-si-zapamatat-co-citate/), a zostane to, čo si vybavíte sami. A ak vám po stretnutí ostane hlava plná nedoriešených vecí, tu je, [ako si usporiadať myšlienky](/sk/blog/ako-si-usporiadat-myslienky/). Keď budete na ďalšom stretnutí hovoriť vy, pomôže [usporiadať si myšlienky, než prehovoríte](/sk/blog/ako-si-usporiadat-myslienky-pred-rozpravanim/).
 

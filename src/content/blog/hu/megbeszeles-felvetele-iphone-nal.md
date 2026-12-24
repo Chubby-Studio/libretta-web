@@ -51,7 +51,7 @@ Ha nem vagy biztos benne, kezdd a Diktafonnal. Ez a legegyszerűbb, és semmit s
 3. Ha szünetet tartanál, nyisd meg a felvételt, és koppints a **Szünet** gombra; a **Folytatás** gombbal ugyanabban a fájlban folytatódik.
 4. Amikor vége a megbeszélésnek, koppints a **Kész** gombra. Azonnal nevezd át a felvételt az ügyfél vagy a téma alapján, amíg még emlékszel, melyik volt.
 
-iPhone 12-n vagy újabbon a Diktafon átiratot is készít. Az Apple szerint nézheted, ahogy felvétel közben megjelenik, utána pedig megnyithatod a felvételt, koppinthatsz a **Továbbiak** gombra, és kiválaszthatod az **Átirat megtekintése** lehetőséget, ha egy részt másolnál, vagy az **Átirat másolása** lehetőséget, ha az egészet. Angolul, spanyolul, franciául, németül, olaszul, portugálul, japánul, koreaiul és kínaiul működik, bár nem minden országban és régióban. A felvételek listájában a keresőmező az átiratokban is keres, ami hasznos, ha csak egyetlen szóra emlékszel, amit valaki mondott.
+iPhone 12-n vagy újabbon a Diktafon átiratot is készít. Az Apple szerint nézheted, ahogy felvétel közben megjelenik, utána pedig megnyithatod a felvételt, koppinthatsz a **Továbbiak** gombra, és kiválaszthatod az **Átirat megtekintése** lehetőséget, ha egy részt másolnál, vagy az **Átirat másolása** lehetőséget, ha az egészet. Angolul, spanyolul, franciául, németül, olaszul, portugálul, japánul, koreaiul és kínaiul működik, bár nem minden országban és régióban. A felvételek listájában a keresőmező az átiratokban is keres, ami hasznos, ha csak egyetlen szóra emlékszel, amit valaki mondott. Hogy mi változik, ha a szöveg magában a telefonban készül, arról itt írunk: [mit jelent az átírás az eszközön](/hu/blog/atiras-az-eszkozon/).
 
 ## Hogyan vegyél fel megbeszélést a Jegyzetek appban?
 
@@ -81,11 +81,11 @@ A gyakorlati válasz mindenhol ugyanaz: **mondd el az elején, mondd el, miért,
 
 ## Mit kezdj utána a felvétellel?
 
-Az a felvétel, amit senki sem hallgat meg, csak egy fájl. Az érték a megbeszélés utáni öt percben van:
+Az a felvétel, amit senki sem hallgat meg, csak egy fájl. Az érték a megbeszélés utáni öt percben van (erről bővebben: [így vedd fel a megbeszélést, hogy ne maradj le a beszélgetésről](/hu/blog/hogyan-vegyunk-fel-egy-megbeszelest/)):
 
 1. **Írd le a döntéseket és a következő lépéseket**, amíg frissek, még ha megvan is az átirat. Három sor elég.
 2. **Az átiratot ellenőrzésre használd, ne újraolvasásra.** Keress rá a számra, a dátumra vagy a névre, amiben nem vagy biztos.
-3. **Tartsd a felvételt a jegyzetek mellett.** Egy megbeszélés, amit újra megtalálsz, többet ér, mint egy tökéletesen felvett.
+3. **Tartsd a felvételt a jegyzetek mellett.** Egy megbeszélés, amit [újra megtalálsz](/hu/blog/hangjegyzetek-amelyeket-tenyleg-ujraolvasol/), többet ér, mint egy tökéletesen felvett.
 
 Először fejből leírni nem apróság: ugyanaz a felidézés, ami segít [megjegyezni, amit olvasol](/hu/blog/hogyan-jegyezzuk-meg-amit-olvasunk/), és az marad meg, amit magad hozol elő. És ha egy megbeszélés után tele van a fejed elvarratlan szálakkal, itt olvashatod, [hogyan rendezd a gondolataidat](/hu/blog/hogyan-rendezzuk-a-gondolatainkat/). Ha a következő megbeszélésen neked kell beszélned, segít, ha [beszéd előtt rendezed a gondolataidat](/hu/blog/gondolatok-rendezese-beszed-elott/).
 

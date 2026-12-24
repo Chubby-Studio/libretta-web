@@ -51,7 +51,7 @@ Ja šaubāties, sāciet ar Balss piezīmēm. Tā ir visvienkāršākā, un jūs 
 3. Lai pārtraukumā ierakstu apturētu, atveriet to un pieskarieties **Pauze**; pieskarieties **Turpināt**, lai turpinātu tajā pašā failā.
 4. Kad sanāksme beidzas, pieskarieties **Gatavs**. Uzreiz pārdēvējiet ierakstu pēc klienta vai tēmas, kamēr vēl atceraties, kurš tas bija.
 
-iPhone 12 vai jaunākā Balss piezīmes raksta arī transkripciju. Pēc Apple teiktā, varat vērot, kā tā parādās ierakstīšanas laikā, bet vēlāk atvērt ierakstu, pieskarties **Vairāk** un izvēlēties **Rādīt transkripciju**, lai nokopētu daļu, vai **Kopēt transkripciju**, lai nokopētu visu. Tā darbojas angļu, spāņu, franču, vācu, itāļu, portugāļu, japāņu, korejiešu un ķīniešu valodā, lai gan ne visās valstīs vai reģionos. Meklēšanas lauks ierakstu sarakstā meklē arī transkripcijās, kas noder, ja atceraties tikai vienu kāda teiktu vārdu.
+iPhone 12 vai jaunākā Balss piezīmes raksta arī transkripciju. Pēc Apple teiktā, varat vērot, kā tā parādās ierakstīšanas laikā, bet vēlāk atvērt ierakstu, pieskarties **Vairāk** un izvēlēties **Rādīt transkripciju**, lai nokopētu daļu, vai **Kopēt transkripciju**, lai nokopētu visu. Tā darbojas angļu, spāņu, franču, vācu, itāļu, portugāļu, japāņu, korejiešu un ķīniešu valodā, lai gan ne visās valstīs vai reģionos. Meklēšanas lauks ierakstu sarakstā meklē arī transkripcijās, kas noder, ja atceraties tikai vienu kāda teiktu vārdu. Kas mainās, ja teksts top pašā tālrunī, stāstām rakstā [ko nozīmē transkripcija ierīcē](/lv/blog/transkripcija-ierice/).
 
 ## Kā ierakstīt sanāksmi lietotnē Piezīmes?
 
@@ -81,11 +81,11 @@ Praktiskā atbilde visur ir viena: **pasakiet to sākumā, pasakiet kāpēc un p
 
 ## Ko darīt ar ierakstu pēc tam?
 
-Ieraksts, ko neviens neklausās, ir tikai fails. Vērtība ir piecās minūtēs pēc sanāksmes:
+Ieraksts, ko neviens neklausās, ir tikai fails. Vērtība ir piecās minūtēs pēc sanāksmes (vairāk rakstā [kā ierakstīt sanāksmi un nepalaist garām sarunu](/lv/blog/ka-ierakstit-sanaksmi-un-nepalaist-garam-sarunu/)):
 
 1. **Pierakstiet lēmumus un nākamos soļus**, kamēr tie ir svaigi, pat ja jums ir transkripcija. Pietiek ar trim rindiņām.
 2. **Izmantojiet transkripciju, lai pārbaudītu, nevis lai pārlasītu.** Meklējiet skaitli, datumu vai vārdu, par kuru neesat drošs.
-3. **Glabājiet ierakstu kopā ar piezīmēm.** Sanāksme, ko varat atkal atrast, ir vērtīgāka par perfekti ierakstītu.
+3. **Glabājiet ierakstu kopā ar piezīmēm.** Sanāksme, ko varat [atkal atrast](/lv/blog/balss-piezimes-kuras-tu-tiesam-parlasi/), ir vērtīgāka par perfekti ierakstītu.
 
 Vispirms rakstīt no atmiņas nav sīkums: tā ir tā pati atsaukšana atmiņā, kas palīdz [atcerēties izlasīto](/lv/blog/ka-atcereties-izlasito/), un paliek tas, ko atsaucat atmiņā paši. Un, ja pēc sanāksmes galva ir pilna ar nepabeigtām lietām, lūk, [kā sakārtot domas](/lv/blog/ka-sakartot-domas/). Kad nākamajā sanāksmē būs jārunā jums, palīdz [sakārtot domas pirms runāšanas](/lv/blog/sakarto-domas-pirms-runasanas/).
 

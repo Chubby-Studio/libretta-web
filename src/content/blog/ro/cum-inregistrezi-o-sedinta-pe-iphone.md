@@ -51,7 +51,7 @@ Dacă nu ești sigur, începe cu Dictafon. E cel mai simplu și nu pierzi nimic 
 3. Ca să faci o pauză, deschide înregistrarea și atinge **Pauză**; atinge **Reia** ca să continui în același fișier.
 4. Când se termină ședința, atinge **Gata**. Redenumește imediat înregistrarea după client sau subiect, cât încă îți amintești care era.
 
-Pe iPhone 12 sau mai nou, Dictafon scrie și o transcriere. Potrivit Apple, o poți vedea apărând în timp ce înregistrezi, iar după aceea poți deschide înregistrarea, atinge **Mai mult** și alege **Afișează transcrierea** ca să copiezi o parte sau **Copiază transcrierea** ca să o copiezi pe toată. Funcționează în engleză, spaniolă, franceză, germană, italiană, portugheză, japoneză, coreeană și chineză, deși nu în toate țările sau regiunile. Câmpul de căutare din lista de înregistrări caută și în transcrieri, ceea ce ajută când îți amintești doar un cuvânt spus de cineva.
+Pe iPhone 12 sau mai nou, Dictafon scrie și o transcriere. Potrivit Apple, o poți vedea apărând în timp ce înregistrezi, iar după aceea poți deschide înregistrarea, atinge **Mai mult** și alege **Afișează transcrierea** ca să copiezi o parte sau **Copiază transcrierea** ca să o copiezi pe toată. Funcționează în engleză, spaniolă, franceză, germană, italiană, portugheză, japoneză, coreeană și chineză, deși nu în toate țările sau regiunile. Câmpul de căutare din lista de înregistrări caută și în transcrieri, ceea ce ajută când îți amintești doar un cuvânt spus de cineva. Ce se schimbă când textul se creează chiar în telefon explicăm în [ce înseamnă transcrierea pe dispozitiv](/ro/blog/transcriere-pe-dispozitiv/).
 
 ## Cum înregistrezi o ședință în aplicația Notițe?
 
@@ -81,11 +81,11 @@ Răspunsul practic e același peste tot: **spune-o la început, spune de ce și 
 
 ## Ce faci apoi cu înregistrarea?
 
-O înregistrare pe care n-o ascultă nimeni e doar un fișier. Valoarea e în cele cinci minute de după ședință:
+O înregistrare pe care n-o ascultă nimeni e doar un fișier. Valoarea e în cele cinci minute de după ședință (mai multe în [cum să înregistrezi o ședință fără să pierzi conversația](/ro/blog/cum-sa-inregistrezi-o-sedinta-fara-sa-pierzi-conversatia/)):
 
 1. **Scrie deciziile și pașii următori** cât sunt proaspete, chiar dacă ai transcrierea. Trei rânduri sunt de ajuns.
 2. **Folosește transcrierea ca să verifici, nu ca să recitești.** Caută numărul, data sau numele de care nu ești sigur.
-3. **Păstrează înregistrarea împreună cu notițele.** O ședință pe care o poți regăsi valorează mai mult decât una înregistrată perfect.
+3. **Păstrează înregistrarea împreună cu notițele.** O ședință pe care o poți [regăsi](/ro/blog/notite-vocale-pe-care-chiar-le-recitesti/) valorează mai mult decât una înregistrată perfect.
 
 Să scrii întâi din memorie nu e un detaliu: e aceeași reamintire care te ajută [să reții ce citești](/ro/blog/cum-sa-retii-ce-citesti/), iar ce scoți singur din memorie e ce rămâne. Iar dacă o ședință îți lasă mintea plină de lucruri nerezolvate, iată [cum să-ți ordonezi gândurile](/ro/blog/cum-sa-ti-ordonezi-gandurile/). Când la următoarea ședință e rândul tău să vorbești, ajută [să-ți ordonezi ideile înainte să vorbești](/ro/blog/ordoneaza-ti-ideile-inainte-sa-vorbesti/).
 

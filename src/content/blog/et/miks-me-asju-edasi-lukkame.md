@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "Miks me asju edasi lükkame? Põhjus on ebamugavus, mitte laiskus"
+title: "Miks me asju edasi lükkame? Põhjus pole laiskus"
 description: "Miks me asju edasi lükkame? Et leevendada ebamugavust, mida ülesanne tekitab, mitte laiskusest. Mida ütlevad uuringud ja viis viisi, kuidas kergemini alustada."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png

@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "Prečo prokrastinujeme: nie z lenivosti, unikáme pred nepohodou"
+title: "Prečo prokrastinujeme? Nie je to lenivosť"
 description: "Prečo prokrastinujeme? Aby sme si uľavili od nepríjemného pocitu z úlohy, nie z lenivosti. Čo hovorí výskum a päť spôsobov, ako si uľahčiť začiatok."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png

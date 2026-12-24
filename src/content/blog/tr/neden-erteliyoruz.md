@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "Neden erteliyoruz: tembellik değil, rahatsız bir histen kaçış"
+title: "Neden erteliyoruz? Sebep tembellik değil"
 description: "Neden erteliyoruz? Tembellikten değil, bir işin verdiği rahatsızlığı hafifletmek için. Araştırmalar ne diyor ve başlamayı kolaylaştıran beş yol."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png

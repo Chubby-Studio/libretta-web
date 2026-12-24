@@ -51,7 +51,7 @@ Jika tidak pasti, mulakan dengan Memo Suara. Ia paling mudah, dan anda tidak keh
 3. Untuk menjeda semasa rehat, buka rakaman dan ketik **Jeda**; ketik **Sambung semula** untuk meneruskan dalam fail yang sama.
 4. Apabila mesyuarat tamat, ketik **Selesai**. Namakan semula rakaman dengan segera mengikut nama pelanggan atau topik, selagi anda masih ingat yang mana satu.
 
-Pada iPhone 12 atau lebih baharu, Memo Suara juga menulis transkripsi. Menurut Apple, anda boleh melihatnya muncul semasa merakam dan, selepas itu, membuka rakaman, mengetik **Lagi** dan memilih **Lihat Transkripsi** untuk menyalin sebahagian atau **Salin Transkripsi** untuk menyalin kesemuanya. Ia berfungsi dalam bahasa Inggeris, Sepanyol, Perancis, Jerman, Itali, Portugis, Jepun, Korea dan Cina, walaupun bukan di semua negara atau rantau. Medan carian dalam senarai rakaman turut mencari di dalam transkripsi, berguna apabila anda hanya ingat satu perkataan yang diucapkan seseorang.
+Pada iPhone 12 atau lebih baharu, Memo Suara juga menulis transkripsi. Menurut Apple, anda boleh melihatnya muncul semasa merakam dan, selepas itu, membuka rakaman, mengetik **Lagi** dan memilih **Lihat Transkripsi** untuk menyalin sebahagian atau **Salin Transkripsi** untuk menyalin kesemuanya. Ia berfungsi dalam bahasa Inggeris, Sepanyol, Perancis, Jerman, Itali, Portugis, Jepun, Korea dan Cina, walaupun bukan di semua negara atau rantau. Medan carian dalam senarai rakaman turut mencari di dalam transkripsi, berguna apabila anda hanya ingat satu perkataan yang diucapkan seseorang. Untuk mengetahui apa yang berubah apabila teks dihasilkan di dalam telefon, baca [apa maksud transkripsi pada peranti](/ms/blog/transkripsi-pada-peranti/).
 
 ## Bagaimana merakam mesyuarat dalam app Nota?
 
@@ -81,11 +81,11 @@ Jawapan praktikalnya sama di mana-mana: **beritahu pada permulaan, nyatakan seba
 
 ## Apa yang perlu dibuat dengan rakaman selepas itu?
 
-Rakaman yang tidak didengar oleh sesiapa hanyalah sebuah fail. Nilainya terletak pada lima minit selepas mesyuarat:
+Rakaman yang tidak didengar oleh sesiapa hanyalah sebuah fail. Nilainya terletak pada lima minit selepas mesyuarat (selanjutnya dalam [cara merakam mesyuarat tanpa terlepas perbualan](/ms/blog/cara-rakam-mesyuarat-tanpa-terlepas-perbualan/)):
 
 1. **Tulis keputusan dan langkah seterusnya** selagi masih segar, walaupun anda ada transkripsi. Tiga baris sudah cukup.
 2. **Gunakan transkripsi untuk menyemak, bukan untuk membaca semula.** Cari nombor, tarikh atau nama yang anda kurang pasti.
-3. **Simpan rakaman bersama nota.** Mesyuarat yang boleh anda temui semula lebih bernilai daripada yang dirakam dengan sempurna.
+3. **Simpan rakaman bersama nota.** Mesyuarat yang boleh anda [temui semula](/ms/blog/nota-suara-yang-anda-betul-betul-baca-semula/) lebih bernilai daripada yang dirakam dengan sempurna.
 
 Menulis daripada ingatan dahulu bukan perkara kecil: ia proses mengingat semula yang sama yang membantu anda [mengingat apa yang dibaca](/ms/blog/cara-mengingat-apa-yang-dibaca/), dan apa yang anda ingat sendiri itulah yang kekal. Dan jika mesyuarat meninggalkan kepala anda penuh dengan perkara yang belum selesai, inilah [cara menyusun fikiran](/ms/blog/cara-menyusun-fikiran/). Apabila tiba giliran anda bercakap dalam mesyuarat seterusnya, ada baiknya [menyusun idea sebelum bercakap](/ms/blog/menyusun-idea-sebelum-bercakap/).
 

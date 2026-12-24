@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "Kāpēc mēs atliekam darbus: ne slinkums, bet nepatīkama sajūta"
+title: "Kāpēc mēs atliekam darbus? Tas nav slinkums"
 description: "Kāpēc mēs atliekam darbus? Lai atvieglotu nepatīkamo sajūtu, ko rada uzdevums, nevis slinkuma dēļ. Ko saka pētījumi un pieci veidi, kā vieglāk sākt."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png

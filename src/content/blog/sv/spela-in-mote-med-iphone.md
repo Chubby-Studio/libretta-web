@@ -51,7 +51,7 @@ Om du är osäker, börja med Röstmemon. Det är enklast, och du förlorar inge
 3. För att pausa under en rast öppnar du inspelningen och trycker på **Pausa**; tryck på **Återuppta** för att fortsätta i samma fil.
 4. När mötet är slut trycker du på **Klar**. Byt namn på inspelningen direkt, efter kunden eller ämnet, medan du fortfarande minns vilken det var.
 
-På iPhone 12 eller senare skriver Röstmemon också en transkription. Enligt Apple kan du se den växa fram medan du spelar in och efteråt öppna inspelningen, trycka på **Mer** och välja **Visa transkription** för att kopiera en del eller **Kopiera transkription** för att kopiera allt. Det fungerar på engelska, spanska, franska, tyska, italienska, portugisiska, japanska, koreanska och kinesiska, men inte i alla länder eller regioner. Sökfältet i listan med inspelningar söker också i transkriptionerna, praktiskt när du bara minns ett enda ord som någon sa.
+På iPhone 12 eller senare skriver Röstmemon också en transkription. Enligt Apple kan du se den växa fram medan du spelar in och efteråt öppna inspelningen, trycka på **Mer** och välja **Visa transkription** för att kopiera en del eller **Kopiera transkription** för att kopiera allt. Det fungerar på engelska, spanska, franska, tyska, italienska, portugisiska, japanska, koreanska och kinesiska, men inte i alla länder eller regioner. Sökfältet i listan med inspelningar söker också i transkriptionerna, praktiskt när du bara minns ett enda ord som någon sa. Vad som ändras när texten skapas inne i telefonen kan du läsa i [vad transkribering på enheten betyder](/sv/blog/transkribering-pa-enheten/).
 
 ## Hur spelar man in ett möte i appen Anteckningar?
 
@@ -81,11 +81,11 @@ Det praktiska svaret är detsamma överallt: **säg det i början, säg varför 
 
 ## Vad gör man med inspelningen efteråt?
 
-En inspelning som ingen lyssnar på är bara en fil. Värdet ligger i de fem minuterna efter mötet:
+En inspelning som ingen lyssnar på är bara en fil. Värdet ligger i de fem minuterna efter mötet (mer om det i [så spelar du in ett möte utan att missa samtalet](/sv/blog/spela-in-ett-mote-utan-att-missa-samtalet/)):
 
 1. **Skriv ner besluten och nästa steg** medan de är färska, även om du har transkriptionen. Tre rader räcker.
 2. **Använd transkriptionen för att kontrollera, inte för att läsa om.** Sök efter siffran, datumet eller namnet du är osäker på.
-3. **Spara inspelningen med anteckningarna.** Ett möte du kan hitta igen är värt mer än ett som spelats in perfekt.
+3. **Spara inspelningen med anteckningarna.** Ett möte du kan [hitta igen](/sv/blog/rostmemon-som-du-faktiskt-laser-igen/) är värt mer än ett som spelats in perfekt.
 
 Att skriva ur minnet först är ingen detalj: det är samma återkallande som hjälper dig att [komma ihåg det du läser](/sv/blog/komma-ihag-det-du-laser/), och det du plockar fram själv är det som stannar kvar. Och om ett möte lämnar huvudet fullt av lösa trådar kan du läsa hur du [sorterar tankarna](/sv/blog/sortera-tankarna/). När det är du som ska prata på nästa möte hjälper det att [strukturera tankarna innan du pratar](/sv/blog/strukturera-tankarna-innan-du-pratar/).
 

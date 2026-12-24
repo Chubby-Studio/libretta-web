@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "De ce procrastinăm: nu din lene, ci ca să evităm un disconfort"
+title: "De ce procrastinăm? Nu din lene, ci din disconfort"
 description: "De ce procrastinăm? Ca să scăpăm de disconfortul pe care ni-l dă o sarcină, nu din lene. Ce spune cercetarea și cinci moduri de a începe mai ușor."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png

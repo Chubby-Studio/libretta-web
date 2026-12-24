@@ -1,6 +1,6 @@
 ---
 key: study-out-loud
-title: "Réviser à voix haute ou en silence : qu'est-ce qui marche mieux ?"
+title: "Apprendre à voix haute ou en silence : que choisir ?"
 description: "Dites à voix haute ce que vous devez retenir, lisez le reste en silence et finissez en l'expliquant de mémoire, sans regarder. Ce que dit la recherche."
 date: 2026-12-24
 image: ../es/estudiar-en-voz-alta-o-en-silencio.png

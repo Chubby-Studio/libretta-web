@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "Kenapa kita menunda-nunda: bukan malas, tapi menghindari emosi"
+title: "Kenapa kita menunda-nunda? Bukan karena malas"
 description: "Kenapa kita menunda-nunda? Untuk meredakan rasa tidak nyaman dari sebuah tugas, bukan karena malas. Apa kata riset dan lima cara agar lebih mudah memulai."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png

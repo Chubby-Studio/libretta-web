@@ -51,7 +51,7 @@ Er du usikker, så begynn med Taleopptak. Det er enklest, og du mister ingenting
 3. For å ta pause i en pause åpner du opptaket og trykker på **Pause**; trykk på **Fortsett** for å fortsette i samme fil.
 4. Når møtet er slutt, trykker du på **Ferdig**. Gi opptaket nytt navn med en gang, etter kunden eller temaet, mens du fortsatt husker hvilket det var.
 
-På iPhone 12 eller nyere skriver Taleopptak også en transkripsjon. Ifølge Apple kan du se den dukke opp mens du tar opp, og etterpå åpne opptaket, trykke på **Mer** og velge **Vis transkripsjon** for å kopiere en del eller **Kopier transkripsjon** for å kopiere alt. Det fungerer på engelsk, spansk, fransk, tysk, italiensk, portugisisk, japansk, koreansk og kinesisk, men ikke i alle land eller regioner. Søkefeltet i listen over opptak søker også i transkripsjonene, nyttig når du bare husker ett ord noen sa.
+På iPhone 12 eller nyere skriver Taleopptak også en transkripsjon. Ifølge Apple kan du se den dukke opp mens du tar opp, og etterpå åpne opptaket, trykke på **Mer** og velge **Vis transkripsjon** for å kopiere en del eller **Kopier transkripsjon** for å kopiere alt. Det fungerer på engelsk, spansk, fransk, tysk, italiensk, portugisisk, japansk, koreansk og kinesisk, men ikke i alle land eller regioner. Søkefeltet i listen over opptak søker også i transkripsjonene, nyttig når du bare husker ett ord noen sa. Hva som endrer seg når teksten lages inne i telefonen, kan du lese om i [hva transkribering på enheten betyr](/no/blog/transkribering-pa-enheten/).
 
 ## Hvordan tar man opp et møte i Notater-appen?
 
@@ -81,11 +81,11 @@ Det praktiske svaret er det samme overalt: **si det i starten, si hvorfor, og ti
 
 ## Hva gjør man med opptaket etterpå?
 
-Et opptak ingen hører på, er bare en fil. Verdien ligger i de fem minuttene etter møtet:
+Et opptak ingen hører på, er bare en fil. Verdien ligger i de fem minuttene etter møtet (mer om det i [slik tar du opp et møte uten å miste samtalen](/no/blog/ta-opp-et-mote-uten-a-miste-samtalen/)):
 
 1. **Skriv ned beslutningene og neste steg** mens de er ferske, selv om du har transkripsjonen. Tre linjer holder.
 2. **Bruk transkripsjonen til å sjekke, ikke til å lese på nytt.** Søk etter tallet, datoen eller navnet du er usikker på.
-3. **Ta vare på opptaket sammen med notatene.** Et møte du finner igjen, er verdt mer enn et som er perfekt tatt opp.
+3. **Ta vare på opptaket sammen med notatene.** Et møte du [finner igjen](/no/blog/talenotater-du-faktisk-leser-igjen/), er verdt mer enn et som er perfekt tatt opp.
 
 Å skrive det fra hukommelsen først er ingen detalj: det er den samme gjenkallingen som hjelper deg å [huske det du leser](/no/blog/huske-det-du-leser/), og det du henter fram selv, er det som blir sittende. Og hvis et møte etterlater hodet fullt av løse tråder, kan du lese hvordan du [rydder i tankene](/no/blog/rydde-i-tankene/). Når det er du som skal snakke i neste møte, hjelper det å [strukturere tankene før du snakker](/no/blog/strukturer-tankene-for-du-snakker/).
 
