@@ -17,7 +17,7 @@ Firma: Asier (`asier`) o Patricia (`patricia`), alternando. Donde pone «cualqui
 | 5 | lun 21 dic | Privacidad | `legal-record-es` | ¿Es legal grabar una conversación en España? | local:es | A | Asier | retirado 21 dic |
 | 6 | mar 22 dic | Comunicación | `organize-ideas-before-speaking` | How to organize your ideas before you speak | global | A | Patricia | publicado 22 dic |
 | 7 | mié 23 dic | Productividad | `stop-procrastinating` | Procrastination is about feelings, not laziness | global | A | Asier | publicado 23 dic |
-| 8 | jue 24 dic | Estudio | `study-out-loud` | Is it better to study out loud or silently? | global | A | Patricia | pendiente |
+| 8 | jue 24 dic | Estudio | `study-out-loud` | Is it better to study out loud or silently? | global | A | Patricia | redactado |
 | 9 | vie 25 dic | Guías de Apple | `voice-memos-max-length` | How long can Voice Memos record on iPhone? | global | A | Asier | pendiente |
 | 10 | sáb 26 dic | Mente clara | `stop-overthinking-at-night` | How to stop overthinking at night: the five-minute list | global | A | Patricia | pendiente |
 | 11 | dom 27 dic | Ideas | `think-out-loud` | Why thinking out loud works, and how to capture it | global | A | Asier | pendiente |
