@@ -91,7 +91,7 @@ Her tur saatler değil dakikalar sürer ve her biri tekrar okuma değil, hatırl
 
 Evet, seçtiğin kısımlar için. 2010'da yayımlanan bir dizi deneyde Colin MacLeod ve meslektaşları, sesli okunan kelimelerin aynı listede sessiz okunanlara göre yaklaşık 10 ila 20 yüzde puan daha sık tanındığını buldu. Buna **üretim etkisi** diyorlar. Püf noktası aynı makalede: her şey sesli okunduğunda avantaj ortadan kalktı, çünkü işe yarayan şey sesli söylenen kısımların geri kalanından ayrışmasıdır.
 
-Bu yüzden bütün bölümleri sesli okuma. Tanımı, sayıyı ya da en çok aklında tutmak istediğin cümleyi sesli, geri kalanını sessiz oku.
+Bu yüzden bütün bölümleri sesli okuma. Tanımı, sayıyı ya da en çok aklında tutmak istediğin cümleyi sesli, geri kalanını sessiz oku. Sınava çalışıyorsan [ne zaman sesli, ne zaman sessiz çalışman gerektiğine](/tr/blog/sesli-mi-sessiz-mi-ders-calismali/) adım adım bak.
 
 ## Okuma notların nasıl olmalı?
 

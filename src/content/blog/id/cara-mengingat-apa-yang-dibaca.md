@@ -91,7 +91,7 @@ Setiap putaran butuh beberapa menit, bukan berjam-jam, dan setiap putaran adalah
 
 Ya, untuk bagian yang kamu pilih. Dalam serangkaian eksperimen yang terbit tahun 2010, Colin MacLeod dan rekan-rekannya menemukan bahwa kata yang dibaca keras dikenali sekitar 10 sampai 20 poin persentase lebih sering daripada kata yang dibaca dalam hati di daftar yang sama. Mereka menyebutnya **efek produksi**. Catatannya ada di makalah yang sama: ketika semuanya dibaca keras, keuntungannya hilang, karena yang membantu adalah bagian yang diucapkan menonjol dibanding sisanya.
 
-Jadi jangan membaca seluruh bab dengan suara keras. Bacalah keras definisi, angka, atau kalimat yang paling ingin kamu simpan, dan sisanya dalam hati.
+Jadi jangan membaca seluruh bab dengan suara keras. Bacalah keras definisi, angka, atau kalimat yang paling ingin kamu simpan, dan sisanya dalam hati. Kalau kamu belajar untuk ujian, lihat langkah demi langkah [kapan belajar dengan suara keras dan kapan dalam hati](/id/blog/belajar-dengan-suara-keras-atau-dalam-hati/).
 
 ## Seperti apa catatan bacaan yang baik?
 

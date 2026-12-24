@@ -76,7 +76,7 @@ Tentukan juga bagaimana kamu mengakhiri: kesimpulan sekali lagi dengan kata lain
 
 ## Apakah berlatih dengan suara keras berguna, meski tidak ada siapa-siapa?
 
-Ya, karena membacanya dalam hati itu menipu. Begitu diucapkan, kamu langsung menyadari kalimat yang tidak bisa dipahami atau contoh yang berlebihan. Tinjauan atas 64 penelitian (Bisra dkk., 2018) menemukan bahwa **menjelaskan sesuatu kepada diri sendiri jelas meningkatkan pembelajaran**, dengan efek sedang. Itu penelitian tentang belajar, bukan tentang rapat atau berbicara di depan umum, jadi anggaplah sebagai petunjuk, bukan bukti: menjelaskan sesuatu memaksamu menghubungkan bagian-bagiannya.
+Ya, karena membacanya dalam hati itu menipu. Begitu diucapkan, kamu langsung menyadari kalimat yang tidak bisa dipahami atau contoh yang berlebihan. Tinjauan atas 64 penelitian (Bisra dkk., 2018) menemukan bahwa **menjelaskan sesuatu kepada diri sendiri jelas meningkatkan pembelajaran**, dengan efek sedang. Itu penelitian tentang belajar, bukan tentang rapat atau berbicara di depan umum, jadi anggaplah sebagai petunjuk, bukan bukti: menjelaskan sesuatu memaksamu menghubungkan bagian-bagiannya. Kalau yang kamu persiapkan adalah ujian, baca [apa yang sebaiknya dipelajari dengan suara keras](/id/blog/belajar-dengan-suara-keras-atau-dalam-hati/).
 
 Communication Lab di MIT menyarankan merekam video dirimu saat berlatih, antara lima dan sepuluh menit, lalu menontonnya. Kalau terasa terlalu banyak, mulailah dengan audio, dengan ponsel di atas meja. Saat mendengarkan diri sendiri, langsung ketahuan apa yang perlu dipangkas.
 

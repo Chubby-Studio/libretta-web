@@ -91,7 +91,7 @@ Hver runde tager minutter, ikke timer, og hver runde er genkaldelse, ikke genlæ
 
 Ja, for de dele du vælger. I en række eksperimenter udgivet i 2010 fandt Colin MacLeod og kolleger, at ord læst højt blev genkendt 10 til 20 procentpoint oftere end ord læst stille i samme liste. De kalder det **produktionseffekten**. Hagen står i samme artikel: når alt blev læst højt, forsvandt fordelen, fordi det, der hjælper, er, at de udtalte dele skiller sig ud fra resten.
 
-Så læs ikke hele kapitler højt. Læs definitionen, tallet eller den sætning, du helst vil beholde, højt, og resten stille.
+Så læs ikke hele kapitler højt. Læs definitionen, tallet eller den sætning, du helst vil beholde, højt, og resten stille. Læser du til eksamen, så se trin for trin, [hvornår du skal læse højt, og hvornår stille](/da/blog/laese-hoejt-eller-stille-naar-du-studerer/).
 
 ## Hvordan skal dine læsenoter se ud?
 

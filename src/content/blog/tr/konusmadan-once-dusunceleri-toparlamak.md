@@ -76,7 +76,7 @@ Nasıl bitireceğine de karar ver: başka sözcüklerle yine sonuç ya da somut 
 
 ## Karşında kimse olmasa bile sesli prova işe yarar mı?
 
-Evet, çünkü içinden okumak yanıltır. Sesli söyleyince anlaşılmayan cümleyi ya da fazlalık olan örneği hemen fark edersin. 64 çalışmayı kapsayan bir derleme (Bisra ve diğerleri, 2018) **bir şeyi kendine açıklamanın öğrenmeyi belirgin biçimde iyileştirdiğini** buldu; etkisi orta düzeydeydi. Bunlar toplantılar ya da topluluk önünde konuşma üzerine değil, öğrenme üzerine çalışmalardı; o yüzden bunu kanıt değil, ipucu say: bir şeyi açıklamak seni parçaları birleştirmeye zorlar.
+Evet, çünkü içinden okumak yanıltır. Sesli söyleyince anlaşılmayan cümleyi ya da fazlalık olan örneği hemen fark edersin. 64 çalışmayı kapsayan bir derleme (Bisra ve diğerleri, 2018) **bir şeyi kendine açıklamanın öğrenmeyi belirgin biçimde iyileştirdiğini** buldu; etkisi orta düzeydeydi. Bunlar toplantılar ya da topluluk önünde konuşma üzerine değil, öğrenme üzerine çalışmalardı; o yüzden bunu kanıt değil, ipucu say: bir şeyi açıklamak seni parçaları birleştirmeye zorlar. Hazırlandığın şey bir sınavsa [neleri sesli çalışmaya değer](/tr/blog/sesli-mi-sessiz-mi-ders-calismali/), onu da oku.
 
 MIT'nin Communication Lab'i, prova yaparken kendini beş ile on dakika arasında videoya çekmeni ve sonra izlemeni öneriyor. Bu sana fazla geliyorsa, telefon masanın üstündeyken sesle başla. Kendini dinlerken neyi keseceğin hemen belli olur.
 

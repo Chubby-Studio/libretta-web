@@ -76,7 +76,7 @@ Zdecyduj też, jak skończysz: jeszcze raz wniosek, innymi słowami, albo konkre
 
 ## Czy próba na głos pomaga, nawet gdy nikt nie słucha?
 
-Tak, bo czytanie w myślach zwodzi. Mówiąc na głos, od razu zauważasz zdanie, którego nie da się zrozumieć, albo zbędny przykład. Przegląd 64 prac (Bisra i in., 2018) wykazał, że **wyjaśnianie rzeczy samemu sobie wyraźnie poprawia uczenie się**, z efektem średniej wielkości. Były to badania nad uczeniem się, a nie nad spotkaniami czy wystąpieniami publicznymi, więc potraktuj to jako wskazówkę, nie jako dowód: wyjaśnianie zmusza do łączenia elementów.
+Tak, bo czytanie w myślach zwodzi. Mówiąc na głos, od razu zauważasz zdanie, którego nie da się zrozumieć, albo zbędny przykład. Przegląd 64 prac (Bisra i in., 2018) wykazał, że **wyjaśnianie rzeczy samemu sobie wyraźnie poprawia uczenie się**, z efektem średniej wielkości. Były to badania nad uczeniem się, a nie nad spotkaniami czy wystąpieniami publicznymi, więc potraktuj to jako wskazówkę, nie jako dowód: wyjaśnianie zmusza do łączenia elementów. Jeśli przygotowujesz się do egzaminu, przeczytaj, [czego warto uczyć się na głos](/pl/blog/uczyc-sie-na-glos-czy-po-cichu/).
 
 Communication Lab z MIT zaleca nagrywanie się na wideo podczas próby, od pięciu do dziesięciu minut, i obejrzenie tego później. Jeśli to dla ciebie za dużo, zacznij od dźwięku, z telefonem na stole. Gdy się słucha samego siebie, od razu słychać, co wyciąć.
 

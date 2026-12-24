@@ -91,7 +91,7 @@ Kiekvienas ratas užtrunka minutes, ne valandas, ir kiekvienas yra prisiminimas,
 
 Taip, tose vietose, kurias pasirenki. 2010 metais paskelbtoje eksperimentų serijoje Colinas MacLeodas ir kolegos nustatė, kad balsu perskaityti žodžiai buvo atpažįstami maždaug 10 iki 20 procentinių punktų dažniau nei tame pačiame sąraše tyliai perskaityti žodžiai. Jie tai vadina **produkcijos efektu**. Gudrybė toje pačioje publikacijoje: kai viskas buvo skaitoma balsu, pranašumas dingdavo, nes padeda būtent tai, kad ištarti fragmentai išsiskiria iš likusių.
 
-Taigi neskaityk balsu ištisų skyrių. Balsu perskaityk apibrėžimą, skaičių ar sakinį, kurį labiausiai nori išsaugoti, o likusį tekstą tyliai.
+Taigi neskaityk balsu ištisų skyrių. Balsu perskaityk apibrėžimą, skaičių ar sakinį, kurį labiausiai nori išsaugoti, o likusį tekstą tyliai. Jei mokaisi egzaminui, žingsnis po žingsnio pažiūrėk, [kada mokytis garsiai, o kada tyliai](/lt/blog/mokytis-garsiai-ar-tyliai/).
 
 ## Kokie turėtų būti skaitymo užrašai?
 

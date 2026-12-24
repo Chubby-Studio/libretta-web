@@ -90,7 +90,7 @@ Each round takes minutes, not hours, and each one is a recall, not a reread.
 
 Yes, for the parts you pick. In a series of experiments published in 2010, Colin MacLeod and colleagues found that words read aloud were recognized about 10 to 20 percentage points more often than words read silently in the same list. They call it the **production effect**. The catch is in the same paper: when everything was read aloud, the advantage disappeared, because what helps is that the spoken parts stand out from the rest.
 
-So do not read whole chapters aloud. Read aloud the definition, the number or the sentence you most want to keep, and read the rest silently.
+So do not read whole chapters aloud. Read aloud the definition, the number or the sentence you most want to keep, and read the rest silently. If you are studying for an exam, see step by step [when to study out loud and when to stay silent](/blog/study-out-loud-or-silently/).
 
 ## What should your reading notes look like?
 

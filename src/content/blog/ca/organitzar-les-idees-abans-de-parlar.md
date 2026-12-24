@@ -76,7 +76,7 @@ Decideix també com acabes: la conclusió un altre cop, amb altres paraules, o l
 
 ## Serveix assajar en veu alta, encara que no hi hagi ningú?
 
-Sí, perquè llegir-ho al cap enganya. Dit en veu alta, de seguida notes la frase que no s'entén o l'exemple que sobra. Una revisió de 64 treballs (Bisra i altres, 2018) va trobar que **explicar-se les coses a un mateix millora l'aprenentatge de manera clara**, amb un efecte mitjà. Eren estudis d'aprenentatge, no de reunions ni de parlar en públic, així que pren-t'ho com una pista i no com una prova: explicar una cosa t'obliga a connectar les peces.
+Sí, perquè llegir-ho al cap enganya. Dit en veu alta, de seguida notes la frase que no s'entén o l'exemple que sobra. Una revisió de 64 treballs (Bisra i altres, 2018) va trobar que **explicar-se les coses a un mateix millora l'aprenentatge de manera clara**, amb un efecte mitjà. Eren estudis d'aprenentatge, no de reunions ni de parlar en públic, així que pren-t'ho com una pista i no com una prova: explicar una cosa t'obliga a connectar les peces. Si el que prepares és un examen, llegeix [què convé estudiar en veu alta](/ca/blog/estudiar-en-veu-alta-o-en-silenci/).
 
 El Communication Lab del MIT recomana gravar-te en vídeo mentre assages, entre cinc i deu minuts, i veure't després. Si et sembla massa, comença per l'àudio, amb el mòbil sobre la taula. Quan t'escoltes, de seguida es nota què cal tallar.
 

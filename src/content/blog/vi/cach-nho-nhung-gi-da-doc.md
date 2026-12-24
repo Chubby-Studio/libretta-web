@@ -91,7 +91,7 @@ Mỗi vòng chỉ mất vài phút chứ không phải vài giờ, và vòng nà
 
 Có, với những phần bạn chọn. Trong một loạt thí nghiệm công bố năm 2010, Colin MacLeod và cộng sự phát hiện những từ được đọc to được nhận ra thường xuyên hơn khoảng 10 đến 20 điểm phần trăm so với những từ đọc thầm trong cùng danh sách. Họ gọi đó là **hiệu ứng tạo âm**. Điểm mấu chốt nằm trong chính bài báo đó: khi mọi thứ đều được đọc to, lợi thế biến mất, vì điều giúp ích là những phần được nói ra nổi bật so với phần còn lại.
 
-Vì vậy đừng đọc to cả chương. Hãy đọc to định nghĩa, con số hoặc câu bạn muốn giữ lại nhất, phần còn lại đọc thầm.
+Vì vậy đừng đọc to cả chương. Hãy đọc to định nghĩa, con số hoặc câu bạn muốn giữ lại nhất, phần còn lại đọc thầm. Nếu bạn đang ôn thi, hãy xem từng bước [khi nào nên học thành tiếng và khi nào nên học thầm](/vi/blog/hoc-thanh-tieng-hay-hoc-tham/).
 
 ## Ghi chú khi đọc nên trông thế nào?
 

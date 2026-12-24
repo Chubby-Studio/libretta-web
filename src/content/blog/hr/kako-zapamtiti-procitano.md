@@ -91,7 +91,7 @@ Svaki krug traje minutama, ne satima, i svaki je prisjećanje, a ne ponovno čit
 
 Da, za dijelove koje odaberete. U nizu eksperimenata objavljenom 2010. Colin MacLeod i suradnici otkrili su da su se riječi pročitane naglas prepoznavale za otprilike 10 do 20 postotnih bodova češće od riječi pročitanih u sebi s istog popisa. To nazivaju **učinkom produkcije**. Kvaka je u istom radu: kad se sve čitalo naglas, prednost je nestala, jer pomaže upravo to što se izgovoreni dijelovi ističu od ostatka.
 
-Zato ne čitajte cijela poglavlja naglas. Naglas pročitajte definiciju, broj ili rečenicu koju najviše želite zadržati, a ostalo u sebi.
+Zato ne čitajte cijela poglavlja naglas. Naglas pročitajte definiciju, broj ili rečenicu koju najviše želite zadržati, a ostalo u sebi. Ako učite za ispit, pogledajte korak po korak [kada učiti naglas, a kada u sebi](/hr/blog/uciti-naglas-ili-u-sebi/).
 
 ## Kako bi trebale izgledati vaše bilješke o čitanju?
 

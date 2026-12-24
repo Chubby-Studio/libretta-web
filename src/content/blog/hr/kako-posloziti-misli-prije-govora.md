@@ -76,7 +76,7 @@ Odlučite i kako ćete završiti: ponovno zaključkom, drugim riječima, ili kon
 
 ## Pomaže li vježbanje naglas, čak i kad nema nikoga?
 
-Da, jer čitanje u sebi vara. Kad to kažete naglas, odmah primijetite rečenicu koja se ne razumije ili primjer koji je suvišan. Pregled 64 rada (Bisra i sur., 2018) pokazao je da **objašnjavanje stvari samome sebi jasno poboljšava učenje**, uz srednje velik učinak. Bila su to istraživanja učenja, a ne sastanaka ni javnog nastupa, pa to shvatite kao naznaku, a ne kao dokaz: objašnjavanje vas tjera da povežete dijelove.
+Da, jer čitanje u sebi vara. Kad to kažete naglas, odmah primijetite rečenicu koja se ne razumije ili primjer koji je suvišan. Pregled 64 rada (Bisra i sur., 2018) pokazao je da **objašnjavanje stvari samome sebi jasno poboljšava učenje**, uz srednje velik učinak. Bila su to istraživanja učenja, a ne sastanaka ni javnog nastupa, pa to shvatite kao naznaku, a ne kao dokaz: objašnjavanje vas tjera da povežete dijelove. Ako se pripremate za ispit, pročitajte [što se isplati učiti naglas](/hr/blog/uciti-naglas-ili-u-sebi/).
 
 Communication Lab s MIT-a preporučuje da se tijekom vježbanja snimate videom, pet do deset minuta, i poslije to pogledate. Ako vam se čini previše, počnite od zvuka, s mobitelom na stolu. Kad se slušate, odmah primijetite što izbaciti.
 

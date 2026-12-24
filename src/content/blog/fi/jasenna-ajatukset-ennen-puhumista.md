@@ -76,7 +76,7 @@ Päätä myös, miten lopetat: johtopäätös uudelleen toisin sanoin tai konkre
 
 ## Auttaako ääneen harjoittelu, vaikka kukaan ei kuuntelisi?
 
-Kyllä, sillä mielessä lukeminen huijaa. Ääneen sanottuna huomaat heti lauseen, jota ei ymmärrä, tai esimerkin, joka on liikaa. 64 tutkimuksen katsaus (Bisra ym., 2018) osoitti, että **asioiden selittäminen itselleen parantaa oppimista selvästi**, ja vaikutus oli keskisuuri. Tutkimukset koskivat oppimista, eivät kokouksia tai julkista puhumista, joten pidä sitä vihjeenä, älä todisteena: selittäminen pakottaa yhdistämään palat.
+Kyllä, sillä mielessä lukeminen huijaa. Ääneen sanottuna huomaat heti lauseen, jota ei ymmärrä, tai esimerkin, joka on liikaa. 64 tutkimuksen katsaus (Bisra ym., 2018) osoitti, että **asioiden selittäminen itselleen parantaa oppimista selvästi**, ja vaikutus oli keskisuuri. Tutkimukset koskivat oppimista, eivät kokouksia tai julkista puhumista, joten pidä sitä vihjeenä, älä todisteena: selittäminen pakottaa yhdistämään palat. Jos valmistaudut kokeeseen, lue, [mitä kannattaa opiskella ääneen](/fi/blog/opiskella-aaneen-vai-hiljaa/).
 
 MIT:n Communication Lab suosittelee, että kuvaat itseäsi videolle harjoitellessasi, viidestä kymmeneen minuuttia, ja katsot sen jälkeenpäin. Jos se tuntuu paljolta, aloita äänestä, puhelin pöydällä. Kun kuuntelet itseäsi, huomaat heti, mitä voi karsia.
 

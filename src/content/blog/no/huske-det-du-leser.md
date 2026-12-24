@@ -91,7 +91,7 @@ Hver runde tar minutter, ikke timer, og hver runde er gjenhenting, ikke omlesing
 
 Ja, for de delene du velger. I en serie eksperimenter publisert i 2010 fant Colin MacLeod og kolleger at ord som ble lest høyt, ble gjenkjent 10 til 20 prosentpoeng oftere enn ord som ble lest stille i samme liste. De kaller det **produksjonseffekten**. Haken står i samme artikkel: når alt ble lest høyt, forsvant fordelen, fordi det som hjelper, er at de uttalte delene skiller seg ut fra resten.
 
-Så ikke les hele kapitler høyt. Les definisjonen, tallet eller setningen du helst vil beholde, høyt, og resten stille.
+Så ikke les hele kapitler høyt. Les definisjonen, tallet eller setningen du helst vil beholde, høyt, og resten stille. Leser du til eksamen, kan du se steg for steg [når du bør lese høyt, og når du bør lese stille](/no/blog/lese-hoyt-eller-stille-nar-du-studerer/).
 
 ## Hvordan bør lesenotatene dine se ut?
 

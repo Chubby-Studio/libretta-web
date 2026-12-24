@@ -76,7 +76,7 @@ Nuspręsk ir tai, kaip baigsi: dar kartą išvada, kitais žodžiais, arba konkr
 
 ## Ar padeda repetuoti balsu, net kai niekas neklauso?
 
-Taip, nes skaitymas mintyse apgauna. Pasakęs balsu iškart pastebi sakinį, kurio neįmanoma suprasti, ar pavyzdį, kuris nereikalingas. 64 darbų apžvalga (Bisra ir kt., 2018) parodė, kad **dalykų aiškinimas sau pačiam akivaizdžiai pagerina mokymąsi**, o poveikis vidutinis. Tai buvo mokymosi, o ne susitikimų ar viešojo kalbėjimo tyrimai, tad laikyk tai užuomina, o ne įrodymu: aiškindamas esi priverstas sujungti dalis.
+Taip, nes skaitymas mintyse apgauna. Pasakęs balsu iškart pastebi sakinį, kurio neįmanoma suprasti, ar pavyzdį, kuris nereikalingas. 64 darbų apžvalga (Bisra ir kt., 2018) parodė, kad **dalykų aiškinimas sau pačiam akivaizdžiai pagerina mokymąsi**, o poveikis vidutinis. Tai buvo mokymosi, o ne susitikimų ar viešojo kalbėjimo tyrimai, tad laikyk tai užuomina, o ne įrodymu: aiškindamas esi priverstas sujungti dalis. Jei ruošiesi egzaminui, perskaityk, [ką verta mokytis garsiai](/lt/blog/mokytis-garsiai-ar-tyliai/).
 
 MIT „Communication Lab“ pataria repetuojant filmuoti save nuo penkių iki dešimties minučių ir vėliau pasižiūrėti. Jei tai atrodo per daug, pradėk nuo garso, telefoną pasidėjęs ant stalo. Klausydamasis savęs iškart išgirsi, ką išmesti.
 

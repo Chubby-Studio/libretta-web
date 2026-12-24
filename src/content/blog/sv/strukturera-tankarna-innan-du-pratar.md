@@ -76,7 +76,7 @@ Bestäm också hur du slutar: slutsatsen igen, med andra ord, eller den konkreta
 
 ## Hjälper det att öva högt, även utan publik?
 
-Ja, för att läsa tyst för sig själv lurar dig. När du säger det högt märker du direkt vilken mening som inte går att förstå eller vilket exempel som är onödigt. En översikt av 64 studier (Bisra m.fl., 2018) visade att **det tydligt förbättrar inlärningen att förklara saker för sig själv**, med en medelstor effekt. Det var studier av inlärning, inte av möten eller av att tala inför publik, så se det som en ledtråd och inte som ett bevis: att förklara något tvingar dig att koppla ihop delarna.
+Ja, för att läsa tyst för sig själv lurar dig. När du säger det högt märker du direkt vilken mening som inte går att förstå eller vilket exempel som är onödigt. En översikt av 64 studier (Bisra m.fl., 2018) visade att **det tydligt förbättrar inlärningen att förklara saker för sig själv**, med en medelstor effekt. Det var studier av inlärning, inte av möten eller av att tala inför publik, så se det som en ledtråd och inte som ett bevis: att förklara något tvingar dig att koppla ihop delarna. Om det är en tenta du förbereder kan du läsa [vad som är värt att plugga högt](/sv/blog/plugga-hogt-eller-tyst/).
 
 MIT:s Communication Lab rekommenderar att du filmar dig medan du övar, i fem till tio minuter, och tittar efteråt. Om det känns mycket, börja med ljud, med mobilen på bordet. När du lyssnar på dig själv hör du direkt vad som kan strykas.
 

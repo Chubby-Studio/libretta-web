@@ -76,7 +76,7 @@ Tentukan juga cara anda mengakhirinya: kesimpulan sekali lagi dalam perkataan la
 
 ## Bergunakah berlatih dengan suara kuat, walaupun tiada sesiapa di hadapan?
 
-Ya, kerana membacanya dalam hati memang mengelirukan. Apabila disebut dengan kuat, anda segera perasan ayat yang tidak difahami atau contoh yang berlebihan. Satu ulasan terhadap 64 kajian (Bisra dan rakan-rakan, 2018) mendapati bahawa **menerangkan sesuatu kepada diri sendiri jelas meningkatkan pembelajaran**, dengan kesan sederhana. Itu kajian tentang pembelajaran, bukan tentang mesyuarat atau pengucapan awam, jadi anggaplah ia satu petunjuk dan bukannya bukti: menerangkan sesuatu memaksa anda menghubungkan bahagian-bahagiannya.
+Ya, kerana membacanya dalam hati memang mengelirukan. Apabila disebut dengan kuat, anda segera perasan ayat yang tidak difahami atau contoh yang berlebihan. Satu ulasan terhadap 64 kajian (Bisra dan rakan-rakan, 2018) mendapati bahawa **menerangkan sesuatu kepada diri sendiri jelas meningkatkan pembelajaran**, dengan kesan sederhana. Itu kajian tentang pembelajaran, bukan tentang mesyuarat atau pengucapan awam, jadi anggaplah ia satu petunjuk dan bukannya bukti: menerangkan sesuatu memaksa anda menghubungkan bahagian-bahagiannya. Jika anda sedang bersedia untuk peperiksaan, baca [apa yang patut dipelajari dengan membaca kuat](/ms/blog/belajar-dengan-kuat-atau-senyap/).
 
 Communication Lab di MIT mengesyorkan supaya anda merakam video diri semasa berlatih, antara lima hingga sepuluh minit, dan menontonnya kemudian. Jika itu terasa banyak, mulakan dengan audio, dengan telefon di atas meja. Apabila mendengar diri sendiri, anda segera tahu apa yang perlu dipotong.
 

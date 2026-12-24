@@ -76,7 +76,7 @@ Hãy quyết định cả cách kết thúc: nhắc lại kết luận theo các
 
 ## Tập nói thành tiếng có ích không, dù trước mặt không có ai?
 
-Có, vì đọc thầm trong đầu dễ đánh lừa ta. Khi nói thành tiếng, bạn nhận ra ngay câu khó hiểu hoặc ví dụ thừa. Một bài tổng quan 64 nghiên cứu (Bisra và cộng sự, 2018) cho thấy **tự giải thích cho chính mình cải thiện việc học một cách rõ rệt**, với mức tác động trung bình. Đó là các nghiên cứu về việc học, không phải về cuộc họp hay nói trước đám đông, nên hãy xem đây là gợi ý chứ không phải bằng chứng: giải thích điều gì đó buộc bạn phải nối các mảnh lại với nhau.
+Có, vì đọc thầm trong đầu dễ đánh lừa ta. Khi nói thành tiếng, bạn nhận ra ngay câu khó hiểu hoặc ví dụ thừa. Một bài tổng quan 64 nghiên cứu (Bisra và cộng sự, 2018) cho thấy **tự giải thích cho chính mình cải thiện việc học một cách rõ rệt**, với mức tác động trung bình. Đó là các nghiên cứu về việc học, không phải về cuộc họp hay nói trước đám đông, nên hãy xem đây là gợi ý chứ không phải bằng chứng: giải thích điều gì đó buộc bạn phải nối các mảnh lại với nhau. Nếu điều bạn đang chuẩn bị là một kỳ thi, hãy đọc [những gì nên học thành tiếng](/vi/blog/hoc-thanh-tieng-hay-hoc-tham/).
 
 Communication Lab của MIT khuyên bạn quay video khi tập, từ năm đến mười phút, rồi xem lại. Nếu thấy vậy là nhiều, hãy bắt đầu với âm thanh, đặt điện thoại trên bàn. Khi nghe lại chính mình, bạn biết ngay cần cắt gì.
 

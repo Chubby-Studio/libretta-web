@@ -76,7 +76,7 @@ Odločite se tudi, kako boste končali: znova s sklepom, z drugimi besedami, ali
 
 ## Ali vaja na glas pomaga, tudi če ni nikogar pred vami?
 
-Da, ker branje v mislih zavaja. Ko to izgovorite na glas, hitro opazite stavek, ki ni razumljiv, ali primer, ki je odveč. Pregled 64 del (Bisra in drugi, 2018) je pokazal, da **razlaganje stvari samemu sebi jasno izboljša učenje**, s srednje velikim učinkom. Šlo je za raziskave učenja, ne sestankov ali javnega nastopanja, zato to vzemite kot namig in ne kot dokaz: razlaganje vas prisili, da povežete dele.
+Da, ker branje v mislih zavaja. Ko to izgovorite na glas, hitro opazite stavek, ki ni razumljiv, ali primer, ki je odveč. Pregled 64 del (Bisra in drugi, 2018) je pokazal, da **razlaganje stvari samemu sebi jasno izboljša učenje**, s srednje velikim učinkom. Šlo je za raziskave učenja, ne sestankov ali javnega nastopanja, zato to vzemite kot namig in ne kot dokaz: razlaganje vas prisili, da povežete dele. Če se pripravljate na izpit, preberite, [kaj se splača učiti na glas](/sl/blog/uciti-se-na-glas-ali-potiho/).
 
 Communication Lab na MIT priporoča, da se med vajo snemate na video, pet do deset minut, in si to pozneje ogledate. Če se vam zdi veliko, začnite z zvokom, s telefonom na mizi. Ko se poslušate, takoj opazite, kaj izpustiti.
 

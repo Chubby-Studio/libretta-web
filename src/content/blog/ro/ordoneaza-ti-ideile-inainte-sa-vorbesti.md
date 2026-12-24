@@ -76,7 +76,7 @@ Hotărăște și cum termini: din nou concluzia, cu alte cuvinte, sau cererea co
 
 ## Ajută să repeți cu voce tare, chiar dacă nu e nimeni în fața ta?
 
-Da, pentru că cititul în gând înșală. Spus cu voce tare, observi imediat fraza care nu se înțelege sau exemplul care e în plus. O sinteză a 64 de lucrări (Bisra și alții, 2018) a arătat că **a-ți explica singur lucrurile îmbunătățește clar învățarea**, cu un efect mediu. Erau studii despre învățare, nu despre ședințe sau vorbit în public, așa că ia asta ca pe un indiciu, nu ca pe o dovadă: când explici ceva, ești obligat să legi piesele.
+Da, pentru că cititul în gând înșală. Spus cu voce tare, observi imediat fraza care nu se înțelege sau exemplul care e în plus. O sinteză a 64 de lucrări (Bisra și alții, 2018) a arătat că **a-ți explica singur lucrurile îmbunătățește clar învățarea**, cu un efect mediu. Erau studii despre învățare, nu despre ședințe sau vorbit în public, așa că ia asta ca pe un indiciu, nu ca pe o dovadă: când explici ceva, ești obligat să legi piesele. Dacă te pregătești pentru un examen, citește [ce merită învățat cu voce tare](/ro/blog/inveti-cu-voce-tare-sau-in-gand/).
 
 Communication Lab de la MIT recomandă să te filmezi cât repeți, între cinci și zece minute, și să te uiți după aceea. Dacă ți se pare mult, începe cu audio, cu telefonul pe masă. Când te asculți, îți dai seama imediat ce e de tăiat.
 

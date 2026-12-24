@@ -91,7 +91,7 @@ Katrs aplis aizņem minūtes, nevis stundas, un katrs ir atsaukšana atmiņā, n
 
 Jā, tajās daļās, kuras izvēlies. 2010. gadā publicētā eksperimentu sērijā Kolins Makleods un kolēģi atklāja, ka skaļi izlasītie vārdi tika atpazīti aptuveni par 10 līdz 20 procentpunktiem biežāk nekā tajā pašā sarakstā klusi izlasītie. Viņi to sauc par **produkcijas efektu**. Āķis ir tajā pašā rakstā: kad viss tika lasīts skaļi, priekšrocība pazuda, jo palīdz tieši tas, ka izrunātās daļas izceļas uz pārējā fona.
 
-Tāpēc nelasi skaļi veselas nodaļas. Skaļi izlasi definīciju, skaitli vai teikumu, ko visvairāk vēlies paturēt, bet pārējo klusi.
+Tāpēc nelasi skaļi veselas nodaļas. Skaļi izlasi definīciju, skaitli vai teikumu, ko visvairāk vēlies paturēt, bet pārējo klusi. Ja mācies eksāmenam, soli pa solim apskati, [kad mācīties skaļi un kad klusi](/lv/blog/macities-skali-vai-klusi/).
 
 ## Kādām jābūt lasīšanas piezīmēm?
 

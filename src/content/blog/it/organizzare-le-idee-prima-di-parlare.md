@@ -76,7 +76,7 @@ Decidi anche come finire: di nuovo la conclusione, con altre parole, oppure la r
 
 ## Serve provare ad alta voce, anche senza nessuno davanti?
 
-Sì, perché leggerlo in testa inganna. Dicendolo ad alta voce noti subito la frase che non si capisce o l'esempio di troppo. Una rassegna di 64 lavori (Bisra e altri, 2018) ha trovato che **spiegare le cose a sé stessi migliora l'apprendimento in modo chiaro**, con un effetto medio. Erano studi sull'apprendimento, non sulle riunioni né sul parlare in pubblico, quindi prendilo come un indizio e non come una prova: spiegare qualcosa ti obbliga a collegare i pezzi.
+Sì, perché leggerlo in testa inganna. Dicendolo ad alta voce noti subito la frase che non si capisce o l'esempio di troppo. Una rassegna di 64 lavori (Bisra e altri, 2018) ha trovato che **spiegare le cose a sé stessi migliora l'apprendimento in modo chiaro**, con un effetto medio. Erano studi sull'apprendimento, non sulle riunioni né sul parlare in pubblico, quindi prendilo come un indizio e non come una prova: spiegare qualcosa ti obbliga a collegare i pezzi. Se quello che prepari è un esame, leggi [cosa conviene studiare ad alta voce](/it/blog/studiare-ad-alta-voce-o-in-silenzio/).
 
 Il Communication Lab del MIT consiglia di riprenderti in video mentre provi, tra cinque e dieci minuti, e di riguardarti dopo. Se ti sembra troppo, comincia dall'audio, con il telefono sul tavolo. Riascoltandoti si capisce subito che cosa tagliare.
 

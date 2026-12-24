@@ -76,7 +76,7 @@ Decida também como terminar: a conclusão de novo, com outras palavras, ou o pe
 
 ## Adianta ensaiar em voz alta, mesmo sem ninguém na frente?
 
-Sim, porque ler na cabeça engana. Em voz alta, você logo percebe a frase que ninguém entende ou o exemplo que sobra. Uma revisão de 64 trabalhos (Bisra e outros, 2018) mostrou que **explicar as coisas a si mesmo melhora claramente a aprendizagem**, com um efeito médio. Eram estudos de aprendizagem, não de reuniões nem de falar em público, então encare como uma pista, não como uma prova: explicar algo obriga você a ligar as peças.
+Sim, porque ler na cabeça engana. Em voz alta, você logo percebe a frase que ninguém entende ou o exemplo que sobra. Uma revisão de 64 trabalhos (Bisra e outros, 2018) mostrou que **explicar as coisas a si mesmo melhora claramente a aprendizagem**, com um efeito médio. Eram estudos de aprendizagem, não de reuniões nem de falar em público, então encare como uma pista, não como uma prova: explicar algo obriga você a ligar as peças. Se o que você está preparando é uma prova, leia [o que vale a pena estudar em voz alta](/pt-br/blog/estudar-em-voz-alta-ou-em-silencio/).
 
 O Communication Lab do MIT recomenda gravar um vídeo de você ensaiando, entre cinco e dez minutos, e assistir depois. Se parecer muito, comece pelo áudio, com o celular em cima da mesa. Ao se ouvir, você logo nota o que cortar.
 

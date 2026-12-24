@@ -91,7 +91,7 @@ Ogni giro richiede minuti, non ore, e ognuno è un richiamo, non una rilettura.
 
 Sì, per le parti che scegli. In una serie di esperimenti pubblicata nel 2010, Colin MacLeod e colleghi hanno scoperto che le parole lette ad alta voce venivano riconosciute dai 10 ai 20 punti percentuali più spesso di quelle lette in silenzio nella stessa lista. Lo chiamano **effetto di produzione**. Il limite è nello stesso articolo: quando si leggeva tutto ad alta voce, il vantaggio spariva, perché ciò che aiuta è che le parti pronunciate si distinguano dal resto.
 
-Quindi non leggere interi capitoli ad alta voce. Leggi ad alta voce la definizione, il numero o la frase che vuoi tenere di più, e il resto in silenzio.
+Quindi non leggere interi capitoli ad alta voce. Leggi ad alta voce la definizione, il numero o la frase che vuoi tenere di più, e il resto in silenzio. Se studi per un esame, guarda passo dopo passo [quando studiare ad alta voce e quando in silenzio](/it/blog/studiare-ad-alta-voce-o-in-silenzio/).
 
 ## Come dovrebbero essere i tuoi appunti di lettura?
 

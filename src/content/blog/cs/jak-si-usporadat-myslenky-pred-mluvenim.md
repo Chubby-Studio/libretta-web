@@ -76,7 +76,7 @@ Rozhodněte se i pro to, jak skončíte: znovu závěrem, jinými slovy, nebo ko
 
 ## Pomáhá zkoušet si to nahlas, i když vás nikdo neposlouchá?
 
-Ano, protože čtení v duchu klame. Jakmile to řeknete nahlas, hned si všimnete věty, které není rozumět, nebo příkladu, který je navíc. Přehled 64 prací (Bisra a kol., 2018) zjistil, že **vysvětlovat věci sám sobě zřetelně zlepšuje učení**, se středně velkým efektem. Šlo o studie učení, ne schůzek ani veřejných vystoupení, takže to berte jako vodítko, ne jako důkaz: vysvětlování vás nutí propojit jednotlivé části.
+Ano, protože čtení v duchu klame. Jakmile to řeknete nahlas, hned si všimnete věty, které není rozumět, nebo příkladu, který je navíc. Přehled 64 prací (Bisra a kol., 2018) zjistil, že **vysvětlovat věci sám sobě zřetelně zlepšuje učení**, se středně velkým efektem. Šlo o studie učení, ne schůzek ani veřejných vystoupení, takže to berte jako vodítko, ne jako důkaz: vysvětlování vás nutí propojit jednotlivé části. Pokud se připravujete na zkoušku, přečtěte si, [co se vyplatí učit nahlas](/cs/blog/ucit-se-nahlas-nebo-potichu/).
 
 Communication Lab na MIT doporučuje natáčet se při zkoušení na video, pět až deset minut, a pak se na to podívat. Pokud vám to připadá moc, začněte zvukem, s telefonem na stole. Když se posloucháte, hned poznáte, co škrtnout.
 

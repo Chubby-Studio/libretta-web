@@ -91,7 +91,7 @@ Jede Runde dauert Minuten, nicht Stunden, und jede ist ein Abrufen, kein erneute
 
 Ja, bei den Stellen, die du auswählst. In einer 2010 veröffentlichten Versuchsreihe stellten Colin MacLeod und Kollegen fest, dass laut gelesene Wörter 10 bis 20 Prozentpunkte häufiger wiedererkannt wurden als still gelesene Wörter derselben Liste. Sie nennen das den **Produktionseffekt**. Der Haken steht im selben Artikel: Wenn alles laut gelesen wurde, verschwand der Vorteil, denn was hilft, ist, dass die gesprochenen Stellen sich vom Rest abheben.
 
-Lies also nicht ganze Kapitel laut. Lies die Definition, die Zahl oder den Satz laut, den du am meisten behalten willst, und den Rest still.
+Lies also nicht ganze Kapitel laut. Lies die Definition, die Zahl oder den Satz laut, den du am meisten behalten willst, und den Rest still. Wenn du für eine Prüfung lernst, sieh dir Schritt für Schritt an, [wann lautes und wann leises Lernen hilft](/de/blog/laut-oder-leise-lernen/).
 
 ## Wie sollten deine Lesenotizen aussehen?
 

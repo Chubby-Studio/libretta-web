@@ -76,7 +76,7 @@ Iddeċiedi wkoll kif se tispiċċa: il-konklużjoni mill-ġdid, bi kliem ieħor,
 
 ## Jiswa li tipprova b'leħen għoli, anke jekk ma jkun hemm ħadd?
 
-Iva, għax li taqrah f'moħħok iqarraq bik. Meta tgħidu b'leħen għoli, malajr tinduna bis-sentenza li ma tinftiehemx jew bl-eżempju żejjed. Rassenja ta' 64 studju (Bisra u oħrajn, 2018) sabet li **li tispjega l-affarijiet lilek innifsek itejjeb it-tagħlim b'mod ċar**, b'effett medju. Kienu studji dwar it-tagħlim, mhux dwar laqgħat jew dwar li titkellem fil-pubbliku, għalhekk ħudha bħala ħjiel u mhux bħala prova: li tispjega xi ħaġa jġiegħlek tgħaqqad il-biċċiet.
+Iva, għax li taqrah f'moħħok iqarraq bik. Meta tgħidu b'leħen għoli, malajr tinduna bis-sentenza li ma tinftiehemx jew bl-eżempju żejjed. Rassenja ta' 64 studju (Bisra u oħrajn, 2018) sabet li **li tispjega l-affarijiet lilek innifsek itejjeb it-tagħlim b'mod ċar**, b'effett medju. Kienu studji dwar it-tagħlim, mhux dwar laqgħat jew dwar li titkellem fil-pubbliku, għalhekk ħudha bħala ħjiel u mhux bħala prova: li tispjega xi ħaġa jġiegħlek tgħaqqad il-biċċiet. Jekk qed tipprepara għal eżami, aqra [x'jaqbel tistudja b'leħen għoli](/mt/blog/tistudja-b-lehen-gholi-jew-fis-skiet/).
 
 Il-Communication Lab tal-MIT jirrakkomanda li tirrekordja lilek innifsek b'vidjow waqt li tipprova, bejn ħames u għaxar minuti, u tarah wara. Jekk jidhirlek li hu wisq, ibda bl-awdjo, bil-mowbajl fuq il-mejda. Meta tisma' lilek innifsek, malajr tinduna x'għandek taqta'.
 

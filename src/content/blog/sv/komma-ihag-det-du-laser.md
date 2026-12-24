@@ -91,7 +91,7 @@ Varje runda tar minuter, inte timmar, och varje runda är återkallning, inte om
 
 Ja, för de delar du väljer. I en serie experiment som publicerades 2010 fann Colin MacLeod och kollegor att ord som lästes högt kändes igen 10 till 20 procentenheter oftare än ord som lästes tyst i samma lista. De kallar det **produktionseffekten**. Haken står i samma artikel: när allt lästes högt försvann fördelen, eftersom det som hjälper är att de uttalade delarna sticker ut från resten.
 
-Läs alltså inte hela kapitel högt. Läs definitionen, siffran eller meningen du helst vill behålla högt, och resten tyst.
+Läs alltså inte hela kapitel högt. Läs definitionen, siffran eller meningen du helst vill behålla högt, och resten tyst. Om du pluggar till en tenta kan du se steg för steg [när du ska plugga högt och när du ska plugga tyst](/sv/blog/plugga-hogt-eller-tyst/).
 
 ## Hur bör dina läsanteckningar se ut?
 
