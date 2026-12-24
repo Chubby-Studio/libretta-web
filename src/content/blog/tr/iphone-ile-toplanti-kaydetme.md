@@ -51,7 +51,7 @@ Emin değilseniz Ses Kayıtları ile başlayın. En basiti odur ve kaydı sonra 
 3. Arada duraklatmak için kaydı açın ve **Duraklat**'a dokunun; aynı dosyada devam etmek için **Sürdür**'e dokunun.
 4. Toplantı bitince **Bitti**'ye dokunun. Hangi toplantı olduğunu hâlâ hatırlarken kaydın adını hemen müşteriye ya da konuya göre değiştirin.
 
-iPhone 12 veya sonraki modellerde Ses Kayıtları bir transkript de yazar. Apple'a göre transkriptin kayıt sırasında belirmesini izleyebilir, sonra kaydı açıp **Diğer**'e dokunarak bir bölümünü kopyalamak için **Transkripti Görüntüle**'yi ya da tamamını kopyalamak için **Transkripti Kopyala**'yı seçebilirsiniz. İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca, Portekizce, Japonca, Korece ve Çince'de çalışır, ancak her ülkede veya bölgede değil. Kayıt listesindeki arama alanı transkriptlerin içinde de arar; birinin söylediği tek bir kelimeyi hatırladığınızda çok işe yarar.
+iPhone 12 veya sonraki modellerde Ses Kayıtları bir transkript de yazar. Apple'a göre transkriptin kayıt sırasında belirmesini izleyebilir, sonra kaydı açıp **Diğer**'e dokunarak bir bölümünü kopyalamak için **Transkripti Görüntüle**'yi ya da tamamını kopyalamak için **Transkripti Kopyala**'yı seçebilirsiniz. İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca, Portekizce, Japonca, Korece ve Çince'de çalışır, ancak her ülkede veya bölgede değil. Kayıt listesindeki arama alanı transkriptlerin içinde de arar; birinin söylediği tek bir kelimeyi hatırladığınızda çok işe yarar. Metin telefonun içinde oluşturulduğunda nelerin değiştiğini [cihazda döküm ne demek](/tr/blog/cihazda-ses-dokumu/) yazısında anlatıyoruz.
 
 ## Notlar uygulamasında toplantı nasıl kaydedilir?
 
@@ -81,11 +81,11 @@ Pratik cevap her yerde aynıdır: **başta söyleyin, nedenini söyleyin ve kayd
 
 ## Kayıtla sonra ne yapmalı?
 
-Kimsenin dinlemediği bir kayıt sadece bir dosyadır. Değer, toplantıdan sonraki beş dakikadadır:
+Kimsenin dinlemediği bir kayıt sadece bir dosyadır. Değer, toplantıdan sonraki beş dakikadadır (daha fazlası: [konuşmayı kaçırmadan toplantı nasıl kaydedilir](/tr/blog/konusmayi-kacirmadan-toplanti-kaydetme/)):
 
 1. **Kararları ve sonraki adımları yazın**; transkriptiniz olsa bile, akıllarda tazeyken. Üç satır yeter.
 2. **Transkripti yeniden okumak için değil, kontrol etmek için kullanın.** Emin olmadığınız sayıyı, tarihi ya da ismi arayın.
-3. **Kaydı notlarla birlikte saklayın.** Yeniden bulabildiğiniz bir toplantı, kusursuz kaydedilmiş bir toplantıdan daha değerlidir.
+3. **Kaydı notlarla birlikte saklayın.** [Yeniden bulabildiğiniz](/tr/blog/gercekten-tekrar-okudugun-sesli-notlar/) bir toplantı, kusursuz kaydedilmiş bir toplantıdan daha değerlidir.
 
 Önce hafızadan yazmak bir ayrıntı değil: [okuduğunuzu hatırlamanıza](/tr/blog/okudugunu-hatirlamak/) yardımcı olan aynı geri çağırmadır ve kendi başınıza hatırladığınız şey kalıcı olur. Bir toplantı kafanı yarım kalmış işlerle doldurduysa, [düşünceleri nasıl toparlayacağını](/tr/blog/dusunceleri-toparlamak/) da okuyabilirsin. Bir sonraki toplantıda konuşacak kişi sensen, [konuşmadan önce düşüncelerini toparlamak](/tr/blog/konusmadan-once-dusunceleri-toparlamak/) işe yarar.
 

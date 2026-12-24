@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "Kenapa kita suka bertangguh: bukan malas, tetapi mengelak emosi"
+title: "Kenapa kita suka bertangguh? Bukan kerana malas"
 description: "Kenapa kita suka bertangguh? Untuk meredakan rasa tidak selesa akibat sesuatu tugas, bukan kerana malas. Apa kata kajian dan lima cara untuk mudah bermula."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png

@@ -51,7 +51,7 @@ Kui sa pole kindel, alusta Häälmemodest. See on kõige lihtsam ja sa ei kaota 
 3. Pausi tegemiseks ava salvestis ja puuduta **Peata**; puuduta **Jätka**, et samas failis edasi minna.
 4. Kui koosolek lõpeb, puuduta **Valmis**. Nimeta salvestis kohe ümber kliendi või teema järgi, kuni sa veel mäletad, milline see oli.
 
-iPhone 12-l või uuemal kirjutab Häälmemod ka transkriptsiooni. Apple'i sõnul saad vaadata, kuidas see salvestamise ajal tekib, ja hiljem avada salvestise, puudutada **Veel** ning valida **Kuva transkriptsioon**, et kopeerida osa, või **Kopeeri transkriptsioon**, et kopeerida kõik. See töötab inglise, hispaania, prantsuse, saksa, itaalia, portugali, jaapani, korea ja hiina keeles, kuigi mitte kõigis riikides ega piirkondades. Salvestiste loendi otsinguväli otsib ka transkriptsioonidest, mis on kasulik, kui mäletad vaid üht sõna, mida keegi ütles.
+iPhone 12-l või uuemal kirjutab Häälmemod ka transkriptsiooni. Apple'i sõnul saad vaadata, kuidas see salvestamise ajal tekib, ja hiljem avada salvestise, puudutada **Veel** ning valida **Kuva transkriptsioon**, et kopeerida osa, või **Kopeeri transkriptsioon**, et kopeerida kõik. See töötab inglise, hispaania, prantsuse, saksa, itaalia, portugali, jaapani, korea ja hiina keeles, kuigi mitte kõigis riikides ega piirkondades. Salvestiste loendi otsinguväli otsib ka transkriptsioonidest, mis on kasulik, kui mäletad vaid üht sõna, mida keegi ütles. Mis muutub, kui tekst sünnib telefonis endas, sellest räägime artiklis [mida tähendab transkribeerimine seadmes](/et/blog/transkribeerimine-seadmes/).
 
 ## Kuidas salvestada koosolekut rakenduses Märkmed?
 
@@ -81,11 +81,11 @@ Praktiline vastus on kõikjal sama: **ütle seda alguses, ütle miks ja paku, et
 
 ## Mida salvestisega pärast teha?
 
-Salvestis, mida keegi ei kuula, on lihtsalt fail. Väärtus peitub koosolekule järgnevas viies minutis:
+Salvestis, mida keegi ei kuula, on lihtsalt fail. Väärtus peitub koosolekule järgnevas viies minutis (pikemalt artiklis [kuidas koosolekut salvestada nii, et vestlusest ilma ei jää](/et/blog/kuidas-koosolekut-salvestada-ja-vestlusest-mitte-ilma-jaada/)):
 
 1. **Kirjuta üles otsused ja järgmised sammud**, kuni need on värsked, isegi kui sul on transkriptsioon. Kolmest reast piisab.
 2. **Kasuta transkriptsiooni kontrollimiseks, mitte ülelugemiseks.** Otsi arvu, kuupäeva või nime, milles sa kindel pole.
-3. **Hoia salvestist koos märkmetega.** Koosolek, mille uuesti üles leiad, on väärtuslikum kui täiuslikult salvestatud.
+3. **Hoia salvestist koos märkmetega.** Koosolek, mille [uuesti üles leiad](/et/blog/haalmarkmed-mida-sa-paris-uuesti-loed/), on väärtuslikum kui täiuslikult salvestatud.
 
 Esmalt mälu järgi kirjutamine ei ole pisiasi: see on sama meenutamine, mis aitab sul [loetut meelde jätta](/et/blog/kuidas-loetut-meelde-jatta/), ja see, mille ise meelde tuletad, jääbki püsima. Ja kui koosolek jätab su pea lahtisi otsi täis, loe, [kuidas mõtteid korrastada](/et/blog/kuidas-motteid-korrastada/). Kui järgmisel koosolekul pead rääkima sina, aitab [mõtete korrastamine enne rääkimist](/et/blog/motete-korrastamine-enne-raakimist/).
 

@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "Pourquoi procrastine-t-on ? Pour fuir un malaise, pas par paresse"
+title: "Pourquoi procrastine-t-on ? Ce n'est pas de la paresse"
 description: "Pourquoi procrastine-t-on ? Pour soulager le malaise que provoque une tâche, pas par paresse. Ce que dit la recherche et cinq façons de s'y mettre."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png

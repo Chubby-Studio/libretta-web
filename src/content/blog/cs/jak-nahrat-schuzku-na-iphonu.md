@@ -51,7 +51,7 @@ Pokud si nejste jistí, začněte Diktafonem. Je nejjednodušší a nic neztrat�
 3. Chcete-li nahrávání o přestávce pozastavit, otevřete nahrávku a klepněte na **Pozastavit**; klepnutím na **Pokračovat** nahráváte dál do stejného souboru.
 4. Když schůzka skončí, klepněte na **Hotovo**. Nahrávku hned přejmenujte podle klienta nebo tématu, dokud si ještě pamatujete, která to byla.
 
-Na iPhonu 12 a novějším píše Diktafon i přepis. Podle Applu můžete sledovat, jak se objevuje během nahrávání, a potom nahrávku otevřít, klepnout na **Další** a zvolit **Zobrazit přepis**, chcete-li zkopírovat část, nebo **Kopírovat přepis**, chcete-li zkopírovat celý. Funguje v angličtině, španělštině, francouzštině, němčině, italštině, portugalštině, japonštině, korejštině a čínštině, i když ne ve všech zemích a oblastech. Vyhledávací pole v seznamu nahrávek hledá i v přepisech, což se hodí, když si pamatujete jen jedno slovo, které někdo řekl.
+Na iPhonu 12 a novějším píše Diktafon i přepis. Podle Applu můžete sledovat, jak se objevuje během nahrávání, a potom nahrávku otevřít, klepnout na **Další** a zvolit **Zobrazit přepis**, chcete-li zkopírovat část, nebo **Kopírovat přepis**, chcete-li zkopírovat celý. Funguje v angličtině, španělštině, francouzštině, němčině, italštině, portugalštině, japonštině, korejštině a čínštině, i když ne ve všech zemích a oblastech. Vyhledávací pole v seznamu nahrávek hledá i v přepisech, což se hodí, když si pamatujete jen jedno slovo, které někdo řekl. Co se změní, když text vzniká přímo v telefonu, vysvětlujeme v článku [co znamená přepis přímo v zařízení](/cs/blog/prepis-primo-v-zarizeni/).
 
 ## Jak nahrát schůzku v aplikaci Poznámky?
 
@@ -81,11 +81,11 @@ Praktická odpověď je všude stejná: **řekněte to na začátku, řekněte p
 
 ## Co s nahrávkou potom?
 
-Nahrávka, kterou nikdo neposlouchá, je jen soubor. Hodnota je v pěti minutách po schůzce:
+Nahrávka, kterou nikdo neposlouchá, je jen soubor. Hodnota je v pěti minutách po schůzce (víc v článku [jak nahrát schůzku a nepřijít přitom o rozhovor](/cs/blog/jak-nahrat-schuzku-a-neprijit-o-rozhovor/)):
 
 1. **Zapište si rozhodnutí a další kroky**, dokud je máte v čerstvé paměti, i když máte přepis. Stačí tři řádky.
 2. **Přepis používejte k ověření, ne ke znovučtení.** Vyhledejte číslo, datum nebo jméno, kterým si nejste jistí.
-3. **Nahrávku mějte u poznámek.** Schůzka, kterou znovu najdete, má větší cenu než ta dokonale nahraná.
+3. **Nahrávku mějte u poznámek.** Schůzka, kterou [znovu najdete](/cs/blog/hlasove-poznamky-ke-kterym-se-opravdu-vracite/), má větší cenu než ta dokonale nahraná.
 
 Psát nejdřív zpaměti není detail: je to stejné vybavování, které vám pomáhá [zapamatovat si, co čtete](/cs/blog/jak-si-zapamatovat-co-ctete/), a co si vybavíte sami, to vám zůstane. A pokud vám po schůzce zůstane hlava plná nedořešených věcí, tady je [jak si utřídit myšlenky](/cs/blog/jak-si-utridit-myslenky/). Když budete na příští schůzce mluvit vy, pomůže [uspořádat si myšlenky, než promluvíte](/cs/blog/jak-si-usporadat-myslenky-pred-mluvenim/).
 

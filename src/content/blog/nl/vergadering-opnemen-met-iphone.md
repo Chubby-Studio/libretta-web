@@ -51,7 +51,7 @@ Twijfel je, begin dan met Dictafoon. Het is het eenvoudigst, en je verliest niet
 3. Om te pauzeren tijdens een onderbreking open je de opname en tik je op **Pauzeer**; tik op **Hervat** om in hetzelfde bestand verder te gaan.
 4. Als de vergadering voorbij is, tik je op **Gereed**. Geef de opname meteen een naam met de klant of het onderwerp, zolang je nog weet welke het was.
 
-Op iPhone 12 of nieuwer schrijft Dictafoon ook een transcriptie. Volgens Apple kun je die zien verschijnen terwijl je opneemt en daarna de opname openen, op **Meer** tikken en **Bekijk transcriptie** kiezen om een deel te kopiëren, of **Kopieer transcriptie** om alles te kopiëren. Het werkt in het Engels, Spaans, Frans, Duits, Italiaans, Portugees, Japans, Koreaans en Chinees, al is het niet in elk land of elke regio beschikbaar. Het zoekveld in de lijst met opnamen zoekt ook in de transcripties, handig als je je maar één woord herinnert dat iemand zei.
+Op iPhone 12 of nieuwer schrijft Dictafoon ook een transcriptie. Volgens Apple kun je die zien verschijnen terwijl je opneemt en daarna de opname openen, op **Meer** tikken en **Bekijk transcriptie** kiezen om een deel te kopiëren, of **Kopieer transcriptie** om alles te kopiëren. Het werkt in het Engels, Spaans, Frans, Duits, Italiaans, Portugees, Japans, Koreaans en Chinees, al is het niet in elk land of elke regio beschikbaar. Het zoekveld in de lijst met opnamen zoekt ook in de transcripties, handig als je je maar één woord herinnert dat iemand zei. Wat er verandert als de tekst in de telefoon zelf ontstaat, lees je in [wat transcriptie op het apparaat betekent](/nl/blog/transcriptie-op-het-apparaat/).
 
 ## Hoe neem je een vergadering op in de Notities-app?
 
@@ -81,11 +81,11 @@ Het praktische antwoord is overal hetzelfde: **zeg het aan het begin, zeg waarom
 
 ## Wat doe je daarna met de opname?
 
-Een opname waar niemand naar luistert, is gewoon een bestand. De waarde zit in de vijf minuten na de vergadering:
+Een opname waar niemand naar luistert, is gewoon een bestand. De waarde zit in de vijf minuten na de vergadering (meer daarover in [een vergadering opnemen zonder het gesprek te missen](/nl/blog/vergadering-opnemen-zonder-het-gesprek-te-missen/)):
 
 1. **Schrijf de besluiten en de volgende stappen op** zolang ze vers zijn, ook als je de transcriptie hebt. Drie regels zijn genoeg.
 2. **Gebruik de transcriptie om te controleren, niet om te herlezen.** Zoek het getal, de datum of de naam waar je niet zeker van bent.
-3. **Bewaar de opname bij de aantekeningen.** Een vergadering die je terugvindt, is meer waard dan een die perfect is opgenomen.
+3. **Bewaar de opname bij de aantekeningen.** Een vergadering die je [terugvindt](/nl/blog/spraaknotities-die-je-echt-terugleest/), is meer waard dan een die perfect is opgenomen.
 
 Eerst uit je geheugen schrijven is geen detail: het is hetzelfde ophalen dat je helpt [onthouden wat je leest](/nl/blog/onthouden-wat-je-leest/), en wat je zelf terughaalt, is wat blijft hangen. En als een vergadering je hoofd vol losse eindjes achterlaat, lees dan hoe je [je gedachten ordent](/nl/blog/gedachten-ordenen/). Als jij in de volgende vergadering het woord moet doen, helpt het om [je gedachten te ordenen voor je praat](/nl/blog/gedachten-ordenen-voor-je-praat/).
 

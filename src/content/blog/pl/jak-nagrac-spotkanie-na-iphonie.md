@@ -51,7 +51,7 @@ Jeśli nie masz pewności, zacznij od Dyktafonu. Jest najprostszy i nic nie trac
 3. Aby zrobić pauzę w przerwie, otwórz nagranie i stuknij **Pauza**; stuknij **Wznów**, żeby kontynuować w tym samym pliku.
 4. Gdy spotkanie się skończy, stuknij **Gotowe**. Od razu zmień nazwę nagrania na nazwę klienta albo temat, póki jeszcze pamiętasz, które to było.
 
-Na iPhonie 12 lub nowszym Dyktafon robi też transkrypcję. Według Apple możesz patrzeć, jak pojawia się w trakcie nagrywania, a potem otworzyć nagranie, stuknąć **Więcej** i wybrać **Pokaż transkrypcję**, żeby skopiować fragment, albo **Kopiuj transkrypcję**, żeby skopiować całość. Działa po angielsku, hiszpańsku, francusku, niemiecku, włosku, portugalsku, japońsku, koreańsku i chińsku, choć nie w każdym kraju czy regionie. Pole wyszukiwania na liście nagrań przeszukuje też transkrypcje, co przydaje się, gdy pamiętasz tylko jedno słowo, które ktoś powiedział.
+Na iPhonie 12 lub nowszym Dyktafon robi też transkrypcję. Według Apple możesz patrzeć, jak pojawia się w trakcie nagrywania, a potem otworzyć nagranie, stuknąć **Więcej** i wybrać **Pokaż transkrypcję**, żeby skopiować fragment, albo **Kopiuj transkrypcję**, żeby skopiować całość. Działa po angielsku, hiszpańsku, francusku, niemiecku, włosku, portugalsku, japońsku, koreańsku i chińsku, choć nie w każdym kraju czy regionie. Pole wyszukiwania na liście nagrań przeszukuje też transkrypcje, co przydaje się, gdy pamiętasz tylko jedno słowo, które ktoś powiedział. Co się zmienia, gdy tekst powstaje w samym telefonie, wyjaśniamy w artykule [co oznacza transkrypcja na urządzeniu](/pl/blog/transkrypcja-na-urzadzeniu/).
 
 ## Jak nagrać spotkanie w aplikacji Notatki?
 
@@ -81,11 +81,11 @@ Praktyczna odpowiedź jest wszędzie taka sama: **powiedz to na początku, powie
 
 ## Co zrobić z nagraniem potem?
 
-Nagranie, którego nikt nie słucha, to tylko plik. Wartość jest w pięciu minutach po spotkaniu:
+Nagranie, którego nikt nie słucha, to tylko plik. Wartość jest w pięciu minutach po spotkaniu (więcej w artykule [jak nagrać spotkanie i nie stracić wątku rozmowy](/pl/blog/jak-nagrac-spotkanie-i-nie-stracic-watku-rozmowy/)):
 
 1. **Zapisz decyzje i kolejne kroki**, póki są świeże, nawet jeśli masz transkrypcję. Wystarczą trzy linijki.
 2. **Używaj transkrypcji do sprawdzania, nie do ponownego czytania.** Wyszukaj liczbę, datę albo nazwisko, których nie jesteś pewien.
-3. **Trzymaj nagranie razem z notatkami.** Spotkanie, które możesz znowu znaleźć, jest warte więcej niż idealnie nagrane.
+3. **Trzymaj nagranie razem z notatkami.** Spotkanie, które możesz [znowu znaleźć](/pl/blog/notatki-glosowe-do-ktorych-naprawde-wracasz/), jest warte więcej niż idealnie nagrane.
 
 Pisanie najpierw z pamięci to nie szczegół: to samo przypominanie, które pomaga [zapamiętać to, co czytasz](/pl/blog/jak-zapamietac-to-co-czytasz/), a zostaje to, co wydobędziesz sam. A jeśli po spotkaniu masz w głowie mnóstwo niedokończonych spraw, zobacz, [jak uporządkować myśli](/pl/blog/jak-uporzadkowac-mysli/). Gdy na następnym spotkaniu to ty masz mówić, pomaga [uporządkowanie myśli przed wypowiedzią](/pl/blog/jak-uporzadkowac-mysli-przed-wypowiedzia/).
 

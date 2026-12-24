@@ -51,7 +51,7 @@ Kalau ragu, mulailah dengan Memo Suara. Itu yang paling sederhana, dan Anda tida
 3. Untuk menjeda saat istirahat, buka rekaman dan ketuk **Jeda**; ketuk **Lanjutkan** untuk meneruskan di file yang sama.
 4. Saat rapat selesai, ketuk **Selesai**. Langsung ganti nama rekaman dengan nama klien atau topiknya, selagi Anda masih ingat yang mana.
 
-Di iPhone 12 atau lebih baru, Memo Suara juga menulis transkripsi. Menurut Apple, Anda bisa melihatnya muncul saat merekam, lalu setelahnya membuka rekaman, mengetuk **Lainnya**, dan memilih **Lihat Transkripsi** untuk menyalin sebagian atau **Salin Transkripsi** untuk menyalin semuanya. Fitur ini berfungsi dalam bahasa Inggris, Spanyol, Prancis, Jerman, Italia, Portugis, Jepang, Korea, dan Mandarin, meski tidak di semua negara atau wilayah. Kolom pencarian di daftar rekaman juga mencari di dalam transkripsi, praktis saat Anda hanya ingat satu kata yang diucapkan seseorang.
+Di iPhone 12 atau lebih baru, Memo Suara juga menulis transkripsi. Menurut Apple, Anda bisa melihatnya muncul saat merekam, lalu setelahnya membuka rekaman, mengetuk **Lainnya**, dan memilih **Lihat Transkripsi** untuk menyalin sebagian atau **Salin Transkripsi** untuk menyalin semuanya. Fitur ini berfungsi dalam bahasa Inggris, Spanyol, Prancis, Jerman, Italia, Portugis, Jepang, Korea, dan Mandarin, meski tidak di semua negara atau wilayah. Kolom pencarian di daftar rekaman juga mencari di dalam transkripsi, praktis saat Anda hanya ingat satu kata yang diucapkan seseorang. Untuk tahu apa yang berubah ketika teks dibuat di dalam ponsel, baca [apa arti transkripsi di perangkat](/id/blog/transkripsi-di-perangkat/).
 
 ## Bagaimana cara merekam rapat di app Catatan?
 
@@ -81,11 +81,11 @@ Jawaban praktisnya sama di mana pun: **sampaikan di awal, jelaskan alasannya, da
 
 ## Apa yang dilakukan dengan rekaman setelahnya?
 
-Rekaman yang tidak pernah didengarkan hanyalah sebuah file. Nilainya ada di lima menit setelah rapat:
+Rekaman yang tidak pernah didengarkan hanyalah sebuah file. Nilainya ada di lima menit setelah rapat (selengkapnya di [cara merekam rapat tanpa kehilangan percakapan](/id/blog/cara-merekam-rapat-tanpa-kehilangan-percakapan/)):
 
 1. **Tulis keputusan dan langkah berikutnya** selagi masih segar, meskipun Anda punya transkripsinya. Tiga baris sudah cukup.
 2. **Gunakan transkripsi untuk memeriksa, bukan untuk membaca ulang.** Cari angka, tanggal, atau nama yang Anda ragukan.
-3. **Simpan rekaman bersama catatannya.** Rapat yang bisa Anda temukan lagi lebih berharga daripada rapat yang terekam sempurna.
+3. **Simpan rekaman bersama catatannya.** Rapat yang bisa Anda [temukan lagi](/id/blog/catatan-suara-yang-benar-benar-kamu-baca-lagi/) lebih berharga daripada rapat yang terekam sempurna.
 
 Menulis dari ingatan lebih dulu bukan hal kecil: itu proses mengingat kembali yang sama yang membantu Anda [mengingat apa yang dibaca](/id/blog/cara-mengingat-apa-yang-dibaca/), dan yang Anda ingat sendiri itulah yang bertahan. Dan kalau rapat membuat kepalamu penuh urusan yang belum selesai, begini [cara menata pikiran](/id/blog/cara-menata-pikiran/). Saat giliranmu berbicara di rapat berikutnya, ada baiknya [menyusun ide sebelum berbicara](/id/blog/menyusun-ide-sebelum-berbicara/).
 

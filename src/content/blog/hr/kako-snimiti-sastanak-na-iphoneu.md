@@ -51,7 +51,7 @@ Ako niste sigurni, počnite s Diktafonom. Najjednostavniji je i ništa ne gubite
 3. Za pauzu tijekom odmora otvorite snimku i dodirnite **Pauza**; dodirnite **Nastavi** da biste nastavili u istoj datoteci.
 4. Kad sastanak završi, dodirnite **Gotovo**. Odmah preimenujte snimku po klijentu ili temi, dok se još sjećate koja je bila.
 
-Na iPhoneu 12 ili novijem Diktafon piše i transkripciju. Prema Appleu, možete gledati kako se pojavljuje dok snimate, a poslije otvoriti snimku, dodirnuti **Više** i odabrati **Prikaži transkripciju** da biste kopirali dio ili **Kopiraj transkripciju** da biste kopirali sve. Radi na engleskom, španjolskom, francuskom, njemačkom, talijanskom, portugalskom, japanskom, korejskom i kineskom, iako ne u svim zemljama ili regijama. Polje za pretraživanje na popisu snimki pretražuje i transkripcije, što je zgodno kad se sjećate samo jedne riječi koju je netko rekao.
+Na iPhoneu 12 ili novijem Diktafon piše i transkripciju. Prema Appleu, možete gledati kako se pojavljuje dok snimate, a poslije otvoriti snimku, dodirnuti **Više** i odabrati **Prikaži transkripciju** da biste kopirali dio ili **Kopiraj transkripciju** da biste kopirali sve. Radi na engleskom, španjolskom, francuskom, njemačkom, talijanskom, portugalskom, japanskom, korejskom i kineskom, iako ne u svim zemljama ili regijama. Polje za pretraživanje na popisu snimki pretražuje i transkripcije, što je zgodno kad se sjećate samo jedne riječi koju je netko rekao. Što se mijenja kad tekst nastaje u samom telefonu, objašnjavamo u članku [što znači transkripcija na uređaju](/hr/blog/transkripcija-na-uredaju/).
 
 ## Kako snimiti sastanak u aplikaciji Bilješke?
 
@@ -81,11 +81,11 @@ Praktičan odgovor svugdje je isti: **recite to na početku, recite zašto i pon
 
 ## Što poslije sa snimkom?
 
-Snimka koju nitko ne sluša samo je datoteka. Vrijednost je u pet minuta nakon sastanka:
+Snimka koju nitko ne sluša samo je datoteka. Vrijednost je u pet minuta nakon sastanka (više u članku [kako snimiti sastanak, a ne propustiti razgovor](/hr/blog/kako-snimiti-sastanak-a-ne-propustiti-razgovor/)):
 
 1. **Zapišite odluke i sljedeće korake** dok su svježi, čak i ako imate transkripciju. Tri retka su dovoljna.
 2. **Transkripciju koristite za provjeru, ne za ponovno čitanje.** Potražite broj, datum ili ime u koje niste sigurni.
-3. **Čuvajte snimku uz bilješke.** Sastanak koji možete ponovno pronaći vrijedi više od savršeno snimljenog.
+3. **Čuvajte snimku uz bilješke.** Sastanak koji možete [ponovno pronaći](/hr/blog/glasovne-biljeske-koje-stvarno-ponovno-procitas/) vrijedi više od savršeno snimljenog.
 
 Pisati najprije iz sjećanja nije sitnica: to je isto prisjećanje koje vam pomaže [zapamtiti pročitano](/hr/blog/kako-zapamtiti-procitano/), a ono čega se sami prisjetite, to i ostaje. A ako vam sastanak ostavi glavu punu nedovršenih stvari, evo [kako posložiti misli](/hr/blog/kako-posloziti-misli/). Kad na sljedećem sastanku budete govorili vi, pomaže [posložiti misli prije govora](/hr/blog/kako-posloziti-misli-prije-govora/).
 

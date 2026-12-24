@@ -51,7 +51,7 @@ Jei abejojate, pradėkite nuo Diktofono. Jis paprasčiausias, ir nieko neprarasi
 3. Norėdami sustabdyti per pertrauką, atidarykite įrašą ir bakstelėkite **Pristabdyti**; bakstelėkite **Tęsti**, kad tęstumėte tame pačiame faile.
 4. Kai susitikimas baigsis, bakstelėkite **Atlikta**. Iškart pervadinkite įrašą pagal klientą ar temą, kol dar prisimenate, kuris tai buvo.
 
-iPhone 12 ar naujesniame Diktofonas parašo ir transkripciją. Pasak „Apple“, galite stebėti, kaip ji atsiranda įrašant, o vėliau atidaryti įrašą, bakstelėti **Daugiau** ir pasirinkti **Rodyti transkripciją**, kad nukopijuotumėte dalį, arba **Kopijuoti transkripciją**, kad nukopijuotumėte viską. Veikia anglų, ispanų, prancūzų, vokiečių, italų, portugalų, japonų, korėjiečių ir kinų kalbomis, nors ne visose šalyse ar regionuose. Įrašų sąrašo paieškos laukas ieško ir transkripcijose, o tai patogu, kai prisimenate tik vieną kieno nors pasakytą žodį.
+iPhone 12 ar naujesniame Diktofonas parašo ir transkripciją. Pasak „Apple“, galite stebėti, kaip ji atsiranda įrašant, o vėliau atidaryti įrašą, bakstelėti **Daugiau** ir pasirinkti **Rodyti transkripciją**, kad nukopijuotumėte dalį, arba **Kopijuoti transkripciją**, kad nukopijuotumėte viską. Veikia anglų, ispanų, prancūzų, vokiečių, italų, portugalų, japonų, korėjiečių ir kinų kalbomis, nors ne visose šalyse ar regionuose. Įrašų sąrašo paieškos laukas ieško ir transkripcijose, o tai patogu, kai prisimenate tik vieną kieno nors pasakytą žodį. Kas pasikeičia, kai tekstas sukuriamas pačiame telefone, rašome straipsnyje [ką reiškia transkribavimas įrenginyje](/lt/blog/transkribavimas-irenginyje/).
 
 ## Kaip įrašyti susitikimą programėlėje Pastabos?
 
@@ -81,11 +81,11 @@ Praktinis atsakymas visur tas pats: **pasakykite pradžioje, pasakykite kodėl i
 
 ## Ką daryti su įrašu po to?
 
-Įrašas, kurio niekas neklauso, tėra failas. Vertė slypi penkiose minutėse po susitikimo:
+Įrašas, kurio niekas neklauso, tėra failas. Vertė slypi penkiose minutėse po susitikimo (plačiau straipsnyje [kaip įrašyti susitikimą ir nepraleisti pokalbio](/lt/blog/kaip-irasyti-susitikima-ir-nepraleisti-pokalbio/)):
 
 1. **Užsirašykite sprendimus ir kitus žingsnius**, kol jie švieži, net jei turite transkripciją. Pakanka trijų eilučių.
 2. **Transkripciją naudokite tikrinti, o ne perskaityti iš naujo.** Ieškokite skaičiaus, datos ar vardo, dėl kurio abejojate.
-3. **Laikykite įrašą kartu su užrašais.** Susitikimas, kurį galite vėl rasti, vertas daugiau nei puikiai įrašytas.
+3. **Laikykite įrašą kartu su užrašais.** Susitikimas, kurį galite [vėl rasti](/lt/blog/balso-irasai-kuriuos-tikrai-perskaitai-dar-karta/), vertas daugiau nei puikiai įrašytas.
 
 Pirmiausia rašyti iš atminties nėra smulkmena: tai tas pats prisiminimas, kuris padeda [įsiminti, ką skaitote](/lt/blog/kaip-isiminti-ka-skaitai/), o tai, ką prisimenate patys, ir lieka. O jei po susitikimo galva pilna nebaigtų reikalų, štai [kaip susidėlioti mintis](/lt/blog/kaip-susidelioti-mintis/). Kai kitame susitikime reikės kalbėti jums, pravers [susidėlioti mintis prieš kalbant](/lt/blog/susideliok-mintis-pries-kalbedamas/).
 

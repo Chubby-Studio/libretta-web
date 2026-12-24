@@ -51,7 +51,7 @@ Jekk m'intix ċert, ibda b'Memos tal-Vuċi. Huwa l-aktar sempliċi, u ma titlef 
 3. Biex tagħmel pawsa waqt break, iftaħ ir-reġistrazzjoni u agħfas **Pause**; agħfas **Resume** biex tkompli fl-istess fajl.
 4. Meta tispiċċa l-laqgħa, agħfas **Done**. Ibdel l-isem tar-reġistrazzjoni minnufih bil-klijent jew is-suġġett, sakemm għadek tiftakar liema kienet.
 
-Fuq iPhone 12 jew aktar ġodda, Memos tal-Vuċi jikteb ukoll traskrizzjoni. Skont Apple, tista' tarah jidher waqt li qed tirrekordja u, wara, tiftaħ ir-reġistrazzjoni, tagħfas **More** u tagħżel **View Transcript** biex tikkopja parti jew **Copy Transcript** biex tikkopja kollox. Jaħdem bl-Ingliż, bl-Ispanjol, bil-Franċiż, bil-Ġermaniż, bit-Taljan, bil-Portugiż, bil-Ġappuniż, bil-Korean u biċ-Ċiniż, għalkemm mhux f'kull pajjiż jew reġjun. Il-kaxxa tat-tfittxija fil-lista tar-reġistrazzjonijiet tfittex ukoll ġot-traskrizzjonijiet, ħaġa komda meta tiftakar kelma waħda biss li qal xi ħadd.
+Fuq iPhone 12 jew aktar ġodda, Memos tal-Vuċi jikteb ukoll traskrizzjoni. Skont Apple, tista' tarah jidher waqt li qed tirrekordja u, wara, tiftaħ ir-reġistrazzjoni, tagħfas **More** u tagħżel **View Transcript** biex tikkopja parti jew **Copy Transcript** biex tikkopja kollox. Jaħdem bl-Ingliż, bl-Ispanjol, bil-Franċiż, bil-Ġermaniż, bit-Taljan, bil-Portugiż, bil-Ġappuniż, bil-Korean u biċ-Ċiniż, għalkemm mhux f'kull pajjiż jew reġjun. Il-kaxxa tat-tfittxija fil-lista tar-reġistrazzjonijiet tfittex ukoll ġot-traskrizzjonijiet, ħaġa komda meta tiftakar kelma waħda biss li qal xi ħadd. X'jinbidel meta t-test isir ġewwa t-telefon stess, nispjegawh f'[xi tfisser traskrizzjoni fuq l-apparat](/mt/blog/traskrizzjoni-fuq-l-apparat/).
 
 ## Kif tirrekordja laqgħa fl-app Notes?
 
@@ -81,11 +81,11 @@ It-tweġiba prattika hija l-istess kullimkien: **għidha fil-bidu, għid għalie
 
 ## X'tagħmel bir-reġistrazzjoni wara?
 
-Reġistrazzjoni li ħadd ma jismagħha hija biss fajl. Il-valur jinsab fil-ħames minuti ta' wara l-laqgħa:
+Reġistrazzjoni li ħadd ma jismagħha hija biss fajl. Il-valur jinsab fil-ħames minuti ta' wara l-laqgħa (aktar dwar dan f'[kif tirrekordja laqgħa mingħajr ma titlef il-konversazzjoni](/mt/blog/kif-tirrekordja-laqgha-minghajr-ma-titlef-il-konversazzjoni/)):
 
 1. **Ikteb id-deċiżjonijiet u l-passi li jmiss** sakemm għadhom friski, anke jekk għandek it-traskrizzjoni. Tliet linji biżżejjed.
 2. **Uża t-traskrizzjoni biex tiċċekkja, mhux biex terġa' taqra.** Fittex in-numru, id-data jew l-isem li m'intix ċert minnu.
-3. **Żomm ir-reġistrazzjoni man-noti.** Laqgħa li tista' terġa' ssibha tiswa aktar minn waħda rrekordjata perfettament.
+3. **Żomm ir-reġistrazzjoni man-noti.** Laqgħa li tista' [terġa' ssibha](/mt/blog/noti-tal-vuci-li-verament-terga-taqra/) tiswa aktar minn waħda rrekordjata perfettament.
 
 Li tikteb mill-memorja l-ewwel mhuwiex dettall: huwa l-istess tfakkir li jgħinek [tiftakar dak li taqra](/mt/blog/kif-tiftakar-dak-li-taqra/), u dak li ġġib lura waħdek huwa dak li jibqa'. U jekk laqgħa tħallik b'rasek mimlija affarijiet pendenti, hawn [kif torganizza l-ħsibijiet tiegħek](/mt/blog/kif-torganizza-l-hsibijiet-tieghek/). Meta fil-laqgħa li jmiss ikun imissek titkellem int, jgħin li [torganizza l-ħsibijiet qabel titkellem](/mt/blog/organizza-l-hsibijiet-qabel-titkellem/).
 

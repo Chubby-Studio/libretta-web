@@ -51,7 +51,7 @@ Si no ho tens clar, comença amb Notes de veu. És el més senzill, i no perds r
 3. Per fer una pausa en un descans, obre la gravació i toca **Pausa**; toca **Reprèn** per continuar al mateix fitxer.
 4. Quan acabi la reunió, toca **Fet**. Canvia el nom de la gravació de seguida, amb el client o el tema, mentre encara recordes quina era.
 
-A l'iPhone 12 o posterior, Notes de veu també escriu una transcripció. Segons Apple, la pots veure aparèixer mentre graves i, després, obrir la gravació, tocar **Més** i triar **Mostrar la transcripció** per copiar-ne una part o **Copiar la transcripció** per copiar-la sencera. Funciona en anglès, espanyol, francès, alemany, italià, portuguès, japonès, coreà i xinès, tot i que no a tots els països o regions. El camp de cerca de la llista de gravacions també busca dins de les transcripcions, molt pràctic quan només recordes una paraula que va dir algú.
+A l'iPhone 12 o posterior, Notes de veu també escriu una transcripció. Segons Apple, la pots veure aparèixer mentre graves i, després, obrir la gravació, tocar **Més** i triar **Mostrar la transcripció** per copiar-ne una part o **Copiar la transcripció** per copiar-la sencera. Funciona en anglès, espanyol, francès, alemany, italià, portuguès, japonès, coreà i xinès, tot i que no a tots els països o regions. El camp de cerca de la llista de gravacions també busca dins de les transcripcions, molt pràctic quan només recordes una paraula que va dir algú. Si vols saber què canvia quan el text es fa dins del telèfon, ho expliquem a [què vol dir transcriure al dispositiu](/ca/blog/transcriure-al-dispositiu/).
 
 ## Com es grava una reunió a l'app Notes?
 
@@ -81,11 +81,11 @@ La resposta pràctica és la mateixa a tot arreu: **digues-ho en començar, digu
 
 ## Què fas amb la gravació després?
 
-Una gravació que ningú escolta és només un fitxer. El valor és en els cinc minuts després de la reunió:
+Una gravació que ningú escolta és només un fitxer. El valor és en els cinc minuts després de la reunió (ho expliquem amb més calma a [com gravar una reunió sense perdre't la conversa](/ca/blog/com-gravar-una-reunio-sense-perdre-la-conversa/)):
 
 1. **Escriu les decisions i els passos següents** mentre són frescos, encara que tinguis la transcripció. Amb tres línies n'hi ha prou.
 2. **Fes servir la transcripció per comprovar, no per rellegir.** Busca la xifra, la data o el nom del qual no estàs segur.
-3. **Guarda la gravació amb les notes.** Una reunió que pots tornar a trobar val més que una de gravada a la perfecció.
+3. **Guarda la gravació amb les notes.** Una reunió que pots [tornar a trobar](/ca/blog/notes-de-veu-que-tornes-a-llegir/) val més que una de gravada a la perfecció.
 
 Escriure-ho primer de memòria no és un detall: és el mateix esforç de record que t'ajuda a [recordar el que llegeixes](/ca/blog/com-recordar-el-que-llegeixes/), i el que recuperes tu sol és el que queda. I si una reunió et deixa el cap ple de fils solts, aquí tens [com ordenar els pensaments](/ca/blog/com-ordenar-els-pensaments/). Quan a la pròxima reunió et toqui parlar a tu, ajuda [organitzar les idees abans de parlar](/ca/blog/organitzar-les-idees-abans-de-parlar/).
 

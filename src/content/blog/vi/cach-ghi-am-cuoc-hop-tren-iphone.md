@@ -51,7 +51,7 @@ Nếu chưa chắc, hãy bắt đầu với Ghi âm. Đây là cách đơn giả
 3. Để tạm dừng trong giờ nghỉ, hãy mở bản ghi và chạm vào **Tạm dừng**; chạm vào **Tiếp tục** để ghi tiếp trong cùng một tệp.
 4. Khi cuộc họp kết thúc, chạm vào **Xong**. Đổi tên bản ghi ngay theo tên khách hàng hoặc chủ đề, khi bạn vẫn còn nhớ đó là cuộc họp nào.
 
-Trên iPhone 12 trở lên, ứng dụng Ghi âm còn viết cả bản chép lời. Theo Apple, bạn có thể xem bản chép lời hiện ra trong lúc ghi, rồi sau đó mở bản ghi, chạm vào **Thêm** và chọn **Xem bản chép lời** để sao chép một đoạn hoặc **Sao chép bản chép lời** để sao chép toàn bộ. Tính năng này hoạt động với tiếng Anh, Tây Ban Nha, Pháp, Đức, Ý, Bồ Đào Nha, Nhật, Hàn và Trung, dù không phải ở mọi quốc gia hay khu vực. Ô tìm kiếm trong danh sách bản ghi cũng tìm trong bản chép lời, rất tiện khi bạn chỉ nhớ một từ ai đó đã nói.
+Trên iPhone 12 trở lên, ứng dụng Ghi âm còn viết cả bản chép lời. Theo Apple, bạn có thể xem bản chép lời hiện ra trong lúc ghi, rồi sau đó mở bản ghi, chạm vào **Thêm** và chọn **Xem bản chép lời** để sao chép một đoạn hoặc **Sao chép bản chép lời** để sao chép toàn bộ. Tính năng này hoạt động với tiếng Anh, Tây Ban Nha, Pháp, Đức, Ý, Bồ Đào Nha, Nhật, Hàn và Trung, dù không phải ở mọi quốc gia hay khu vực. Ô tìm kiếm trong danh sách bản ghi cũng tìm trong bản chép lời, rất tiện khi bạn chỉ nhớ một từ ai đó đã nói. Muốn biết điều gì thay đổi khi văn bản được tạo ngay trong điện thoại, hãy đọc [chép lời trên thiết bị nghĩa là gì](/vi/blog/chep-loi-tren-thiet-bi/).
 
 ## Làm sao ghi âm cuộc họp trong ứng dụng Ghi chú?
 
@@ -81,11 +81,11 @@ Câu trả lời thực tế ở đâu cũng giống nhau: **nói ngay từ đ�
 
 ## Làm gì với bản ghi sau đó?
 
-Một bản ghi không ai nghe chỉ là một tệp. Giá trị nằm ở năm phút sau cuộc họp:
+Một bản ghi không ai nghe chỉ là một tệp. Giá trị nằm ở năm phút sau cuộc họp (đọc thêm: [cách ghi âm cuộc họp mà không bỏ lỡ cuộc trò chuyện](/vi/blog/cach-ghi-am-cuoc-hop-ma-khong-bo-lo-cuoc-tro-chuyen/)):
 
 1. **Viết ra các quyết định và bước tiếp theo** khi còn nhớ rõ, kể cả khi đã có bản chép lời. Ba dòng là đủ.
 2. **Dùng bản chép lời để kiểm tra, không phải để đọc lại.** Tìm con số, ngày tháng hoặc cái tên mà bạn không chắc.
-3. **Lưu bản ghi cùng với ghi chú.** Một cuộc họp bạn tìm lại được có giá trị hơn một cuộc họp được ghi âm hoàn hảo.
+3. **Lưu bản ghi cùng với ghi chú.** Một cuộc họp bạn [tìm lại được](/vi/blog/ghi-chu-giong-noi-ban-thuc-su-doc-lai/) có giá trị hơn một cuộc họp được ghi âm hoàn hảo.
 
 Viết lại từ trí nhớ trước không phải chuyện nhỏ: đó cũng chính là cách gợi nhớ giúp bạn [nhớ những gì đã đọc](/vi/blog/cach-nho-nhung-gi-da-doc/), và điều bạn tự nhớ ra mới là điều ở lại. Và nếu cuộc họp khiến đầu óc bạn đầy những việc còn dang dở, đây là [cách sắp xếp suy nghĩ](/vi/blog/cach-sap-xep-suy-nghi/). Khi đến lượt bạn nói trong cuộc họp tới, việc [sắp xếp ý tưởng trước khi nói](/vi/blog/sap-xep-y-tuong-truoc-khi-noi/) sẽ giúp ích.
 

@@ -51,7 +51,7 @@ Er du i tvivl, så start med Memoer. Det er det enkleste, og du mister intet, hv
 3. For at holde pause i en pause åbner du optagelsen og trykker på **Sæt på pause**; tryk på **Genoptag** for at fortsætte i den samme fil.
 4. Når mødet er slut, trykker du på **OK**. Omdøb optagelsen med det samme efter kunden eller emnet, mens du stadig kan huske, hvilken den var.
 
-På iPhone 12 eller nyere skriver Memoer også en transskription. Ifølge Apple kan du se den dukke op, mens du optager, og bagefter åbne optagelsen, trykke på **Mere** og vælge **Vis transskription** for at kopiere en del eller **Kopiér transskription** for at kopiere det hele. Det virker på engelsk, spansk, fransk, tysk, italiensk, portugisisk, japansk, koreansk og kinesisk, men ikke i alle lande eller områder. Søgefeltet i listen over optagelser søger også i transskriptionerne, hvilket er praktisk, når du kun husker ét ord, som nogen sagde.
+På iPhone 12 eller nyere skriver Memoer også en transskription. Ifølge Apple kan du se den dukke op, mens du optager, og bagefter åbne optagelsen, trykke på **Mere** og vælge **Vis transskription** for at kopiere en del eller **Kopiér transskription** for at kopiere det hele. Det virker på engelsk, spansk, fransk, tysk, italiensk, portugisisk, japansk, koreansk og kinesisk, men ikke i alle lande eller områder. Søgefeltet i listen over optagelser søger også i transskriptionerne, hvilket er praktisk, når du kun husker ét ord, som nogen sagde. Hvad der ændrer sig, når teksten bliver til inde i telefonen, kan du læse i [hvad transskription på enheden betyder](/da/blog/transskription-pa-enheden/).
 
 ## Hvordan optager man et møde i appen Noter?
 
@@ -81,11 +81,11 @@ Det praktiske svar er det samme overalt: **sig det fra starten, sig hvorfor, og 
 
 ## Hvad gør man med optagelsen bagefter?
 
-En optagelse, som ingen lytter til, er bare en fil. Værdien ligger i de fem minutter efter mødet:
+En optagelse, som ingen lytter til, er bare en fil. Værdien ligger i de fem minutter efter mødet (mere om det i [sådan optager du et møde uden at miste samtalen](/da/blog/optag-et-mode-uden-at-miste-samtalen/)):
 
 1. **Skriv beslutningerne og de næste skridt ned**, mens de er friske, selv om du har transskriptionen. Tre linjer er fint.
 2. **Brug transskriptionen til at tjekke, ikke til at genlæse.** Søg efter tallet, datoen eller navnet, du er i tvivl om.
-3. **Gem optagelsen sammen med noterne.** Et møde, du kan finde igen, er mere værd end et, der er optaget perfekt.
+3. **Gem optagelsen sammen med noterne.** Et møde, du kan [finde igen](/da/blog/talenoter-du-faktisk-laeser-igen/), er mere værd end et, der er optaget perfekt.
 
 At skrive det fra hukommelsen først er ikke en detalje: det er den samme genkaldelse, der hjælper dig med at [huske, hvad du læser](/da/blog/husk-hvad-du-laeser/), og det, du selv henter frem, er det, der bliver siddende. Og hvis et møde efterlader dit hoved fuldt af løse ender, kan du læse [sådan får du styr på dine tanker](/da/blog/sadan-far-du-styr-pa-dine-tanker/). Når det er dig, der skal sige noget på næste møde, hjælper det at [strukturere dine tanker, før du taler](/da/blog/strukturer-dine-tanker-for-du-taler/).
 

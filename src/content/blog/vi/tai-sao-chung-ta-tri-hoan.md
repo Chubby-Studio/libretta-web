@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "Tại sao chúng ta trì hoãn: không phải lười, mà là né sự khó chịu"
+title: "Tại sao chúng ta trì hoãn? Không phải vì lười"
 description: "Tại sao chúng ta trì hoãn? Để vơi bớt sự khó chịu mà một việc gây ra, không phải vì lười. Nghiên cứu nói gì và năm cách giúp bạn bắt đầu dễ hơn."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png

@@ -51,7 +51,7 @@ Jos et ole varma, aloita Äänimuistioista. Se on yksinkertaisin, etkä menetä 
 3. Jos haluat pitää tauon, avaa nauhoite ja napauta **Keskeytä**; napauta **Jatka**, niin nauhoitus jatkuu samaan tiedostoon.
 4. Kun palaveri päättyy, napauta **Valmis**. Nimeä nauhoite heti asiakkaan tai aiheen mukaan, kun vielä muistat, mikä se oli.
 
-iPhone 12:lla ja uudemmilla Äänimuistiot kirjoittaa myös litteroinnin. Applen mukaan voit katsoa, kuinka se ilmestyy nauhoituksen aikana, ja jälkikäteen avata nauhoitteen, napauttaa **Lisää** ja valita **Näytä litterointi**, jos haluat kopioida osan, tai **Kopioi litterointi**, jos haluat kopioida kaiken. Se toimii englanniksi, espanjaksi, ranskaksi, saksaksi, italiaksi, portugaliksi, japaniksi, koreaksi ja kiinaksi, joskaan ei kaikissa maissa tai alueilla. Nauhoiteluettelon hakukenttä etsii myös litteroinneista, mikä on kätevää, kun muistat vain yhden sanan, jonka joku sanoi.
+iPhone 12:lla ja uudemmilla Äänimuistiot kirjoittaa myös litteroinnin. Applen mukaan voit katsoa, kuinka se ilmestyy nauhoituksen aikana, ja jälkikäteen avata nauhoitteen, napauttaa **Lisää** ja valita **Näytä litterointi**, jos haluat kopioida osan, tai **Kopioi litterointi**, jos haluat kopioida kaiken. Se toimii englanniksi, espanjaksi, ranskaksi, saksaksi, italiaksi, portugaliksi, japaniksi, koreaksi ja kiinaksi, joskaan ei kaikissa maissa tai alueilla. Nauhoiteluettelon hakukenttä etsii myös litteroinneista, mikä on kätevää, kun muistat vain yhden sanan, jonka joku sanoi. Mikä muuttuu, kun teksti syntyy puhelimen sisällä, selviää jutusta [mitä litterointi laitteella tarkoittaa](/fi/blog/litterointi-laitteella/).
 
 ## Miten palaveri nauhoitetaan Muistiinpanot-apissa?
 
@@ -81,11 +81,11 @@ Käytännön vastaus on kaikkialla sama: **kerro se alussa, kerro miksi ja tarjo
 
 ## Mitä nauhoitteella tehdään jälkikäteen?
 
-Nauhoite, jota kukaan ei kuuntele, on vain tiedosto. Arvo on palaverin jälkeisissä viidessä minuutissa:
+Nauhoite, jota kukaan ei kuuntele, on vain tiedosto. Arvo on palaverin jälkeisissä viidessä minuutissa (lisää jutussa [näin nauhoitat kokouksen menettämättä keskustelua](/fi/blog/kokouksen-nauhoittaminen-menettamatta-keskustelua/)):
 
 1. **Kirjoita päätökset ja seuraavat askeleet ylös**, kun ne ovat vielä tuoreina mielessä, vaikka sinulla olisi litterointi. Kolme riviä riittää.
 2. **Käytä litterointia tarkistamiseen, älä uudelleenlukemiseen.** Hae luku, päivämäärä tai nimi, josta et ole varma.
-3. **Säilytä nauhoite muistiinpanojen kanssa.** Palaveri, jonka löydät uudelleen, on arvokkaampi kuin täydellisesti nauhoitettu.
+3. **Säilytä nauhoite muistiinpanojen kanssa.** Palaveri, jonka [löydät uudelleen](/fi/blog/aanimuistiinpanot-jotka-oikeasti-luet-uudelleen/), on arvokkaampi kuin täydellisesti nauhoitettu.
 
 Muistinvarainen kirjoittaminen ensin ei ole yksityiskohta: se on samaa mieleen palauttamista, joka auttaa [muistamaan lukemasi](/fi/blog/miten-muistaa-lukemansa/), ja se, minkä palautat itse mieleen, myös jää. Ja jos palaveri jättää pään täyteen avoimia asioita, lue, [miten järjestää ajatukset](/fi/blog/miten-jarjestaa-ajatukset/). Kun seuraavassa palaverissa puhut sinä, auttaa, että [jäsennät ajatukset ennen puhumista](/fi/blog/jasenna-ajatukset-ennen-puhumista/).
 

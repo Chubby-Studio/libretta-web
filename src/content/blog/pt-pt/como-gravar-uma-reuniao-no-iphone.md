@@ -51,7 +51,7 @@ Se não tiver a certeza, comece pelo Gravador. É o mais simples, e não perde n
 3. Para fazer uma pausa num intervalo, abra a gravação e toque em **Pausa**; toque em **Retomar** para continuar no mesmo ficheiro.
 4. Quando a reunião acabar, toque em **OK**. Mude logo o nome da gravação, com o cliente ou o tema, enquanto ainda se lembra de qual era.
 
-No iPhone 12 ou posterior, o Gravador também escreve uma transcrição. Segundo a Apple, pode vê-la aparecer enquanto grava e, depois, abrir a gravação, tocar em **Mais** e escolher **Ver transcrição** para copiar uma parte ou **Copiar transcrição** para copiar tudo. Funciona em inglês, espanhol, francês, alemão, italiano, português, japonês, coreano e chinês, embora não em todos os países ou regiões. O campo de pesquisa da lista de gravações também procura dentro das transcrições, o que dá jeito quando só se lembra de uma palavra que alguém disse.
+No iPhone 12 ou posterior, o Gravador também escreve uma transcrição. Segundo a Apple, pode vê-la aparecer enquanto grava e, depois, abrir a gravação, tocar em **Mais** e escolher **Ver transcrição** para copiar uma parte ou **Copiar transcrição** para copiar tudo. Funciona em inglês, espanhol, francês, alemão, italiano, português, japonês, coreano e chinês, embora não em todos os países ou regiões. O campo de pesquisa da lista de gravações também procura dentro das transcrições, o que dá jeito quando só se lembra de uma palavra que alguém disse. Para saber o que muda quando o texto é feito dentro do telemóvel, veja [o que significa transcrever no dispositivo](/pt-pt/blog/transcricao-no-dispositivo/).
 
 ## Como gravar uma reunião na app Notas?
 
@@ -81,11 +81,11 @@ A resposta prática é a mesma em todo o lado: **diga-o no início, diga porquê
 
 ## O que fazer com a gravação depois?
 
-Uma gravação que ninguém ouve é só um ficheiro. O valor está nos cinco minutos a seguir à reunião:
+Uma gravação que ninguém ouve é só um ficheiro. O valor está nos cinco minutos a seguir à reunião (mais sobre isto em [como gravar uma reunião sem perder a conversa](/pt-pt/blog/como-gravar-uma-reuniao-sem-perder-a-conversa/)):
 
 1. **Escreva as decisões e os próximos passos** enquanto estão frescos, mesmo tendo a transcrição. Três linhas chegam.
 2. **Use a transcrição para confirmar, não para reler.** Procure o número, a data ou o nome de que não tem a certeza.
-3. **Guarde a gravação com as notas.** Uma reunião que consegue voltar a encontrar vale mais do que uma gravada na perfeição.
+3. **Guarde a gravação com as notas.** Uma reunião que consegue [voltar a encontrar](/pt-pt/blog/notas-de-voz-que-volta-mesmo-a-ler/) vale mais do que uma gravada na perfeição.
 
 Escrever primeiro de memória não é um pormenor: é a mesma evocação que ajuda a [memorizar o que se lê](/pt-pt/blog/como-memorizar-o-que-se-le/), e o que se recupera sozinho é o que fica. E se uma reunião lhe deixa a cabeça cheia de pontas soltas, veja [como organizar os pensamentos](/pt-pt/blog/como-organizar-os-pensamentos/). Quando for a sua vez de falar na próxima reunião, ajuda [organizar as ideias antes de falar](/pt-pt/blog/como-organizar-as-ideias-antes-de-falar/).
 

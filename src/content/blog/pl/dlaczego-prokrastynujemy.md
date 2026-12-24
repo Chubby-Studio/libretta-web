@@ -1,6 +1,6 @@
 ---
 key: stop-procrastinating
-title: "Dlaczego prokrastynujemy: to nie lenistwo, to unikanie emocji"
+title: "Dlaczego prokrastynujemy? To nie lenistwo"
 description: "Dlaczego prokrastynujemy? By ulżyć sobie w dyskomforcie, jaki budzi zadanie, a nie z lenistwa. Co mówią badania i pięć sposobów, by łatwiej zacząć."
 date: 2026-12-23
 image: ../es/por-que-procrastinamos.png
