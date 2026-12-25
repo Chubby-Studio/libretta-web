@@ -42,7 +42,7 @@ Tu iPhone ya trae dos apps que graban bien una reunión, y resuelven problemas u
 | Notas | El audio y su transcripción dentro de una nota, junto a lo que escribes | Reuniones en las que también tomas algún apunte | La grabación se empieza desde dentro de una nota |
 | Una app de notas que graba | Audio, transcripción, tus notas y un resumen en un solo sitio | Quien se reúne a menudo y quiere el seguimiento hecho | Otra app más, y tienes que comprobar adónde va el audio |
 
-Si no lo tienes claro, empieza con Notas de Voz. Es lo más sencillo, y no pierdes nada si luego mueves la grabación a otro sitio.
+Si no lo tienes claro, empieza con Notas de Voz. Es lo más sencillo, y no pierdes nada si luego mueves la grabación a otro sitio. Si la reunión va a ser larga, mira antes [cuánto puede grabar Notas de Voz y qué la corta](/es/blog/cuanto-graba-notas-de-voz-iphone/).
 
 ## ¿Cómo se graba una reunión con Notas de Voz?
 

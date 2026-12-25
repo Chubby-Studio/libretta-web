@@ -60,7 +60,7 @@ Kutt. **Når du bytter tema, stopp og start et nytt notat.** Det går raskere å
 
 > Hvis et notat trenger innholdsfortegnelse, var det flere notater.
 
-Når en idé trenger å utvikles, går det helt fint å ta opp flere etter hverandre om det samme. Det viktige er at hvert notat kan forstås alene.
+Når en idé trenger å utvikles, går det helt fint å ta opp flere etter hverandre om det samme. Det viktige er at hvert notat kan forstås alene. Vil du ta opp en hel forelesning, så se [hvor mye plass en time med opptak tar](/no/blog/taleopptak-iphone-hvor-lenge/).
 
 ## Tredje vane: gå gjennom dem samme dag
 

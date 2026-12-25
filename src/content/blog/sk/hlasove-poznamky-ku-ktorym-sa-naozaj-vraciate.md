@@ -60,7 +60,7 @@ Strihajte. **Keď zmeníte tému, zastavte sa a začnite novú poznámku.** Urob
 
 > Ak poznámka potrebuje obsah, bolo to viac poznámok.
 
-Keď nápad treba rozviesť, pokojne nahrajte niekoľko poznámok za sebou na rovnakú tému. Dôležité je, aby každá dávala zmysel sama osebe.
+Keď nápad treba rozviesť, pokojne nahrajte niekoľko poznámok za sebou na rovnakú tému. Dôležité je, aby každá dávala zmysel sama osebe. Ak chcete nahrať celú prednášku, pozrite si, [koľko miesta zaberie hodina záznamu](/sk/blog/diktafon-iphone-ako-dlho-nahrava/).
 
 ## Tretí návyk: prejdite si ich ešte v ten deň
 

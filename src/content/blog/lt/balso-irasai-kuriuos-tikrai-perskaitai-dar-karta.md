@@ -60,7 +60,7 @@ Karpyk. **Kai keiti temą, sustok ir pradėk naują įrašą.** Tai padaryti gre
 
 > Jei įrašui reikia turinio, tai buvo keli įrašai.
 
-Kai idėją reikia išplėtoti, nieko blogo įrašyti kelis iš eilės apie tą patį. Svarbu, kad kiekvienas būtų suprantamas atskirai.
+Kai idėją reikia išplėtoti, nieko blogo įrašyti kelis iš eilės apie tą patį. Svarbu, kad kiekvienas būtų suprantamas atskirai. Jei nori įrašyti visą paskaitą, pažiūrėk, [kiek vietos užima valanda įrašo](/lt/blog/diktofonas-iphone-kiek-laiko-iraso/).
 
 ## Trečias įprotis: peržiūrėk juos tą pačią dieną
 

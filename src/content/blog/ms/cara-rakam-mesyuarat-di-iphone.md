@@ -42,7 +42,7 @@ iPhone anda sudah ada dua app yang merakam mesyuarat dengan baik, dan setiap sat
 | Nota | Audio dan transkripsinya di dalam nota, di sebelah apa yang anda taip | Mesyuarat yang anda juga mencatat sedikit | Rakaman dimulakan dari dalam nota |
 | App nota yang boleh merakam | Audio, transkripsi, nota anda dan ringkasan di satu tempat | Orang yang kerap bermesyuarat dan mahu kerja susulan siap | Satu app lagi, dan anda perlu menyemak ke mana audio dihantar |
 
-Jika tidak pasti, mulakan dengan Memo Suara. Ia paling mudah, dan anda tidak kehilangan apa-apa jika kemudian memindahkan rakaman ke tempat lain.
+Jika tidak pasti, mulakan dengan Memo Suara. Ia paling mudah, dan anda tidak kehilangan apa-apa jika kemudian memindahkan rakaman ke tempat lain. Jika mesyuarat itu panjang, semak dahulu [berapa lama Memo Suara boleh merakam dan apa yang menghentikannya](/ms/blog/memo-suara-iphone-berapa-lama-boleh-rakam/).
 
 ## Bagaimana merakam mesyuarat dengan Memo Suara?
 

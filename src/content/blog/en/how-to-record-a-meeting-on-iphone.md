@@ -41,7 +41,7 @@ Your iPhone already has two apps that record a meeting well, and they solve slig
 | Notes | The audio and its transcript inside a note, next to what you type | Meetings where you also take a few notes | You start the recording from inside a note |
 | A note-taking app that records | Audio, transcript, your notes and a summary in one place | People who meet often and want the follow-up done | Another app, and you need to check where the audio goes |
 
-If you are not sure, start with Voice Memos. It is the simplest, and nothing is lost if you later move the recording elsewhere.
+If you are not sure, start with Voice Memos. It is the simplest, and nothing is lost if you later move the recording elsewhere. If the meeting will be a long one, check first [how long Voice Memos can record and what cuts it off](/blog/voice-memos-max-recording-time-iphone/).
 
 ## How do you record a meeting with Voice Memos?
 

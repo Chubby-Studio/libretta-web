@@ -42,7 +42,7 @@ iPhonessasi on jo kaksi sovellusta, jotka nauhoittavat palaverin hyvin, ja ne ra
 | Muistiinpanot | Äänen ja litteroinnin muistiinpanossa, kirjoittamasi tekstin vieressä | Palavereihin, joissa teet myös muutaman muistiinpanon | Nauhoitus aloitetaan muistiinpanon sisältä |
 | Muistiinpanosovellus, joka nauhoittaa | Äänen, litteroinnin, omat muistiinpanosi ja yhteenvedon samassa paikassa | Niille, joilla on paljon palavereja ja jotka haluavat jatkotoimet valmiiksi | Yksi sovellus lisää, ja sinun on tarkistettava, minne ääni menee |
 
-Jos et ole varma, aloita Äänimuistioista. Se on yksinkertaisin, etkä menetä mitään, jos siirrät nauhoitteen myöhemmin muualle.
+Jos et ole varma, aloita Äänimuistioista. Se on yksinkertaisin, etkä menetä mitään, jos siirrät nauhoitteen myöhemmin muualle. Jos kokouksesta tulee pitkä, katso ensin, [kuinka pitkään Äänimuistiot nauhoittaa ja mikä sen katkaisee](/fi/blog/aanimuistiot-iphone-kuinka-pitkaan-voi-nauhoittaa/).
 
 ## Miten palaveri nauhoitetaan Äänimuistioilla?
 

@@ -60,7 +60,7 @@ Schneide. **Wenn du das Thema wechselst, hör auf und beginne eine neue Notiz.**
 
 > Wenn eine Notiz ein Inhaltsverzeichnis braucht, waren es mehrere Notizen.
 
-Braucht eine Idee mehr Raum, kannst du ruhig mehrere hintereinander zum selben Thema aufnehmen. Wichtig ist, dass jede für sich verständlich ist.
+Braucht eine Idee mehr Raum, kannst du ruhig mehrere hintereinander zum selben Thema aufnehmen. Wichtig ist, dass jede für sich verständlich ist. Willst du eine ganze Vorlesung aufnehmen, sieh nach, [wie viel Platz eine Stunde Aufnahme braucht](/de/blog/sprachmemos-iphone-maximale-aufnahmedauer/).
 
 ## Dritte Gewohnheit: Geh sie noch am selben Tag durch
 

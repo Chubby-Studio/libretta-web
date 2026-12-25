@@ -59,7 +59,7 @@ Corta. **Cuando cambies de tema, para y empieza otra nota.** Es más rápido de 
 
 > Si una nota necesita índice, eran varias notas.
 
-Cuando una idea necesita desarrollo, no pasa nada por grabar varias seguidas sobre lo mismo. Lo importante es que cada una se pueda entender sola.
+Cuando una idea necesita desarrollo, no pasa nada por grabar varias seguidas sobre lo mismo. Lo importante es que cada una se pueda entender sola. Si lo que quieres es grabar una clase entera, mira [cuánto ocupa una hora de grabación](/es/blog/cuanto-graba-notas-de-voz-iphone/).
 
 ## Tercera costumbre: repásalas el mismo día
 

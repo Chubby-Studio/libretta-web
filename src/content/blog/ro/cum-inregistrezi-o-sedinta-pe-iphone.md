@@ -42,7 +42,7 @@ iPhone-ul tău are deja două aplicații care înregistrează bine o ședință,
 | Notițe | Sunetul și transcrierea într-o notiță, lângă ce scrii | Ședințe în care iei și câteva notițe | Pornești înregistrarea din interiorul unei notițe |
 | O aplicație de notițe care înregistrează | Sunet, transcriere, notițele tale și un rezumat într-un singur loc | Cei care au des ședințe și vor ca pașii de după să fie gata | Încă o aplicație și trebuie să verifici unde ajunge sunetul |
 
-Dacă nu ești sigur, începe cu Dictafon. E cel mai simplu și nu pierzi nimic dacă mai târziu muți înregistrarea în altă parte.
+Dacă nu ești sigur, începe cu Dictafon. E cel mai simplu și nu pierzi nimic dacă mai târziu muți înregistrarea în altă parte. Dacă ședința va fi lungă, vezi mai întâi [cât poate înregistra Dictafon și ce îl oprește](/ro/blog/dictafon-iphone-cat-poate-inregistra/).
 
 ## Cum înregistrezi o ședință cu Dictafon?
 

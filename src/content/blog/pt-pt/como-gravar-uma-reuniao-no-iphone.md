@@ -42,7 +42,7 @@ O seu iPhone já traz duas apps que gravam bem uma reunião, e resolvem problema
 | Notas | O áudio e a transcrição dentro de uma nota, ao lado do que escreve | Reuniões em que também toma algumas notas | A gravação começa dentro de uma nota |
 | Uma app de notas que grava | Áudio, transcrição, as suas notas e um resumo num só sítio | Quem tem reuniões com frequência e quer o seguimento feito | Mais uma app, e tem de confirmar para onde vai o áudio |
 
-Se não tiver a certeza, comece pelo Gravador. É o mais simples, e não perde nada se mais tarde mudar a gravação para outro sítio.
+Se não tiver a certeza, comece pelo Gravador. É o mais simples, e não perde nada se mais tarde mudar a gravação para outro sítio. Se a reunião for longa, veja antes [quanto tempo o Gravador consegue gravar e o que o interrompe](/pt-pt/blog/gravador-iphone-duracao-maxima/).
 
 ## Como gravar uma reunião com o Gravador?
 

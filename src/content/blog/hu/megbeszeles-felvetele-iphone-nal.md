@@ -42,7 +42,7 @@ Az iPhone-odon már van két app, amely jól felvesz egy megbeszélést, és kic
 | Jegyzetek | A hangot és az átiratot egy jegyzetben, amit gépelsz, mellett | Megbeszélésekhez, ahol néhány jegyzetet is írsz | A felvételt egy jegyzeten belülről indítod |
 | Egy jegyzetelő app, amely felvesz | Hang, átirat, a jegyzeteid és egy összefoglaló egy helyen | Akinek sok megbeszélése van, és kész utómunkát szeretne | Még egy app, és ellenőrizned kell, hová kerül a hang |
 
-Ha nem vagy biztos benne, kezdd a Diktafonnal. Ez a legegyszerűbb, és semmit sem veszítesz, ha később máshová teszed a felvételt.
+Ha nem vagy biztos benne, kezdd a Diktafonnal. Ez a legegyszerűbb, és semmit sem veszítesz, ha később máshová teszed a felvételt. Ha hosszú lesz a megbeszélés, előbb nézd meg, [meddig vesz fel a Diktafon, és mi állítja le](/hu/blog/diktafon-iphone-meddig-lehet-felvenni/).
 
 ## Hogyan vegyél fel megbeszélést a Diktafonnal?
 

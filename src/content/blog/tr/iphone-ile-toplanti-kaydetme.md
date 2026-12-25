@@ -42,7 +42,7 @@ iPhone'unuzda toplantıyı iyi kaydeden iki uygulama zaten var ve biraz farklı 
 | Notlar | Bir notun içinde ses ve transkripti, yazdıklarınızın yanında | Birkaç not da aldığınız toplantılar | Kaydı bir notun içinden başlatırsınız |
 | Kayıt yapan bir not uygulaması | Ses, transkript, notlarınız ve bir özet tek yerde | Sık toplantı yapan ve takibin hazır olmasını isteyenler | Bir uygulama daha, ve sesin nereye gittiğini kontrol etmeniz gerekir |
 
-Emin değilseniz Ses Kayıtları ile başlayın. En basiti odur ve kaydı sonra başka bir yere taşırsanız hiçbir şey kaybetmezsiniz.
+Emin değilseniz Ses Kayıtları ile başlayın. En basiti odur ve kaydı sonra başka bir yere taşırsanız hiçbir şey kaybetmezsiniz. Toplantı uzun sürecekse önce [Ses Kayıtları'nın ne kadar kaydedebildiğine ve kaydı nelerin kestiğine](/tr/blog/iphone-ses-kayitlari-en-fazla-kac-saat/) bakın.
 
 ## Ses Kayıtları ile toplantı nasıl kaydedilir?
 

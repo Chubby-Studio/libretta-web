@@ -42,7 +42,7 @@ Din iPhone har redan två appar som spelar in ett möte bra, och de löser lite 
 | Anteckningar | Ljudet och transkriptionen i en anteckning, bredvid det du skriver | Möten där du också gör några anteckningar | Du startar inspelningen inifrån en anteckning |
 | En anteckningsapp som spelar in | Ljud, transkription, dina anteckningar och en sammanfattning på ett ställe | Den som har många möten och vill ha uppföljningen klar | Ytterligare en app, och du behöver kolla vart ljudet tar vägen |
 
-Om du är osäker, börja med Röstmemon. Det är enklast, och du förlorar ingenting om du flyttar inspelningen någon annanstans senare.
+Om du är osäker, börja med Röstmemon. Det är enklast, och du förlorar ingenting om du flyttar inspelningen någon annanstans senare. Blir mötet långt, kolla först [hur länge Röstmemon kan spela in och vad som avbryter](/sv/blog/rostmemon-iphone-hur-lange-kan-man-spela-in/).
 
 ## Hur spelar man in ett möte med Röstmemon?
 

@@ -42,7 +42,7 @@ El teu iPhone ja porta dues apps que graven bé una reunió, i resolen problemes
 | Notes | L'àudio i la seva transcripció dins d'una nota, al costat del que escrius | Reunions en què també prens algun apunt | La gravació es comença des de dins d'una nota |
 | Una app de notes que grava | Àudio, transcripció, les teves notes i un resum en un sol lloc | Qui es reuneix sovint i vol el seguiment fet | Una app més, i has de comprovar on va l'àudio |
 
-Si no ho tens clar, comença amb Notes de veu. És el més senzill, i no perds res si després mous la gravació a un altre lloc.
+Si no ho tens clar, comença amb Notes de veu. És el més senzill, i no perds res si després mous la gravació a un altre lloc. Si la reunió serà llarga, mira abans [quant pot gravar Notes de veu i què la talla](/ca/blog/notes-de-veu-iphone-durada-maxima/).
 
 ## Com es grava una reunió amb Notes de veu?
 

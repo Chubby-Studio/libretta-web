@@ -60,7 +60,7 @@ Aqta'. **Meta tbiddel is-suġġett, ieqaf u ibda nota oħra.** Huwa aktar malajr
 
 > Jekk nota għandha bżonn werrej, kienu diversi noti.
 
-Meta idea jkollha bżonn tiġi żviluppata, ma hemm xejn ħażin li tirrekordja diversi waħda wara l-oħra fuq l-istess ħaġa. L-importanti hu li kull waħda tinftiehem waħedha.
+Meta idea jkollha bżonn tiġi żviluppata, ma hemm xejn ħażin li tirrekordja diversi waħda wara l-oħra fuq l-istess ħaġa. L-importanti hu li kull waħda tinftiehem waħedha. Jekk trid tirrekordja lezzjoni sħiħa, ara [kemm tieħu spazju siegħa ta' reġistrazzjoni](/mt/blog/memos-tal-vuci-iphone-kemm-idumu/).
 
 ## It-tielet drawwa: erġa' arahom dakinhar stess
 

@@ -42,7 +42,7 @@ Váš iPhone už má dve aplikácie, ktoré stretnutie nahrajú dobre, a každá
 | Poznámky | Zvuk a jeho prepis v poznámke, vedľa toho, čo píšete | Stretnutia, kde si aj niečo zapisujete | Nahrávanie spúšťate z poznámky |
 | Aplikácia na poznámky, ktorá nahráva | Zvuk, prepis, vaše poznámky a zhrnutie na jednom mieste | Ľudí, ktorí majú stretnutia často a chcú mať nadväzujúcu prácu hotovú | Ďalšia aplikácia a musíte overiť, kam zvuk putuje |
 
-Ak si nie ste istí, začnite Diktafónom. Je najjednoduchší a nič nestratíte, keď nahrávku neskôr presuniete inam.
+Ak si nie ste istí, začnite Diktafónom. Je najjednoduchší a nič nestratíte, keď nahrávku neskôr presuniete inam. Ak bude stretnutie dlhé, najprv si pozrite, [ako dlho Diktafón nahráva a čo ho zastaví](/sk/blog/diktafon-iphone-ako-dlho-nahrava/).
 
 ## Ako nahrať stretnutie v Diktafóne?
 

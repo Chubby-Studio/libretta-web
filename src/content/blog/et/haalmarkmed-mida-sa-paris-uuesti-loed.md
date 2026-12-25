@@ -60,7 +60,7 @@ Lõika. **Kui vahetad teemat, peatu ja alusta uut märget.** Seda on kiirem teha
 
 > Kui märge vajab sisukorda, oli see mitu märget.
 
-Kui idee vajab arendamist, võid rahulikult salvestada samast asjast mitu järjest. Peaasi, et igaüks oleks omaette arusaadav.
+Kui idee vajab arendamist, võid rahulikult salvestada samast asjast mitu järjest. Peaasi, et igaüks oleks omaette arusaadav. Kui tahad salvestada terve loengu, vaata, [kui palju ruumi võtab tund salvestist](/et/blog/haalmemod-iphone-kui-kaua-saab-salvestada/).
 
 ## Kolmas harjumus: vaata need samal päeval üle
 

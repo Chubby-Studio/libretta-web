@@ -42,7 +42,7 @@ L-iPhone tiegħek diġà għandu żewġ apps li jirrekordjaw laqgħa sew, u jsol
 | Notes | Il-ħoss u t-traskrizzjoni ġo nota, ħdejn dak li tikteb | Laqgħat fejn tieħu wkoll xi noti | Tibda r-reġistrazzjoni minn ġo nota |
 | App tan-noti li tirrekordja | Ħoss, traskrizzjoni, in-noti tiegħek u sommarju f'post wieħed | Min għandu ħafna laqgħat u jrid is-segwitu lest | App oħra, u trid tiċċekkja fejn imur il-ħoss |
 
-Jekk m'intix ċert, ibda b'Memos tal-Vuċi. Huwa l-aktar sempliċi, u ma titlef xejn jekk wara tressaq ir-reġistrazzjoni x'imkien ieħor.
+Jekk m'intix ċert, ibda b'Memos tal-Vuċi. Huwa l-aktar sempliċi, u ma titlef xejn jekk wara tressaq ir-reġistrazzjoni x'imkien ieħor. Jekk il-laqgħa se tkun twila, l-ewwel ara [kemm idumu jirrekordjaw il-Memos tal-Vuċi u x'jaqtagħhom](/mt/blog/memos-tal-vuci-iphone-kemm-idumu/).
 
 ## Kif tirrekordja laqgħa b'Memos tal-Vuċi?
 

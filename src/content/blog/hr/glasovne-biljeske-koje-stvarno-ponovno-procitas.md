@@ -60,7 +60,7 @@ Reži. **Kad promijeniš temu, stani i započni novu bilješku.** Brže je to u�
 
 > Ako bilješka treba sadržaj, to je bilo više bilješki.
 
-Kad ideja treba razradu, slobodno snimi nekoliko bilješki zaredom o istoj stvari. Važno je da se svaka može razumjeti sama za sebe.
+Kad ideja treba razradu, slobodno snimi nekoliko bilješki zaredom o istoj stvari. Važno je da se svaka može razumjeti sama za sebe. Ako želiš snimiti cijelo predavanje, pogledaj [koliko prostora zauzima sat snimke](/hr/blog/diktafon-iphone-koliko-dugo-snima/).
 
 ## Treća navika: pregledaj ih isti dan
 

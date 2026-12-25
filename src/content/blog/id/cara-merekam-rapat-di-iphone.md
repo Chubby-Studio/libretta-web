@@ -42,7 +42,7 @@ iPhone Anda sudah punya dua app yang bisa merekam rapat dengan baik, dan keduany
 | Catatan | Audio dan transkripsinya di dalam catatan, di samping yang Anda ketik | Rapat yang sambil mencatat beberapa hal | Rekaman dimulai dari dalam catatan |
 | App catatan yang bisa merekam | Audio, transkripsi, catatan Anda, dan ringkasan di satu tempat | Orang yang sering rapat dan ingin tindak lanjutnya sudah beres | Satu app lagi, dan Anda perlu memeriksa ke mana audionya dikirim |
 
-Kalau ragu, mulailah dengan Memo Suara. Itu yang paling sederhana, dan Anda tidak kehilangan apa pun jika nanti memindahkan rekamannya ke tempat lain.
+Kalau ragu, mulailah dengan Memo Suara. Itu yang paling sederhana, dan Anda tidak kehilangan apa pun jika nanti memindahkan rekamannya ke tempat lain. Kalau rapatnya bakal lama, cek dulu [berapa lama Memo Suara bisa merekam dan apa yang menghentikannya](/id/blog/memo-suara-iphone-berapa-lama-bisa-merekam/).
 
 ## Bagaimana cara merekam rapat dengan Memo Suara?
 

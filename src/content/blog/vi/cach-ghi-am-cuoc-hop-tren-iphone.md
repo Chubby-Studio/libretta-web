@@ -42,7 +42,7 @@ iPhone của bạn đã có sẵn hai ứng dụng ghi âm cuộc họp khá t�
 | Ghi chú | Âm thanh và bản chép lời trong một ghi chú, ngay cạnh những gì bạn gõ | Những cuộc họp mà bạn cũng ghi vài dòng | Bạn phải bắt đầu ghi âm từ bên trong một ghi chú |
 | Một ứng dụng ghi chú có ghi âm | Âm thanh, bản chép lời, ghi chú của bạn và bản tóm tắt ở cùng một chỗ | Người họp thường xuyên và muốn phần việc sau họp được làm sẵn | Thêm một ứng dụng nữa, và bạn cần kiểm tra âm thanh được gửi đi đâu |
 
-Nếu chưa chắc, hãy bắt đầu với Ghi âm. Đây là cách đơn giản nhất, và bạn chẳng mất gì nếu sau này chuyển bản ghi sang nơi khác.
+Nếu chưa chắc, hãy bắt đầu với Ghi âm. Đây là cách đơn giản nhất, và bạn chẳng mất gì nếu sau này chuyển bản ghi sang nơi khác. Nếu cuộc họp sẽ kéo dài, hãy xem trước [Ghi âm ghi được bao lâu và điều gì làm gián đoạn](/vi/blog/ghi-am-iphone-duoc-bao-lau/).
 
 ## Làm sao ghi âm cuộc họp bằng ứng dụng Ghi âm?
 

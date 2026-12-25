@@ -60,7 +60,7 @@ Potong. **Saat berganti topik, berhenti dan mulai catatan baru.** Lebih cepat di
 
 > Kalau sebuah catatan butuh daftar isi, itu sebenarnya beberapa catatan.
 
-Kalau sebuah ide perlu dikembangkan, tidak masalah merekam beberapa catatan berturut-turut tentang hal yang sama. Yang penting, setiap catatan bisa dipahami sendiri.
+Kalau sebuah ide perlu dikembangkan, tidak masalah merekam beberapa catatan berturut-turut tentang hal yang sama. Yang penting, setiap catatan bisa dipahami sendiri. Kalau ingin merekam satu kelas penuh, lihat [berapa ruang yang dipakai rekaman satu jam](/id/blog/memo-suara-iphone-berapa-lama-bisa-merekam/).
 
 ## Kebiasaan ketiga: tinjau pada hari yang sama
 

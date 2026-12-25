@@ -60,7 +60,7 @@ Talla. **Quan canviïs de tema, para i comença una altra nota.** És més ràpi
 
 > Si una nota necessita índex, eren diverses notes.
 
-Quan una idea necessita desenvolupament, no passa res per gravar-ne diverses seguides sobre el mateix. L'important és que cadascuna s'entengui sola.
+Quan una idea necessita desenvolupament, no passa res per gravar-ne diverses seguides sobre el mateix. L'important és que cadascuna s'entengui sola. Si el que vols és gravar una classe sencera, mira [quant ocupa una hora de gravació](/ca/blog/notes-de-veu-iphone-durada-maxima/).
 
 ## Tercer costum: repassa-les el mateix dia
 

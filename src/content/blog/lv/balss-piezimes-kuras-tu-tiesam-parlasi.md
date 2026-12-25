@@ -60,7 +60,7 @@ Griez. **Kad maini tēmu, apstājies un sāc jaunu piezīmi.** To izdarīt ir ā
 
 > Ja piezīmei vajag satura rādītāju, tās bija vairākas piezīmes.
 
-Kad ideju vajag attīstīt, nekas slikts nav ierakstīt vairākas pēc kārtas par to pašu. Svarīgi, lai katra būtu saprotama pati par sevi.
+Kad ideju vajag attīstīt, nekas slikts nav ierakstīt vairākas pēc kārtas par to pašu. Svarīgi, lai katra būtu saprotama pati par sevi. Ja gribi ierakstīt veselu lekciju, apskati, [cik vietas aizņem stunda ieraksta](/lv/blog/balss-piezimes-iphone-cik-ilgi-var-ierakstit/).
 
 ## Trešais ieradums: pārskati tās tajā pašā dienā
 
