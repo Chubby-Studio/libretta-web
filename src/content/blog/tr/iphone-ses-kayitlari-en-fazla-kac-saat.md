@@ -1,6 +1,6 @@
 ---
 key: voice-memos-max-length
-title: "iPhone Ses Kayıtları: en fazla kaç saat kaydeder?"
+title: "iPhone Ses Kayıtları: en uzun süre ve kaydı kesenler"
 description: "Apple, Ses Kayıtları için süre sınırı koymuyor; boş alan belirliyor. Bir saat ne kadar yer kaplar, kaydı ne keser ve uzun kayda nasıl hazırlanırsın."
 date: 2026-12-25
 image: ../es/cuanto-graba-notas-de-voz-iphone.png

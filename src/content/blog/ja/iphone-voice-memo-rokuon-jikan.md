@@ -1,6 +1,6 @@
 ---
 key: voice-memos-max-length
-title: "iPhoneのボイスメモの録音時間に上限はある？止まる原因は？"
+title: "iPhoneのボイスメモの録音時間：上限と止まる原因"
 description: "Appleはボイスメモの録音時間に上限を設けておらず、決め手は空き容量です。1時間の容量の目安、録音が止まる原因、長時間録音の準備を紹介します。"
 date: 2026-12-25
 image: ../es/cuanto-graba-notas-de-voz-iphone.png

@@ -1,6 +1,6 @@
 ---
 key: voice-memos-max-length
-title: "iPhone 语音备忘录最长能录多久？什么会中断录音？"
+title: "iPhone 语音备忘录最长录音时间，以及会中断录音的原因"
 description: "Apple 没有给语音备忘录设时长上限，能录多久取决于剩余储存空间。一小时录音占多大、什么会让它中断、录长音频前该做哪些准备，这里一次讲清楚。"
 date: 2026-12-25
 image: ../es/cuanto-graba-notas-de-voz-iphone.png

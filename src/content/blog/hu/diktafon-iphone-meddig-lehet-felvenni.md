@@ -1,6 +1,6 @@
 ---
 key: voice-memos-max-length
-title: "Diktafon iPhone-on: meddig vesz fel, és mi állítja le?"
+title: "Diktafon iPhone-on: meddig vesz fel, és mi állítja le"
 description: "Az Apple nem szab időkorlátot a Diktafonnak, a szabad tárhely dönt. Mennyi helyet foglal egy óra, mi szakíthatja meg a felvételt, és hogyan készülj fel rá."
 date: 2026-12-25
 image: ../es/cuanto-graba-notas-de-voz-iphone.png
