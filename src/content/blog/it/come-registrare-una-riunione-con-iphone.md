@@ -42,7 +42,7 @@ Il tuo iPhone ha già due app che registrano bene una riunione, e risolvono prob
 | Note | L'audio e la trascrizione dentro una nota, accanto a quello che scrivi | Riunioni in cui prendi anche qualche appunto | La registrazione parte da dentro una nota |
 | Un'app per appunti che registra | Audio, trascrizione, i tuoi appunti e un riassunto in un unico posto | Chi ha spesso riunioni e vuole il follow-up già pronto | Un'app in più, e devi controllare dove finisce l'audio |
 
-Se non sei sicuro, inizia con Memo Vocali. È la più semplice, e non perdi niente se poi sposti la registrazione altrove.
+Se non sei sicuro, inizia con Memo Vocali. È la più semplice, e non perdi niente se poi sposti la registrazione altrove. Se la riunione sarà lunga, guarda prima [quanto può registrare Memo Vocali e cosa la interrompe](/it/blog/memo-vocali-iphone-durata-massima/).
 
 ## Come si registra una riunione con Memo Vocali?
 

@@ -42,7 +42,7 @@ Sinu iPhone'is on juba kaks rakendust, mis koosolekut hästi salvestavad, ja nee
 | Märkmed | Heli ja transkriptsiooni märkmes, selle kõrval, mida kirjutad | Koosolekutele, kus teed ka mõne märkme | Salvestamise alustad märkme seest |
 | Märkmerakendus, mis salvestab | Heli, transkriptsiooni, sinu märkmed ja kokkuvõtte ühes kohas | Neile, kel on palju koosolekuid ja kes tahavad järeltööd valmis | Veel üks rakendus ja pead kontrollima, kuhu heli läheb |
 
-Kui sa pole kindel, alusta Häälmemodest. See on kõige lihtsam ja sa ei kaota midagi, kui salvestise hiljem mujale tõstad.
+Kui sa pole kindel, alusta Häälmemodest. See on kõige lihtsam ja sa ei kaota midagi, kui salvestise hiljem mujale tõstad. Kui koosolek tuleb pikk, vaata enne, [kui kaua Häälmemod salvestab ja mis selle katkestab](/et/blog/haalmemod-iphone-kui-kaua-saab-salvestada/).
 
 ## Kuidas salvestada koosolekut Häälmemodega?
 

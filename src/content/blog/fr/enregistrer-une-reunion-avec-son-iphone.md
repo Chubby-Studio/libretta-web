@@ -42,7 +42,7 @@ Votre iPhone a déjà deux apps qui enregistrent bien une réunion, et elles ré
 | Notes | Le son et sa transcription dans une note, à côté de ce que vous tapez | Les réunions où vous prenez aussi quelques notes | L'enregistrement se lance depuis une note |
 | Une app de notes qui enregistre | Son, transcription, vos notes et un résumé au même endroit | Les personnes qui ont souvent des réunions et veulent le suivi déjà fait | Une app de plus, et il faut vérifier où part l'audio |
 
-Dans le doute, commencez par Dictaphone. C'est le plus simple, et vous ne perdez rien si vous déplacez l'enregistrement ailleurs plus tard.
+Dans le doute, commencez par Dictaphone. C'est le plus simple, et vous ne perdez rien si vous déplacez l'enregistrement ailleurs plus tard. Si la réunion s'annonce longue, regardez d'abord [combien de temps Dictaphone peut enregistrer et ce qui le coupe](/fr/blog/duree-maximale-enregistrement-dictaphone-iphone/).
 
 ## Comment enregistrer une réunion avec Dictaphone ?
 

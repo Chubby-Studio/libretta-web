@@ -60,7 +60,7 @@ Kes. **Konu değiştirdiğinde dur ve yeni bir not başlat.** Yapması anlatmas�
 
 > Bir notun içindekiler tablosuna ihtiyacı varsa, aslında birkaç nottu.
 
-Bir fikrin geliştirilmesi gerekiyorsa aynı konuda art arda birkaç not kaydetmekte sorun yok. Önemli olan her birinin tek başına anlaşılabilmesi.
+Bir fikrin geliştirilmesi gerekiyorsa aynı konuda art arda birkaç not kaydetmekte sorun yok. Önemli olan her birinin tek başına anlaşılabilmesi. Bütün bir dersi kaydetmek istiyorsan [bir saatlik kaydın ne kadar yer kapladığına](/tr/blog/iphone-ses-kayitlari-en-fazla-kac-saat/) bak.
 
 ## Üçüncü alışkanlık: onları aynı gün gözden geçir
 

@@ -60,7 +60,7 @@ Taglia. **Quando cambi argomento, fermati e inizia un'altra nota.** È più velo
 
 > Se una nota ha bisogno di un indice, erano più note.
 
-Quando un'idea ha bisogno di sviluppo, va benissimo registrarne diverse di seguito sullo stesso tema. L'importante è che ognuna si capisca da sola.
+Quando un'idea ha bisogno di sviluppo, va benissimo registrarne diverse di seguito sullo stesso tema. L'importante è che ognuna si capisca da sola. Se invece vuoi registrare una lezione intera, guarda [quanto spazio occupa un'ora di registrazione](/it/blog/memo-vocali-iphone-durata-massima/).
 
 ## Terza abitudine: ripassale lo stesso giorno
 

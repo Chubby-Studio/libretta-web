@@ -42,7 +42,7 @@ Din iPhone har allerede to apps, der optager et møde godt, og de løser lidt fo
 | Noter | Lyden og transskriptionen i en note, ved siden af det, du skriver | Møder, hvor du også tager et par noter | Du starter optagelsen inde fra en note |
 | En noteapp, der optager | Lyd, transskription, dine noter og et resumé samlet ét sted | Folk, der holder mange møder og vil have opfølgningen klaret | Endnu en app, og du skal tjekke, hvor lyden havner |
 
-Er du i tvivl, så start med Memoer. Det er det enkleste, og du mister intet, hvis du senere flytter optagelsen et andet sted hen.
+Er du i tvivl, så start med Memoer. Det er det enkleste, og du mister intet, hvis du senere flytter optagelsen et andet sted hen. Bliver mødet langt, så se først, [hvor længe Memoer kan optage, og hvad der afbryder](/da/blog/memoer-iphone-hvor-laenge-kan-man-optage/).
 
 ## Hvordan optager man et møde med Memoer?
 

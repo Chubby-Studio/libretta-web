@@ -60,7 +60,7 @@ Klip. **Når du skifter emne, så stop og start en ny note.** Det er hurtigere a
 
 > Hvis en note har brug for en indholdsfortegnelse, var det flere noter.
 
-Når en idé skal udfoldes, er det helt fint at optage flere i træk om det samme. Det vigtige er, at hver note kan forstås for sig.
+Når en idé skal udfoldes, er det helt fint at optage flere i træk om det samme. Det vigtige er, at hver note kan forstås for sig. Vil du optage en hel forelæsning, så se, [hvor meget en times optagelse fylder](/da/blog/memoer-iphone-hvor-laenge-kan-man-optage/).
 
 ## Tredje vane: gennemgå dem samme dag
 

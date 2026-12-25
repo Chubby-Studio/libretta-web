@@ -42,7 +42,7 @@ Vaš iPhone već ima dvije aplikacije koje dobro snimaju sastanak, a rješavaju 
 | Bilješke | Zvuk i transkripciju u bilješci, uz ono što tipkate | Sastanke na kojima i nešto bilježite | Snimanje pokrećete iz bilješke |
 | Aplikacija za bilješke koja snima | Zvuk, transkripciju, vaše bilješke i sažetak na jednom mjestu | Osobe koje često imaju sastanke i žele gotov nastavak posla | Još jedna aplikacija i morate provjeriti kamo ide zvuk |
 
-Ako niste sigurni, počnite s Diktafonom. Najjednostavniji je i ništa ne gubite ako snimku poslije premjestite drugamo.
+Ako niste sigurni, počnite s Diktafonom. Najjednostavniji je i ništa ne gubite ako snimku poslije premjestite drugamo. Ako će sastanak biti dug, prije pogledajte [koliko dugo Diktafon snima i što ga prekida](/hr/blog/diktafon-iphone-koliko-dugo-snima/).
 
 ## Kako snimiti sastanak Diktafonom?
 

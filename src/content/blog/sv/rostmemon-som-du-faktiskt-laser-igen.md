@@ -60,7 +60,7 @@ Klipp. **När du byter ämne, stanna och börja ett nytt memo.** Det går snabba
 
 > Om ett memo behöver en innehållsförteckning var det flera memon.
 
-När en idé behöver utvecklas går det bra att spela in flera i rad om samma sak. Det viktiga är att vart och ett går att förstå på egen hand.
+När en idé behöver utvecklas går det bra att spela in flera i rad om samma sak. Det viktiga är att vart och ett går att förstå på egen hand. Vill du spela in en hel föreläsning, se [hur mycket plats en timmes inspelning tar](/sv/blog/rostmemon-iphone-hur-lange-kan-man-spela-in/).
 
 ## Tredje vanan: gå igenom dem samma dag
 

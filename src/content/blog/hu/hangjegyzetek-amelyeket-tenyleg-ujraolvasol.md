@@ -60,7 +60,7 @@ Vágj. **Ha témát váltasz, állj meg, és kezdj új jegyzetet.** Gyorsabb meg
 
 > Ha egy jegyzetnek tartalomjegyzék kell, akkor az több jegyzet volt.
 
-Ha egy ötletet ki kell bontani, nyugodtan vegyél fel egymás után többet ugyanarról. A lényeg, hogy mindegyik önmagában is érthető legyen.
+Ha egy ötletet ki kell bontani, nyugodtan vegyél fel egymás után többet ugyanarról. A lényeg, hogy mindegyik önmagában is érthető legyen. Ha egy egész órát vennél fel, nézd meg, [mennyi helyet foglal egyórányi felvétel](/hu/blog/diktafon-iphone-meddig-lehet-felvenni/).
 
 ## Harmadik szokás: még aznap nézd át őket
 

@@ -60,7 +60,7 @@ Knip. **Als je van onderwerp wisselt, stop dan en begin een nieuwe notitie.** Da
 
 > Als een notitie een inhoudsopgave nodig heeft, waren het meerdere notities.
 
-Heeft een idee meer ruimte nodig, dan kun je gerust een paar notities achter elkaar over hetzelfde opnemen. Waar het om gaat, is dat elke notitie op zichzelf te begrijpen is.
+Heeft een idee meer ruimte nodig, dan kun je gerust een paar notities achter elkaar over hetzelfde opnemen. Waar het om gaat, is dat elke notitie op zichzelf te begrijpen is. Wil je een heel college opnemen, kijk dan [hoeveel ruimte een uur opname inneemt](/nl/blog/dictafoon-iphone-maximale-opnametijd/).
 
 ## Derde gewoonte: neem ze nog dezelfde dag door
 

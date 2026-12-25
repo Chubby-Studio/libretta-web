@@ -60,7 +60,7 @@ Tnij. **Kiedy zmieniasz temat, przerwij i zacznij nową notatkę.** Szybciej to 
 
 > Jeśli notatka potrzebuje spisu treści, to było kilka notatek.
 
-Kiedy pomysł wymaga rozwinięcia, nic nie stoi na przeszkodzie, żeby nagrać kilka notatek pod rząd na ten sam temat. Ważne, żeby każdą dało się zrozumieć osobno.
+Kiedy pomysł wymaga rozwinięcia, nic nie stoi na przeszkodzie, żeby nagrać kilka notatek pod rząd na ten sam temat. Ważne, żeby każdą dało się zrozumieć osobno. Jeśli chcesz nagrać cały wykład, sprawdź, [ile miejsca zajmuje godzina nagrania](/pl/blog/dyktafon-iphone-ile-mozna-nagrywac/).
 
 ## Trzeci nawyk: przejrzyj je tego samego dnia
 

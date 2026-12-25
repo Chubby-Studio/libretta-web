@@ -60,7 +60,7 @@ Taie. **Când schimbi subiectul, oprește-te și începe altă notiță.** E mai
 
 > Dacă o notiță are nevoie de cuprins, erau mai multe notițe.
 
-Când o idee trebuie dezvoltată, nu e nicio problemă să înregistrezi mai multe la rând despre același lucru. Important e ca fiecare să poată fi înțeleasă singură.
+Când o idee trebuie dezvoltată, nu e nicio problemă să înregistrezi mai multe la rând despre același lucru. Important e ca fiecare să poată fi înțeleasă singură. Dacă vrei să înregistrezi un curs întreg, vezi [cât spațiu ocupă o oră de înregistrare](/ro/blog/dictafon-iphone-cat-poate-inregistra/).
 
 ## Al treilea obicei: revezi-le în aceeași zi
 

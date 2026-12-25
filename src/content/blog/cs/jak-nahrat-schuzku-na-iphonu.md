@@ -42,7 +42,7 @@ Váš iPhone už má dvě aplikace, které schůzku nahrají dobře, a každá �
 | Poznámky | Zvuk a jeho přepis v poznámce, vedle toho, co píšete | Schůzky, kde si i něco zapisujete | Nahrávání spouštíte z poznámky |
 | Aplikace na poznámky, která nahrává | Zvuk, přepis, vaše poznámky a shrnutí na jednom místě | Lidi, kteří mají schůzky často a chtějí mít navazující práci hotovou | Další aplikace a musíte ověřit, kam zvuk putuje |
 
-Pokud si nejste jistí, začněte Diktafonem. Je nejjednodušší a nic neztratíte, když nahrávku později přesunete jinam.
+Pokud si nejste jistí, začněte Diktafonem. Je nejjednodušší a nic neztratíte, když nahrávku později přesunete jinam. Pokud bude schůzka dlouhá, podívejte se předem, [jak dlouho Diktafon nahrává a co ho zastaví](/cs/blog/diktafon-iphone-jak-dlouho-nahrava/).
 
 ## Jak nahrát schůzku v Diktafonu?
 

@@ -42,7 +42,7 @@ iPhonen din har allerede to apper som tar opp et møte godt, og de løser litt u
 | Notater | Lyden og transkripsjonen i et notat, ved siden av det du skriver | Møter der du også noterer litt | Du starter opptaket fra inne i et notat |
 | En notatapp som tar opp | Lyd, transkripsjon, notatene dine og et sammendrag på ett sted | Folk som har mange møter og vil ha oppfølgingen ferdig | Enda en app, og du må sjekke hvor lyden havner |
 
-Er du usikker, så begynn med Taleopptak. Det er enklest, og du mister ingenting om du senere flytter opptaket et annet sted.
+Er du usikker, så begynn med Taleopptak. Det er enklest, og du mister ingenting om du senere flytter opptaket et annet sted. Blir møtet langt, så sjekk først [hvor lenge Taleopptak kan ta opp, og hva som stopper det](/no/blog/taleopptak-iphone-hvor-lenge/).
 
 ## Hvordan tar man opp et møte med Taleopptak?
 

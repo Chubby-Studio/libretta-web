@@ -60,7 +60,7 @@ Leikkaa. **Kun vaihdat aihetta, lopeta ja aloita uusi muistiinpano.** Se on nope
 
 > Jos muistiinpano tarvitsee sisällysluettelon, se oli monta muistiinpanoa.
 
-Kun idea kaipaa kehittelyä, voit hyvin nauhoittaa useita peräkkäin samasta aiheesta. Tärkeintä on, että jokainen ymmärretään yksinään.
+Kun idea kaipaa kehittelyä, voit hyvin nauhoittaa useita peräkkäin samasta aiheesta. Tärkeintä on, että jokainen ymmärretään yksinään. Jos haluat nauhoittaa kokonaisen luennon, katso, [paljonko tilaa tunnin nauhoite vie](/fi/blog/aanimuistiot-iphone-kuinka-pitkaan-voi-nauhoittaa/).
 
 ## Kolmas tapa: käy ne läpi samana päivänä
 

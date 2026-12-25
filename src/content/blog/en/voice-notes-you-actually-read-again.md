@@ -60,7 +60,7 @@ Cut. **When you change topic, stop and start another note.** It's quicker to do 
 
 > If a note needs a table of contents, it was several notes.
 
-When an idea needs room to grow, it's fine to record several in a row about the same thing. What matters is that each one makes sense on its own.
+When an idea needs room to grow, it's fine to record several in a row about the same thing. What matters is that each one makes sense on its own. If you want to record a whole class instead, see [how much space an hour of recording takes](/blog/voice-memos-max-recording-time-iphone/).
 
 ## Third habit: review them the same day
 

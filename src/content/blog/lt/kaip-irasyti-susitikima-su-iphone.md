@@ -42,7 +42,7 @@ Jūsų iPhone jau turi dvi programėles, kurios gerai įrašo susitikimą, ir jo
 | Pastabos | Garsą ir transkripciją pastaboje, šalia to, ką rašote | Susitikimams, kuriuose ir šį tą užsirašote | Įrašymą pradedate iš pastabos vidaus |
 | Užrašų programėlė, kuri įrašo | Garsą, transkripciją, jūsų užrašus ir santrauką vienoje vietoje | Tiems, kurie dažnai susitikinėja ir nori, kad tolesni darbai būtų paruošti | Dar viena programėlė, ir reikia patikrinti, kur keliauja garsas |
 
-Jei abejojate, pradėkite nuo Diktofono. Jis paprasčiausias, ir nieko neprarasite, jei vėliau įrašą perkelsite kitur.
+Jei abejojate, pradėkite nuo Diktofono. Jis paprasčiausias, ir nieko neprarasite, jei vėliau įrašą perkelsite kitur. Jei susitikimas bus ilgas, pirmiau pažiūrėkite, [kiek laiko įrašinėja Diktofonas ir kas jį nutraukia](/lt/blog/diktofonas-iphone-kiek-laiko-iraso/).
 
 ## Kaip įrašyti susitikimą Diktofonu?
 

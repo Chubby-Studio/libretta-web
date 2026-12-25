@@ -42,7 +42,7 @@ Dein iPhone hat schon zwei Apps, die ein Meeting gut aufnehmen, und sie lösen l
 | Notizen | Ton und Transkript in einer Notiz, neben dem, was du tippst | Meetings, in denen du auch ein paar Stichpunkte machst | Du startest die Aufnahme aus einer Notiz heraus |
 | Eine Notiz-App, die aufnimmt | Ton, Transkript, deine Notizen und eine Zusammenfassung an einem Ort | Wer oft Meetings hat und die Nachbereitung erledigt haben will | Noch eine App, und du musst prüfen, wohin der Ton geht |
 
-Wenn du unsicher bist, fang mit Sprachmemos an. Es ist am einfachsten, und du verlierst nichts, wenn du die Aufnahme später woandershin verschiebst.
+Wenn du unsicher bist, fang mit Sprachmemos an. Es ist am einfachsten, und du verlierst nichts, wenn du die Aufnahme später woandershin verschiebst. Wird die Besprechung lang, sieh vorher nach, [wie lange Sprachmemos aufnimmt und was die Aufnahme abbricht](/de/blog/sprachmemos-iphone-maximale-aufnahmedauer/).
 
 ## Wie nimmt man ein Meeting mit Sprachmemos auf?
 

@@ -60,7 +60,7 @@ Potong. **Apabila menukar topik, berhenti dan mulakan nota baharu.** Lebih cepat
 
 > Jika sesuatu nota memerlukan kandungan, itu sebenarnya beberapa nota.
 
-Apabila sesuatu idea perlu dikembangkan, tiada salahnya merakam beberapa nota berturut-turut tentang perkara yang sama. Yang penting setiap satu boleh difahami sendiri.
+Apabila sesuatu idea perlu dikembangkan, tiada salahnya merakam beberapa nota berturut-turut tentang perkara yang sama. Yang penting setiap satu boleh difahami sendiri. Jika anda mahu merakam satu kelas penuh, lihat [berapa banyak ruang yang digunakan oleh rakaman sejam](/ms/blog/memo-suara-iphone-berapa-lama-boleh-rakam/).
 
 ## Tabiat ketiga: semak pada hari yang sama
 

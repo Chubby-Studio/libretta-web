@@ -60,7 +60,7 @@ Corte. **Quando mudar de assunto, pare e comece outra nota.** É mais rápido fa
 
 > Se uma nota precisa de índice, eram várias notas.
 
-Quando uma ideia precisa ser desenvolvida, não tem problema gravar várias seguidas sobre a mesma coisa. O importante é que cada uma se entenda sozinha.
+Quando uma ideia precisa ser desenvolvida, não tem problema gravar várias seguidas sobre a mesma coisa. O importante é que cada uma se entenda sozinha. Se a ideia é gravar uma aula inteira, veja [quanto espaço ocupa uma hora de gravação](/pt-br/blog/quanto-tempo-o-gravador-do-iphone-grava/).
 
 ## Terceiro hábito: revise no mesmo dia
 

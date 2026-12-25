@@ -42,7 +42,7 @@ Twój iPhone ma już dwie aplikacje, które dobrze nagrywają spotkania, i każd
 | Notatki | Dźwięk i transkrypcję w notatce, obok tego, co piszesz | Spotkań, na których też coś notujesz | Nagrywanie zaczynasz z wnętrza notatki |
 | Aplikacja do notatek, która nagrywa | Dźwięk, transkrypcję, twoje notatki i podsumowanie w jednym miejscu | Osób, które często mają spotkania i chcą mieć gotowe podsumowanie | Kolejna aplikacja i trzeba sprawdzić, dokąd trafia dźwięk |
 
-Jeśli nie masz pewności, zacznij od Dyktafonu. Jest najprostszy i nic nie tracisz, jeśli później przeniesiesz nagranie gdzie indziej.
+Jeśli nie masz pewności, zacznij od Dyktafonu. Jest najprostszy i nic nie tracisz, jeśli później przeniesiesz nagranie gdzie indziej. Jeśli spotkanie ma być długie, sprawdź najpierw, [ile może nagrywać Dyktafon i co go przerywa](/pl/blog/dyktafon-iphone-ile-mozna-nagrywac/).
 
 ## Jak nagrać spotkanie Dyktafonem?
 

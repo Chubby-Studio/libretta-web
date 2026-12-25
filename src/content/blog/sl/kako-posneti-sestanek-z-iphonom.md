@@ -42,7 +42,7 @@ Vaš iPhone že ima dve aplikaciji, ki dobro posnameta sestanek, in rešujeta ne
 | Beležke | Zvok in prepis v beležki, poleg tega, kar tipkate | Sestanke, na katerih si tudi kaj zapišete | Snemanje začnete iz beležke |
 | Aplikacija za zapiske, ki snema | Zvok, prepis, vaše zapiske in povzetek na enem mestu | Ljudi, ki imajo pogosto sestanke in želijo nadaljnje delo že opravljeno | Še ena aplikacija, in preveriti morate, kam gre zvok |
 
-Če niste prepričani, začnite z Diktafonom. Je najpreprostejši in nič ne izgubite, če posnetek pozneje premaknete drugam.
+Če niste prepričani, začnite z Diktafonom. Je najpreprostejši in nič ne izgubite, če posnetek pozneje premaknete drugam. Če bo sestanek dolg, prej preverite, [kako dolgo Diktafon snema in kaj ga ustavi](/sl/blog/diktafon-iphone-kako-dolgo-snema/).
 
 ## Kako posneti sestanek z Diktafonom?
 

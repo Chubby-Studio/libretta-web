@@ -60,7 +60,7 @@ Coupez. **Quand vous changez de sujet, arrêtez-vous et commencez une autre note
 
 > Si une note a besoin d'une table des matières, c'étaient plusieurs notes.
 
-Quand une idée demande à être développée, rien n'empêche d'en enregistrer plusieurs à la suite sur le même sujet. L'important est que chacune se comprenne seule.
+Quand une idée demande à être développée, rien n'empêche d'en enregistrer plusieurs à la suite sur le même sujet. L'important est que chacune se comprenne seule. Pour enregistrer un cours entier, voyez plutôt [la place que prend une heure d'enregistrement](/fr/blog/duree-maximale-enregistrement-dictaphone-iphone/).
 
 ## Troisième habitude : relisez-les le jour même
 

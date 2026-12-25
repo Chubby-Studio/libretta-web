@@ -42,7 +42,7 @@ Jūsu iPhone jau ir divas lietotnes, kas labi ieraksta sanāksmi, un tās risina
 | Piezīmes | Skaņu un transkripciju piezīmē, blakus tam, ko rakstāt | Sanāksmēm, kurās arī kaut ko pierakstāt | Ierakstu sākat no piezīmes iekšpuses |
 | Piezīmju lietotne, kas ieraksta | Skaņu, transkripciju, jūsu piezīmes un kopsavilkumu vienuviet | Tiem, kam sanāksmes ir bieži un kas vēlas, lai turpmākie darbi būtu gatavi | Vēl viena lietotne, un jāpārbauda, kur nonāk skaņa |
 
-Ja šaubāties, sāciet ar Balss piezīmēm. Tā ir visvienkāršākā, un jūs neko nezaudējat, ja vēlāk ierakstu pārvietojat citur.
+Ja šaubāties, sāciet ar Balss piezīmēm. Tā ir visvienkāršākā, un jūs neko nezaudējat, ja vēlāk ierakstu pārvietojat citur. Ja sapulce būs gara, vispirms apskatiet, [cik ilgi Balss piezīmes var ierakstīt un kas ierakstu pārtrauc](/lv/blog/balss-piezimes-iphone-cik-ilgi-var-ierakstit/).
 
 ## Kā ierakstīt sanāksmi ar Balss piezīmēm?
 

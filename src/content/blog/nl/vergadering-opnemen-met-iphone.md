@@ -42,7 +42,7 @@ Je iPhone heeft al twee apps die een vergadering goed opnemen, en ze lossen net 
 | Notities | Het geluid en de transcriptie in een notitie, naast wat je typt | Vergaderingen waarin je ook wat aantekeningen maakt | Je start de opname vanuit een notitie |
 | Een notitie-app die opneemt | Geluid, transcriptie, je aantekeningen en een samenvatting op één plek | Wie vaak vergadert en de opvolging klaar wil hebben | Nog een app, en je moet nagaan waar het geluid naartoe gaat |
 
-Twijfel je, begin dan met Dictafoon. Het is het eenvoudigst, en je verliest niets als je de opname later ergens anders neerzet.
+Twijfel je, begin dan met Dictafoon. Het is het eenvoudigst, en je verliest niets als je de opname later ergens anders neerzet. Wordt het een lange vergadering, kijk dan eerst [hoe lang Dictafoon kan opnemen en wat de opname stopt](/nl/blog/dictafoon-iphone-maximale-opnametijd/).
 
 ## Hoe neem je een vergadering op met Dictafoon?
 

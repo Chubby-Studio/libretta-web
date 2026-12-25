@@ -38,7 +38,7 @@ sources:
     url: https://developer.apple.com/documentation/avfaudio/handling-audio-interruptions
   - title: "Notebookcheck (2026): This iPhone setting ate up 7GB of my storage"
     url: https://www.notebookcheck.net/This-iPhone-setting-ate-up-7GB-of-my-storage-it-s-a-one-click-fix.1256334.0.html
-draft: true
+draft: false
 # focusKeyword: iphone diktafon meddig vesz fel
 # scope: global
 # coverPrompt: Figma «Libretta, Imagery», página Blog, marco cuanto-graba-notas-de-voz-iphone

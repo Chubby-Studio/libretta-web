@@ -60,7 +60,7 @@ Cắt. **Khi đổi chủ đề, hãy dừng lại và bắt đầu ghi chú m�
 
 > Nếu một ghi chú cần mục lục, thì đó là nhiều ghi chú.
 
-Khi một ý tưởng cần phát triển, cứ thoải mái ghi liền nhiều ghi chú về cùng một chuyện. Điều quan trọng là mỗi ghi chú tự nó có thể hiểu được.
+Khi một ý tưởng cần phát triển, cứ thoải mái ghi liền nhiều ghi chú về cùng một chuyện. Điều quan trọng là mỗi ghi chú tự nó có thể hiểu được. Nếu muốn ghi cả một buổi học, hãy xem [một giờ ghi âm chiếm bao nhiêu dung lượng](/vi/blog/ghi-am-iphone-duoc-bao-lau/).
 
 ## Thói quen thứ ba: xem lại ngay trong ngày
 

@@ -60,7 +60,7 @@ Reži. **Ko zamenjaš temo, se ustavi in začni nov zapisek.** Hitreje je to nar
 
 > Če zapisek potrebuje kazalo, je bilo to več zapiskov.
 
-Ko ideja potrebuje razvoj, lahko mirno posnameš več zapiskov zaporedoma o isti stvari. Pomembno je, da je vsak razumljiv sam zase.
+Ko ideja potrebuje razvoj, lahko mirno posnameš več zapiskov zaporedoma o isti stvari. Pomembno je, da je vsak razumljiv sam zase. Če želiš posneti celo predavanje, preveri, [koliko prostora zasede ura posnetka](/sl/blog/diktafon-iphone-kako-dolgo-snema/).
 
 ## Tretja navada: preglej jih še isti dan
 
