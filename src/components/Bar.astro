@@ -1,24 +1,23 @@
 ---
-// The bar at the top of the inner pages: the icon and the wordmark back to the home of the language,
+// The bar at the top of the inner pages: the wordmark back to the home of the language,
 // the blog, and the way to the app. It is part of the page until the page moves; then it floats over
-// it as one rounded piece. In a post it also keeps the title, handed in the slot. On a dark head it
-// carries the negative wordmark too, for while the bar sits over the black.
+// it as one rounded piece. In a post it also keeps the title, handed in the slot.
+import Name from "./Name.astro";
 import { blogLanguages } from "../lib/blog";
 import { localized, texts } from "../lib/i18n";
 import { appStoreURL } from "../lib/store";
 
 interface Props {
   code: string;
-  negative?: boolean;
 }
 
-const { code, negative = false } = Astro.props;
+const { code } = Astro.props;
 const t = texts(code);
 const blogPath = localized(code, "blog/");
 const hasBlog = (await blogLanguages()).includes(code);
 ---
 <header class="bar"><div class="float">
-  <a class="home" href={localized(code)}><img src="/assets/icon-512.png" alt="" width="36" height="36">{negative && <img class="wm wm-on-dark" src="/assets/wordmark-pequeno-negativo.svg" alt="Libretta" width="92" height="20">}<picture class:list={{ "wm-on-page": negative }}><source srcset="/assets/wordmark-pequeno-negativo.svg" media="(prefers-color-scheme: dark)"><img class="wm" src="/assets/wordmark-pequeno.svg" alt={negative ? "" : "Libretta"} width="92" height="20"></picture></a>
+  <a class="home" href={localized(code)}><Name /></a>
   <slot />
   <nav class="menu" aria-label="Libretta">
     {hasBlog && <a href={blogPath} aria-current={Astro.url.pathname === blogPath ? "page" : undefined}>{t.blog}</a>}

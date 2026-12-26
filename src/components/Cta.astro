@@ -1,9 +1,10 @@
 ---
-// The call to join the launch list, as the cards and widgets of the app: one mass with a single
-// curved cut, and the piece cut off is the button. At the end of a post and of the blog it is the
-// orange band, from edge to edge; in the middle of a long post, a grey card. With the Loops form set,
-// the form goes beside the text and the piece only carries the notebook.
-import Glyph from "./Glyph.astro";
+// The call to the app, a drawing in the family of the covers: the yellow table of the home page, with
+// the phone on it. Whole at the end of a post and of the blog; in the middle of a long post, small. The
+// mass takes its colour from the drawing. With the Loops form set, the form takes the place of the button.
+import { Image } from "astro:assets";
+import drawing from "../assets/llamada.webp";
+import { ground } from "../lib/ground";
 import { localized, texts } from "../lib/i18n";
 import { appStoreURL } from "../lib/store";
 import { signupURL } from "../lib/newsletter";
@@ -20,11 +21,12 @@ const id = `signup-${compact ? "mid" : "end"}`;
 const form = signupURL && !appStoreURL;
 const title = form ? t.cta_title : appStoreURL ? t.post_cta : t.home_soon;
 ---
-<aside class:list={["cta", compact ? "is-mid" : "is-end"]} aria-labelledby={`${id}-title`}>
-  <div class="cta-copy">
-    <h2 class="cta-title" id={`${id}-title`}>{title}</h2>
-    <p class="cta-lede" set:html={t.home_lede} />
-    {form && (
+<aside class:list={["call", compact ? "is-mid" : "is-end"]} style={await ground(drawing)} aria-labelledby={`${id}-title`}>
+  <Image src={drawing} alt="" widths={compact ? [480, 800] : [640, 960, 1536]} sizes={compact ? "(min-width: 40rem) 32rem, 75vw" : "(min-width: 64rem) 53rem, (min-width: 40rem) 100vw, 133vw"} loading="lazy" />
+  <div class="words">
+    <h2 id={`${id}-title`}>{title}</h2>
+    {!compact && <p set:html={t.home_lede} />}
+    {form ? (
       <form class="signup" action={signupURL} method="post" data-done={t.cta_done} data-error={t.cta_error}>
         <div class="control">
           <label class="sr-only" for={id}>{t.cta_email}</label>
@@ -35,9 +37,8 @@ const title = form ? t.cta_title : appStoreURL ? t.post_cta : t.home_soon;
         </div>
         <p class="note" role="status">{t.cta_note} <a href={localized(code, "privacy/")}>{t.privacy_link}</a></p>
       </form>
+    ) : (
+      <a class="into" href={appStoreURL ?? localized(code)}>{t.post_cta}</a>
     )}
   </div>
-  {form
-    ? <div class="slab" aria-hidden="true"><Glyph id="journaling" /></div>
-    : <a class="slab" href={appStoreURL ?? localized(code)}><Glyph id="journaling" /><span>{t.post_cta}</span></a>}
 </aside>
