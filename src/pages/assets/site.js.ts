@@ -316,6 +316,19 @@ export const GET: APIRoute = () => {
     return tick;
   }
 
+  // A jump inside the page glides to its place, and going back returns to where it was.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a.hash.length < 2 || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    var to = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+    if (!to) return;
+    e.preventDefault();
+    if (a.hash !== location.hash) history.pushState(null, "", a.hash);
+    if (!to.hasAttribute("tabindex")) to.tabIndex = -1;
+    to.focus({ preventScroll: true });
+    to.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  });
+
   // The contents of a post: open in the margin of a wide screen, closed in its card on a narrow one,
   // with the section being read marked.
   var contents = document.querySelector("[data-contents]");
@@ -343,6 +356,20 @@ export const GET: APIRoute = () => {
     mark();
     wide.addEventListener("change", mark);
     addEventListener("scroll", function () { if (!frame) frame = requestAnimationFrame(mark); }, { passive: true });
+  }
+
+  // The call to the app comes alive near the screen; its script waits until then. With reduced motion
+  // or a visitor saving data, the drawing stays still.
+  var calls = document.querySelectorAll(".call");
+  if (calls.length && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches && !(navigator.connection && navigator.connection.saveData)) {
+    var close = new IntersectionObserver(function (list) {
+      if (!list.some(function (e) { return e.isIntersecting; })) return;
+      close.disconnect();
+      var alive = document.createElement("script");
+      alive.src = "/assets/call.js";
+      document.head.appendChild(alive);
+    }, { rootMargin: "600px" });
+    calls.forEach(function (c) { close.observe(c); });
   }
 
   var consent = get("consent");

@@ -1,5 +1,6 @@
 ---
 // The document shell of every page: SEO head, header, footer with the language menu.
+import Name from "../components/Name.astro";
 import { LANGUAGES, SITE, language, texts, localized } from "../lib/i18n";
 import { blogLanguages } from "../lib/blog";
 import { APP_STORE_ID } from "../lib/store";
@@ -81,17 +82,17 @@ const absolute = (src: string) => (src.startsWith("http") ? src : SITE + src);
     <slot />
 
     <footer class="foot">
-      <a class="brand" href={localized(code)}><picture><source srcset="/assets/wordmark-negativo.svg" media="(prefers-color-scheme: dark)"><img src="/assets/wordmark.svg" alt="Libretta" width="208" height="48" loading="lazy"></picture></a>
+      <a class="brand" href={localized(code)}><Name /></a>
       <select class="lang" aria-label={t.language_label} onchange="librettaPick(this.value)">
         {LANGUAGES.map((l) => <option value={l.code} lang={l.hreflang} selected={l.code === code}>{l.name}</option>)}
       </select>
-      <div class="small">
-        <span>© 2026 <a href="https://chubby.studio">Chubby Studio</a></span>
+      <div class="ways">
         {page !== "home" && <a href={localized(code)}>{t.home_link}</a>}
         {hasBlog && page !== "blog" && <a href={localized(code, "blog/")}>{t.blog}</a>}
         {page !== "privacy" && <a href={localized(code, "privacy/")}>{t.privacy_link}</a>}
         {GTM_ID && <button type="button" class="link" onclick="librettaCookies()">{t.cookie_link}</button>}
       </div>
+      <p class="rights">© 2026 <a href="https://chubby.studio">Chubby Studio</a></p>
     </footer>
   </div>
 </body>

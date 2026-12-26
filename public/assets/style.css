@@ -165,11 +165,6 @@ html { overflow-x: clip; }
 :root { --bar-h: 5rem; }
 .wrap:has(> .bar, > .opening) { padding-top: var(--bar-h); }
 .opening { margin-top: calc(-1 * var(--bar-h)); padding-top: var(--bar-h); }
-header.bar .wm-on-dark { display: none; }
-.opening.head-wave header.bar .wm-on-dark { display: block; width: 78px; height: auto; }
-.opening.head-wave header.bar .wm-on-page { display: none; }
-.reading .opening.head-wave header.bar .wm-on-dark { display: none; }
-.reading .opening.head-wave header.bar .wm-on-page { display: block; }
 
 /* The colours a head is drawn in. White and the form follow the page; black stays black. */
 .head-scale, .head-form { --ground: var(--paper); --fg: var(--ink); --fg-2: var(--grey-700); --fg-3: var(--grey-500); --rule: var(--grey-300); --avatar: var(--niebla); }
@@ -355,60 +350,31 @@ header.bar .wm-on-dark { display: none; }
    says what happens. At the end, the orange field with the notebook in white line; in the middle of
    a long post, the grey of a form. Text on orange is ink, never white. */
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-.cta { color: #0A0A0A; }
-.cta .cta-title { margin: 0; color: inherit; font-weight: 600; letter-spacing: -0.02em; line-height: 1.05; text-wrap: balance; }
-.cta .cta-lede { margin: 1rem 0 0; max-width: 30rem; font-size: 1.125rem; line-height: 1.45; text-wrap: pretty; }
-.cta-lede strong { color: inherit; font-weight: 600; }
-.cta-lede mark { background: none; color: inherit; padding: 0; }
-
-.cta.is-end { display: grid; gap: 2rem; margin: 3rem 0 0; padding: clamp(1.75rem, 5vw, 3.5rem); background: var(--field); }
-.cta.is-end .cta-title { font-size: clamp(2rem, 4.4vw, 2.75rem); max-width: 14ch; }
-.cta.is-end .piece { display: block; width: 100%; max-width: 16rem; height: auto; justify-self: center; }
-@media (min-width: 46rem) {
-  .cta.is-end { grid-template-columns: 1fr 15rem; align-items: center; gap: 3rem; }
-  .cta.is-end .piece { max-width: none; }
-}
-.cta.is-mid { margin: 4.5rem 0; padding: 1.5rem 1.75rem 1.5rem; background: var(--niebla); color: var(--ink); }
-.cta.is-mid .cta-title { font-size: 1.375rem; color: var(--ink); letter-spacing: -0.01em; }
 /* In the middle of a post the call is one line: the title and the button. */
-@media (min-width: 40rem) {
-  .cta.is-mid:has(.go) .cta-copy { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
-  .cta.is-mid .go { margin: 0; flex: none; }
-}
 
 
 /* The control: a white pill with the field and the button inside it. */
-.signup, .cta .go { margin: 1.75rem 0 0; }
-.cta.is-mid :is(.signup, .go) { margin-top: 1rem; }
+.signup { margin: 1.75rem 0 0; }
 .signup .control { display: flex; align-items: center; gap: 0.25rem; max-width: 30rem; height: 3.5rem; padding: 0.25rem 0.25rem 0.25rem 1.25rem; background: #FFFFFF; border-radius: 999px; box-shadow: 0 0 0 1px rgb(10 10 10 / 0.08); transition: box-shadow 0.15s ease-out; }
-.cta.is-mid .signup .control { height: 3.25rem; }
 .signup .control:focus-within { box-shadow: 0 0 0 2px #0A0A0A; }
 .signup input[type="email"] { flex: 1; min-width: 0; height: 100%; font: inherit; font-size: 1.0625rem; color: #0A0A0A; background: transparent; border: 0; padding: 0; outline: none; }
 .signup input[type="email"]::placeholder { color: #6B6B70; }
-.signup button, .cta .button { flex: none; display: inline-flex; align-items: center; justify-content: center; height: 2.75rem; padding: 0 1.5rem; border: 0; border-radius: 999px; font: inherit; font-size: 1rem; font-weight: 600; text-decoration: none; cursor: pointer; background: #0A0A0A; color: #FFFFFF; }
-.cta.is-mid .signup button { height: 2.75rem; background: var(--ink); color: var(--paper); }
-.cta .button { height: 3.25rem; padding: 0 1.75rem; }
-.cta.is-mid .button { height: 2.75rem; background: var(--ink); color: var(--paper); }
+.signup button { flex: none; display: inline-flex; align-items: center; justify-content: center; height: 2.75rem; padding: 0 1.5rem; border: 0; border-radius: 999px; font: inherit; font-size: 1rem; font-weight: 600; text-decoration: none; cursor: pointer; background: #0A0A0A; color: #FFFFFF; }
 .signup button:disabled { opacity: 0.6; cursor: default; }
-.signup button, .cta .button { transition: scale 0.15s ease-out; }
-.signup button:active:not(:disabled), .cta .button:active { scale: 0.96; }
-.cta .signup .note { margin: 0.75rem 0 0 1.25rem; font-size: 0.875rem; color: rgb(10 10 10 / 0.72); }
-.cta.is-mid .signup .note { color: var(--grey-500); }
+.signup button { transition: scale 0.15s ease-out; }
+.signup button:active:not(:disabled) { scale: 0.96; }
 .signup .note a { color: inherit; }
 .signup.done .control { display: none; }
 .signup.done .note { margin: 0; font-size: 1.125rem; color: inherit; }
-@media (prefers-color-scheme: dark) { .cta.is-mid .signup .control { box-shadow: none; } }
 @media (max-width: 30rem) {
-  .signup .control, .cta.is-mid .signup .control { height: auto; flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0; background: none; box-shadow: none; }
+  .signup .control { height: auto; flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0; background: none; box-shadow: none; }
   .signup input[type="email"] { flex: none; height: 3.25rem; padding: 0 1.25rem; background: #FFFFFF; border-radius: 999px; box-shadow: 0 0 0 1px rgb(10 10 10 / 0.08); }
   .signup input[type="email"]:focus-visible { box-shadow: 0 0 0 2px #0A0A0A; }
-  .signup button, .cta.is-mid .signup button { flex: none; height: 3.25rem; }
-  .cta .signup .note { margin-inline-start: 0; }
+  .signup button { flex: none; height: 3.25rem; }
 }
 
 .post .related { grid-column: 1 / -1; margin-top: 6rem; }
-.post > .cta.is-end, .post > .all { grid-column: 1 / -1; }
-.post > .cta.is-end { margin-top: 5rem; }
+.post > .all { grid-column: 1 / -1; }
 .post .all, .listing .all { margin-top: 2.5rem; }
 
 /* Lists of posts: a grid of covers with their title. Quiet on purpose: the only colour of a
@@ -439,7 +405,7 @@ header.bar .wm-on-dark { display: none; }
 @media (min-width: 60rem) { .index .lead { grid-template-columns: 1fr; } }
 
 .blog { padding-top: 0; }
-.blog > .featured, .blog > .more, .blog > .cta { grid-column: 1 / -1; }
+.blog > .featured, .blog > .more { grid-column: 1 / -1; }
 .featured { display: grid; gap: 1.75rem; padding: clamp(1.25rem, 3vw, 2.5rem); background: var(--ground); color: var(--fg-3); }
 .featured.head-scale { padding: 0; }
 .featured .photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
@@ -451,7 +417,6 @@ header.bar .wm-on-dark { display: none; }
 }
 .more { margin-top: 6rem; }
 .more > h2 { margin: 0 0 2rem; color: var(--ink); font-size: 2rem; letter-spacing: -0.02em; line-height: 1.1; }
-.blog > .cta.is-end { margin-top: 6rem; }
 .more.is-first { margin-top: 0; }
 .index h1 a { color: inherit; text-decoration: none; }
 
@@ -571,7 +536,7 @@ header.bar { view-transition-name: bar; }
 
 /* The type of the app (LibrettaFont): titles in Instrument Sans SemiBold, tight and set close; labels,
    dates and controls in Instrument Sans Medium at its normal width; reading text in the system face. */
-h1, h2, h3, h4, .cta-title, .bar-title, summary { font-family: var(--sans); font-weight: 600; }
+h1, h2, h3, h4, .bar-title, summary { font-family: var(--sans); font-weight: 600; }
 :is(.meta, .byline, .sections, .tags, .pager, .foot, figcaption, .signup, .button, button, select) { font-family: var(--sans); }
 .byline .who { font-weight: 600; }
 .byline .when, .tags a { font-weight: 500; }
@@ -618,13 +583,11 @@ h1, h2, h3, h4, .cta-title, .bar-title, summary { font-family: var(--sans); font
 .signature img { width: 3.5rem; height: 3.5rem; }
 .signature .name { font-family: var(--sans); margin-bottom: 0.25rem; }
 .signature p:not(.name) { color: var(--grey-500); font-size: 0.9375rem; }
-.post > .cta.is-end { margin-top: 6rem; }
 .post .related { margin-top: 6rem; }
 .post .related > h2 { margin-bottom: 2rem; }
 .post .faq + .sources { border-top: 0; padding-top: 0; }
 
 /* The orange band runs from edge to edge of the window; what is in it keeps to the edge of the sheet. */
-.cta.is-end { width: 100vw; margin-inline: calc(50% - 50vw); padding-block: clamp(3rem, 7vw, 5.5rem); padding-inline: calc((100vw - var(--sheet)) / 2); }
 html, body { overflow-x: clip; }
 
 /* The home opens like the head of the blog: the icon, the wordmark, the line and the label on one
@@ -634,9 +597,6 @@ html, body { overflow-x: clip; }
 
 :root {
   /* The curved cuts, inline so that no piece waits for its shape. */
-  --cut: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 126' preserveAspectRatio='none'%3E%3Cpath d='M12 0C7 0 4.6 3 4 8Q-3.6 63 4 118C4.6 123 7 126 12 126H108V0Z'/%3E%3C/svg%3E");
-  --cut-rtl: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 126' preserveAspectRatio='none'%3E%3Cpath transform='matrix(-1 0 0 1 108 0)' d='M12 0C7 0 4.6 3 4 8Q-3.6 63 4 118C4.6 123 7 126 12 126H108V0Z'/%3E%3C/svg%3E");
-  --cut-below: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 112' preserveAspectRatio='none'%3E%3Cpath d='M0 20C0 15 3 12.500 8 12Q195 -11 382 12C387 12.500 390 15 390 20V112H0Z'/%3E%3C/svg%3E");
   --spine: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 56' width='8' height='56' preserveAspectRatio='none'%3E%3Cpath d='M4.80 0.00L5.27 0.04L5.70 0.15L6.11 0.34L6.49 0.61L6.83 0.95L7.13 1.37L7.39 1.86L7.61 2.42L7.77 3.05L7.89 3.75L7.96 4.52L7.99 5.35L8.00 6.24L8.00 7.19L8.00 8.20L8.00 9.26L8.00 10.38L8.00 11.54L8.00 12.75L8.00 14.00L8.00 15.29L8.00 16.61L8.00 17.97L8.00 19.35L8.00 20.75L8.00 22.18L8.00 23.62L8.00 25.07L8.00 26.53L8.00 28.00L8.00 29.47L8.00 30.93L8.00 32.38L8.00 33.82L8.00 35.25L8.00 36.65L8.00 38.03L8.00 39.39L8.00 40.71L8.00 42.00L8.00 43.25L8.00 44.46L8.00 45.62L8.00 46.74L8.00 47.80L8.00 48.81L8.00 49.76L7.99 50.65L7.96 51.48L7.89 52.25L7.77 52.95L7.61 53.58L7.39 54.14L7.13 54.63L6.83 55.05L6.49 55.39L6.11 55.66L5.70 55.85L5.27 55.96L4.80 56.00L4.80 56.00L4.30 55.96L3.85 55.85L3.41 55.66L3.00 55.39L2.61 55.05L2.25 54.63L1.93 54.14L1.64 53.58L1.40 52.95L1.21 52.25L1.06 51.48L0.95 50.65L0.87 49.76L0.80 48.81L0.72 47.80L0.64 46.74L0.57 45.62L0.50 44.46L0.43 43.25L0.36 42.00L0.30 40.71L0.24 39.39L0.18 38.03L0.14 36.65L0.10 35.25L0.06 33.82L0.04 32.38L0.02 30.93L0.00 29.47L0.00 28.00L0.00 26.53L0.02 25.07L0.04 23.62L0.06 22.18L0.10 20.75L0.14 19.35L0.18 17.97L0.24 16.61L0.30 15.29L0.36 14.00L0.43 12.75L0.50 11.54L0.57 10.38L0.64 9.26L0.72 8.20L0.80 7.19L0.87 6.24L0.95 5.35L1.06 4.52L1.21 3.75L1.40 3.05L1.64 2.42L1.93 1.86L2.25 1.37L2.61 0.95L3.00 0.61L3.41 0.34L3.85 0.15L4.30 0.04L4.80 0.00Z'/%3E%3C/svg%3E");
 }
 
@@ -658,10 +618,10 @@ html, body { overflow-x: clip; }
 [data-category="ideas"] { --mark: var(--yellow); }
 .glyph { display: block; flex: none; width: 1.25rem; height: 1.25rem; fill: currentColor; }
 
-:is(.thumb, .photo, .cover, .prose) img, .lead .takeaways, .takeaways.across, .cta.is-mid, .contents, .sections a, .prose pre, .prose blockquote:has(> p:first-child > strong:first-child) { border-radius: var(--radius); }
+:is(.thumb, .photo, .cover, .prose) img, .lead .takeaways, .takeaways.across, .contents, .sections a, .prose pre, .prose blockquote:has(> p:first-child > strong:first-child) { border-radius: var(--radius); }
 @supports (corner-shape: squircle) {
   :root { --radius: 2.25rem; }
-  :is(.thumb, .photo, .cover, .prose) img, .lead .takeaways, .takeaways.across, .cta.is-mid, .contents, .sections a, .prose pre, .prose blockquote:has(> p:first-child > strong:first-child) { corner-shape: squircle; }
+  :is(.thumb, .photo, .cover, .prose) img, .lead .takeaways, .takeaways.across, .contents, .sections a, .prose pre, .prose blockquote:has(> p:first-child > strong:first-child) { corner-shape: squircle; }
 }
 
 /* The row of a post, as a note in the list of the app. */
@@ -777,44 +737,6 @@ html, body { overflow-x: clip; }
 .pager, .tags a, .signature p:not(.name) { font-size: var(--label); }
 .post figcaption, .prose p:has(> img) em, .sources, .signature .role, .tail .translated { font-size: var(--small); line-height: 1.4; }
 .post .sources > h2 { font-size: var(--label); }
-
-/* The call, one mass and one curved cut; the piece cut off is the button. */
-.cta.is-mid, .cta.is-end { --slab: #0A0A0A; position: relative; display: flex; align-items: stretch; gap: 0; overflow: hidden; }
-@media (prefers-color-scheme: dark) { .cta.is-mid, .cta.is-end { --slab: #3A3A3C; } }
-.cta .cta-copy { flex: 1; min-width: 0; align-self: center; }
-.cta .cta-lede { max-width: 28rem; }
-.cta-lede strong { font-weight: inherit; }
-.slab { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; background: var(--slab); color: #FFFFFF; font-family: var(--sans); font-weight: 600; line-height: 1.2; text-align: center; text-decoration: none; -webkit-mask: var(--cut) center / 100% 100% no-repeat; mask: var(--cut) center / 100% 100% no-repeat; }
-.slab .glyph { margin-right: -1.2rem; transition: scale 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); }
-[dir="rtl"] .slab { -webkit-mask-image: var(--cut-rtl); mask-image: var(--cut-rtl); }
-a.slab:hover .glyph { scale: 1.06; }
-a.slab:active .glyph { scale: 0.94; }
-.cta a.slab:focus-visible { outline: 3px solid #FFFFFF; outline-offset: -8px; }
-.cta.is-mid { margin: 3rem 0; padding: 0; }
-.cta.is-mid .cta-copy { display: block; padding: 1.25rem 1rem 1.25rem 1.25rem; }
-.cta.is-mid .cta-title { font-size: 1.25rem; letter-spacing: -0.005em; line-height: 1.1; }
-.cta.is-mid .cta-lede { margin-top: 0.375rem; color: var(--grey-500); font-size: var(--label); line-height: 1.35; }
-.cta.is-mid .slab { width: 6.75rem; padding: 1rem 0.75rem; font-size: var(--small); }
-.cta.is-mid .slab .glyph { width: 2.75rem; height: 2.75rem; }
-@media (min-width: 40rem) { .cta.is-mid .slab { width: 8.5rem; font-size: var(--label); } .cta.is-mid .cta-copy { padding: 1.75rem 1.5rem; } }
-
-.cta.is-end { flex-direction: column; padding: 0; }
-.cta.is-end .cta-copy { align-self: stretch; padding: 3rem var(--edge) 2.5rem; }
-.cta.is-end .cta-title { font-size: 1.75rem; letter-spacing: -0.015em; }
-.cta.is-end .cta-lede { margin-top: 0.75rem; font-size: var(--body); line-height: 1.45; }
-.cta.is-end .slab { flex-direction: row; min-height: 6.5rem; padding: 1.25rem var(--edge) 0.75rem; font-size: var(--body); -webkit-mask-image: var(--cut-below); mask-image: var(--cut-below); }
-.cta.is-end .slab .glyph { width: 2.5rem; height: 2.5rem; margin-right: -0.75rem; }
-@media (min-width: 52rem) {
-  .cta.is-end { flex-direction: row; }
-  .cta.is-end .cta-copy { padding: 4.5rem 2rem 4.5rem calc((100vw - var(--sheet)) / 2); }
-  [dir="rtl"] .cta.is-end .cta-copy { padding: 4.5rem calc((100vw - var(--sheet)) / 2) 4.5rem 2rem; }
-  .cta.is-end .cta-title { font-size: 2.5rem; letter-spacing: -0.02em; }
-  .cta.is-end .cta-lede { font-size: 1.25rem; }
-  .cta.is-end .slab { flex-direction: column; gap: 1rem; width: calc((100vw - var(--sheet)) / 2 + 18rem); padding: 2rem; padding-inline-end: calc((100vw - var(--sheet)) / 2); font-size: 1.25rem; -webkit-mask-image: var(--cut); mask-image: var(--cut); }
-  [dir="rtl"] .cta.is-end .slab { -webkit-mask-image: var(--cut-rtl); mask-image: var(--cut-rtl); }
-  .cta.is-end .slab .glyph { width: 8rem; height: 8rem; margin-right: -3.4rem; }
-}
-@media (prefers-reduced-motion: reduce) { .slab .glyph { transition: none; } a.slab:is(:hover, :active) .glyph { scale: none; } }
 
 /* The head of the blog on a phone, as a screen of the app: everything hangs from the left edge, the
    title and its line together, then the search, and every category in sight, two by two. */
@@ -1044,8 +966,8 @@ a.slab:active .glyph { scale: 0.94; }
 @media (max-width: 39.99rem) { .head > .featured > img.photo { aspect-ratio: 4 / 3; } }
 
 /* Small links take a finger without looking any larger. */
-.foot .small :is(a, .link), .byline a.who, .signature .name a, .sources a { position: relative; }
-.foot .small :is(a, .link)::after, .byline a.who::after, .signature .name a::after { content: ""; position: absolute; inset: -0.75rem -0.5rem; }
+.byline a.who, .signature .name a, .sources a { position: relative; }
+.byline a.who::after, .signature .name a::after { content: ""; position: absolute; inset: -0.75rem -0.5rem; }
 .sources li + li { margin-top: 0.625rem; }
 
 /* Inside a post, what is not running text comes as the masses of the app: a table and each question on
@@ -1123,9 +1045,6 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 @supports (corner-shape: squircle) { .float::before { border-radius: 2.25rem; corner-shape: squircle; } }
 @media (prefers-color-scheme: dark) { .float::before { background: #1C1C1E; box-shadow: 0 0.5rem 1.75rem rgb(0 0 0 / 0.6); } }
 .scrolled .float::before { opacity: 1; }
-.float .home { flex: none; display: flex; align-items: center; gap: 0.625rem; border-radius: 0.75rem; }
-.float .home img { display: block; width: 2.25rem; height: 2.25rem; }
-.float .home .wm { width: 5.75rem; height: auto; }
 .float a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .menu { flex: none; display: flex; align-items: center; gap: 0.25rem; margin-inline-start: auto; }
 .menu a { display: flex; align-items: center; height: 2.5rem; padding: 0 1rem; border-radius: 999px; color: var(--ink); text-decoration: none; white-space: nowrap; transition: background-color 0.15s ease-out, scale 0.15s ease-out; }
@@ -1136,32 +1055,15 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 .opening.head-wave .float { --ink: #FFFFFF; --paper: #0A0A0A; }
 .reading .opening.head-wave .float { --ink: inherit; --paper: inherit; }
 .bar p.bar-title { flex: 1; min-width: 0; margin: 0; margin-inline-start: -6.25rem; overflow: hidden; color: var(--ink); font-size: var(--label); line-height: 1.4; white-space: nowrap; text-overflow: ellipsis; pointer-events: none; opacity: 0; transform: translateY(0.375rem); filter: blur(2px); }
-:is(.bar-title, .float .wm) { transition: opacity 0.28s cubic-bezier(0.23, 1, 0.32, 1), transform 0.28s cubic-bezier(0.23, 1, 0.32, 1), filter 0.28s cubic-bezier(0.23, 1, 0.32, 1); }
+.bar-title { transition: opacity 0.28s cubic-bezier(0.23, 1, 0.32, 1), transform 0.28s cubic-bezier(0.23, 1, 0.32, 1), filter 0.28s cubic-bezier(0.23, 1, 0.32, 1); }
 .reading .bar p.bar-title { opacity: 1; transform: none; filter: none; }
-.reading .float:has(.bar-title) .wm { opacity: 0; transform: translateY(-0.375rem); filter: blur(2px); }
 @media (max-width: 39.99rem) {
   .float::before { inset-inline: -0.5rem; }
   .menu .go { display: none; }
   .menu a { margin-inline-end: -0.25rem; background: var(--grey-100); }
   .reading .float:has(.bar-title) .menu { display: none; }
 }
-@media (prefers-reduced-motion: reduce) { .bar p.bar-title, .float .wm, .reading .float:has(.bar-title) .wm { transform: none; filter: none; } }
-
-/* The foot of every page: one mass on the grey of a card, low: the name and the
-   language, and the small links under them. */
-.foot { --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%238E8E93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2.5 4.5 3.5 3.5 3.5-3.5'/%3E%3C/svg%3E"); display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1.5rem 1rem; margin-block: 3rem 1rem; padding: 2rem 1.5rem 1.5rem; border-radius: 2rem; background: var(--grey-100); font-weight: 500; }
-@supports (corner-shape: squircle) { .foot { border-radius: 3.5rem; corner-shape: squircle; } }
-.foot .brand { justify-self: start; }
-.foot .brand img { display: block; width: 9.5rem; height: auto; }
-.foot .small { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; color: var(--grey-500); font-size: var(--small); line-height: 1.4; }
-.foot .small :is(a, .link) { color: var(--grey-500); font: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: none; }
-.foot .small :is(a, .link):hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--voice); text-underline-offset: 0.2em; }
-.foot .lang { height: 2.5rem; max-width: 13rem; padding: 0; padding-inline: 1rem 2.25rem; border: 0; border-radius: 999px; appearance: none; background: var(--paper) var(--chevron) right 0.875rem center / 0.75rem no-repeat; color: var(--ink); font: 500 var(--label)/1 var(--sans); field-sizing: content; cursor: pointer; }
-[dir="rtl"] .foot .lang { background-position: left 0.875rem center; }
-.foot .lang:hover { background-color: color-mix(in srgb, var(--ink) 9%, var(--paper)); }
-.foot :is(a, .link, .lang):focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 0.5rem; }
-.foot .lang:focus-visible { border-radius: 999px; }
-@media (min-width: 40rem) { .foot { margin-bottom: 1.5rem; padding: 2.25rem 2.5rem 2rem; } }
+@media (prefers-reduced-motion: reduce) { .bar p.bar-title { transform: none; filter: none; } }
 
 /* The way to every article, a button like the one of the categories. */
 .all { display: flex; justify-content: center; }
@@ -1217,7 +1119,7 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 /* What is read runs in grey, a step darker than a caption; the titles, the bold words and the links stay
    in ink, so a page can be skimmed by them. */
 :is(.prose, .prose > p:first-child, .prose td:not(:first-child), .post .takeaways li, .faq details p) { color: var(--read); }
-.post :is(.prose, .takeaways, .faq) :is(strong, b, a):not(.cta *) { color: var(--ink); }
+.post :is(.prose, .takeaways, .faq) :is(strong, b, a):not(.call *) { color: var(--ink); }
 .post .prose blockquote:not(:has(> p:first-child > strong:first-child)) :is(strong, b, a) { color: inherit; }
 
 /* From a list to a post the card that was touched grows into the head of the post, and back
@@ -1280,3 +1182,120 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 @media (min-width: 76rem) { .post:has(> .contents) > .contents { grid-row: 1; } .post:has(> .contents) > .prose { grid-row: 1; } }
 .opening.head-scale + .post .prose { padding-top: 2.25rem; }
 @media (min-width: 40rem) { .opening.head-scale + .post .prose { padding-top: 3.5rem; } }
+
+/* The name in the bar. Past the head of a post only its two t stay, as the way back, and the title of the
+   post takes the rest of the line. */
+.float .home { flex: none; display: flex; align-items: center; height: 2.75rem; border-radius: 0.75rem; color: var(--ink); }
+.libretta { display: block; width: 6.75rem; height: auto; overflow: visible; }
+.libretta path { fill: currentColor; }
+.libretta .dot { fill: var(--voice); }
+.libretta g { transition: opacity 0.2s ease-out, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
+.reading .float:has(.bar-title) .libretta .rest { opacity: 0; }
+.reading .float:has(.bar-title) .libretta .tt { transform: translateX(-2455px); }
+[dir="rtl"].reading .float:has(.bar-title) .libretta .tt { transform: translateX(801px); }
+.bar p.bar-title { margin-inline-start: -5.5rem; }
+.float::before { box-shadow: 0 0.5rem 2rem rgb(0 0 0 / 0.1); }
+.menu a:not(.go) { font-weight: 600; }
+@media (max-width: 39.99rem) { .menu a { margin-inline-end: -0.5rem; background: none; } }
+@media (prefers-reduced-motion: reduce) { .libretta g { transition: none; } }
+
+/* The call to the app: a drawn mass, as the head of a post, on the yellow table of the home page.
+   Whole at the end of a post and of the blog; small, only the title and the way in, inside a post. */
+.call { position: relative; isolation: isolate; display: flex; flex-direction: column; overflow: hidden; border-radius: 2rem; background: var(--mark); color: var(--on-mark); font-family: var(--sans); }
+@supports (corner-shape: squircle) { .call { border-radius: 3.5rem; corner-shape: squircle; } }
+.call > img { position: relative; z-index: -1; display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: var(--far) 50%; -webkit-mask: linear-gradient(#000 88%, transparent); mask: linear-gradient(#000 88%, transparent); }
+.call > canvas { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.call { --far: 100%; --near: 66%; --inward: 90deg; }
+[dir="rtl"] .call { --far: 0%; --near: 34%; --inward: -90deg; }
+.call .words { position: relative; padding: 0.75rem 1.5rem 1.75rem; }
+.call h2 { margin: 0; color: inherit; font-size: 1.75rem; line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; }
+.call .words > p { margin: 0.75rem 0 0; max-width: 26rem; font-size: var(--body); font-weight: 500; line-height: 1.4; text-wrap: pretty; }
+.call :is(strong, mark) { background: none; color: inherit; font-weight: inherit; padding: 0; }
+.call .into { display: inline-flex; align-items: center; min-height: 3rem; margin-top: 1.5rem; padding: 0.5rem 1.5rem; border-radius: 999px; background: #0A0A0A; color: #FFFFFF; font-size: var(--body); font-weight: 600; line-height: 1.2; text-decoration: none; }
+.call .into::after { content: ""; position: absolute; inset: 0; }
+.call:has(.into) .words { position: static; }
+.call .into:focus-visible { outline: 0; }
+.call:has(.into:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
+.call .signup { margin-top: 1.5rem; }
+.call .signup .note { margin: 0.75rem 0 0; font-size: 0.875rem; }
+.call:has(.into) { transition: scale 0.15s ease-out; }
+.call:has(.into:active) { scale: 0.98; }
+.call.is-end { margin-top: 5rem; }
+.blog > .call, .post > .call { grid-column: 1 / -1; }
+@media (min-width: 40rem) {
+  .call.is-end > img { aspect-ratio: 16 / 9; }
+  .call.is-end .words { padding: 1rem 2.25rem 2.25rem; }
+  .call.is-end h2 { font-size: 2.25rem; max-width: 34rem; }
+}
+@media (min-width: 64rem) {
+  .call.is-end { justify-content: center; min-height: clamp(25rem, 33vw, 29.5rem); }
+  .call.is-end > img { position: absolute; z-index: -1; inset-block: 0; inset-inline: auto 0; width: auto; height: 100%; aspect-ratio: 16 / 9; -webkit-mask-image: linear-gradient(var(--inward), transparent, #000 20%); mask-image: linear-gradient(var(--inward), transparent, #000 20%); }
+  .call.is-end .words { width: 48%; padding: 2.75rem 0; padding-inline-start: 2.75rem; }
+  .call.is-end h2 { font-size: clamp(2.25rem, 3.4vw, 3rem); line-height: 1.02; letter-spacing: -0.03em; }
+  .call.is-end .words > p { font-size: 1.25rem; }
+  .call.is-end { margin-top: 6rem; }
+}
+.call.is-mid { margin: 3rem 0; }
+.call.is-mid > img { position: absolute; z-index: -1; inset-block: 0; inset-inline: auto 0; width: 44%; height: 100%; margin: 0; aspect-ratio: auto; border-radius: 0; outline: 0; object-position: var(--near) 50%; -webkit-mask-image: linear-gradient(var(--inward), transparent, #000 24%); mask-image: linear-gradient(var(--inward), transparent, #000 24%); }
+.call.is-mid .words { width: 60%; padding: 1.75rem 0; padding-inline-start: 1.5rem; }
+.call.is-mid h2 { font-size: 1.25rem; line-height: 1.12; letter-spacing: -0.01em; }
+.call.is-mid .into { min-height: 2.5rem; margin-top: 1rem; padding-inline: 1rem; font-size: var(--label); }
+@media (min-width: 40rem) { .call.is-mid .words { padding-block: 2.25rem; padding-inline-start: 2.25rem; } .call.is-mid h2 { font-size: 1.5rem; } }
+@media (prefers-reduced-motion: reduce) { .call:has(.into:active) { scale: none; } }
+
+/* The foot of every page, on the page itself: the name, the ways out and the language on one line. */
+.foot { --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%238E8E93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2.5 4.5 3.5 3.5 3.5-3.5'/%3E%3C/svg%3E"); display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1.5rem 1rem; margin-block: 4rem 1.5rem; font-weight: 500; font-size: var(--label); line-height: 1.4; }
+.foot .brand { justify-self: start; display: flex; align-items: center; min-height: 2.75rem; color: var(--ink); }
+.foot .brand .libretta { width: 7.5rem; }
+.foot .ways { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; }
+.foot .ways :is(a, .link) { color: var(--ink); font: inherit; font-weight: 600; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: none; }
+.foot .rights { grid-column: 1 / -1; margin: 0; color: var(--grey-500); font-size: var(--small); }
+.foot .rights a { color: inherit; text-decoration: none; }
+.foot :is(.ways, .rights) :is(a, .link) { position: relative; }
+.foot :is(.ways, .rights) :is(a, .link)::after { content: ""; position: absolute; inset: -0.75rem -0.5rem; }
+.foot :is(.ways, .rights) :is(a, .link):hover { text-decoration: underline; text-decoration-color: var(--voice); text-underline-offset: 0.2em; }
+.foot .lang { height: 2.5rem; max-width: 13rem; padding: 0; padding-inline: 1rem 2.25rem; border: 0; border-radius: 999px; appearance: none; background: var(--grey-100) var(--chevron) right 0.875rem center / 0.75rem no-repeat; color: var(--ink); font: 600 var(--label)/1 var(--sans); field-sizing: content; cursor: pointer; }
+[dir="rtl"] .foot .lang { background-position: left 0.875rem center; }
+.foot .lang:hover { background-color: color-mix(in srgb, var(--ink) 9%, var(--paper)); }
+.foot :is(a, .link, .lang):focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 0.5rem; }
+.foot .lang:focus-visible { border-radius: 999px; }
+@media (min-width: 52rem) {
+  .foot { grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 3rem; margin-bottom: 2rem; }
+  .foot .ways { grid-column: 2; grid-row: 1; }
+  .foot .lang { grid-column: 3; grid-row: 1; }
+}
+/* A mirrored drawing turns on its own centre, or it lands under the title. */
+[dir="rtl"] .featured > img.photo { transform-origin: 50% 50%; }
+
+/* The head of a category: its own drawing, low, with the name on the same colour. */
+.listing > .band.drawn { position: relative; isolation: isolate; display: block; overflow: hidden; padding: 0; border-radius: 2rem; }
+@supports (corner-shape: squircle) { .listing > .band.drawn { border-radius: 3.5rem; } }
+.band.drawn img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; -webkit-mask: linear-gradient(#000 96%, transparent); mask: linear-gradient(#000 96%, transparent); }
+[dir="rtl"] .band.drawn img { scale: -1 1; }
+.listing > .band.drawn h1 { padding: 0.25rem 1.5rem 1.5rem; font-size: 2rem; line-height: 1.05; }
+@media (min-width: 40rem) {
+  .listing > .band.drawn { display: flex; align-items: flex-end; height: 16rem; }
+  .band.drawn img { position: absolute; z-index: -1; inset-block: 0; inset-inline: auto 0; width: auto; height: 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 20%); mask-image: linear-gradient(90deg, transparent, #000 20%); }
+  .listing > .band.drawn h1 { max-width: 55%; padding: 0 0 2rem; padding-inline-start: 2.25rem; font-size: 2.5rem; }
+}
+@media (min-width: 64rem) {
+  .listing > .band.drawn { height: 20rem; }
+  .listing > .band.drawn h1 { padding-bottom: 2.5rem; padding-inline-start: 2.75rem; font-size: clamp(2.75rem, 4.4vw, 3.75rem); letter-spacing: -0.03em; }
+}
+/* On a narrow tablet the cups stand above the name, and a long name stays clear of the drawing. */
+@media (min-width: 40rem) and (max-width: 63.99rem) {
+  .listing > .band.drawn h1 { font-size: 2.25rem; }
+  .band.drawn[data-category="communication"] img { inset-block: 0 auto; height: 76%; }
+}
+
+/* Depth while the page moves: the big drawings stay a little behind. The browser moves them with the
+   scroll itself, without a script; where it cannot, they stand still. The timeline is of the piece,
+   as the piece clips its drawing. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (view-timeline: --piece block) {
+    .featured, .band.drawn { view-timeline: --piece block; }
+    .featured > img.photo, .band.drawn img { animation: behind linear both; animation-timeline: --piece; animation-range: exit-crossing 0% exit-crossing 100%; }
+  }
+}
+@keyframes behind { to { translate: 0 var(--behind, 1.75rem); } }
+@media (min-width: 40rem) { :root { --behind: 4.5rem; } }
