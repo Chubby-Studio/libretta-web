@@ -96,8 +96,8 @@ export const categoryPath = (code: string, name: string) => localized(code, `blo
 export const tagPath = (code: string, name: string) => localized(code, `blog/tag/${slugify(name)}/`);
 export const authorPath = (code: string, id: string) => localized(code, `blog/author/${id}/`);
 
-// A tag page with few posts is a thin page: it exists, but search engines are told to skip it.
-export const TAG_INDEX_MINIMUM = 4;
+// A category or tag page with few posts is a thin page: it exists, but search engines are told to skip it.
+export const GROUP_INDEX_MINIMUM = 4;
 
 export interface Group {
   code: string;
