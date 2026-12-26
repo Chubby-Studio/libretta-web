@@ -25,6 +25,7 @@
      hairlines in Grey 200. Grey 700 stays as a name for the ink of reading text. */
   --grey-700: #0A0A0A;
   --grey-500: #6B6B70;
+  --read: #57575C;
   --grey-400: #8E8E93;
   --grey-300: #E6E6E9;
   --grey-100: #F2F2F4;
@@ -45,6 +46,7 @@
     --ink: #FFFFFF;
     --grey-700: #FFFFFF;
     --grey-500: #A1A1A6;
+    --read: #B4B4B9;
     --grey-400: #6B6B70;
     --grey-300: rgb(255 255 255 / 0.12);
     --grey-100: #1C1C1E;
@@ -1211,3 +1213,9 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 }
 @media (min-width: 76rem) { .guide { display: none; } }
 @media print { .guide { display: none; } }
+
+/* What is read runs in grey, a step darker than a caption; the titles, the bold words and the links stay
+   in ink, so a page can be skimmed by them. */
+:is(.prose, .prose > p:first-child, .prose td:not(:first-child), .post .takeaways li, .faq details p) { color: var(--read); }
+.post :is(.prose, .takeaways, .faq) :is(strong, b, a):not(.cta *) { color: var(--ink); }
+.post .prose blockquote:not(:has(> p:first-child > strong:first-child)) :is(strong, b, a) { color: inherit; }
