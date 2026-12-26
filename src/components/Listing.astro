@@ -1,5 +1,6 @@
 ---
 // A page that lists posts under a heading: a category, a tag or an author.
+import { Image } from "astro:assets";
 import Base, { type Alternate } from "../layouts/Base.astro";
 import Bar from "./Bar.astro";
 import Glyph from "./Glyph.astro";
@@ -7,7 +8,11 @@ import PostList from "./PostList.astro";
 import Tools from "./Tools.astro";
 import { SITE, language, localized, texts } from "../lib/i18n";
 import { categoryId, type Post } from "../lib/blog";
+import { ground } from "../lib/ground";
 import { breadcrumbs, organization } from "../lib/schema";
+
+// The drawing of each category, by its id. A category without one opens with its symbol.
+const drawings = import.meta.glob<{ default: ImageMetadata }>("../assets/categories/*.webp", { eager: true });
 
 interface Props {
   code: string;
@@ -27,6 +32,8 @@ interface Props {
 const { code, path, name, description, list, noindex = false, about, graph = [], section } = Astro.props;
 const alternates = Astro.props.alternates ?? [{ code, path }];
 const t = texts(code);
+const category = section ? categoryId(list[0]) : undefined;
+const drawing = drawings[`../assets/categories/${category}.webp`]?.default;
 const blogPath = localized(code, "blog/");
 const jsonLd = {
   "@context": "https://schema.org",
@@ -58,9 +65,14 @@ const jsonLd = {
 
   <article class:list={["blog listing", { compact: !section }]}>
     <slot name="head">
-      {section ? (
-        <header class="band" data-category={categoryId(list[0])}>
-          <Glyph id={categoryId(list[0])} />
+      {drawing ? (
+        <header class="band drawn" data-category={category} style={await ground(drawing)}>
+          <Image src={drawing} alt="" widths={[480, 800, 1200]} sizes="(min-width: 64rem) 40rem, (min-width: 40rem) 32rem, 100vw" loading="eager" fetchpriority="high" />
+          <h1>{name}</h1>
+        </header>
+      ) : section ? (
+        <header class="band" data-category={category}>
+          <Glyph id={category} />
           <h1>{name}</h1>
         </header>
       ) : (

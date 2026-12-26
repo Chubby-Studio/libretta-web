@@ -1266,3 +1266,24 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 }
 /* A mirrored drawing turns on its own centre, or it lands under the title. */
 [dir="rtl"] .featured > img.photo { transform-origin: 50% 50%; }
+
+/* The head of a category: its own drawing, low, with the name on the same colour. */
+.listing > .band.drawn { position: relative; isolation: isolate; display: block; overflow: hidden; padding: 0; border-radius: 2rem; }
+@supports (corner-shape: squircle) { .listing > .band.drawn { border-radius: 3.5rem; } }
+.band.drawn img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; -webkit-mask: linear-gradient(#000 96%, transparent); mask: linear-gradient(#000 96%, transparent); }
+[dir="rtl"] .band.drawn img { scale: -1 1; }
+.listing > .band.drawn h1 { padding: 0.25rem 1.5rem 1.5rem; font-size: 2rem; line-height: 1.05; }
+@media (min-width: 40rem) {
+  .listing > .band.drawn { display: flex; align-items: flex-end; height: 16rem; }
+  .band.drawn img { position: absolute; z-index: -1; inset-block: 0; inset-inline: auto 0; width: auto; height: 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 20%); mask-image: linear-gradient(90deg, transparent, #000 20%); }
+  .listing > .band.drawn h1 { max-width: 55%; padding: 0 0 2rem; padding-inline-start: 2.25rem; font-size: 2.5rem; }
+}
+@media (min-width: 64rem) {
+  .listing > .band.drawn { height: 20rem; }
+  .listing > .band.drawn h1 { padding-bottom: 2.5rem; padding-inline-start: 2.75rem; font-size: clamp(2.75rem, 4.4vw, 3.75rem); letter-spacing: -0.03em; }
+}
+/* On a narrow tablet the cups stand above the name, and a long name stays clear of the drawing. */
+@media (min-width: 40rem) and (max-width: 63.99rem) {
+  .listing > .band.drawn h1 { font-size: 2.25rem; }
+  .band.drawn[data-category="communication"] img { inset-block: 0 auto; height: 76%; }
+}
