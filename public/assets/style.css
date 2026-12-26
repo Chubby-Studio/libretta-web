@@ -1186,20 +1186,20 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 /* The name in the bar. Past the head of a post only its two t stay, as the way back, and the title of the
    post takes the rest of the line. */
 .float .home { flex: none; display: flex; align-items: center; height: 2.75rem; border-radius: 0.75rem; color: var(--ink); }
-.name { display: block; width: 6.75rem; height: auto; overflow: visible; }
-.name path { fill: currentColor; }
-.name .dot { fill: var(--voice); }
-.name g { transition: opacity 0.2s ease-out, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
-.reading .float:has(.bar-title) .name .rest { opacity: 0; }
-.reading .float:has(.bar-title) .name .tt { transform: translateX(-2455px); }
-[dir="rtl"].reading .float:has(.bar-title) .name .tt { transform: translateX(801px); }
+.libretta { display: block; width: 6.75rem; height: auto; overflow: visible; }
+.libretta path { fill: currentColor; }
+.libretta .dot { fill: var(--voice); }
+.libretta g { transition: opacity 0.2s ease-out, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
+.reading .float:has(.bar-title) .libretta .rest { opacity: 0; }
+.reading .float:has(.bar-title) .libretta .tt { transform: translateX(-2455px); }
+[dir="rtl"].reading .float:has(.bar-title) .libretta .tt { transform: translateX(801px); }
 .bar p.bar-title { margin-inline-start: -5.5rem; }
 .float::before { box-shadow: 0 0.5rem 2rem rgb(0 0 0 / 0.1); }
 .menu a:not(.go) { font-weight: 600; }
 .menu .go { background: var(--yellow); color: #0A0A0A; }
 .menu .go:hover { background: color-mix(in oklab, var(--yellow) 86%, #0A0A0A); }
 @media (max-width: 39.99rem) { .menu a { margin-inline-end: -0.5rem; background: none; } }
-@media (prefers-reduced-motion: reduce) { .name g { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .libretta g { transition: none; } }
 
 /* The call to the app: a drawn mass, as the head of a post, on the yellow table of the home page.
    Whole at the end of a post and of the blog; small, only the title and the way in, inside a post. */
@@ -1246,7 +1246,7 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 /* The foot of every page, on the page itself: the name, the ways out and the language on one line. */
 .foot { --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%238E8E93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2.5 4.5 3.5 3.5 3.5-3.5'/%3E%3C/svg%3E"); display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1.5rem 1rem; margin-block: 4rem 1.5rem; font-weight: 500; font-size: var(--label); line-height: 1.4; }
 .foot .brand { justify-self: start; display: flex; align-items: center; min-height: 2.75rem; color: var(--ink); }
-.foot .brand .name { width: 7.5rem; }
+.foot .brand .libretta { width: 7.5rem; }
 .foot .ways { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; }
 .foot .ways :is(a, .link) { color: var(--ink); font: inherit; font-weight: 600; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: none; }
 .foot .rights { grid-column: 1 / -1; margin: 0; color: var(--grey-500); font-size: var(--small); }
@@ -1287,3 +1287,18 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
   .listing > .band.drawn h1 { font-size: 2.25rem; }
   .band.drawn[data-category="communication"] img { inset-block: 0 auto; height: 76%; }
 }
+
+/* Depth while the page moves: the big drawings stay a little behind. The browser moves them with the
+   scroll itself, without a script; where it cannot, they stand still. The timeline is of the piece,
+   as the piece clips its drawing. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (view-timeline: --piece block) {
+    .featured, .band.drawn, .call { view-timeline: --piece block; }
+    .featured > img.photo, .band.drawn img { animation: behind linear both; animation-timeline: --piece; animation-range: exit-crossing 0% exit-crossing 100%; }
+    .call > img { scale: 1.08; animation: through linear both; animation-timeline: --piece; }
+    [dir="rtl"] .call > img { scale: -1.08 1.08; }
+  }
+}
+@keyframes behind { to { translate: 0 var(--behind, 1.75rem); } }
+@keyframes through { from { translate: 0 -3.5%; } to { translate: 0 3.5%; } }
+@media (min-width: 40rem) { :root { --behind: 4.5rem; } }

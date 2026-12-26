@@ -93,7 +93,7 @@ const jsonLd = {
   <article class="blog">
     {first && (
       <section class="featured" data-category={categoryId(first)} style={await ground(first.entry.data.image)}>
-        {first.entry.data.image && <Image class="photo" src={first.entry.data.image} alt="" widths={[640, 960, 1536]} sizes="(min-width: 64rem) 60rem, (min-width: 40rem) 100vw, 133vw" loading="eager" fetchpriority="high" />}
+        {first.entry.data.image && <Image class="photo" decoding="sync" src={first.entry.data.image} alt="" widths={[640, 960, 1536]} sizes="(min-width: 64rem) 60rem, (min-width: 40rem) 100vw, 133vw" loading="eager" fetchpriority="high" />}
         <div class="piece">
           <h2><a href={first.path}>{first.entry.data.title}</a></h2>
           <PostMeta post={first} />

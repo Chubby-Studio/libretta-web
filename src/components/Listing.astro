@@ -67,7 +67,7 @@ const jsonLd = {
     <slot name="head">
       {drawing ? (
         <header class="band drawn" data-category={category} style={await ground(drawing)}>
-          <Image src={drawing} alt="" widths={[480, 800, 1200]} sizes="(min-width: 64rem) 40rem, (min-width: 40rem) 32rem, 100vw" loading="eager" fetchpriority="high" />
+          <Image decoding="sync" src={drawing} alt="" widths={[480, 800, 1200]} sizes="(min-width: 64rem) 40rem, (min-width: 40rem) 32rem, 100vw" loading="eager" fetchpriority="high" />
           <h1>{name}</h1>
         </header>
       ) : section ? (

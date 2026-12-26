@@ -122,7 +122,7 @@ const jsonLd = {
     {kind === "scale" ? (
       <header class="head">
         <div class="featured" data-category={categoryId(post)} style={mass}>
-          {entry.data.image && <Image class="photo" src={entry.data.image} alt={entry.data.imageAlt ?? ""} widths={[640, 960, 1536]} sizes="(min-width: 64rem) 53rem, (min-width: 40rem) 100vw, 133vw" loading="eager" fetchpriority="high" />}
+          {entry.data.image && <Image class="photo" decoding="sync" src={entry.data.image} alt={entry.data.imageAlt ?? ""} widths={[640, 960, 1536]} sizes="(min-width: 64rem) 53rem, (min-width: 40rem) 100vw, 133vw" loading="eager" fetchpriority="high" />}
           <div class="piece">
             <h1>{title}</h1>
             {category && <p class="meta"><a href={categoryPath(code, category)}>{category}</a></p>}
