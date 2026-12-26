@@ -1203,7 +1203,8 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
    Whole at the end of a post and of the blog; small, only the title and the way in, inside a post. */
 .call { position: relative; isolation: isolate; display: flex; flex-direction: column; overflow: hidden; border-radius: 2rem; background: var(--mark); color: var(--on-mark); font-family: var(--sans); }
 @supports (corner-shape: squircle) { .call { border-radius: 3.5rem; corner-shape: squircle; } }
-.call > img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: var(--far) 50%; -webkit-mask: linear-gradient(#000 88%, transparent); mask: linear-gradient(#000 88%, transparent); }
+.call > img { position: relative; z-index: -1; display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: var(--far) 50%; -webkit-mask: linear-gradient(#000 88%, transparent); mask: linear-gradient(#000 88%, transparent); }
+.call > canvas { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .call { --far: 100%; --near: 66%; --inward: 90deg; }
 [dir="rtl"] .call { --far: 0%; --near: 34%; --inward: -90deg; }
 .call .words { position: relative; padding: 0.75rem 1.5rem 1.75rem; }
@@ -1292,11 +1293,9 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
    as the piece clips its drawing. */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) and (view-timeline: --piece block) {
-    .featured, .band.drawn, .call { view-timeline: --piece block; }
+    .featured, .band.drawn { view-timeline: --piece block; }
     .featured > img.photo, .band.drawn img { animation: behind linear both; animation-timeline: --piece; animation-range: exit-crossing 0% exit-crossing 100%; }
-    .call > img { scale: 1.08; animation: through linear both; animation-timeline: --piece; }
   }
 }
 @keyframes behind { to { translate: 0 var(--behind, 1.75rem); } }
-@keyframes through { from { translate: 0 -3.5%; } to { translate: 0 3.5%; } }
 @media (min-width: 40rem) { :root { --behind: 4.5rem; } }

@@ -358,6 +358,20 @@ export const GET: APIRoute = () => {
     addEventListener("scroll", function () { if (!frame) frame = requestAnimationFrame(mark); }, { passive: true });
   }
 
+  // The call to the app comes alive near the screen; its script waits until then. With reduced motion
+  // or a visitor saving data, the drawing stays still.
+  var calls = document.querySelectorAll(".call");
+  if (calls.length && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches && !(navigator.connection && navigator.connection.saveData)) {
+    var close = new IntersectionObserver(function (list) {
+      if (!list.some(function (e) { return e.isIntersecting; })) return;
+      close.disconnect();
+      var alive = document.createElement("script");
+      alive.src = "/assets/call.js";
+      document.head.appendChild(alive);
+    }, { rootMargin: "600px" });
+    calls.forEach(function (c) { close.observe(c); });
+  }
+
   var consent = get("consent");
   if (consent === "granted") loadTagManager();
   if (GTM && consent !== "granted" && consent !== "denied") cookieNotice();
