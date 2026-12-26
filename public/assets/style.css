@@ -1196,8 +1196,6 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 .bar p.bar-title { margin-inline-start: -5.5rem; }
 .float::before { box-shadow: 0 0.5rem 2rem rgb(0 0 0 / 0.1); }
 .menu a:not(.go) { font-weight: 600; }
-.menu .go { background: var(--yellow); color: #0A0A0A; }
-.menu .go:hover { background: color-mix(in oklab, var(--yellow) 86%, #0A0A0A); }
 @media (max-width: 39.99rem) { .menu a { margin-inline-end: -0.5rem; background: none; } }
 @media (prefers-reduced-motion: reduce) { .libretta g { transition: none; } }
 
@@ -1205,8 +1203,9 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
    Whole at the end of a post and of the blog; small, only the title and the way in, inside a post. */
 .call { position: relative; isolation: isolate; display: flex; flex-direction: column; overflow: hidden; border-radius: 2rem; background: var(--mark); color: var(--on-mark); font-family: var(--sans); }
 @supports (corner-shape: squircle) { .call { border-radius: 3.5rem; corner-shape: squircle; } }
-.call > img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 86% 50%; -webkit-mask: linear-gradient(#000 88%, transparent); mask: linear-gradient(#000 88%, transparent); }
-[dir="rtl"] .call > img { scale: -1 1; }
+.call > img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: var(--far) 50%; -webkit-mask: linear-gradient(#000 88%, transparent); mask: linear-gradient(#000 88%, transparent); }
+.call { --far: 100%; --near: 66%; --inward: 90deg; }
+[dir="rtl"] .call { --far: 0%; --near: 34%; --inward: -90deg; }
 .call .words { position: relative; padding: 0.75rem 1.5rem 1.75rem; }
 .call h2 { margin: 0; color: inherit; font-size: 1.75rem; line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; }
 .call .words > p { margin: 0.75rem 0 0; max-width: 26rem; font-size: var(--body); font-weight: 500; line-height: 1.4; text-wrap: pretty; }
@@ -1223,20 +1222,20 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 .call.is-end { margin-top: 5rem; }
 .blog > .call, .post > .call { grid-column: 1 / -1; }
 @media (min-width: 40rem) {
-  .call.is-end > img { aspect-ratio: 2 / 1; object-position: 100% 60%; }
+  .call.is-end > img { aspect-ratio: 16 / 9; }
   .call.is-end .words { padding: 1rem 2.25rem 2.25rem; }
   .call.is-end h2 { font-size: 2.25rem; max-width: 34rem; }
 }
 @media (min-width: 64rem) {
   .call.is-end { justify-content: center; min-height: clamp(25rem, 33vw, 29.5rem); }
-  .call.is-end > img { position: absolute; z-index: -1; inset-block: 0; inset-inline: auto 0; width: auto; height: 100%; aspect-ratio: 16 / 9; -webkit-mask-image: linear-gradient(90deg, transparent, #000 20%); mask-image: linear-gradient(90deg, transparent, #000 20%); }
+  .call.is-end > img { position: absolute; z-index: -1; inset-block: 0; inset-inline: auto 0; width: auto; height: 100%; aspect-ratio: 16 / 9; -webkit-mask-image: linear-gradient(var(--inward), transparent, #000 20%); mask-image: linear-gradient(var(--inward), transparent, #000 20%); }
   .call.is-end .words { width: 48%; padding: 2.75rem 0; padding-inline-start: 2.75rem; }
   .call.is-end h2 { font-size: clamp(2.25rem, 3.4vw, 3rem); line-height: 1.02; letter-spacing: -0.03em; }
   .call.is-end .words > p { font-size: 1.25rem; }
   .call.is-end { margin-top: 6rem; }
 }
 .call.is-mid { margin: 3rem 0; }
-.call.is-mid > img { position: absolute; z-index: -1; inset-block: 0; inset-inline: auto 0; width: 44%; height: 100%; margin: 0; aspect-ratio: auto; border-radius: 0; outline: 0; object-position: 82% 50%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 24%); mask-image: linear-gradient(90deg, transparent, #000 24%); }
+.call.is-mid > img { position: absolute; z-index: -1; inset-block: 0; inset-inline: auto 0; width: 44%; height: 100%; margin: 0; aspect-ratio: auto; border-radius: 0; outline: 0; object-position: var(--near) 50%; -webkit-mask-image: linear-gradient(var(--inward), transparent, #000 24%); mask-image: linear-gradient(var(--inward), transparent, #000 24%); }
 .call.is-mid .words { width: 60%; padding: 1.75rem 0; padding-inline-start: 1.5rem; }
 .call.is-mid h2 { font-size: 1.25rem; line-height: 1.12; letter-spacing: -0.01em; }
 .call.is-mid .into { min-height: 2.5rem; margin-top: 1rem; padding-inline: 1rem; font-size: var(--label); }
@@ -1296,7 +1295,6 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
     .featured, .band.drawn, .call { view-timeline: --piece block; }
     .featured > img.photo, .band.drawn img { animation: behind linear both; animation-timeline: --piece; animation-range: exit-crossing 0% exit-crossing 100%; }
     .call > img { scale: 1.08; animation: through linear both; animation-timeline: --piece; }
-    [dir="rtl"] .call > img { scale: -1.08 1.08; }
   }
 }
 @keyframes behind { to { translate: 0 var(--behind, 1.75rem); } }
