@@ -94,7 +94,7 @@ Käytännössä lisää ennen kokousta, puhelua tai päivän päättymistä list
 
 ## Eikö nopeampi työskentely keskeytysten kanssa korvaa tätä?
 
-Ehkä nopeudut, mutta se maksaa. Gloria Markin, Daniela Gudithin ja Ulrich Klocken vuoden 2008 kokeessa 48 ihmistä vastasi työsähköposteihin tiheiden keskeytysten kanssa ja ilman. Keskeytettyinä he saivat työn valmiiksi nopeammin eivätkä tehneet enempää virheitä, mutta raportoivat selvästi enemmän stressiä, turhautumista, aikapainetta ja vaivannäköä. Nopeuden keskeytysten keskellä lainaat siitä, miltä sinusta tuntuu päivän päätteeksi.
+Ehkä nopeudut, mutta se maksaa. Gloria Markin, Daniela Gudithin ja Ulrich Klocken vuoden 2008 kokeessa 48 ihmistä vastasi työsähköposteihin tiheiden keskeytysten kanssa ja ilman. Keskeytettyinä he saivat työn valmiiksi nopeammin eivätkä tehneet enempää virheitä, mutta raportoivat selvästi enemmän stressiä, turhautumista, aikapainetta ja vaivannäköä. Nopeuden keskeytysten keskellä lainaat siitä, miltä sinusta tuntuu päivän päätteeksi. Ja jos pää käy vielä sängyssäkin, kokeile [viiden minuutin listaa ennen nukkumaanmenoa](/fi/blog/ajatukset-pyorivat-kun-pitaisi-nukkua/).
 
 ## Voiko listaa pitää äänellä?
 

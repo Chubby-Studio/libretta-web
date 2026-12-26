@@ -84,7 +84,7 @@ Dve podrobnosti iz članka sta uporabni v praksi:
 
 Zato pri vsaki točki s kupčka „narediti" zapišite naslednji fizični korak, ne cilja. Ne „urediti zadevo z avtom", ampak „v ponedeljek ob devetih poklicati servis". Pri kupčku „odločiti" je naslednji korak pogosto vprašanje, na katerega je treba odgovoriti, ali datum, do katerega se boste odločili. Če je korak jasen, vi pa ga še vedno odlagate, preberite, [zakaj odlašamo](/sl/blog/zakaj-odlasamo/).
 
-Enako deluje zvečer. V študiji v laboratoriju za spanje iz leta 2018 so Michael Scullin in sodelavci prosili 57 mladih odraslih, naj pred spanjem pet minut pišejo bodisi seznam opravil za naslednje dni bodisi seznam tega, kar so že naredili. Skupina s seznamom opravil je v povprečju zaspala v približno 16 minutah, druga skupina v približno 25. Če se vam glava napolni ob odhodu v posteljo, je pet minut s seznamom za jutri najcenejša različica te celotne metode.
+Enako deluje zvečer. V študiji v laboratoriju za spanje iz leta 2018 so Michael Scullin in sodelavci prosili 57 mladih odraslih, naj pred spanjem pet minut pišejo bodisi seznam opravil za naslednje dni bodisi seznam tega, kar so že naredili. Skupina s seznamom opravil je v povprečju zaspala v približno 16 minutah, druga skupina v približno 25. Če se vam glava napolni ob odhodu v posteljo, je pet minut s seznamom za jutri najcenejša različica te celotne metode. Kako ga sestavite korak za korakom, razlagamo v članku [kaj storiti, ko ne morete nehati razmišljati pred spanjem](/sl/blog/kako-nehati-razmisljati-pred-spanjem/).
 
 ## Kaj narediti z mislimi, ki so občutki?
 

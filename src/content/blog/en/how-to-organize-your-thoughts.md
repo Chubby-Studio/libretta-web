@@ -83,7 +83,7 @@ Two details from the paper are useful in practice:
 
 So for every item in the "to do" pile, write the very next physical step, not the goal. Not "sort out the car" but "call the garage on Monday at nine". For the "to decide" pile, the next step is often a question to answer or a date by which you will decide. If the step is clear and you still keep putting it off, here is [why we procrastinate](/blog/why-we-procrastinate/).
 
-The same thing works at night. In a 2018 sleep-lab study, Michael Scullin and colleagues asked 57 young adults to write for five minutes before bed, either a to-do list for the coming days or a list of what they had already done. The to-do group fell asleep in about 16 minutes on average, against about 25 for the other group. If your head fills up at bedtime, five minutes with tomorrow's list is the cheapest version of this whole method.
+The same thing works at night. In a 2018 sleep-lab study, Michael Scullin and colleagues asked 57 young adults to write for five minutes before bed, either a to-do list for the coming days or a list of what they had already done. The to-do group fell asleep in about 16 minutes on average, against about 25 for the other group. If your head fills up at bedtime, five minutes with tomorrow's list is the cheapest version of this whole method. We go through it step by step in [what to do when you can't stop thinking before sleep](/blog/cant-stop-thinking-before-sleep/).
 
 ## What do you do with the thoughts that are feelings?
 

@@ -84,7 +84,7 @@ Dwa szczegóły z artykułu przydają się w praktyce:
 
 Dlatego przy każdym punkcie ze stosu „do zrobienia" zapisz najbliższy fizyczny krok, a nie cel. Nie „ogarnąć sprawę z samochodem", tylko „w poniedziałek o dziewiątej zadzwonić do warsztatu". Przy stosie „do decyzji" następnym krokiem jest często pytanie, na które trzeba odpowiedzieć, albo data, do której zdecydujesz. Jeśli krok jest jasny, a i tak go odkładasz, przeczytaj, [dlaczego prokrastynujemy](/pl/blog/dlaczego-prokrastynujemy/).
 
-To samo działa wieczorem. W badaniu w laboratorium snu z 2018 roku Michael Scullin i współpracownicy poprosili 57 młodych dorosłych, żeby przez pięć minut przed snem pisali albo listę zadań na kolejne dni, albo listę tego, co już zrobili. Grupa z listą zadań zasypiała średnio po około 16 minutach, druga grupa po około 25. Jeśli głowa zapełnia ci się przed snem, pięć minut z listą na jutro to najtańsza wersja całej tej metody.
+To samo działa wieczorem. W badaniu w laboratorium snu z 2018 roku Michael Scullin i współpracownicy poprosili 57 młodych dorosłych, żeby przez pięć minut przed snem pisali albo listę zadań na kolejne dni, albo listę tego, co już zrobili. Grupa z listą zadań zasypiała średnio po około 16 minutach, druga grupa po około 25. Jeśli głowa zapełnia ci się przed snem, pięć minut z listą na jutro to najtańsza wersja całej tej metody. Jak to zrobić krok po kroku, opisujemy w tekście [co robić, gdy przed snem nie możesz przestać myśleć](/pl/blog/jak-przestac-myslec-przed-snem/).
 
 ## Co zrobić z myślami, które są uczuciami?
 

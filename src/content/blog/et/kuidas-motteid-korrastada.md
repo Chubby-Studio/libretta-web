@@ -84,7 +84,7 @@ Kaks artikli detaili on praktikas kasulikud:
 
 Nii et kirjuta iga hunniku „teha" punkti juurde järgmine füüsiline samm, mitte eesmärk. Mitte „auto asi korda ajada", vaid „helistada esmaspäeval kell üheksa töökotta". Hunniku „otsustada" puhul on järgmine samm sageli küsimus, millele vastata, või kuupäev, milleks otsustad. Kui samm on selge ja sa lükkad seda ikka edasi, loe, [miks me asju edasi lükkame](/et/blog/miks-me-asju-edasi-lukkame/).
 
-Sama toimib õhtul. 2018. aasta unelabori uuringus palusid Michael Scullin ja kolleegid 57 noorel täiskasvanul kirjutada enne magamaminekut viis minutit kas järgmiste päevade ülesannete nimekirja või nimekirja juba tehtud asjadest. Ülesannete nimekirja rühm jäi magama keskmiselt umbes 16 minutiga, teine rühm umbes 25 minutiga. Kui su pea täitub magamamineku ajal, on viis minutit homse nimekirjaga kogu selle meetodi odavaim versioon.
+Sama toimib õhtul. 2018. aasta unelabori uuringus palusid Michael Scullin ja kolleegid 57 noorel täiskasvanul kirjutada enne magamaminekut viis minutit kas järgmiste päevade ülesannete nimekirja või nimekirja juba tehtud asjadest. Ülesannete nimekirja rühm jäi magama keskmiselt umbes 16 minutiga, teine rühm umbes 25 minutiga. Kui su pea täitub magamamineku ajal, on viis minutit homse nimekirjaga kogu selle meetodi odavaim versioon. Kuidas seda samm-sammult teha, räägime loos [mida teha, kui mõtted ei lase magama jääda](/et/blog/motted-ei-lase-magama-jaada/).
 
 ## Mida teha mõtetega, mis on tunded?
 

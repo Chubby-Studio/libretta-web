@@ -94,7 +94,7 @@ In pratica, prima di una riunione, di una telefonata o della fine della giornata
 
 ## Lavorare più in fretta con le interruzioni non compensa?
 
-Forse diventi più veloce, ma ti costa. In un esperimento del 2008 di Gloria Mark, Daniela Gudith e Ulrich Klocke, 48 persone hanno risposto a mail di lavoro con e senza interruzioni frequenti. Quando venivano interrotte finivano in meno tempo, senza più errori, ma riferivano molto più stress, frustrazione, pressione del tempo e fatica. La velocità sotto interruzione la prendi in prestito da come ti senti a fine giornata.
+Forse diventi più veloce, ma ti costa. In un esperimento del 2008 di Gloria Mark, Daniela Gudith e Ulrich Klocke, 48 persone hanno risposto a mail di lavoro con e senza interruzioni frequenti. Quando venivano interrotte finivano in meno tempo, senza più errori, ma riferivano molto più stress, frustrazione, pressione del tempo e fatica. La velocità sotto interruzione la prendi in prestito da come ti senti a fine giornata. E se a letto la testa continua a girare, prova [la lista di cinque minuti prima di dormire](/it/blog/smettere-di-pensare-prima-di-dormire/).
 
 ## Si può tenere la lista a voce?
 

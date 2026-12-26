@@ -94,7 +94,7 @@ In de praktijk zet je voor een vergadering, een telefoontje of het eind van de d
 
 ## Maakt sneller werken met onderbrekingen dat niet goed?
 
-Misschien word je sneller, maar het kost je iets. In een experiment uit 2008 van Gloria Mark, Daniela Gudith en Ulrich Klocke beantwoordden 48 mensen werkmails met en zonder frequente onderbrekingen. Onderbroken waren ze sneller klaar, zonder meer fouten, maar ze meldden duidelijk meer stress, frustratie, tijdsdruk en inspanning. Snelheid onder onderbrekingen leen je van hoe je je aan het eind van de dag voelt.
+Misschien word je sneller, maar het kost je iets. In een experiment uit 2008 van Gloria Mark, Daniela Gudith en Ulrich Klocke beantwoordden 48 mensen werkmails met en zonder frequente onderbrekingen. Onderbroken waren ze sneller klaar, zonder meer fouten, maar ze meldden duidelijk meer stress, frustratie, tijdsdruk en inspanning. Snelheid onder onderbrekingen leen je van hoe je je aan het eind van de dag voelt. En als je hoofd in bed nog doormaalt, probeer dan [het lijstje van vijf minuten voor het slapen](/nl/blog/stoppen-met-piekeren-voor-het-slapen/).
 
 ## Kun je de lijst ook met je stem bijhouden?
 

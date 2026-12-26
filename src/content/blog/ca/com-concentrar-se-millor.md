@@ -94,7 +94,7 @@ A la pràctica, abans d'una reunió, una trucada o el final del dia, afegeix due
 
 ## No compensa que amb interrupcions treballis més de pressa?
 
-Potser vas més de pressa, però et costa. En un experiment del 2008 de Gloria Mark, Daniela Gudith i Ulrich Klocke, 48 persones van respondre correus de feina amb interrupcions freqüents i sense. Amb interrupcions van acabar en menys temps, sense més errors, però van dir que sentien força més estrès, frustració, pressió de temps i esforç. La velocitat sota interrupcions la treus de com et sents al final del dia.
+Potser vas més de pressa, però et costa. En un experiment del 2008 de Gloria Mark, Daniela Gudith i Ulrich Klocke, 48 persones van respondre correus de feina amb interrupcions freqüents i sense. Amb interrupcions van acabar en menys temps, sense més errors, però van dir que sentien força més estrès, frustració, pressió de temps i esforç. La velocitat sota interrupcions la treus de com et sents al final del dia. I si al llit encara hi dones voltes, prova [la llista de cinc minuts abans de dormir](/ca/blog/deixar-de-pensar-abans-de-dormir/).
 
 ## Es pot portar la llista amb la veu?
 

@@ -94,7 +94,7 @@ I praktiken lägger du före ett möte, ett samtal eller slutet av dagen till tv
 
 ## Väger det inte upp att man jobbar snabbare med avbrott?
 
-Du kanske blir snabbare, men det kostar. I ett experiment från 2008 av Gloria Mark, Daniela Gudith och Ulrich Klocke svarade 48 personer på jobbmejl med och utan täta avbrott. När de blev avbrutna blev de klara fortare, utan fler fel, men rapporterade betydligt mer stress, frustration, tidspress och ansträngning. Fart under avbrott lånar du från hur du mår i slutet av dagen.
+Du kanske blir snabbare, men det kostar. I ett experiment från 2008 av Gloria Mark, Daniela Gudith och Ulrich Klocke svarade 48 personer på jobbmejl med och utan täta avbrott. När de blev avbrutna blev de klara fortare, utan fler fel, men rapporterade betydligt mer stress, frustration, tidspress och ansträngning. Fart under avbrott lånar du från hur du mår i slutet av dagen. Och om huvudet fortsätter att snurra i sängen, prova [femminuterslistan före läggdags](/sv/blog/sluta-tanka-nar-du-ska-sova/).
 
 ## Kan man föra listan med rösten?
 

@@ -84,7 +84,7 @@ Două detalii din articol sunt utile în practică:
 
 Așa că pentru fiecare element din grămada „de făcut", scrie următorul pas fizic, nu obiectivul. Nu „să rezolv treaba cu mașina", ci „să sun la service luni la nouă". Pentru grămada „de decis", următorul pas e adesea o întrebare la care trebuie să răspunzi sau o dată până la care vei decide. Dacă pasul e clar și tot îl amâni, citește [de ce procrastinăm](/ro/blog/de-ce-procrastinam/).
 
-Același lucru funcționează seara. Într-un studiu de laborator al somnului din 2018, Michael Scullin și colegii săi le-au cerut unui număr de 57 de tineri adulți să scrie timp de cinci minute înainte de culcare fie o listă de sarcini pentru zilele următoare, fie o listă cu ce făcuseră deja. Grupul cu lista de sarcini a adormit în medie în aproximativ 16 minute, față de aproximativ 25 pentru celălalt grup. Dacă ți se umple mintea la ora de culcare, cinci minute cu lista de mâine sunt cea mai ieftină versiune a întregii metode.
+Același lucru funcționează seara. Într-un studiu de laborator al somnului din 2018, Michael Scullin și colegii săi le-au cerut unui număr de 57 de tineri adulți să scrie timp de cinci minute înainte de culcare fie o listă de sarcini pentru zilele următoare, fie o listă cu ce făcuseră deja. Grupul cu lista de sarcini a adormit în medie în aproximativ 16 minute, față de aproximativ 25 pentru celălalt grup. Dacă ți se umple mintea la ora de culcare, cinci minute cu lista de mâine sunt cea mai ieftină versiune a întregii metode. Îți arătăm cum se face, pas cu pas, în [ce să faci când nu te poți opri din gândit înainte de somn](/ro/blog/cum-sa-nu-te-mai-gandesti-inainte-de-somn/).
 
 ## Ce faci cu gândurile care sunt sentimente?
 

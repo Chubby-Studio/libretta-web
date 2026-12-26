@@ -94,7 +94,7 @@ Secara praktikal, sebelum mesyuarat, panggilan atau akhir hari, tambah dua baris
 
 ## Tidakkah bekerja lebih pantas ketika diganggu menebusnya?
 
-Mungkin anda menjadi lebih pantas, tetapi ada harganya. Dalam eksperimen 2008 oleh Gloria Mark, Daniela Gudith dan Ulrich Klocke, 48 orang membalas e-mel kerja dengan dan tanpa gangguan kerap. Apabila diganggu, mereka selesai lebih cepat tanpa lebih banyak kesilapan, tetapi melaporkan tekanan, kekecewaan, desakan masa dan usaha yang jauh lebih tinggi. Kelajuan di bawah gangguan anda pinjam daripada perasaan anda pada akhir hari.
+Mungkin anda menjadi lebih pantas, tetapi ada harganya. Dalam eksperimen 2008 oleh Gloria Mark, Daniela Gudith dan Ulrich Klocke, 48 orang membalas e-mel kerja dengan dan tanpa gangguan kerap. Apabila diganggu, mereka selesai lebih cepat tanpa lebih banyak kesilapan, tetapi melaporkan tekanan, kekecewaan, desakan masa dan usaha yang jauh lebih tinggi. Kelajuan di bawah gangguan anda pinjam daripada perasaan anda pada akhir hari. Dan jika fikiran anda masih ligat di atas katil, cuba [senarai lima minit sebelum tidur](/ms/blog/cara-berhenti-berfikir-sebelum-tidur/).
 
 ## Bolehkah senarai disimpan dengan suara?
 

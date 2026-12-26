@@ -94,7 +94,7 @@ A gyakorlatban egy megbeszélés, egy hívás vagy a nap vége előtt írj két 
 
 ## Nem ellensúlyozza, hogy megszakításokkal gyorsabban dolgozol?
 
-Lehet, hogy gyorsabb leszel, de ennek ára van. Gloria Mark, Daniela Gudith és Ulrich Klocke 2008-as kísérletében 48 ember válaszolt munkahelyi e-mailekre gyakori megszakításokkal és anélkül. Megszakítva hamarabb végeztek, több hiba nélkül, de jóval több stresszről, frusztrációról, időnyomásról és erőfeszítésről számoltak be. A megszakítások melletti gyorsaságot attól kölcsönzöd, hogyan érzed magad a nap végén.
+Lehet, hogy gyorsabb leszel, de ennek ára van. Gloria Mark, Daniela Gudith és Ulrich Klocke 2008-as kísérletében 48 ember válaszolt munkahelyi e-mailekre gyakori megszakításokkal és anélkül. Megszakítva hamarabb végeztek, több hiba nélkül, de jóval több stresszről, frusztrációról, időnyomásról és erőfeszítésről számoltak be. A megszakítások melletti gyorsaságot attól kölcsönzöd, hogyan érzed magad a nap végén. Ha pedig az ágyban is jár az agyad, próbáld ki [az ötperces listát elalvás előtt](/hu/blog/hogyan-ne-gondolkodj-elalvas-elott/).
 
 ## Vezetheted a listát hanggal is?
 

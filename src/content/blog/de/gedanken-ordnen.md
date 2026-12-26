@@ -84,7 +84,7 @@ Zwei Details aus der Arbeit sind praktisch nützlich:
 
 Schreib also für jeden Punkt auf dem Stapel „Erledigen“ den nächsten konkreten Handgriff auf, nicht das Ziel. Nicht „das mit dem Auto klären“, sondern „Montag um neun die Werkstatt anrufen“. Beim Stapel „Entscheiden“ ist der nächste Schritt oft eine Frage, die du klären musst, oder ein Datum, bis zu dem du entscheidest. Ist der Schritt klar und du schiebst ihn trotzdem auf, lies, [warum wir prokrastinieren](/de/blog/warum-prokrastinieren-wir/).
 
-Dasselbe funktioniert abends. In einer Schlaflaborstudie von 2018 baten Michael Scullin und Kollegen 57 junge Erwachsene, vor dem Schlafengehen fünf Minuten lang zu schreiben, entweder eine To-do-Liste für die nächsten Tage oder eine Liste dessen, was sie bereits erledigt hatten. Die To-do-Gruppe schlief im Schnitt nach etwa 16 Minuten ein, die andere Gruppe nach etwa 25. Wenn sich dein Kopf beim Zubettgehen füllt, sind fünf Minuten mit der Liste für morgen die günstigste Version dieser ganzen Methode.
+Dasselbe funktioniert abends. In einer Schlaflaborstudie von 2018 baten Michael Scullin und Kollegen 57 junge Erwachsene, vor dem Schlafengehen fünf Minuten lang zu schreiben, entweder eine To-do-Liste für die nächsten Tage oder eine Liste dessen, was sie bereits erledigt hatten. Die To-do-Gruppe schlief im Schnitt nach etwa 16 Minuten ein, die andere Gruppe nach etwa 25. Wenn sich dein Kopf beim Zubettgehen füllt, sind fünf Minuten mit der Liste für morgen die günstigste Version dieser ganzen Methode. Wie das Schritt für Schritt geht, steht in [was gegen das Gedankenkarussell beim Einschlafen hilft](/de/blog/gedankenkarussell-stoppen-einschlafen/).
 
 ## Was machst du mit den Gedanken, die Gefühle sind?
 

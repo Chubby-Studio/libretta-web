@@ -84,7 +84,7 @@ Dos detalls de l'article són útils a la pràctica:
 
 Així doncs, per a cada element del munt "fer", escriu el pas físic següent, no l'objectiu. No "arreglar el tema del cotxe", sinó "trucar al taller dilluns a les nou". Per al munt "decidir", el pas següent sol ser una pregunta per respondre o una data en què decidiràs. Si el pas és clar i tot i així l'ajornes, llegeix [per què procrastinem](/ca/blog/per-que-procrastinem/).
 
-El mateix funciona a la nit. En un estudi de laboratori del son del 2018, Michael Scullin i els seus col·legues van demanar a 57 joves que escrivissin cinc minuts abans d'anar a dormir, o bé una llista de tasques per als dies següents, o bé una llista del que ja havien fet. El grup de la llista de tasques es va adormir en uns 16 minuts de mitjana, davant d'uns 25 de l'altre grup. Si se t'omple el cap a l'hora d'anar a dormir, cinc minuts amb la llista de demà són la versió més barata de tot aquest mètode.
+El mateix funciona a la nit. En un estudi de laboratori del son del 2018, Michael Scullin i els seus col·legues van demanar a 57 joves que escrivissin cinc minuts abans d'anar a dormir, o bé una llista de tasques per als dies següents, o bé una llista del que ja havien fet. El grup de la llista de tasques es va adormir en uns 16 minuts de mitjana, davant d'uns 25 de l'altre grup. Si se t'omple el cap a l'hora d'anar a dormir, cinc minuts amb la llista de demà són la versió més barata de tot aquest mètode. T'expliquem com fer-la, pas a pas, a [què fer si no pots deixar de pensar abans de dormir](/ca/blog/deixar-de-pensar-abans-de-dormir/).
 
 ## Què fas amb els pensaments que són sentiments?
 

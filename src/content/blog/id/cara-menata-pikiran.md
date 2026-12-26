@@ -84,7 +84,7 @@ Dua detail dari makalah itu berguna dalam praktik:
 
 Jadi, untuk setiap butir di tumpukan "dikerjakan", tulis langkah fisik paling dekat, bukan tujuannya. Bukan "beresin urusan mobil", tetapi "telepon bengkel hari Senin jam sembilan". Untuk tumpukan "diputuskan", langkah berikutnya sering berupa pertanyaan yang perlu dijawab atau tanggal kapan kamu akan memutuskan. Kalau langkahnya sudah jelas tetapi masih kamu tunda, baca [kenapa kita menunda-nunda](/id/blog/kenapa-kita-menunda-nunda/).
 
-Hal yang sama berlaku di malam hari. Dalam studi laboratorium tidur tahun 2018, Michael Scullin dan rekan-rekannya meminta 57 orang dewasa muda menulis selama lima menit sebelum tidur, entah daftar tugas untuk beberapa hari ke depan atau daftar hal yang sudah mereka kerjakan. Kelompok daftar tugas tertidur rata-rata dalam sekitar 16 menit, dibandingkan sekitar 25 menit pada kelompok lain. Kalau kepalamu penuh menjelang tidur, lima menit dengan daftar untuk besok adalah versi termurah dari seluruh metode ini.
+Hal yang sama berlaku di malam hari. Dalam studi laboratorium tidur tahun 2018, Michael Scullin dan rekan-rekannya meminta 57 orang dewasa muda menulis selama lima menit sebelum tidur, entah daftar tugas untuk beberapa hari ke depan atau daftar hal yang sudah mereka kerjakan. Kelompok daftar tugas tertidur rata-rata dalam sekitar 16 menit, dibandingkan sekitar 25 menit pada kelompok lain. Kalau kepalamu penuh menjelang tidur, lima menit dengan daftar untuk besok adalah versi termurah dari seluruh metode ini. Cara membuatnya, langkah demi langkah, kami jelaskan di [apa yang bisa dilakukan saat tidak bisa berhenti berpikir sebelum tidur](/id/blog/cara-berhenti-berpikir-sebelum-tidur/).
 
 ## Apa yang dilakukan dengan pikiran yang berupa perasaan?
 

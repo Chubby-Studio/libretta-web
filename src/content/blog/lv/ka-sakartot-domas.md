@@ -84,7 +84,7 @@ Divas raksta detaļas ir noderīgas praksē:
 
 Tāpēc katram kaudzes „darīt" punktam uzraksti nākamo fizisko soli, nevis mērķi. Nevis „sakārtot to lietu ar mašīnu", bet „pirmdien deviņos piezvanīt uz servisu". Kaudzei „izlemt" nākamais solis bieži ir jautājums, uz kuru jāatbild, vai datums, līdz kuram izlemsi. Ja solis ir skaidrs, bet tu to tik un tā atliec, izlasi, [kāpēc mēs atliekam darbus](/lv/blog/kapec-mes-atliekam-darbus/).
 
-Tas pats darbojas vakarā. 2018. gada miega laboratorijas pētījumā Maikls Skalins un kolēģi lūdza 57 jauniešus pirms gulētiešanas piecas minūtes rakstīt vai nu darāmo darbu sarakstu nākamajām dienām, vai sarakstu ar jau paveikto. Darāmo darbu grupa aizmiga vidēji aptuveni 16 minūtēs, otra grupa aptuveni 25 minūtēs. Ja tava galva piepildās gulētiešanas laikā, piecas minūtes ar rītdienas sarakstu ir lētākā šīs metodes versija.
+Tas pats darbojas vakarā. 2018. gada miega laboratorijas pētījumā Maikls Skalins un kolēģi lūdza 57 jauniešus pirms gulētiešanas piecas minūtes rakstīt vai nu darāmo darbu sarakstu nākamajām dienām, vai sarakstu ar jau paveikto. Darāmo darbu grupa aizmiga vidēji aptuveni 16 minūtēs, otra grupa aptuveni 25 minūtēs. Ja tava galva piepildās gulētiešanas laikā, piecas minūtes ar rītdienas sarakstu ir lētākā šīs metodes versija. Kā to izdarīt soli pa solim, stāstām rakstā [ko darīt, ja nevari beigt domāt pirms miega](/lv/blog/ka-beigt-domat-pirms-miega/).
 
 ## Ko darīt ar domām, kas ir jūtas?
 

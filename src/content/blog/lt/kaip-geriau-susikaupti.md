@@ -94,7 +94,7 @@ Praktiškai prieš susitikimą, skambutį ar darbo dienos pabaigą įrašyk į s
 
 ## Ar greitesnis darbas su pertraukimais to neatperka?
 
-Gal ir tapsi greitesnis, bet tai kainuoja. 2008 m. Glorios Mark, Danielos Gudith ir Ulricho Klocke eksperimente 48 žmonės atsakinėjo į darbo laiškus su dažnais pertraukimais ir be jų. Pertraukiami jie baigė greičiau, nepadarė daugiau klaidų, tačiau nurodė gerokai daugiau streso, nusivylimo, laiko spaudimo ir pastangų. Greitį pertraukimų metu skoliniesi iš to, kaip jausiesi dienos pabaigoje.
+Gal ir tapsi greitesnis, bet tai kainuoja. 2008 m. Glorios Mark, Danielos Gudith ir Ulricho Klocke eksperimente 48 žmonės atsakinėjo į darbo laiškus su dažnais pertraukimais ir be jų. Pertraukiami jie baigė greičiau, nepadarė daugiau klaidų, tačiau nurodė gerokai daugiau streso, nusivylimo, laiko spaudimo ir pastangų. Greitį pertraukimų metu skoliniesi iš to, kaip jausiesi dienos pabaigoje. O jei galva nenurimsta ir lovoje, išbandyk [penkių minučių sąrašą prieš miegą](/lt/blog/kaip-nustoti-galvoti-pries-miega/).
 
 ## Ar sąrašą galima vesti balsu?
 

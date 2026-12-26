@@ -94,7 +94,7 @@ W praktyce przed spotkaniem, telefonem albo końcem dnia dopisz do listy dwie li
 
 ## Czy szybsza praca przy przerwach tego nie wyrównuje?
 
-Może i będziesz szybszy, ale to kosztuje. W eksperymencie z 2008 roku Glorii Mark, Danieli Gudith i Ulricha Klockego 48 osób odpowiadało na służbowe maile z częstymi przerwami i bez nich. Gdy im przerywano, kończyły szybciej, bez większej liczby błędów, ale zgłaszały wyraźnie więcej stresu, frustracji, presji czasu i wysiłku. Szybkość przy przerwach pożyczasz od tego, jak czujesz się pod koniec dnia.
+Może i będziesz szybszy, ale to kosztuje. W eksperymencie z 2008 roku Glorii Mark, Danieli Gudith i Ulricha Klockego 48 osób odpowiadało na służbowe maile z częstymi przerwami i bez nich. Gdy im przerywano, kończyły szybciej, bez większej liczby błędów, ale zgłaszały wyraźnie więcej stresu, frustracji, presji czasu i wysiłku. Szybkość przy przerwach pożyczasz od tego, jak czujesz się pod koniec dnia. A jeśli w łóżku głowa dalej pracuje, wypróbuj [pięciominutową listę przed snem](/pl/blog/jak-przestac-myslec-przed-snem/).
 
 ## Czy można prowadzić listę głosowo?
 

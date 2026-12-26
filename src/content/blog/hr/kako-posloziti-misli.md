@@ -84,7 +84,7 @@ Dva detalja iz rada korisna su u praksi:
 
 Zato za svaku stavku iz hrpe „napraviti" zapišite sljedeći fizički korak, ne cilj. Ne „srediti ono s autom", nego „u ponedjeljak u devet nazvati servis". Za hrpu „odlučiti" sljedeći korak često je pitanje na koje treba odgovoriti ili datum do kojeg ćete odlučiti. Ako je korak jasan, a svejedno ga odgađate, pročitajte [zašto odgađamo obveze](/hr/blog/zasto-odgadamo-obveze/).
 
-Isto funkcionira i navečer. U istraživanju u laboratoriju za spavanje iz 2018. Michael Scullin i suradnici zamolili su 57 mladih odraslih da pet minuta prije spavanja pišu ili popis zadataka za sljedeće dane ili popis onoga što su već napravili. Skupina s popisom zadataka u prosjeku je zaspala za oko 16 minuta, a druga skupina za oko 25. Ako vam se glava napuni pred spavanje, pet minuta s popisom za sutra najjeftinija je verzija cijele ove metode.
+Isto funkcionira i navečer. U istraživanju u laboratoriju za spavanje iz 2018. Michael Scullin i suradnici zamolili su 57 mladih odraslih da pet minuta prije spavanja pišu ili popis zadataka za sljedeće dane ili popis onoga što su već napravili. Skupina s popisom zadataka u prosjeku je zaspala za oko 16 minuta, a druga skupina za oko 25. Ako vam se glava napuni pred spavanje, pet minuta s popisom za sutra najjeftinija je verzija cijele ove metode. Kako se to radi, korak po korak, objašnjavamo u članku [što učiniti kad ne možete prestati razmišljati prije spavanja](/hr/blog/kako-prestati-razmisljati-prije-spavanja/).
 
 ## Što učiniti s mislima koje su osjećaji?
 

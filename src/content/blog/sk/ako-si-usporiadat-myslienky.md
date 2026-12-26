@@ -84,7 +84,7 @@ Dva detaily zo štúdie sa hodia v praxi:
 
 Pri každej položke z kôpky „urobiť" si teda zapíšte najbližší fyzický krok, nie cieľ. Nie „vyriešiť to s autom", ale „v pondelok o deviatej zavolať do servisu". Pri kôpke „rozhodnúť" je ďalším krokom často otázka, na ktorú treba odpovedať, alebo dátum, do ktorého sa rozhodnete. Ak je krok jasný, a predsa ho odkladáte, prečítajte si, [prečo prokrastinujeme](/sk/blog/preco-prokrastinujeme/).
 
-To isté funguje večer. V štúdii zo spánkového laboratória z roku 2018 požiadali Michael Scullin a kolegovia 57 mladých dospelých, aby päť minút pred spaním písali buď zoznam úloh na ďalšie dni, alebo zoznam toho, čo už urobili. Skupina so zoznamom úloh zaspala v priemere asi za 16 minút, druhá skupina asi za 25. Ak sa vám hlava plní pri zaspávaní, päť minút so zoznamom na zajtra je najlacnejšia verzia celej tejto metódy.
+To isté funguje večer. V štúdii zo spánkového laboratória z roku 2018 požiadali Michael Scullin a kolegovia 57 mladých dospelých, aby päť minút pred spaním písali buď zoznam úloh na ďalšie dni, alebo zoznam toho, čo už urobili. Skupina so zoznamom úloh zaspala v priemere asi za 16 minút, druhá skupina asi za 25. Ak sa vám hlava plní pri zaspávaní, päť minút so zoznamom na zajtra je najlacnejšia verzia celej tejto metódy. Ako na to krok za krokom, opisujeme v článku [čo robiť, keď neviete pred spaním prestať premýšľať](/sk/blog/ako-prestat-premyslat-pred-spanim/).
 
 ## Čo robiť s myšlienkami, ktoré sú pocitmi?
 

@@ -94,7 +94,7 @@ En pratique, avant une réunion, un appel ou la fin de la journée, ajoutez deux
 
 ## Travailler plus vite malgré les interruptions, ça ne compense pas ?
 
-On va peut-être plus vite, mais cela a un prix. Dans une expérience de 2008 menée par Gloria Mark, Daniela Gudith et Ulrich Klocke, 48 personnes ont répondu à des e-mails professionnels avec et sans interruptions fréquentes. Interrompues, elles finissaient plus vite, sans plus d'erreurs, mais déclaraient nettement plus de stress, de frustration, de pression temporelle et d'effort. La vitesse sous interruption s'emprunte à l'état dans lequel on finit la journée.
+On va peut-être plus vite, mais cela a un prix. Dans une expérience de 2008 menée par Gloria Mark, Daniela Gudith et Ulrich Klocke, 48 personnes ont répondu à des e-mails professionnels avec et sans interruptions fréquentes. Interrompues, elles finissaient plus vite, sans plus d'erreurs, mais déclaraient nettement plus de stress, de frustration, de pression temporelle et d'effort. La vitesse sous interruption s'emprunte à l'état dans lequel on finit la journée. Et si, une fois au lit, votre tête tourne encore, essayez [la liste de cinq minutes avant de dormir](/fr/blog/arreter-de-penser-avant-de-dormir/).
 
 ## Peut-on tenir la liste à la voix ?
 
