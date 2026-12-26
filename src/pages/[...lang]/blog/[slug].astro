@@ -163,7 +163,7 @@ const jsonLd = {
   </div>
 
   <article class="post" data-category={categoryId(post)} style={mass}>
-    {kind !== "form" && takeaways.length > 0 && (
+    {kind === "wave" && takeaways.length > 0 && (
       <section class="takeaways across" aria-labelledby="takeaways">
         <h2 id="takeaways">{t.post_takeaways}</h2>
         <ul>{takeaways.map((item) => <li>{item}</li>)}</ul>
@@ -188,6 +188,14 @@ const jsonLd = {
         <Cta slot="middle" code={code} source={entry.data.key} compact />
       </Split>
     </div>
+
+    {/* The first paragraph already gives the answer, so what to keep of the post closes it. */}
+    {kind === "scale" && takeaways.length > 0 && (
+      <section class="recap" aria-labelledby="takeaways">
+        <h2 id="takeaways">{t.post_takeaways}</h2>
+        <ul>{takeaways.map((item) => <li>{item}</li>)}</ul>
+      </section>
+    )}
 
     {faq.length > 0 && (
       <section class="faq" aria-labelledby="faq">
