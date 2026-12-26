@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Sprachnotizen, die du wirklich wieder liest"
 description: "Eine Sprachnotiz, die niemand anhört, ist eine verlorene Erinnerung. Drei Gewohnheiten, um Ideen so zu diktieren, dass du sie findest, verstehst und nutzt."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Eine Person tippt an einem Küchentisch im Gegenlicht auf einem Laptop; auf dem Tisch davor liegt ein iPhone mit dem Display nach unten, in Orange."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Eine Person zieht eine Karte aus einem riesigen Karteikasten (KI-generiertes Bild)."
 category: "Ideen"
 tags: ["Sprachmemos", "Diktieren", "Gewohnheiten"]
 author: patricia

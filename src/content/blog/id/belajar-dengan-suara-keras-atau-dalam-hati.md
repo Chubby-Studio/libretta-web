@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Belajar dengan suara keras atau dalam hati: mana lebih baik?"
 description: "Ucapkan dengan suara keras yang harus diingat, baca sisanya dalam hati, lalu jelaskan dari ingatan tanpa melihat. Inilah kata riset tentang memori."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Seseorang berdiri di samping dinding rak panjang di perpustakaan sambil memegang buku catatan oranye terbuka yang menutupi wajahnya (gambar dibuat dengan AI)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Seseorang di puncak tumpukan buku raksasa menggambar garis oranye di udara (gambar dibuat dengan AI)."
 category: "Belajar"
 tags: ["Pelajar", "Ingatan", "Metode mencatat"]
 author: patricia

@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Kodėl atidėliojame: tai ne tinginystė, o bėgimas nuo jausmo"
 description: "Kodėl atidėliojame? Kad palengvintume nemalonų jausmą, kurį kelia užduotis, o ne iš tinginystės. Ką sako tyrimai ir penki būdai lengviau pradėti."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Nespalvotas kambarys su šviesa pro langą; priekyje uždarytas oranžinis aplankas ant tuščio stalo, o fone fotelyje sėdintis žmogus, nusisukęs į kitą pusę, veidas šešėlyje (DI sukurtas vaizdas)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Žmogus tolsta nuo aplanko, aukšto kaip pastatas (DI sukurtas vaizdas)."
 category: "Produktyvumas"
 tags: ["Įpročiai", "Susikaupimas", "ADHD"]
 author: asier

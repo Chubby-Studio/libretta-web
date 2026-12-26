@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Ako si usporiadať myšlienky, keď máte v hlave chaos"
 description: "Ak si chcete usporiadať myšlienky, dostaňte všetko von na papier alebo nahlas, rozdeľte to na tri kôpky a každej otvorenej veci dajte ďalší krok."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Človek sedí na stoličke vo svetlej, prázdnej miestnosti a číta, vedľa stola s jedným ručne písaným listom poznámok; list je jediná vec v sýtej oranžovej a v pozadí sedí bokom niekoľko ďalších ľudí (obrázok vytvorený umelou inteligenciou)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Človek nesie žltý trojuholník k obrovskej škatuli so šiestimi priehradkami (obrázok vytvorený pomocou AI)."
 category: "Čistá myseľ"
 tags: ["Stres", "Sústredenie", "Metódy písania poznámok"]
 author: patricia

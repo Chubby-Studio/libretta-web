@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "대화를 놓치지 않고 회의 녹음하는 법"
 description: "필기하면서 동시에 듣기는 어렵습니다. 회의를 준비하고 녹음하고 다시 보는 방법을 알면, 한 시간짜리 음성이 아니라 결정 사항을 들고 나올 수 있습니다."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "큰 창이 있는 방의 긴 테이블에서 네 사람이 조용히 일하고 있다. 앞쪽에는 주황색 빈 의자가 하나 있다."
-imageCaption: "받아 적는 사람의 의자. 녹음하면 아무도 그 자리에 앉지 않아도 됩니다."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "거대한 커피잔 받침에 앉아 이야기를 나누는 아주 작은 세 사람 (AI로 생성한 이미지)."
 category: "회의"
 tags: ["텍스트 변환", "음성 메모", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ draft: false
 
 > 가장 좋은 회의 메모는 화면 한 장에 들어갑니다. 나머지는 음성입니다.
 
-![테이블을 사이에 두고 대화하는 두 사람. 그 사이에 주황색 탁상 마이크.](../../../assets/blog/manos-microfono.png)
+![테이블을 사이에 두고 대화하는 두 사람. 그 사이에 주황색 탁상 마이크.](../../../assets/blog/microfono-en-la-mesa.webp)
 *테이블 가운데 둔 마이크는 두 사람의 목소리를 똑같이 잡아냅니다.*
 
 ## 회의 후: 한 시간짜리 음성을 다섯 줄로

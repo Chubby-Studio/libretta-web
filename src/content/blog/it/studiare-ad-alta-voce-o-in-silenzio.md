@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Studiare ad alta voce o in silenzio: cosa funziona meglio?"
 description: "Di' ad alta voce ciò che devi ricordare, leggi il resto in silenzio e alla fine ripeti a memoria, senza guardare. Cosa dice la ricerca sulla memoria."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Una persona in piedi accanto a una lunga parete di scaffali in una biblioteca tiene un taccuino arancione aperto che le copre il viso (immagine generata con IA)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Una persona in cima a una pila di libri giganti disegna una linea arancione nell'aria (immagine generata con IA)."
 category: "Studio"
 tags: ["Studenti", "Memoria", "Metodi per prendere appunti"]
 author: patricia

@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Röstmemon som du faktiskt läser igen"
 description: "Ett röstmemo som ingen lyssnar på är en förlorad påminnelse. Tre vanor för att tala in idéer som du sedan kan hitta, förstå och använda."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "En person skriver på en bärbar dator vid ett köksbord i motljus; på bordet framför ligger en iPhone med skärmen nedåt, i orange."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "En person drar upp ett kort ur en jättelik kortlåda (AI-genererad bild)."
 category: "Idéer"
 tags: ["Röstmemon", "Diktering", "Vanor"]
 author: patricia

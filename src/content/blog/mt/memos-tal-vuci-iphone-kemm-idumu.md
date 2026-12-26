@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Memos tal-Vuċi fuq iPhone: kemm jista' jirrekordja"
 description: "Apple ma tagħtix limitu ta' ħin lil Memos tal-Vuċi, jiddeċiedi l-ispazju liberu. Kemm tieħu siegħa, x'jista' jaqtagħha u kif tipprepara ruħek."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "iPhone oranġjo wiċċu 'l isfel fuq quddiem ta' mejda twila; fl-isfond, kontra d-dawl u mċajpra, diversi persuni bilqiegħda fuq iż-żewġ naħat (stampa ġġenerata bl-IA)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Persuna ċkejkna quddiem it-tarf ta' romblu ġgant ta' tejp oranġjo (immaġni ġġenerata bl-IA)."
 category: "Gwidi ta' Apple"
 tags: ["Memos tal-Vuċi", "iPhone", "Traskrizzjoni"]
 author: asier

@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Kako snimiti sastanak, a ne propustiti razgovor"
 description: "Bilježiti i slušati u isto vrijeme ne ide. Kako pripremiti, snimiti i pregledati sastanak da s njega izađeš s odlukama, a ne sa satom snimke."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Četiri osobe tiho rade za dugim stolom u prostoriji s velikim prozorima; u prvom planu prazna narančasta stolica."
-imageCaption: "Stolica onoga tko sluša. Ako snimaš, nitko ne mora sjediti na njoj."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Tri sićušne osobe čavrljaju sjedeći na tanjuriću goleme šalice kave (slika izrađena umjetnom inteligencijom)."
 category: "Sastanci"
 tags: ["Transkripcija", "Diktafon", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Zapisuj samo ono što snimka neće uhvatiti.
 
 > Najbolja bilješka sa sastanka stane na jedan zaslon. Sve ostalo je snimka.
 
-![Dvije osobe razgovaraju sa suprotnih strana stola; između njih narančasti stolni mikrofon.](../../../assets/blog/manos-microfono.png)
+![Dvije osobe razgovaraju sa suprotnih strana stola; između njih narančasti stolni mikrofon.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Mikrofon na sredini stola jednako dobro hvata oboje.*
 
 ## Poslije: od sata snimke do pet redaka

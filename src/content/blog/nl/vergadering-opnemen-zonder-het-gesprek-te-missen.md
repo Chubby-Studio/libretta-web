@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Een vergadering opnemen zonder het gesprek te missen"
 description: "Aantekeningen maken en tegelijk luisteren werkt niet. Zo bereid je een vergadering voor, neem je haar op en hou je besluiten over in plaats van een uur audio."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Vier mensen werken in stilte aan een lange tafel in een ruimte met grote ramen; op de voorgrond een lege stoel in oranje."
-imageCaption: "De stoel van wie luistert. Als je opneemt, hoeft niemand erop te zitten."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Drie piepkleine mensen kletsen op het schoteltje van een reusachtige koffiekop (met AI gemaakte afbeelding)."
 category: "Vergaderingen"
 tags: ["Transcriptie", "Dictafoon", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Noteer alleen wat de opname niet gaat vastleggen.
 
 > De beste vergadernotitie past op één scherm. De rest is de audio.
 
-![Twee mensen praten aan weerszijden van een tafel; tussen hen een tafelmicrofoon in oranje.](../../../assets/blog/manos-microfono.png)
+![Twee mensen praten aan weerszijden van een tafel; tussen hen een tafelmicrofoon in oranje.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Een microfoon midden op tafel vangt beide mensen even goed op.*
 
 ## Daarna: van een uur audio naar vijf regels

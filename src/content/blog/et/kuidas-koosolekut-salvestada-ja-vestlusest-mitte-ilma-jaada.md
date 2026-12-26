@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Kuidas koosolekut salvestada nii, et vestlusest ilma ei jää"
 description: "Märkmete tegemine ja kuulamine korraga ei õnnestu. Kuidas koosolekut ette valmistada, salvestada ja üle vaadata, et lahkuda otsustega, mitte tunni helifailiga."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Neli inimest töötavad vaikselt pika laua taga suurte akendega ruumis; esiplaanil tühi oranž tool."
-imageCaption: "Kuulaja tool. Kui salvestad, ei pea keegi sellel istuma."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Kolm pisikest inimest lobiseb hiigelsuure kohvitassi alustassil (tehisintellektiga loodud pilt)."
 category: "Koosolekud"
 tags: ["Transkriptsioon", "Häälmemod", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Kirjuta üles ainult see, mida salvestis ei püüa.
 
 > Parim koosolekumärge mahub ühele ekraanile. Kõik muu on helis.
 
-![Kaks inimest räägivad laua eri pooltel; nende vahel oranž lauamikrofon.](../../../assets/blog/manos-microfono.png)
+![Kaks inimest räägivad laua eri pooltel; nende vahel oranž lauamikrofon.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Laua keskel olev mikrofon püüab mõlemat ühtviisi hästi.*
 
 ## Pärast: tunnisest helist viie reani

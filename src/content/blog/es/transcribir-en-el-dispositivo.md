@@ -6,8 +6,8 @@ date: 2026-11-09
 category: Privacidad
 author: asier
 tags: [IA en el dispositivo, Transcripción, iPhone]
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: Vista cenital de una mesa con dos tazas de café, manos y una libreta; en el centro, un iPhone en naranja.
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Una persona escribe en una mesa dentro de un móvil gigante, entre dos árboles (imagen generada con IA)."
 takeaways:
   - Transcribir en el dispositivo significa que el modelo que convierte la voz en texto se ejecuta en tu iPhone, iPad o Mac, y el audio no viaja a ningún servidor para transcribirse.
   - Lo único que se descarga es el modelo de cada idioma, una vez. Después funciona sin conexión.

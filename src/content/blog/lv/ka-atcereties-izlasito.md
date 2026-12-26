@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Kā atcerēties izlasīto, saskaņā ar atmiņas pētījumiem
 description: "Lai atcerētos izlasīto, aizver grāmatu, atsauc saturu atmiņā saviem vārdiem un atgriezies pie tā pēc dažām dienām. Pārlasīšana palīdz maz."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Cilvēks sēž viens uz melna krēsla tukšā, gaišā telpā, sakrustojis kājas, un tur atvērtu piezīmju grāmatiņu sejas priekšā; grāmatiņa ir vienīgais spilgti oranžais priekšmets (ar MI ģenerēts attēls).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Cilvēks iet pa milzīgu grāmatzīmi un atstāj pēdas (ar MI ģenerēts attēls)."
 category: Mācības
 tags: [Atmiņa, Piezīmju veidošanas metodes, Studenti]
 author: patricia

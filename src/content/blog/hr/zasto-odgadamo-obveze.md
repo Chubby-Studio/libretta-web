@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Zašto odgađamo obveze: nije lijenost, nego bijeg od nelagode"
 description: "Zašto odgađamo obveze? Da ublažimo nelagodu koju zadatak izaziva, a ne iz lijenosti. Što kažu istraživanja i pet načina da početak bude lakši."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Crno-bijela soba sa svjetlom s prozora; u prvom planu zatvorena narančasta mapa na praznom stolu, a u pozadini osoba koja sjedi u naslonjaču, okrenuta na drugu stranu i s licem u sjeni (slika generirana umjetnom inteligencijom)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Osoba se udaljava od mape visoke poput zgrade (slika izrađena umjetnom inteligencijom)."
 category: "Produktivnost"
 tags: ["Navike", "Fokus", "ADHD"]
 author: asier

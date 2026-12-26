@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Ar geriau mokytis garsiai, ar tyliai?"
 description: "Garsiai sakyk tai, ką reikia įsiminti, kitką skaityk tyliai, o pabaigoje viską paaiškink iš atminties. Ką rodo atminties tyrimai."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Žmogus stovi prie ilgos bibliotekos lentynų sienos ir laiko atverstą oranžinę užrašų knygelę, kuri dengia jo veidą (dirbtinio intelekto sukurtas vaizdas)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Žmogus ant milžiniškų knygų krūvos piešia ore oranžinę liniją (DI sukurtas vaizdas)."
 category: "Mokymasis"
 tags: ["Studentai", "Atmintis", "Užrašų darymo metodai"]
 author: patricia

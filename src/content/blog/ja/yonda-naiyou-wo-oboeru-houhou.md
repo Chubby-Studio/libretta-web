@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: 読んだ内容を覚える方法、記憶研究でわかったこと
 description: 読み返しやマーカー引きは勉強した気になれますが、効果は小さめです。読んだ内容を覚えるには、本を閉じて自分の言葉で思い出し、数日後にもう一度戻ってきましょう。
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: がらんとした明るい部屋で、黒い椅子に一人で脚を組んで座り、開いたノートを顔の前に掲げる人。鮮やかなオレンジ色なのはノートだけ（AI生成画像）。
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "巨大なしおりの上を歩き、足跡を残していく人（AIで生成した画像）。"
 category: 勉強
 tags: [記憶, ノート術, 学生]
 author: patricia

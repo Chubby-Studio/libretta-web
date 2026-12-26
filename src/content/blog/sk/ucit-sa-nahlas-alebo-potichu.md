@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Je lepšie učiť sa nahlas alebo potichu?"
 description: "Nahlas hovorte to, čo si potrebujete zapamätať, zvyšok čítajte potichu a nakoniec učivo vysvetlite spamäti. Čo hovorí výskum pamäti."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Človek stojí pri dlhej stene regálov v knižnici a drží otvorený oranžový zápisník, ktorý mu zakrýva tvár (obrázok vytvorený umelou inteligenciou)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Človek na kope obrovských kníh kreslí do vzduchu oranžovú čiaru (obrázok vytvorený pomocou AI)."
 category: "Štúdium"
 tags: ["Študenti", "Pamäť", "Metódy písania poznámok"]
 author: patricia

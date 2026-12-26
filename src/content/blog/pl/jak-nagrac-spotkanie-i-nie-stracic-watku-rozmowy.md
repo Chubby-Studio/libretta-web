@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Jak nagrać spotkanie i nie stracić wątku rozmowy"
 description: "Notowanie i słuchanie jednocześnie nie działa. Jak przygotować, nagrać i przejrzeć spotkanie, żeby wyjść z niego z decyzjami, a nie z godziną nagrania."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Cztery osoby pracują w ciszy przy długim stole w sali z dużymi oknami; na pierwszym planie puste krzesło w kolorze pomarańczowym."
-imageCaption: "Krzesło tego, kto słucha. Jeśli nagrywasz, nikt nie musi go zajmować."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Trzy maleńkie osoby gawędzą, siedząc na spodku ogromnej filiżanki kawy (obraz wygenerowany przez AI)."
 category: "Spotkania"
 tags: ["Transkrypcja", "Dyktafon", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Zapisuj tylko to, czego nagranie nie wyłapie.
 
 > Najlepsza notatka ze spotkania mieści się na jednym ekranie. Cała reszta jest w nagraniu.
 
-![Dwie osoby rozmawiają po obu stronach stołu; między nimi pomarańczowy mikrofon stołowy.](../../../assets/blog/manos-microfono.png)
+![Dwie osoby rozmawiają po obu stronach stołu; między nimi pomarańczowy mikrofon stołowy.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Mikrofon na środku stołu zbiera obie osoby tak samo dobrze.*
 
 ## Potem: z godziny nagrania do pięciu linijek

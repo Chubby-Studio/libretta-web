@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Ein Meeting aufnehmen, ohne das Gespräch zu verpassen"
 description: "Mitschreiben und zuhören zugleich klappt nicht. So bereitest du ein Meeting vor, nimmst es auf und gehst mit Entscheidungen statt einer Stunde Audio raus."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Vier Menschen arbeiten still an einem langen Tisch in einem Raum mit großen Fenstern; im Vordergrund ein leerer Stuhl in Orange."
-imageCaption: "Der Stuhl dessen, der zuhört. Wenn du aufnimmst, muss niemand darauf sitzen."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Drei winzige Menschen plaudern auf der Untertasse einer riesigen Kaffeetasse (KI-generiertes Bild)."
 category: "Meetings"
 tags: ["Transkription", "Sprachmemos", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Notiere nur, was die Aufnahme nicht festhält.
 
 > Die beste Meeting-Notiz passt auf einen Bildschirm. Alles andere ist das Audio.
 
-![Zwei Menschen unterhalten sich an einem Tisch; zwischen ihnen ein Tischmikrofon in Orange.](../../../assets/blog/manos-microfono.png)
+![Zwei Menschen unterhalten sich an einem Tisch; zwischen ihnen ein Tischmikrofon in Orange.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Ein Mikrofon in der Mitte des Tisches nimmt beide gleich gut auf.*
 
 ## Danach: von einer Stunde Audio zu fünf Zeilen

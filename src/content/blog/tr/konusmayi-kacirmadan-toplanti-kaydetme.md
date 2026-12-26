@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Konuşmayı kaçırmadan toplantı nasıl kaydedilir"
 description: "Not almak ve aynı anda dinlemek olmuyor. Bir toplantıyı hazırlamak, kaydetmek ve gözden geçirmek için yöntem; bir saatlik ses yerine kararlarla çıkın."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Büyük pencereli bir odada uzun bir masada dört kişi sessizce çalışıyor; ön planda turuncu, boş bir sandalye."
-imageCaption: "Dinleyenin sandalyesi. Kayıt alıyorsan kimsenin orada oturması gerekmez."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Üç minicik insan dev bir kahve fincanının tabağında oturmuş sohbet ediyor (yapay zekâyla üretilmiş görsel)."
 category: "Toplantılar"
 tags: ["Transkripsiyon", "Ses Kayıtları", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Yalnızca kaydın yakalamayacağı şeyleri not al.
 
 > En iyi toplantı notu tek bir ekrana sığar. Geri kalan her şey seste.
 
-![İki kişi bir masanın iki yanında konuşuyor; aralarında turuncu bir masa mikrofonu.](../../../assets/blog/manos-microfono.png)
+![İki kişi bir masanın iki yanında konuşuyor; aralarında turuncu bir masa mikrofonu.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Masanın ortasındaki bir mikrofon ikisini de eşit alır.*
 
 ## Sonra: bir saatlik sesten beş satıra

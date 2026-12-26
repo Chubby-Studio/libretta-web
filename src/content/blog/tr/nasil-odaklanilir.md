@@ -3,8 +3,8 @@ key: focus-better
 title: "Nasıl daha iyi odaklanılır: her dağınıklık için tek liste"
 description: "Daha iyi odaklanmak için yanında bir liste tut. Aklına bir şey gelince birkaç kelimeyle yaz ve devam et. Ara vermeden önce nerede kaldığını not et."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Aydınlık, boş bir odada sandalyede oturan biri yüzünün önünde tuttuğu bir kitabı okuyor, arka planda birkaç kişi okuyor ya da yazıyor; ön planda bir masanın üstünde ekranı aşağı bakan bir iPhone duruyor, tek parlak turuncu şey o (yapay zekâyla üretilmiş görsel)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Bir kişi dev bir lambanın ışık çemberinde küçük bir masada okuyor; çemberin dışında kâğıt uçaklar duruyor (yapay zekâyla üretilmiş görsel)."
 category: "Verimlilik"
 tags: ["Odaklanma", "Alışkanlıklar", "Not alma yöntemleri"]
 author: asier

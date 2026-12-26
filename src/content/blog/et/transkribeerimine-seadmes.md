@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Mida tähendab transkribeerimine seadmes"
 description: "Kui heli muutub tekstiks sinu telefonis, ei saa seda ükski server. Mis sinu jaoks muutub, millised on piirangud ja millal on pilvel mõte."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Pealtvaade lauale kahe kohvitassi, käte ja märkmikuga; keskel oranž iPhone."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Inimene kirjutab laua taga hiigelsuure telefoni sees kahe puu vahel (tehisintellektiga loodud pilt)."
 category: "Privaatsus"
 tags: ["Seadmesisene tehisaru", "Transkriptsioon", "iPhone"]
 author: asier

@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "脑子一团乱时，如何整理思绪"
 description: "大脑一次只能装下大约四件事。整理思绪的方法是：先把一切写在纸上或说出来，分成三堆，再给每件悬而未决的事定下一步。"
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "一个人坐在明亮、空旷房间里的椅子上看书，身旁的桌上放着一张手写笔记；那张纸是画面中唯一的亮橙色物件，背景里还有几个人分开坐着（AI 生成的图片）。"
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "一个人拿着黄色三角形走向有六个格子的巨大托盘（AI 生成的图片）。"
 category: "清晰思维"
 tags: ["压力", "专注", "笔记方法"]
 author: patricia

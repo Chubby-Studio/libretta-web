@@ -233,6 +233,89 @@ export const GET: APIRoute = () => {
     picker.addEventListener("focusout", function (e) { if (e.relatedTarget && !picker.contains(e.relatedTarget)) picker.open = false; });
   }
 
+  // The contents at hand while a post is read on a phone or a tablet: a small piece at the foot of the
+  // window with the section being read, that opens into all of them. Returns what to do on scroll.
+  function guideOf(nav, entries) {
+    var title = nav.getAttribute("aria-label");
+    var prose = document.querySelector("[data-prose]");
+    var root = document.createElement("div");
+    root.className = "guide";
+    root.innerHTML = '<button type="button" aria-expanded="false" aria-controls="guide-list"><span class="now"></span><span class="count"></span><svg class="turn" viewBox="0 0 12 12" aria-hidden="true"><path d="m2 8 4-4 4 4"/></svg></button><ol id="guide-list"></ol>';
+    var button = root.querySelector("button"), now = root.querySelector(".now"), count = root.querySelector(".count"), list = root.querySelector("ol");
+    var links = entries.map(function (e) {
+      var li = document.createElement("li"), a = e.a.cloneNode(true);
+      li.appendChild(a);
+      list.appendChild(li);
+      return a;
+    });
+    nav.appendChild(root);
+    var at = -2, open = false, going = -1, settle = 0;
+    var calm = matchMedia("(prefers-reduced-motion: reduce)");
+    var write = function () {
+      var text = open || at < 0 ? title : links[at].textContent;
+      if (now.textContent !== text) {
+        now.textContent = text;
+        if (now.animate && !calm.matches) now.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: "ease-out" });
+      }
+      count.textContent = Math.max(at + 1, 1) + "/" + links.length;
+    };
+    var go = function (i) {
+      if (i === at) return;
+      if (links[at]) links[at].removeAttribute("aria-current");
+      if (links[i]) links[i].setAttribute("aria-current", "location");
+      at = i;
+      write();
+    };
+    var set = function (value) {
+      if (value === open) return;
+      open = value;
+      root.classList.toggle("open", open);
+      button.setAttribute("aria-expanded", String(open));
+      if (open && links[at]) list.scrollTop = links[at].offsetTop - list.clientHeight / 2;
+      write();
+    };
+    // Above the notice of the cookies while it is there.
+    var lift = function () {
+      var notice = document.querySelector(".notice");
+      root.style.setProperty("--lift", notice ? notice.offsetHeight + 12 + "px" : "0px");
+    };
+    new MutationObserver(lift).observe(document.body, { childList: true });
+    addEventListener("resize", lift);
+    lift();
+    var arrived = function () { clearTimeout(settle); going = -1; tick(); };
+    var tick = function () {
+      var i = -1, line = innerHeight * 0.3;
+      entries.forEach(function (e, n) { if (e.h.getBoundingClientRect().top < line) i = n; });
+      var box = prose.getBoundingClientRect();
+      var here = box.top < line && box.bottom > innerHeight * 0.6;
+      root.classList.toggle("here", here || going > -1);
+      if (!here && going < 0) set(false);
+      go(going > -1 ? going : i);
+    };
+    button.addEventListener("click", function () { set(!open); });
+    links.forEach(function (a, i) {
+      a.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+        e.preventDefault();
+        var h = entries[i].h;
+        going = i;
+        go(i);
+        set(false);
+        history.replaceState(null, "", a.hash);
+        h.tabIndex = -1;
+        h.focus({ preventScroll: true });
+        h.scrollIntoView({ behavior: calm.matches ? "auto" : "smooth", block: "start" });
+        clearTimeout(settle);
+        settle = setTimeout(arrived, 1500);
+      });
+    });
+    addEventListener("scrollend", function () { if (going > -1) arrived(); });
+    document.addEventListener("pointerdown", function (e) { if (open && !root.contains(e.target)) set(false); });
+    root.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) { set(false); button.focus(); } });
+    root.addEventListener("focusout", function (e) { if (e.relatedTarget && !root.contains(e.relatedTarget)) set(false); });
+    return tick;
+  }
+
   // The contents of a post: open in the margin of a wide screen, closed in its card on a narrow one,
   // with the section being read marked.
   var contents = document.querySelector("[data-contents]");
@@ -246,8 +329,10 @@ export const GET: APIRoute = () => {
       return { a: a, h: document.getElementById(decodeURIComponent(a.hash.slice(1))) };
     }).filter(function (e) { return e.h; });
     var frame = 0, marked2 = null;
+    var guide = entries.length ? guideOf(contents, entries) : null;
     var mark = function () {
       frame = 0;
+      if (guide && !wide.matches) { guide(); return; }
       var current = null;
       entries.forEach(function (e) { if (e.h.getBoundingClientRect().top < innerHeight * 0.3) current = e.a; });
       if (current === marked2) return;
@@ -256,6 +341,7 @@ export const GET: APIRoute = () => {
       marked2 = current;
     };
     mark();
+    wide.addEventListener("change", mark);
     addEventListener("scroll", function () { if (!frame) frame = requestAnimationFrame(mark); }, { passive: true });
   }
 

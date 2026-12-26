@@ -3,8 +3,8 @@ key: focus-better
 title: "Besser konzentrieren: eine Liste für jede Ablenkung"
 description: "Besser konzentrieren: Leg eine Liste neben dich. Kommt dir ein Gedanke oder eine Aufgabe dazwischen, notier sie kurz. Vor der Pause: wo es weitergeht."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Eine Person sitzt auf einem Stuhl in einem hellen, kargen Raum und liest ein Buch, das sie vor ihr Gesicht hält, im Hintergrund lesen oder schreiben ein paar andere Menschen; im Vordergrund liegt ein iPhone mit dem Display nach unten auf einem Tisch, das Einzige in kräftigem Orange (KI-generiertes Bild)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Eine Person liest an einem kleinen Tisch im Lichtkreis einer riesigen Lampe; draußen liegen Papierflieger (KI-generiertes Bild)."
 category: "Produktivität"
 tags: ["Konzentration", "Gewohnheiten", "Notizmethoden"]
 author: asier

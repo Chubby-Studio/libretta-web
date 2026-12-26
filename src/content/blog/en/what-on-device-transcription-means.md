@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "What on-device transcription means"
 description: "When audio becomes text inside your phone, no server receives it. What changes for you, what its limits are and when the cloud makes sense."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Overhead view of a table with two coffee cups, hands and a notebook; in the middle, an iPhone in orange."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "A person writes at a table inside a giant phone, between two trees (AI-generated image)."
 category: "Privacy"
 tags: ["On-device AI", "Transcription", "iPhone"]
 author: asier

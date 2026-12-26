@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Belajar dengan membaca kuat atau senyap: mana lebih baik?"
 description: "Sebut dengan kuat apa yang perlu diingat, baca yang lain secara senyap, kemudian terangkan daripada ingatan tanpa melihat. Ini kata kajian ingatan."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Seseorang berdiri di sebelah dinding rak buku yang panjang di perpustakaan sambil memegang buku nota oren terbuka yang menutup mukanya (imej dijana AI)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Seseorang di atas timbunan buku gergasi melukis garisan oren di udara (imej dijana AI)."
 category: "Pembelajaran"
 tags: ["Pelajar", "Ingatan", "Kaedah mencatat nota"]
 author: patricia

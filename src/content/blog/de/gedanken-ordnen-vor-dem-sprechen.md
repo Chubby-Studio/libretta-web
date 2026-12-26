@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Gedanken ordnen vor dem Sprechen: ein Satz und drei Punkte"
 description: "Gedanken ordnen vor dem Sprechen: Leg den Satz fest, der hängen bleiben soll, stütze ihn mit drei Punkten und probe einmal laut. Fünf Minuten genügen."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Eine Person von hinten, stehend in einem leeren Besprechungsraum mit Stuhlreihen, hält ein orangefarbenes Notizblatt in der Hand (KI-generiertes Bild)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Eine Person steht auf dem ersten von vier riesigen runden Trittsteinen und blickt zu den nächsten (KI-generiertes Bild)."
 category: "Kommunikation"
 tags: ["Öffentliches Sprechen", "Notizmethoden", "Karriere"]
 author: patricia

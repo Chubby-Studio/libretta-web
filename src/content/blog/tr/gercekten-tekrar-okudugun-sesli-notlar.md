@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Gerçekten tekrar okuduğun sesli notlar"
 description: "Kimsenin dinlemediği bir sesli not, kaybolmuş bir hatırlatmadır. Fikirleri sonradan bulup anlayıp kullanabileceğin şekilde kaydetmek için üç alışkanlık."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Biri ters ışıkta bir mutfak masasında dizüstü bilgisayarla yazıyor; öndeki masada ekranı aşağı bakan turuncu bir iPhone."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Bir kişi dev bir kart çekmecesinden bir kart çekiyor (yapay zekâyla üretilmiş görsel)."
 category: "Fikirler"
 tags: ["Ses Kayıtları", "Dikte", "Alışkanlıklar"]
 author: patricia

@@ -3,8 +3,8 @@ key: focus-better
 title: "How to focus better: one list for every distraction"
 description: "To focus better, keep one list beside you. When a stray thought or task pops up, write it in a few words and go back. Before you stop, note where to resume."
 date: 2026-12-20
-image: ./how-to-focus-better.png
-imageAlt: A person sits on a chair in a bright, bare room, reading a book held in front of their face, with a few other people reading or writing in the background; in the foreground an iPhone lies face down on a table, the only thing in solid orange (AI-generated image).
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "A person reads at a small table inside the pool of light of a giant lamp, with paper planes left outside it (AI-generated image)."
 category: Productivity
 tags: [Focus, Habits, Note-taking methods]
 author: asier

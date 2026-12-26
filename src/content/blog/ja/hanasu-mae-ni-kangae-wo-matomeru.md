@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "話す前に考えをまとめる：結論は一文、ポイントは3つ"
 description: "話す前に考えをまとめるには、相手に覚えてほしい一文を決め、それを支えるポイントを3つまで選び、一度声に出して練習します。5分でできます。"
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "椅子が並ぶ誰もいない会議室に立つ人の後ろ姿。手にはオレンジ色のメモ用紙を持っている（AIで生成した画像）。"
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "四つ並んだ巨大な丸い飛び石の最初の一つに立ち、次の石を見つめる人（AIで生成した画像）。"
 category: "コミュニケーション"
 tags: ["人前で話す", "ノート術", "キャリア"]
 author: patricia

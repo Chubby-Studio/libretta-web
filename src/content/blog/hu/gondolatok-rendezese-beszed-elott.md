@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Gondolatok rendezése beszéd előtt: egy mondat és három pont"
 description: "Rendezd a gondolataidat, mielőtt beszélsz: válaszd ki a mondatot, amire emlékezzenek, három pontot, ami alátámasztja, és próbáld el egyszer hangosan."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Egy hátulról látható ember áll egy üres tárgyalóban, széksorok között, kezében narancssárga jegyzetlappal (MI által generált kép)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Valaki négy hatalmas kerek lépőkő közül az elsőn áll, és a következők felé néz (MI-vel készült kép)."
 category: "Kommunikáció"
 tags: ["Nyilvános beszéd", "Jegyzetelési módszerek", "Karrier"]
 author: patricia

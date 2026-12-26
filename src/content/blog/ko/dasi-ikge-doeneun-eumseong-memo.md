@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "정말로 다시 읽게 되는 음성 메모"
 description: "아무도 듣지 않는 음성 메모는 사라진 알림입니다. 나중에 찾고, 이해하고, 쓸 수 있는 아이디어를 말로 남기는 세 가지 습관을 소개합니다."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "역광이 드는 주방 테이블에서 노트북으로 타이핑하는 사람. 앞쪽 테이블에 주황색 iPhone이 뒤집혀 놓여 있다."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "거대한 카드 서랍에서 카드 한 장을 꺼내는 사람 (AI로 생성한 이미지)."
 category: "아이디어"
 tags: ["음성 메모", "받아쓰기", "습관"]
 author: patricia

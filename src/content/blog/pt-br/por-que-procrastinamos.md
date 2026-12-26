@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Por que procrastinamos? Não é por preguiça"
 description: "Por que procrastinamos? Para aliviar o incômodo que uma tarefa causa, não por preguiça. O que diz a pesquisa e cinco jeitos de começar com menos esforço."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Uma sala em preto e branco com luz de janela; em primeiro plano, uma pasta laranja fechada sobre uma mesa vazia e, ao fundo, uma pessoa sentada em uma poltrona, virada para o outro lado e com o rosto na sombra (imagem gerada com IA)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Uma pessoa se afasta de uma pasta tão alta quanto um prédio (imagem gerada com IA)."
 category: "Produtividade"
 tags: ["Hábitos", "Foco", "TDAH"]
 author: asier

@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Diktafon v iPhonu: jak dlouho nahrává a co ho zastaví"
 description: "Apple u Diktafonu neuvádí časový limit, rozhoduje volné místo. Kolik zabere hodina záznamu, co ho může přerušit a jak se na dlouhé nahrávání připravit."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Oranžový iPhone leží displejem dolů v popředí na dlouhém stole; v pozadí sedí v protisvětle a rozostřeně několik lidí po obou stranách (obrázek vytvořený AI)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Drobný člověk stojí u konce obrovské role oranžové pásky (obrázek vytvořený pomocí AI)."
 category: "Návody pro Apple"
 tags: ["Diktafon", "iPhone", "Přepis"]
 author: asier

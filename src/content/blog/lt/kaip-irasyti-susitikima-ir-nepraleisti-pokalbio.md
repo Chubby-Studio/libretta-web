@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Kaip įrašyti susitikimą ir nepraleisti pokalbio"
 description: "Užsirašinėti ir klausytis vienu metu nepavyksta. Kaip pasiruošti, įrašyti ir peržiūrėti susitikimą, kad išeitum su sprendimais, o ne su valanda garso."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Keturi žmonės tyliai dirba prie ilgo stalo patalpoje su dideliais langais; pirmame plane tuščia oranžinė kėdė."
-imageCaption: "Klausančiojo kėdė. Jei įrašinėji, niekam nereikia ant jos sėdėti."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Trys mažyčiai žmonės šnekučiuojasi sėdėdami ant milžiniško kavos puodelio lėkštutės (DI sukurtas vaizdas)."
 category: "Susitikimai"
 tags: ["Transkripcija", "Diktofonas", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Užsirašyk tik tai, ko įrašas nepagaus.
 
 > Geriausias susitikimo užrašas telpa viename ekrane. Visa kita yra įraše.
 
-![Du žmonės kalbasi abipus stalo; tarp jų oranžinis stalinis mikrofonas.](../../../assets/blog/manos-microfono.png)
+![Du žmonės kalbasi abipus stalo; tarp jų oranžinis stalinis mikrofonas.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Mikrofonas stalo viduryje abu pagauna vienodai gerai.*
 
 ## Po to: nuo valandos garso iki penkių eilučių

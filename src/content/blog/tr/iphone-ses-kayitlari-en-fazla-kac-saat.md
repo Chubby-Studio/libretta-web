@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "iPhone Ses Kayıtları: en uzun süre ve kaydı kesenler"
 description: "Apple, Ses Kayıtları için süre sınırı koymuyor; boş alan belirliyor. Bir saat ne kadar yer kaplar, kaydı ne keser ve uzun kayda nasıl hazırlanırsın."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Uzun bir masanın üzerinde, ön planda ekranı aşağıya dönük turuncu bir iPhone; arka planda, ters ışıkta ve bulanık, iki yanda oturan birkaç kişi (yapay zekâ ile üretilmiş görsel)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Minicik bir insan dev bir turuncu bant rulosunun ucunda duruyor (yapay zekâyla üretilmiş görsel)."
 category: "Apple rehberleri"
 tags: ["Ses Kayıtları", "iPhone", "Transkripsiyon"]
 author: asier

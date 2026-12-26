@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "我们为什么会拖延：不是懒，而是在回避不舒服的感受"
 description: "我们为什么会拖延？不是因为懒，而是为了缓解任务带来的不适。本文介绍相关研究的发现，以及让开始变得更容易的五个方法。"
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "一间有窗光的黑白房间；前景是空桌上一个合着的橙色文件夹，背景里有一个人坐在扶手椅上，转向另一边，脸在阴影中（AI 生成图片）。"
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "一个人从一个楼房那么高的文件夹旁走开（AI 生成的图片）。"
 category: "效率"
 tags: ["习惯", "专注", "多动症"]
 author: asier

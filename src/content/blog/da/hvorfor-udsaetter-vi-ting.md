@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Hvorfor udsætter vi ting? På grund af ubehag, ikke dovenskab"
 description: "Hvorfor udsætter vi ting? For at lindre det ubehag, en opgave giver, ikke af dovenskab. Se, hvad forskningen siger, og fem måder at komme lettere i gang på."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Et rum i sort-hvid med lys fra et vindue; i forgrunden en lukket orange mappe på et tomt bord og i baggrunden en person i en lænestol, vendt væk og med ansigtet i skygge (AI-genereret billede)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "En person går væk fra en mappe så høj som en bygning (AI-genereret billede)."
 category: "Produktivitet"
 tags: ["Vaner", "Fokus", "ADHD"]
 author: asier

@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "iPhone 語音備忘錄最長錄音時間，以及會中斷錄音的原因"
 description: "Apple 沒有給語音備忘錄設時長上限，能錄多久取決於剩餘儲存空間。一小時錄音佔多大、什麼會讓它中斷、錄長音訊前該做哪些準備，這裏一次講清楚。"
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "長桌前景處，一部橙色 iPhone 屏幕朝下放着；背景逆光虛化，幾個人分坐在桌子兩側（AI 生成圖片）。"
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "一個小小的人站在一卷巨大橙色膠紙的末端前（AI 生成圖片）。"
 category: "Apple 指南"
 tags: ["語音備忘錄", "iPhone", "轉錄"]
 author: asier

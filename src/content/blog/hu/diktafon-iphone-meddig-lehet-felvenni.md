@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Diktafon iPhone-on: meddig vesz fel, és mi állítja le"
 description: "Az Apple nem szab időkorlátot a Diktafonnak, a szabad tárhely dönt. Mennyi helyet foglal egy óra, mi szakíthatja meg a felvételt, és hogyan készülj fel rá."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Narancssárga iPhone kijelzővel lefelé az előtérben egy hosszú asztalon; a háttérben ellenfényben, elmosódva többen ülnek az asztal két oldalán (MI által készített kép)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Egy apró ember áll egy óriási narancssárga szalagtekercs végénél (MI-vel készült kép)."
 category: "Apple-útmutatók"
 tags: ["Diktafon", "iPhone", "Átírás"]
 author: asier

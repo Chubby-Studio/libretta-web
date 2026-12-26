@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "מה המשמעות של תמלול במכשיר"
 description: "כשהשמע הופך לטקסט בתוך הטלפון שלכם, אף שרת לא מקבל אותו. מה זה משנה לכם, מה המגבלות ומתי הענן הגיוני."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "מבט מלמעלה על שולחן עם שתי כוסות קפה, ידיים ומחברת; במרכז, iPhone כתום."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "אדם כותב ליד שולחן בתוך טלפון ענקי, בין שני עצים (תמונה שנוצרה בבינה מלאכותית)."
 category: "פרטיות"
 tags: ["בינה מלאכותית במכשיר", "תמלול", "iPhone"]
 author: asier

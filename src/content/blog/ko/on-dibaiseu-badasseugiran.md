@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "온디바이스 받아쓰기란 무엇일까?"
 description: "음성이 휴대폰 안에서 텍스트가 되면 어떤 서버도 그것을 받지 않습니다. 무엇이 달라지는지, 한계는 무엇인지, 클라우드는 언제 의미가 있는지 알아봅니다."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "위에서 내려다본 테이블. 커피잔 두 개, 손, 노트. 가운데에 주황색 iPhone."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "두 나무 사이에 선 거대한 휴대폰 안에서 책상에 앉아 글을 쓰는 사람 (AI로 생성한 이미지)."
 category: "개인정보 보호"
 tags: ["온디바이스 AI", "텍스트 변환", "iPhone"]
 author: asier

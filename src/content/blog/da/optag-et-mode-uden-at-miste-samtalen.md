@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Sådan optager du et møde uden at miste samtalen"
 description: "At tage noter og lytte på samme tid virker ikke. Sådan forbereder, optager og gennemgår du et møde, så du går derfra med beslutninger og ikke en times lyd."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Fire personer arbejder stille ved et langt bord i et lokale med store vinduer; i forgrunden en tom stol i orange."
-imageCaption: "Lytterens stol. Hvis du optager, behøver ingen at sidde i den."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Tre bittesmå personer snakker, mens de sidder på underkoppen til en kæmpe kaffekop (AI-genereret billede)."
 category: "Møder"
 tags: ["Transskription", "Memoer", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Skriv kun det ned, som lyden ikke kommer til at fange.
 
 > Den bedste mødenote kan være på én skærm. Resten er lyden.
 
-![To personer taler sammen på hver sin side af et bord; mellem dem en bordmikrofon i orange.](../../../assets/blog/manos-microfono.png)
+![To personer taler sammen på hver sin side af et bord; mellem dem en bordmikrofon i orange.](../../../assets/blog/microfono-en-la-mesa.webp)
 *En mikrofon midt på bordet opfanger begge lige godt.*
 
 ## Bagefter: fra en times lyd til fem linjer

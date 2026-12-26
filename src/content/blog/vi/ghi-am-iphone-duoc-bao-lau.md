@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Ghi âm trên iPhone được bao lâu và điều gì làm gián đoạn"
 description: "Apple không đặt giới hạn thời gian cho ứng dụng Ghi âm, dung lượng trống mới quyết định. Một giờ tốn bao nhiêu chỗ, điều gì làm ngắt và cách chuẩn bị."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Một chiếc iPhone màu cam úp mặt ở tiền cảnh trên chiếc bàn dài; phía sau, ngược sáng và mờ nét, vài người ngồi ở hai bên (ảnh do AI tạo)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Một người tí hon đứng trước đầu cuộn băng keo cam khổng lồ (hình ảnh tạo bằng AI)."
 category: "Hướng dẫn Apple"
 tags: ["Ghi âm", "iPhone", "Chép lời"]
 author: asier

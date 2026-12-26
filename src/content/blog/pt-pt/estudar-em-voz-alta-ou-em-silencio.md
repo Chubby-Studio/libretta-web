@@ -3,8 +3,8 @@ key: study-out-loud
 title: "É melhor estudar em voz alta ou em silêncio?"
 description: "Diga em voz alta o que precisa de recordar, leia o resto em silêncio e termine a explicar tudo de memória, sem olhar. O que mostra a investigação."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Uma pessoa de pé junto a uma longa parede de estantes numa biblioteca segura um caderno laranja aberto que lhe tapa o rosto (imagem gerada por IA)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Uma pessoa no cimo de uma pilha de livros gigantes desenha uma linha laranja no ar (imagem gerada com IA)."
 category: "Estudo"
 tags: ["Estudantes", "Memória", "Métodos de tomar notas"]
 author: patricia

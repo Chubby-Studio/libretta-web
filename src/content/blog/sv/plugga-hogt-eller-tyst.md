@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Plugga högt eller tyst: vad fungerar bäst?"
 description: "Säg högt det du måste minnas, läs resten tyst och avsluta med att förklara det ur minnet utan att titta. Det här säger forskningen om minnet."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "En person står vid en lång vägg av bokhyllor i ett bibliotek och håller en öppen orange anteckningsbok som täcker ansiktet (AI-genererad bild)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "En person högst upp på en trave jättelika böcker ritar en orange linje i luften (AI-genererad bild)."
 category: "Studier"
 tags: ["Studenter", "Minne", "Anteckningsmetoder"]
 author: patricia

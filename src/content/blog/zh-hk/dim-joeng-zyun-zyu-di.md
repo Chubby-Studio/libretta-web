@@ -3,8 +3,8 @@ key: focus-better
 title: "點樣更專注：一張清單，裝晒所有令你分心嘅嘢"
 description: "想更專注，就喺手邊放一張清單。諗起其他念頭或者要做嘅嘢，用幾個字寫低再繼續；停低之前，寫低由邊度接住做。"
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "一個人坐喺光猛、空蕩蕩嘅房入面嘅櫈上，將本書擺喺面前睇，背景有幾個人喺度睇書或者寫嘢；前景張枱上面有部 iPhone 冚住擺，係畫面入面唯一嘅鮮橙色物件（AI 生成嘅圖片）。"
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "一個人在巨大枱燈的光圈裏坐在小桌前閱讀，光圈外散落着紙飛機（AI 生成圖片）。"
 category: "效率"
 tags: ["專注", "習慣", "筆記方法"]
 author: asier

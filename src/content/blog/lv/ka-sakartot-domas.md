@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Kā sakārtot domas, kad galvā ir haoss"
 description: "Lai sakārtotu domas, izliec visu uz papīra vai izrunā skaļi, sadali trīs kaudzēs un katrai atvērtai lietai piešķir nākamo soli."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Cilvēks sēž uz krēsla gaišā, askētiskā telpā un lasa blakus galdam ar vienu ar roku rakstītu piezīmju lapu; lapa ir vienīgais spilgti oranžais priekšmets, un fonā atsevišķi sēž vēl daži cilvēki (ar MI ģenerēts attēls)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Cilvēks nes dzeltenu trīsstūri uz milzīgu kasti ar sešiem nodalījumiem (ar MI ģenerēts attēls)."
 category: "Skaidrs prāts"
 tags: ["Stress", "Koncentrēšanās", "Piezīmju veidošanas metodes"]
 author: patricia

@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Aħjar tistudja b'leħen għoli jew fis-skiet?"
 description: "Għid b'leħen għoli dak li trid tiftakar, aqra l-bqija fis-skiet u spiċċa billi tispjega kollox bl-amment. X'tgħid ir-riċerka fuq il-memorja."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Persuna bilwieqfa ħdejn ħajt twil ta' xkafef f'librerija żżomm pitazz oranġjo miftuħ li jgħattilha wiċċha (stampa ġġenerata bl-IA)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Persuna fuq munzell kotba ġganteski tpinġi linja oranġjo fl-arja (immaġni ġġenerata bl-IA)."
 category: "Studju"
 tags: ["Studenti", "Memorja", "Metodi biex tieħu n-noti"]
 author: patricia

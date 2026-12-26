@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Pourquoi procrastine-t-on ? Ce n'est pas de la paresse"
 description: "Pourquoi procrastine-t-on ? Pour soulager le malaise que provoque une tâche, pas par paresse. Ce que dit la recherche et cinq façons de s'y mettre."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Une pièce en noir et blanc éclairée par une fenêtre ; au premier plan, une chemise orange fermée sur une table vide et, au fond, une personne assise dans un fauteuil, tournée de l'autre côté, le visage dans l'ombre (image générée par IA)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Une personne s'éloigne d'un dossier haut comme un immeuble (image générée par IA)."
 category: "Productivité"
 tags: ["Habitudes", "Concentration", "TDAH"]
 author: asier

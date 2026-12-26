@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Cách nhớ những gì đã đọc, theo nghiên cứu về trí nhớ
 description: "Để nhớ những gì đã đọc, hãy gấp sách lại, nhớ lại nội dung bằng lời của chính mình và quay lại nó vài ngày sau. Đọc lại giúp ích rất ít."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Một người ngồi một mình trên chiếc ghế đen trong căn phòng trống, sáng sủa, bắt chéo chân, cầm cuốn sổ mở trước mặt; cuốn sổ là thứ duy nhất có màu cam đậm (hình ảnh do AI tạo).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Một người đi trên chiếc thẻ đánh dấu sách khổng lồ và để lại dấu chân (hình ảnh tạo bằng AI)."
 category: Học tập
 tags: [Trí nhớ, Phương pháp ghi chép, Sinh viên]
 author: patricia

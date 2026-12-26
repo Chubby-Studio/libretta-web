@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Jak si utřídit myšlenky, když máte v hlavě zmatek"
 description: "Chcete-li si utřídit myšlenky, dostaňte všechno ven na papír nebo nahlas, rozdělte to na tři hromádky a každé otevřené věci dejte další krok."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Člověk sedí na židli ve světlé, prázdné místnosti a čte, vedle stolu s jedním ručně psaným listem poznámek; list je jediná věc v sytě oranžové a v pozadí sedí stranou několik dalších lidí (obrázek vytvořený umělou inteligencí)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Člověk nese žlutý trojúhelník k obrovské krabici se šesti přihrádkami (obrázek vytvořený pomocí AI)."
 category: "Čistá mysl"
 tags: ["Stres", "Soustředění", "Metody psaní poznámek"]
 author: patricia

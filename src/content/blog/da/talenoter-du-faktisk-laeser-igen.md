@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Talenoter, du faktisk læser igen"
 description: "En talenote, som ingen lytter til, er en tabt påmindelse. Tre vaner til at indtale idéer, som du senere kan finde, forstå og bruge."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "En person skriver på en bærbar computer ved et køkkenbord i modlys; på bordet foran ligger en iPhone med skærmen nedad, i orange."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "En person trækker et kort op af en kæmpe kartotekskasse (AI-genereret billede)."
 category: "Idéer"
 tags: ["Memoer", "Diktering", "Vaner"]
 author: patricia

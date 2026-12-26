@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Noti tal-vuċi li verament terġa' taqra"
 description: "Nota tal-vuċi li ħadd ma jisma' hija tifkira mitlufa. Tliet drawwiet biex tiddetta ideat li mbagħad tkun tista' ssib, tifhem u tuża."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Persuna tikteb fuq laptop ħdejn mejda tal-kċina kontra d-dawl; fuq il-mejda ta' quddiem, iPhone oranġjo bl-iskrin 'l isfel."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Persuna tiġbed karta minn kexxun ġgant tal-kards (immaġni ġġenerata bl-IA)."
 category: "Ideat"
 tags: ["Memos tal-Vuċi", "Dettatura", "Drawwiet"]
 author: patricia

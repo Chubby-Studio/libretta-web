@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Is it better to study out loud or silently?"
 description: "Neither all out loud nor all in silence: say aloud what you need to remember, read the rest quietly, and finish by explaining it from memory, without looking."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "A person standing by a long wall of library shelves holds an open orange notebook that covers their face (AI-generated image)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "A person on top of a pile of giant books draws an orange line in the air (AI-generated image)."
 category: "Study"
 tags: ["Students", "Memory", "Note-taking methods"]
 author: patricia

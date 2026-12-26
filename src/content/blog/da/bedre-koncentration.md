@@ -3,8 +3,8 @@ key: focus-better
 title: "Bedre koncentration: én liste til hver forstyrrelse"
 description: "Bedre koncentration: hav en liste ved siden af dig. Dukker en tanke eller opgave op, så skriv den kort ned og fortsæt. Før du stopper, noter hvor du slap."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "En person sidder på en stol i et lyst, nøgent rum og læser en bog holdt op foran ansigtet, med et par andre, der læser eller skriver i baggrunden; i forgrunden ligger en iPhone med skærmen nedad på et bord, det eneste i kraftig orange (AI-genereret billede)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "En person læser ved et lille bord i lyskeglen fra en kæmpe lampe; udenfor ligger der papirflyvere (AI-genereret billede)."
 category: "Produktivitet"
 tags: ["Fokus", "Vaner", "Noteteknikker"]
 author: asier

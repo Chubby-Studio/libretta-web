@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: 아이폰으로 대면 회의 녹음하는 방법
 description: 음성 메모, 메모, 아니면 대신 필기해 주는 앱. 아이폰으로 대면 회의를 녹음하는 방법, 휴대폰을 둘 위치, 녹음 버튼을 누르기 전에 할 말을 정리했습니다.
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: 위에서 내려다본 나무 테이블에 두 사람의 손과 팔뚝만 보인다. 한 사람은 스프링 노트에 글을 쓰고, 다른 사람은 커피잔을 들고 있으며, 둘 사이에 화면이 아래로 향한 휴대폰이 놓여 있는데 그것만 선명한 주황색이다 (AI 생성 이미지).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "가운데에 작은 휴대폰이 놓인 거대한 원탁에 둘러앉아 이야기하는 네 사람 (AI로 생성한 이미지)."
 category: 회의
 tags: [iPhone, 음성 메모, 텍스트 변환]
 author: patricia

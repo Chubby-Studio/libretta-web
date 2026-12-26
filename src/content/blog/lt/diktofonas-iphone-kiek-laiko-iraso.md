@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "„iPhone“ Diktofonas: kiek laiko jis gali įrašinėti"
 description: "„Apple“ nenustato Diktofonui laiko ribos, lemia laisva vieta. Kiek užima valanda įrašo, kas gali jį nutraukti ir kaip pasiruošti ilgam įrašymui."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Oranžinis „iPhone“ ekranu žemyn pirmame plane ant ilgo stalo; fone prieš šviesą ir neryškiai abiejose pusėse sėdi keli žmonės (DI sukurtas vaizdas)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Mažytis žmogus stovi prie milžiniško oranžinės juostos ritinio galo (DI sukurtas vaizdas)."
 category: "Apple gidai"
 tags: ["Diktofonas", "iPhone", "Transkripcija"]
 author: asier

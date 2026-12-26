@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Note vocali che rileggi davvero"
 description: "Una nota vocale che nessuno ascolta è un promemoria perso. Tre abitudini per dettare idee che poi si possano trovare, capire e usare."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Una persona scrive al portatile al tavolo di una cucina in controluce; sul tavolo davanti, un iPhone a faccia in giù, arancione."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Una persona estrae una scheda da un cassetto schedario gigante (immagine generata con IA)."
 category: "Idee"
 tags: ["Memo Vocali", "Dettatura", "Abitudini"]
 author: patricia

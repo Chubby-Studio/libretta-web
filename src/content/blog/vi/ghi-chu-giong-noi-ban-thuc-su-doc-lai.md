@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Ghi chú giọng nói mà bạn thực sự đọc lại"
 description: "Một ghi chú giọng nói không ai nghe là một lời nhắc bị thất lạc. Ba thói quen để đọc ý tưởng sao cho sau này bạn tìm được, hiểu được và dùng được."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Một người gõ máy tính xách tay bên bàn bếp ngược sáng; trên chiếc bàn phía trước là một chiếc iPhone úp màn hình, màu cam."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Một người rút một tấm thẻ từ ngăn kéo đựng thẻ khổng lồ (hình ảnh tạo bằng AI)."
 category: "Ý tưởng"
 tags: ["Ghi âm", "Đọc chính tả", "Thói quen"]
 author: patricia

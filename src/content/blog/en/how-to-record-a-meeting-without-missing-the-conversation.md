@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "How to record a meeting without missing the conversation"
 description: "Taking notes and listening at once doesn't work. How to prepare, record and review a meeting so you leave with decisions, not an hour of audio."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Four people work quietly at a long table in a room with large windows; in the foreground, an empty chair in orange."
-imageCaption: "The listener's chair. If you record, nobody has to sit in it."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Three tiny people chat, sitting on the saucer of a giant coffee cup (AI-generated image)."
 category: "Meetings"
 tags: ["Transcription", "Voice Memos", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Write down only what the audio won't capture.
 
 > The best meeting note fits on one screen. Everything else is the audio.
 
-![Two people talk across a table; between them, a desk microphone in orange.](../../../assets/blog/manos-microfono.png)
+![Two people talk across a table; between them, a desk microphone in orange.](../../../assets/blog/microfono-en-la-mesa.webp)
 *A microphone in the middle of the table picks up both of them equally.*
 
 ## Afterwards: from an hour of audio to five lines

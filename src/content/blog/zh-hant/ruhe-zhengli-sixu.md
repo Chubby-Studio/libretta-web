@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "腦袋一團亂時，如何整理思緒"
 description: "大腦一次只能裝下大約四件事。整理思緒的方法是：先把一切寫在紙上或說出來，分成三堆，再為每件懸而未決的事定好下一步。"
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "一個人坐在明亮、空曠房間裡的椅子上看書，身旁的桌上放著一張手寫筆記；那張紙是畫面中唯一的亮橘色物件，背景裡還有幾個人分開坐著（AI 生成的圖片）。"
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "一個人拿著黃色三角形走向有六個格子的巨大托盤（AI 生成的圖片）。"
 category: "清晰思緒"
 tags: ["壓力", "專注", "筆記方法"]
 author: patricia

@@ -3,8 +3,8 @@ key: study-out-loud
 title: "És millor estudiar en veu alta o en silenci?"
 description: "Digues en veu alta el que has de recordar, llegeix la resta en silenci i acaba explicant-ho de memòria, sense mirar. Què en diu la recerca."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Una persona dreta al costat d'una llarga paret de prestatgeries en una biblioteca sosté una llibreta taronja oberta que li tapa la cara (imatge generada amb IA)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Una persona dalt d'una pila de llibres gegants dibuixa una línia taronja a l'aire (imatge generada amb IA)."
 category: "Estudi"
 tags: ["Estudiants", "Memòria", "Mètodes per prendre apunts"]
 author: patricia

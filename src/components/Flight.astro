@@ -1,0 +1,68 @@
+---
+// The way between a list of posts and a post: the drawing that was touched grows into the head of the
+// post, and goes back to its card on the way back. It needs to run before the first paint of the page,
+// so it goes in the head of the document. A browser without transitions between pages just changes page.
+---
+<script is:inline>
+(function () {
+  if (!("onpagereveal" in window)) return;
+  var root = document.documentElement, KEY = "flight";
+  var path = function (url) { return url ? new URL(url, location.href).pathname : ""; };
+  var seen = function (el) { var r = el.getBoundingClientRect(); return r.width > 0 && r.bottom > 0 && r.top < innerHeight; };
+  var head = function () { return document.querySelector(".head > .featured"); };
+  var card = function (to) {
+    return Array.prototype.find.call(document.querySelectorAll(".posts > li, .blog > .featured"), function (el) {
+      var a = el.querySelector("a");
+      return a && a.pathname === to && el.querySelector("img") && seen(el);
+    });
+  };
+  // The parts that travel: the mass, the drawing and, where it stands on the mass, the title.
+  var parts = function (el) {
+    var plain = el.matches("li:not(.wide)");
+    return { plain: plain, mass: plain ? el.querySelector(".thumb") : el, art: el.querySelector("img"), title: plain ? null : el.querySelector(".piece, .row") };
+  };
+  var mirrored = function (el) { return getComputedStyle(el).scale.indexOf("-1") === 0; };
+  var named = [];
+  var name = function (el, value) { if (el) { el.style.viewTransitionName = value; named.push(el); } };
+  var clear = function () { named.forEach(function (el) { el.style.viewTransitionName = ""; }); named = []; };
+  var dress = function (p, turned) {
+    name(p.mass, "cover");
+    if (mirrored(p.art) === turned) name(p.art, "cover-art");
+    name(p.title, "cover-title");
+  };
+  addEventListener("pageswap", function (e) {
+    clear();
+    try { sessionStorage.removeItem(KEY); } catch (_) { return; }
+    if (!e.viewTransition || !e.activation || !e.activation.entry) return;
+    var to = path(e.activation.entry.url), from = card(to), back = !from;
+    if (back) { from = head(); if (!from || !from.querySelector("img") || !seen(from)) return; }
+    var p = parts(from);
+    // In a page read from the right the head of a post is mirrored, and a small card is not.
+    dress(p, root.dir === "rtl");
+    sessionStorage.setItem(KEY, JSON.stringify({ to: to, back: back, plain: p.plain, colour: getComputedStyle(from).backgroundColor, art: p.art.currentSrc }));
+  });
+  addEventListener("pagereveal", function (e) {
+    clear();
+    delete root.dataset.flight;
+    var flight = null;
+    try { flight = JSON.parse(sessionStorage.getItem(KEY)); sessionStorage.removeItem(KEY); } catch (_) {}
+    if (!e.viewTransition || !flight || flight.to !== location.pathname) return;
+    var from = window.navigation && navigation.activation && navigation.activation.from;
+    var el = flight.back ? card(path(from && from.url)) : head();
+    if (!el) return;
+    var p = parts(el), img = p.art;
+    if (!img) return;
+    dress(p, root.dir === "rtl");
+    root.style.setProperty("--fl-cover", flight.back ? flight.colour : getComputedStyle(el).backgroundColor);
+    root.dataset.flight = (flight.back ? "back " : "in ") + (flight.plain || p.plain ? "plain" : "mass") + (root.dir === "rtl" && (flight.plain || p.plain) ? " turned" : "");
+    // Until the large drawing is here, the small one of the card stands in its place.
+    if (!img.complete && flight.art) {
+      img.style.background = 'url("' + flight.art + '") ' + getComputedStyle(img).objectPosition + " / cover no-repeat";
+      img.addEventListener("load", function () { img.style.background = ""; }, { once: true });
+    }
+    var done = function () { clear(); delete root.dataset.flight; };
+    e.viewTransition.finished.then(done, done);
+  });
+})();
+</script>
+<script is:inline type="speculationrules">{"prefetch":[{"where":{"selector_matches":":is(.posts, .blog > .featured) a"},"eagerness":"moderate"}]}</script>

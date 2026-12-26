@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Què vol dir transcriure al dispositiu"
 description: "Quan l'àudio es converteix en text dins del teu telèfon, no hi ha cap servidor que el rebi. Què canvia per a tu, quins límits té i quan convé el núvol."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Vista zenital d'una taula amb dues tasses de cafè, mans i una llibreta; al centre, un iPhone de color taronja."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Una persona escriu en una taula dins d'un mòbil gegant, entre dos arbres (imatge generada amb IA)."
 category: "Privacitat"
 tags: ["IA al dispositiu", "Transcripció", "iPhone"]
 author: asier

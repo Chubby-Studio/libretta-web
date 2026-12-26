@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Għaliex nipposponu: mhux għażż, imma ħarba minn skumdità"
 description: "Għaliex nipposponu? Biex intaffu l-iskumdità li jġib miegħu xogħol, mhux għax għażżenin. X'tgħid ir-riċerka u ħames modi kif tibda b'inqas tbatija."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Kamra bl-abjad u l-iswed b'dawl minn tieqa; fuq quddiem, fowlder oranġjo magħluq fuq mejda vojta u, fl-isfond, persuna bilqiegħda fuq pultruna, imdawra n-naħa l-oħra u b'wiċċha fid-dell (immaġni ġġenerata bl-IA)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Persuna titbiegħed minn fowlder għoli daqs bini (immaġni ġġenerata bl-IA)."
 category: "Produttività"
 tags: ["Drawwiet", "Konċentrazzjoni", "ADHD"]
 author: asier

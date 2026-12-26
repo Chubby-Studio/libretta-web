@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Er det best å lese høyt eller stille når du studerer?"
 description: "Si høyt det du må huske, les resten stille, og avslutt med å forklare det fra hukommelsen uten å se. Dette sier forskningen på hukommelse."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "En person står ved en lang vegg av bokhyller i et bibliotek og holder en åpen oransje notatbok som dekker ansiktet (KI-generert bilde)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "En person på toppen av en stabel gigantiske bøker tegner en oransje strek i luften (KI-generert bilde)."
 category: "Studier"
 tags: ["Studenter", "Hukommelse", "Notatmetoder"]
 author: patricia

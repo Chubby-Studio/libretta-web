@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Ako nahrať stretnutie a neprísť pritom o rozhovor"
 description: "Písať si poznámky a zároveň počúvať nejde. Ako stretnutie pripraviť, nahrať a prejsť, aby ste z neho odchádzali s rozhodnutiami, nie s hodinou zvuku."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Štyria ľudia potichu pracujú pri dlhom stole v miestnosti s veľkými oknami; v popredí prázdna oranžová stolička."
-imageCaption: "Stolička toho, kto počúva. Keď nahrávate, nikto na nej sedieť nemusí."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Traja drobní ľudia sa rozprávajú na tanieriku obrovskej šálky kávy (obrázok vytvorený pomocou AI)."
 category: "Stretnutia"
 tags: ["Prepis", "Diktafón", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Zapisujte si len to, čo nahrávka nezachytí.
 
 > Najlepšia poznámka zo stretnutia sa zmestí na jednu obrazovku. Všetko ostatné je vo zvuku.
 
-![Dvaja ľudia sa rozprávajú na opačných stranách stola; medzi nimi oranžový stolový mikrofón.](../../../assets/blog/manos-microfono.png)
+![Dvaja ľudia sa rozprávajú na opačných stranách stola; medzi nimi oranžový stolový mikrofón.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Mikrofón uprostred stola zachytí oboch rovnako dobre.*
 
 ## Potom: z hodiny zvuku na päť riadkov

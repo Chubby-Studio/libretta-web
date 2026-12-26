@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Kaip įsiminti, ką skaitai, pagal atminties tyrimus
 description: "Kad įsimintum, ką skaitai, užverk knygą, prisimink turinį savais žodžiais ir sugrįžk prie jo po kelių dienų. Skaitymas iš naujo padeda mažai."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Žmogus sėdi vienas ant juodos kėdės tuščiame, šviesiame kambaryje, sukryžiavęs kojas, ir laiko atverstą užrašų knygelę prieš veidą; knygelė yra vienintelis ryškiai oranžinis daiktas (dirbtinio intelekto sukurtas vaizdas).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Žmogus eina milžinišku knygos skirtuku ir palieka pėdsakus (DI sukurtas vaizdas)."
 category: Mokymasis
 tags: [Atmintis, Užrašų darymo metodai, Studentai]
 author: patricia

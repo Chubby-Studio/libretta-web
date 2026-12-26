@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Kas parem on õppida valjusti või vaikselt?"
 description: "Ütle valjusti seda, mida pead meelde jätma, loe ülejäänu vaikselt ja selgita lõpuks kõike peast, ilma vaatamata. Mida näitavad mälu-uuringud."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Inimene seisab raamatukogus pika riiuliseina kõrval ja hoiab käes avatud oranži märkmikku, mis katab ta näo (tehisintellektiga loodud pilt)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Inimene hiigelsuurte raamatute virna otsas joonistab õhku oranži joont (tehisintellektiga loodud pilt)."
 category: "Õppimine"
 tags: ["Õpilased", "Mälu", "Märkmete tegemise meetodid"]
 author: patricia

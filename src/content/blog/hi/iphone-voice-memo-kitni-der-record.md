@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "iPhone वॉइस मेमो: कितनी देर तक रिकॉर्ड होता है"
 description: "Apple वॉइस मेमो के लिए कोई समय सीमा नहीं बताता, ख़ाली जगह तय करती है। एक घंटा कितनी जगह लेता है, क्या रिकॉर्डिंग रोक सकता है और तैयारी कैसे करें।"
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "लंबी मेज़ पर सामने की ओर स्क्रीन नीचे करके रखा नारंगी iPhone; पीछे रोशनी के सामने, धुंधले दिखते कई लोग दोनों ओर बैठे हैं (AI से बनी तस्वीर)।"
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "एक नन्हा व्यक्ति नारंगी टेप के विशाल रोल के सिरे के सामने खड़ा है (AI से बनी छवि)।"
 category: "Apple गाइड"
 tags: ["वॉइस मेमो", "iPhone", "ट्रांसक्रिप्शन"]
 author: asier

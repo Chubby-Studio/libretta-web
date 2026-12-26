@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Balso įrašai, kuriuos tikrai perskaitai dar kartą"
 description: "Balso įrašas, kurio niekas neklauso, yra prarastas priminimas. Trys įpročiai, kaip padiktuoti idėjas, kurias vėliau rasi, suprasi ir panaudosi."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Žmogus rašo nešiojamuoju kompiuteriu prie virtuvės stalo prieš šviesą; ant priekinio stalo ekranu žemyn guli oranžinis iPhone."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Žmogus traukia kortelę iš milžiniško kartotekos stalčiaus (DI sukurtas vaizdas)."
 category: "Idėjos"
 tags: ["Diktofonas", "Diktavimas", "Įpročiai"]
 author: patricia

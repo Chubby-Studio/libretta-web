@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Sprachmemos am iPhone: maximale Aufnahmedauer und Abbrüche"
 description: "Apple setzt Sprachmemos kein Zeitlimit: Der freie Speicher entscheidet. Wie viel Platz eine Stunde braucht, was die Aufnahme stoppt und wie du vorbeugst."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Ein orangefarbenes iPhone liegt mit dem Display nach unten im Vordergrund auf einem langen Tisch; im Hintergrund sitzen im Gegenlicht und unscharf mehrere Personen an beiden Seiten (KI-generiertes Bild)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Eine winzige Person steht am Ende einer riesigen Rolle mit orangem Klebeband (KI-generiertes Bild)."
 category: "Apple-Anleitungen"
 tags: ["Sprachmemos", "iPhone", "Transkription"]
 author: asier

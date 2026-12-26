@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "머릿속이 복잡할 때 생각 정리하는 법"
 description: "머리는 한 번에 네 가지 정도만 붙잡을 수 있습니다. 생각을 정리하려면 모든 것을 종이에 쓰거나 소리 내어 꺼내고, 세 무더기로 나눈 뒤 미뤄 둔 일마다 다음 한 걸음을 정하세요."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "밝고 텅 빈 방에서 한 사람이 의자에 앉아 책을 읽고 있고, 옆 탁자에는 손으로 쓴 메모 한 장이 놓여 있습니다. 그 종이만 선명한 주황색이며, 뒤쪽에는 몇 사람이 따로 떨어져 앉아 있습니다(AI로 생성한 이미지)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "여섯 칸으로 나뉜 거대한 상자로 노란 삼각형을 옮기는 사람 (AI로 생성한 이미지)."
 category: "맑은 정신"
 tags: ["스트레스", "집중", "필기법"]
 author: patricia

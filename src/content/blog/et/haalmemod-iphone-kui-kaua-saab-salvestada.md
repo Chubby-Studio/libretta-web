@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "iPhone'i Häälmemod: kui pikalt saab salvestada"
 description: "Apple ei sea Häälmemodele ajapiirangut, otsustab vaba ruum. Vaata, kui palju võtab tund aega, mis võib salvestuse katkestada ja kuidas valmistuda."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Oranž iPhone ekraan allpool esiplaanil pikal laual; taustal istub vastuvalguses ja hägusalt mitu inimest kummalgi pool lauda (tehisintellekti loodud pilt)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Pisike inimene seisab hiigelsuure oranži teibirulli otsa ees (tehisintellektiga loodud pilt)."
 category: "Apple'i juhendid"
 tags: ["Häälmemod", "iPhone", "Transkriptsioon"]
 author: asier

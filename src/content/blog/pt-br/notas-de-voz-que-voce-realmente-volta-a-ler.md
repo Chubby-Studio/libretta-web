@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Notas de voz que você realmente volta a ler"
 description: "Uma nota de voz que ninguém ouve é um lembrete perdido. Três hábitos para ditar ideias que depois dá para encontrar, entender e usar."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Uma pessoa digita em um notebook na mesa de uma cozinha contra a luz; na mesa da frente, um iPhone virado para baixo, em laranja."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Uma pessoa tira uma ficha de uma gaveta de arquivo gigante (imagem gerada com IA)."
 category: "Ideias"
 tags: ["Gravador", "Ditado", "Hábitos"]
 author: patricia

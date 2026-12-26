@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Glasovni zapiski, ki jih res ponovno prebereš"
 description: "Glasovni zapisek, ki ga nihče ne posluša, je izgubljen opomnik. Tri navade, s katerimi narekuješ ideje, ki jih potem najdeš, razumeš in uporabiš."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Oseba tipka na prenosniku za kuhinjsko mizo v protisvetlobi; na mizi spredaj leži iPhone z zaslonom navzdol, oranžen."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Oseba vleče kartico iz velikanskega kartotečnega predala (slika, ustvarjena z UI)."
 category: "Ideje"
 tags: ["Diktafon", "Narekovanje", "Navade"]
 author: patricia

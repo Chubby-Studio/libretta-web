@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Come registrare una riunione con l'iPhone, in presenza
 description: "Come registrare una riunione in presenza con l'iPhone: Memo Vocali, Note o un'app che prende appunti per te, e dove mettere il telefono."
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Due persone a un tavolo di legno viste dall'alto, solo mani e avambracci; una scrive su un quaderno a spirale, l'altra tiene una tazza di caffè, e tra loro c'è un telefono a faccia in giù, l'unica cosa in arancione pieno (immagine generata con IA).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Quattro persone parlano intorno a un enorme tavolo rotondo con un piccolo telefono al centro (immagine generata con IA)."
 category: Riunioni
 tags: [iPhone, Memo Vocali, Trascrizione]
 author: patricia

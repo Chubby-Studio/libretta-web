@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Jäsennä ajatukset ennen puhumista: yksi lause, kolme kohtaa"
 description: "Jäsennä ajatukset ennen puhumista: valitse lause, joka pitää muistaa, kolme sitä tukevaa kohtaa ja harjoittele kerran ääneen. Aikaa kuluu viisi minuuttia."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Takaapäin kuvattu ihminen seisoo tyhjässä kokoushuoneessa tuolirivien edessä ja pitää kädessään oranssia muistiinpanopaperia (tekoälyn luoma kuva)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Ihminen seisoo ensimmäisellä neljästä valtavasta pyöreästä astinkivestä ja katsoo seuraaviin (tekoälyllä luotu kuva)."
 category: "Viestintä"
 tags: ["Esiintyminen", "Muistiinpanomenetelmät", "Ura"]
 author: patricia

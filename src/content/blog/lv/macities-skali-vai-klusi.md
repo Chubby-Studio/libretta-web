@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Vai labāk mācīties skaļi vai klusi?"
 description: "Skaļi saki to, kas jāatceras, pārējo lasi klusi un beigās visu izskaidro no galvas, neskatoties. Ko par to saka atmiņas pētījumi."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Cilvēks stāv pie garas grāmatplauktu sienas bibliotēkā un tur atvērtu oranžu piezīmju grāmatiņu, kas aizsedz seju (mākslīgā intelekta radīts attēls)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Cilvēks milzīgu grāmatu kaudzes galā zīmē gaisā oranžu līniju (ar MI ģenerēts attēls)."
 category: "Mācības"
 tags: ["Studenti", "Atmiņa", "Piezīmju veidošanas metodes"]
 author: patricia

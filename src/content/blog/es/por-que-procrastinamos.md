@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Por qué procrastinamos: no es pereza, es evitar un malestar"
 description: "Procrastinamos para aliviar el malestar que nos da una tarea, no por pereza. Qué dice la investigación y cinco formas de que empezar cueste menos."
 date: 2026-12-23
-image: ./por-que-procrastinamos.png
-imageAlt: Una habitación en blanco y negro con luz de ventana; en primer plano, una carpeta naranja cerrada sobre una mesa vacía y, al fondo, una persona sentada en una butaca, vuelta hacia otro lado y con la cara en sombra (imagen generada con IA).
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Una persona se aleja de una carpeta tan alta como un edificio (imagen generada con IA)."
 category: Productividad
 tags: [Hábitos, Concentración, TDAH]
 author: asier

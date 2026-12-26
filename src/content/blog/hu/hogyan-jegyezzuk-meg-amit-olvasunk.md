@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Hogyan jegyezzük meg, amit olvasunk, a memóriakutatás szerint
 description: "Hogy megjegyezd, amit olvasol, csukd be a könyvet, idézd fel a saját szavaiddal, és néhány nap múlva térj vissza hozzá. Az újraolvasás keveset segít."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Egy ember egyedül ül egy fekete széken egy üres, világos szobában, keresztbe tett lábbal, és nyitott jegyzetfüzetet tart az arca elé; a füzet az egyetlen élénk narancssárga dolog (MI által generált kép).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Valaki egy óriási könyvjelzőn sétál, és lábnyomokat hagy (MI-vel készült kép)."
 category: Tanulás
 tags: [Memória, Jegyzetelési módszerek, Diákok]
 author: patricia

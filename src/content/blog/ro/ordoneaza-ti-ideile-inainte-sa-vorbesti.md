@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Ordonează-ți ideile înainte să vorbești: o frază, trei puncte"
 description: "Ca să-ți ordonezi ideile înainte să vorbești, alege fraza pe care vrei s-o rețină ceilalți, trei puncte care o susțin și repetă o dată cu voce tare."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "O persoană văzută din spate, în picioare într-o sală de ședințe goală cu rânduri de scaune, ține în mână o foaie cu notițe portocalie (imagine generată cu IA)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "O persoană aflată pe prima dintre patru pietre rotunde uriașe privește spre următoarele (imagine generată cu IA)."
 category: "Comunicare"
 tags: ["Vorbitul în public", "Metode de luare a notițelor", "Carieră"]
 author: patricia

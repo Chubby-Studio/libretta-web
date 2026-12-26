@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Học thành tiếng hay học thầm: cách nào nhớ lâu hơn?"
 description: "Đọc to những gì cần nhớ, đọc thầm phần còn lại, rồi kết thúc bằng cách giải thích lại từ trí nhớ mà không nhìn. Nghiên cứu về trí nhớ nói gì?"
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Một người đứng cạnh bức tường kệ sách dài trong thư viện, cầm một cuốn sổ màu cam đang mở che kín khuôn mặt (hình ảnh do AI tạo)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Một người trên đỉnh chồng sách khổng lồ vẽ một đường màu cam vào không trung (hình ảnh tạo bằng AI)."
 category: "Học tập"
 tags: ["Sinh viên", "Trí nhớ", "Phương pháp ghi chép"]
 author: patricia

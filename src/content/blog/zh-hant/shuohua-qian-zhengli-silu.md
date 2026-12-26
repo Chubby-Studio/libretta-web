@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "說話前先整理思路：一句結論，三個要點"
 description: "說話前整理思路，先定下你希望對方記住的那一句話，再選最多三個支撐它的要點，然後出聲練一遍。五分鐘，就能讓你說話更有條理。"
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "一個人背對鏡頭，站在擺著一排排椅子的空會議室裡，手裡拿著一張橙色的筆記紙（AI 生成圖片）。"
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "一個人站在四塊巨大圓形踏腳石的第一塊上，望向後面幾塊（AI 生成的圖片）。"
 category: "溝通"
 tags: ["公開演講", "筆記方法", "職涯"]
 author: patricia

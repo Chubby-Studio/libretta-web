@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Gravador do iPhone: quanto tempo grava e o que interrompe"
 description: "A Apple não define um tempo máximo para o Gravador: quem manda é o espaço livre. Quanto ocupa uma hora de gravação, o que pode cortá-la e como se preparar."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Um iPhone laranja virado para baixo em primeiro plano sobre uma mesa comprida; ao fundo, contra a luz e desfocadas, várias pessoas sentadas dos dois lados (imagem gerada por IA)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Uma pessoa minúscula diante da ponta de um rolo gigante de fita laranja (imagem gerada com IA)."
 category: "Guias da Apple"
 tags: ["Gravador", "iPhone", "Transcrição"]
 author: asier

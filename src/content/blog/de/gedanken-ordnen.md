@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Gedanken ordnen, wenn der Kopf voll ist: so geht es"
 description: "Gedanken ordnen in drei Schritten: alles auf Papier oder laut herausholen, in drei Stapel sortieren und jeder offenen Sache einen nächsten Schritt geben."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Eine Person sitzt auf einem Stuhl in einem hellen, kargen Raum und liest, neben einem Tisch mit einem handgeschriebenen Notizblatt; das Blatt ist das Einzige in kräftigem Orange, im Hintergrund sitzen ein paar andere Menschen abseits (KI-generiertes Bild)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Eine Person trägt ein gelbes Dreieck zu einem riesigen Kasten mit sechs Fächern (KI-generiertes Bild)."
 category: "Klarer Kopf"
 tags: ["Stress", "Konzentration", "Notizmethoden"]
 author: patricia

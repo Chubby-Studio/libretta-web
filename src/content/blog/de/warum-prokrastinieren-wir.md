@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Warum prokrastinieren wir? Aus Unbehagen, nicht aus Faulheit"
 description: "Warum prokrastinieren wir? Um ein ungutes Gefühl loszuwerden, nicht aus Faulheit. Was die Forschung sagt und fünf Wege, die das Anfangen leichter machen."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Ein Raum in Schwarz-Weiß mit Fensterlicht; im Vordergrund eine geschlossene orangefarbene Mappe auf einem leeren Tisch, im Hintergrund eine Person im Sessel, abgewandt und mit dem Gesicht im Schatten (KI-generiertes Bild)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Eine Person entfernt sich von einer Mappe, die so hoch ist wie ein Haus (KI-generiertes Bild)."
 category: "Produktivität"
 tags: ["Gewohnheiten", "Konzentration", "ADHS"]
 author: asier

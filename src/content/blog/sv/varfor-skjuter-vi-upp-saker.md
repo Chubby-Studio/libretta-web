@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Varför skjuter vi upp saker? Det är obehag, inte lathet"
 description: "Varför skjuter vi upp saker? För att lindra obehaget en uppgift ger, inte av lathet. Vad forskningen säger och fem sätt att göra det lättare att börja."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Ett rum i svartvitt med ljus från ett fönster; i förgrunden en stängd orange mapp på ett tomt bord och i bakgrunden en person i en fåtölj, bortvänd och med ansiktet i skugga (AI-genererad bild)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "En person går bort från en mapp som är hög som en byggnad (AI-genererad bild)."
 category: "Produktivitet"
 tags: ["Vanor", "Fokus", "ADHD"]
 author: asier

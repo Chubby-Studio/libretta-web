@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Dictaphone iPhone : durée maximale et causes de coupure"
 description: "Apple ne fixe aucune limite à Dictaphone : c'est l'espace libre qui décide. Le poids d'une heure, ce qui peut couper l'enregistrement et comment le préparer."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Un iPhone orange posé face contre table au premier plan sur une longue table ; au fond, à contre-jour et floues, plusieurs personnes assises de chaque côté (image générée par IA)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Une personne minuscule devant l'extrémité d'un rouleau géant de ruban orange (image générée par IA)."
 category: "Guides Apple"
 tags: ["Dictaphone", "iPhone", "Transcription"]
 author: asier

@@ -3,8 +3,8 @@ key: study-out-loud
 title: "E mai bine să înveți cu voce tare sau în gând?"
 description: "Spune cu voce tare ce trebuie să reții, citește restul în gând și încheie explicând totul din memorie, fără să te uiți. Ce arată cercetările."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "O persoană în picioare lângă un perete lung de rafturi dintr-o bibliotecă ține un carnet portocaliu deschis care îi acoperă fața (imagine generată cu IA)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "O persoană aflată pe un teanc de cărți uriașe desenează o linie portocalie în aer (imagine generată cu IA)."
 category: "Studiu"
 tags: ["Studenți", "Memorie", "Metode de luare a notițelor"]
 author: patricia

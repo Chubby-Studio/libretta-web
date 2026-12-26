@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Kaip susidėlioti mintis, kai galvoje chaosas"
 description: "Kad susidėliotum mintis, viską išrašyk ant popieriaus ar pasakyk garsiai, padalyk į tris krūvas ir kiekvienam neužbaigtam reikalui suteik kitą žingsnį."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Žmogus sėdi ant kėdės šviesiame, tuščiame kambaryje ir skaito šalia stalo su vienu ranka rašytu užrašų lapu; lapas yra vienintelis ryškiai oranžinis daiktas, o fone atskirai sėdi dar keli žmonės (DI sugeneruotas vaizdas)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Žmogus neša geltoną trikampį prie milžiniškos dėžės su šešiais skyriais (DI sukurtas vaizdas)."
 category: "Aiškus protas"
 tags: ["Stresas", "Susikaupimas", "Užrašų darymo metodai"]
 author: patricia

@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Een vergadering opnemen met je iPhone, op locatie
 description: "Zo neem je een fysieke vergadering op met je iPhone: Dictafoon, Notities of een app die aantekeningen voor je maakt, en waar je de telefoon neerlegt."
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Twee mensen aan een houten tafel van bovenaf gezien, alleen hun handen en onderarmen; de een schrijft in een spiraalschrift, de ander houdt een kop koffie vast, en tussen hen ligt een telefoon met het scherm naar beneden, het enige in fel oranje (door AI gegenereerde afbeelding).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Vier mensen praten rond een enorme ronde tafel met een kleine telefoon in het midden (met AI gemaakte afbeelding)."
 category: Vergaderingen
 tags: [iPhone, Dictafoon, Transcriptie]
 author: patricia

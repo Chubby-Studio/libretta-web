@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Hangjegyzetek, amelyeket tényleg újraolvasol"
 description: "Egy hangjegyzet, amit senki sem hallgat meg, elveszett emlékeztető. Három szokás, hogy az ötleteidet később megtaláld, megértsd és használd."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Valaki laptopon gépel egy ellenfényes konyhaasztalnál; az előtte lévő asztalon képernyővel lefelé egy narancssárga iPhone fekszik."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Valaki kihúz egy kártyát egy óriási kartotékfiókból (MI-vel készült kép)."
 category: "Ötletek"
 tags: ["Diktafon", "Diktálás", "Szokások"]
 author: patricia

@@ -3,8 +3,8 @@ key: focus-better
 title: "Kako se bolje koncentrirati: jedan popis za svaku smetnju"
 description: "Kako se bolje koncentrirati? Držite popis pokraj sebe. Kad iskrsne misao ili zadatak, zapišite ga u par riječi i nastavite. Prije kraja zapišite gdje nastaviti."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Osoba sjedi na stolici u svijetloj, praznoj sobi i čita knjigu koju drži ispred lica, a u pozadini nekoliko drugih ljudi čita ili piše; u prvom planu na stolu leži iPhone okrenut zaslonom prema dolje, jedina stvar u jarkoj narančastoj boji (slika generirana umjetnom inteligencijom)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Osoba čita za stolićem u krugu svjetla goleme svjetiljke; izvan njega leže papirnati avioni (slika izrađena umjetnom inteligencijom)."
 category: "Produktivnost"
 tags: ["Fokus", "Navike", "Metode bilježenja"]
 author: asier

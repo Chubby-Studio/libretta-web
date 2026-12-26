@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "如何录下会议，又不错过对话"
 description: "边记笔记边听其实做不到。学会如何准备、录音和回顾一场会议，你带走的就是决定，而不是一小时的录音。"
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "四个人在一间有大窗户的房间里，围着一张长桌安静地工作；前景是一把橙色的空椅子。"
-imageCaption: "记录员的椅子。如果录音，就没人需要坐在那里。"
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "三个小小的人坐在巨大咖啡杯的杯碟上聊天（AI 生成的图片）。"
 category: "会议"
 tags: ["转写", "语音备忘录", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ draft: false
 
 > 最好的会议笔记一屏就能装下。其余的交给录音。
 
-![两个人隔着桌子交谈；他们中间是一支橙色的桌面麦克风。](../../../assets/blog/manos-microfono.png)
+![两个人隔着桌子交谈；他们中间是一支橙色的桌面麦克风。](../../../assets/blog/microfono-en-la-mesa.webp)
 *放在桌子中间的麦克风能同样清楚地收到两个人的声音。*
 
 ## 会后：从一小时录音到五行字

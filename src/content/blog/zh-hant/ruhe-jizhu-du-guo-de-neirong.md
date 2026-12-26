@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: 如何記住讀過的內容：記憶研究給出的方法
 description: 重讀和畫重點讓人覺得在讀書，但幫助不大。想記住讀過的內容，就闔上書，用自己的話回想一遍，過幾天再回來複習。
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: 一個人獨自翹著腳坐在空蕩明亮房間裡的黑色椅子上，把一本打開的筆記本舉在臉前；筆記本是畫面中唯一的亮橘色物體（AI 生成圖片）。
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "一個人走在巨大的書籤上，留下一串腳印（AI 生成的圖片）。"
 category: 學習
 tags: [記憶, 筆記方法, 學生]
 author: patricia

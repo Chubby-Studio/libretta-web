@@ -3,8 +3,8 @@ key: study-out-loud
 title: "소리 내어 공부하기 vs 눈으로 공부하기, 뭐가 더 잘 외워질까?"
 description: "외워야 할 것은 소리 내어 말하고, 나머지는 눈으로 읽고, 마지막에는 보지 않고 설명해 보세요. 기억 연구가 말하는 소리 내어 공부하기의 효과."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "도서관의 긴 책장 옆에 서서 펼친 주황색 노트로 얼굴을 가리고 있는 사람 (AI 생성 이미지)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "거대한 책 더미 위에서 허공에 주황색 선을 그리는 사람 (AI로 생성한 이미지)."
 category: "공부"
 tags: ["학생", "기억력", "필기법"]
 author: patricia

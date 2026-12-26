@@ -3,8 +3,8 @@ key: focus-better
 title: "Cum să te concentrezi mai bine: o listă pentru distrageri"
 description: "Ca să te concentrezi mai bine, ține o listă lângă tine. Apare un gând sau o sarcină? Notează-l pe scurt și continuă. Înainte de pauză, notează unde ai rămas."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "O persoană stă pe un scaun într-o cameră luminoasă și goală și citește o carte ținută în fața feței, cu alți câțiva oameni care citesc sau scriu în fundal; în prim-plan, un iPhone stă cu fața în jos pe o masă, singurul lucru în portocaliu intens (imagine generată cu IA)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "O persoană citește la o măsuță în cercul de lumină al unei lămpi uriașe; în afara lui au rămas avioane de hârtie (imagine generată cu IA)."
 category: "Productivitate"
 tags: ["Concentrare", "Obiceiuri", "Metode de luare a notițelor"]
 author: asier

@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "말하기 전에 생각 정리하기: 한 문장과 세 가지 요점"
 description: "말하기 전에 생각을 정리하려면 상대가 기억했으면 하는 한 문장을 정하고, 이를 뒷받침할 요점을 세 가지까지 고른 뒤 한 번 소리 내어 연습하세요."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "의자가 줄지어 놓인 빈 회의실에 서 있는 사람의 뒷모습. 손에 주황색 메모지를 들고 있다(AI로 생성한 이미지)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "거대한 둥근 징검돌 네 개 중 첫 번째에 서서 다음 돌을 바라보는 사람 (AI로 생성한 이미지)."
 category: "커뮤니케이션"
 tags: ["발표", "필기법", "커리어"]
 author: patricia

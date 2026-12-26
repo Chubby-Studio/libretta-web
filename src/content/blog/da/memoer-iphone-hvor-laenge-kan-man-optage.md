@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Memoer på iPhone: så længe kan du optage"
 description: "Apple sætter ingen tidsgrænse for Memoer, det er den ledige plads, der bestemmer. Se, hvad en time fylder, hvad der kan afbryde, og hvordan du forbereder dig."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "En orange iPhone ligger med skærmen nedad i forgrunden på et langt bord; i baggrunden sidder flere personer på begge sider, i modlys og ude af fokus (AI-genereret billede)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "En bittelille person står ved enden af en kæmpe rulle orange tape (AI-genereret billede)."
 category: "Apple-guides"
 tags: ["Memoer", "iPhone", "Transskription"]
 author: asier

@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Kaip įrašyti gyvą susitikimą su iPhone
 description: Diktofonas, Pastabos ar programėlė, kuri užsirašo už jus. Kaip įrašyti gyvą susitikimą su iPhone, kur padėti telefoną ir ką pasakyti prieš paspaudžiant įrašymą.
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Du žmonės prie medinio stalo iš viršaus, matyti tik jų rankos ir dilbiai; vienas rašo į sąsiuvinį su spirale, kitas laiko kavos puodelį, o tarp jų guli telefonas ekranu žemyn, vienintelis ryškiai oranžinis daiktas (DI sukurtas vaizdas).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Keturi žmonės kalbasi prie didžiulio apvalaus stalo, kurio viduryje guli mažas telefonas (DI sukurtas vaizdas)."
 category: Susitikimai
 tags: [iPhone, Diktofonas, Transkripcija]
 author: patricia

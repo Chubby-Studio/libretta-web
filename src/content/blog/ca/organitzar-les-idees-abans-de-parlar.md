@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Organitza les idees abans de parlar: una frase i tres punts"
 description: "Per organitzar les idees abans de parlar, decideix la frase que vols que recordin, tria tres punts que la sostinguin i assaja-ho un cop en veu alta."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Una persona d'esquena, dreta en una sala de reunions buida amb files de cadires, aguanta un full de notes de color taronja (imatge generada amb IA)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Una persona, dreta a la primera de quatre pedres rodones enormes, mira cap a les següents (imatge generada amb IA)."
 category: "Comunicació"
 tags: ["Parlar en públic", "Mètodes per prendre apunts", "Carrera professional"]
 author: patricia

@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Kif torganizza l-ħsibijiet tiegħek meta rasek imħawda"
 description: "Biex torganizza l-ħsibijiet tiegħek, oħroġ kollox fuq il-karta jew b'leħen għoli, aqsmu fi tliet munzelli u agħti lil kull ħaġa miftuħa pass li jmiss."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Persuna bilqiegħda fuq siġġu f'kamra mdawla u vojta, qed taqra, ħdejn mejda b'folja waħda ta' noti miktuba bl-idejn; il-folja hija l-unika ħaġa oranġjo qawwi, u fl-isfond xi nies oħra bilqiegħda għalihom (immaġni ġġenerata bl-IA)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Persuna ġġorr trijangolu isfar lejn kaxxa ġganteska b'sitt kompartimenti (immaġni ġġenerata bl-IA)."
 category: "Moħħ ċar"
 tags: ["Stress", "Konċentrazzjoni", "Metodi biex tieħu n-noti"]
 author: patricia

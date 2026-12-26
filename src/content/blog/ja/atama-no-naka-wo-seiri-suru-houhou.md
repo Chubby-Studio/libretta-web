@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "頭の中を整理する方法：考えがごちゃごちゃのときにすること"
 description: "頭が一度に抱えられるのは4つほど。頭の中を整理するには、まず全部を紙か声で外に出し、3つの山に分け、やりかけのことそれぞれに次の一歩を決めます。"
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "明るく簡素な部屋で椅子に座って本を読む人。そばのテーブルには手書きのメモが1枚あり、その紙だけが鮮やかなオレンジ色。背景には何人かが離れて座っている（AIで生成した画像）。"
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "六つに仕切られた巨大な箱へ、黄色い三角形を運ぶ人（AIで生成した画像）。"
 category: "頭の整理"
 tags: ["ストレス", "集中", "ノート術"]
 author: patricia

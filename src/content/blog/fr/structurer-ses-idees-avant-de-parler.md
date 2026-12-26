@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Structurer ses idées à l'oral : une phrase et trois points"
 description: "Pour structurer vos idées à l'oral, choisissez la phrase que l'on doit retenir, trois points qui la soutiennent, puis répétez une fois à voix haute."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Une personne vue de dos, debout dans une salle de réunion vide avec des rangées de chaises, tient à la main une feuille de notes orange (image générée par IA)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Une personne, debout sur la première de quatre immenses pierres rondes, regarde vers les suivantes (image générée par IA)."
 category: "Communication"
 tags: ["Prise de parole en public", "Méthodes de prise de notes", "Carrière"]
 author: patricia

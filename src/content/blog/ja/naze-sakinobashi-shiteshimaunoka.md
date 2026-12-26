@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "なぜ先延ばししてしまうのか：怠けではなく、嫌な気持ちを避けている"
 description: "なぜ先延ばししてしまうのか。怠けているからではなく、タスクが生む嫌な気持ちを和らげるためです。研究でわかっていることと、始めやすくする5つの方法を紹介します。"
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "窓から光が差す白黒の部屋。手前には何もない机の上に閉じたオレンジ色のフォルダー、奥には肘掛け椅子に座り、向こうを向いて顔が影になった人（AI生成画像）。"
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "建物ほど高いフォルダーから歩き去る人（AIで生成した画像）。"
 category: "生産性"
 tags: ["習慣", "集中", "ADHD"]
 author: asier

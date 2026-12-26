@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Notatki głosowe, do których naprawdę wracasz"
 description: "Notatka głosowa, której nikt nie słucha, to zgubione przypomnienie. Trzy nawyki, dzięki którym pomysły da się potem znaleźć, zrozumieć i wykorzystać."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Osoba pisze na laptopie przy kuchennym stole pod światło; na stole z przodu leży odwrócony ekranem do dołu iPhone w kolorze pomarańczowym."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Osoba wyciąga kartę z ogromnej szuflady na fiszki (obraz wygenerowany przez AI)."
 category: "Pomysły"
 tags: ["Dyktafon", "Dyktowanie", "Nawyki"]
 author: patricia

@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Jak nahrát schůzku na iPhonu, když sedíte u jednoho stolu
 description: Diktafon, Poznámky, nebo aplikace, která si poznámky dělá za vás. Jak nahrát osobní schůzku na iPhonu, kam položit telefon a co říct, než klepnete na nahrávání.
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Dva lidé u dřevěného stolu viděni shora, jen jejich ruce a předloktí; jeden píše do kroužkového bloku, druhý drží šálek kávy a mezi nimi leží telefon displejem dolů, jediná věc v sytě oranžové (obrázek vytvořený AI).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Čtyři lidé si povídají kolem obrovského kulatého stolu s malým telefonem uprostřed (obrázek vytvořený pomocí AI)."
 category: Schůzky
 tags: [iPhone, Diktafon, Přepis]
 author: patricia

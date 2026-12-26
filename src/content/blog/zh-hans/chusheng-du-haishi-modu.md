@@ -3,8 +3,8 @@ key: study-out-loud
 title: "学习时出声读好还是默读好？记忆研究这样说"
 description: "要记住的内容读出声，其余的默读，最后合上笔记，不看书凭记忆讲一遍。出声读和默读哪个记得更牢，来看看记忆研究怎么说，以及具体怎么做。"
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "图书馆里，一个人站在一长排书架旁，手里打开的橙色笔记本遮住了脸（AI 生成图片）。"
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "一个人站在一摞巨大的书上，在空中画出一条橙色的线（AI 生成的图片）。"
 category: "学习"
 tags: ["学生", "记忆", "笔记方法"]
 author: patricia

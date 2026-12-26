@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Så spelar du in ett möte utan att missa samtalet"
 description: "Att anteckna och lyssna samtidigt fungerar inte. Så förbereder, spelar in och går du igenom ett möte för att gå därifrån med beslut, inte en timme ljud."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Fyra personer arbetar tyst vid ett långt bord i ett rum med stora fönster; i förgrunden en tom stol i orange."
-imageCaption: "Lyssnarens stol. Om du spelar in behöver ingen sitta där."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Tre pyttesmå personer småpratar på fatet till en jättelik kaffekopp (AI-genererad bild)."
 category: "Möten"
 tags: ["Transkribering", "Röstmemon", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Skriv bara ner det som ljudet inte kommer att fånga.
 
 > Den bästa mötesanteckningen får plats på en skärm. Resten är ljudet.
 
-![Två personer pratar på var sin sida av ett bord; mellan dem en bordsmikrofon i orange.](../../../assets/blog/manos-microfono.png)
+![Två personer pratar på var sin sida av ett bord; mellan dem en bordsmikrofon i orange.](../../../assets/blog/microfono-en-la-mesa.webp)
 *En mikrofon mitt på bordet fångar upp båda lika bra.*
 
 ## Efteråt: från en timme ljud till fem rader
