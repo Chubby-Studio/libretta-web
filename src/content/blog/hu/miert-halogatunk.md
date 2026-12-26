@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Miért halogatunk? Nem lustaságból, hanem a rossz érzés elől"
 description: "Miért halogatunk? Hogy enyhítsük a rossz érzést, amit egy feladat kelt, nem lustaságból. Mit mond a kutatás, és öt mód, hogy könnyebb legyen elkezdeni."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Fekete-fehér szoba ablakból jövő fénnyel; az előtérben egy becsukott narancssárga mappa egy üres asztalon, a háttérben egy fotelben ülő ember, aki elfordul, és arca árnyékban van (mesterséges intelligenciával készült kép)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Valaki távolodik egy épület magasságú mappától (MI-vel készült kép)."
 category: "Produktivitás"
 tags: ["Szokások", "Fókusz", "ADHD"]
 author: asier

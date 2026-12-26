@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Kannattaako opiskella ääneen vai hiljaa?"
 description: "Sano ääneen se, mikä pitää muistaa, lue loput hiljaa ja selitä asia lopuksi muistista katsomatta. Näin sanoo muistitutkimus ääneen opiskelusta."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Henkilö seisoo kirjastossa pitkän kirjahyllyseinän vieressä ja pitelee avointa oranssia muistikirjaa, joka peittää kasvot (tekoälyllä luotu kuva)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Ihminen jättiläismäisten kirjojen pinon päällä piirtää ilmaan oranssia viivaa (tekoälyllä luotu kuva)."
 category: "Opiskelu"
 tags: ["Opiskelijat", "Muisti", "Muistiinpanomenetelmät"]
 author: patricia

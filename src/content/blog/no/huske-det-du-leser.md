@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Slik husker du det du leser, ifølge hukommelsesforskningen
 description: "For å huske det du leser, lukk boken, hent fram innholdet med egne ord og gå tilbake til det noen dager senere. Å lese om igjen hjelper lite."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: En person sitter alene på en svart stol i et tomt, lyst rom, med beina i kors, og holder en åpen notatbok foran ansiktet; notatboka er det eneste i klar oransje (AI-generert bilde).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "En person går bortover et gigantisk bokmerke og etterlater fotspor (KI-generert bilde)."
 category: Studier
 tags: [Hukommelse, Notatmetoder, Studenter]
 author: patricia

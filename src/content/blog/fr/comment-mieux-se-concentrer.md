@@ -3,8 +3,8 @@ key: focus-better
 title: "Comment mieux se concentrer : une liste pour chaque distraction"
 description: "Pour mieux se concentrer, gardez une liste à côté de vous : notez-y chaque pensée parasite en trois mots, puis reprenez. Avant d'arrêter, notez où reprendre."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Une personne assise sur une chaise dans une pièce claire et dépouillée lit un livre tenu devant son visage, avec quelques autres personnes qui lisent ou écrivent à l'arrière-plan ; au premier plan, un iPhone posé face contre une table, seul élément en orange vif (image générée par IA)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Une personne lit à une petite table dans le cercle de lumière d'une lampe géante ; des avions en papier restent dehors (image générée par IA)."
 category: "Productivité"
 tags: ["Concentration", "Habitudes", "Méthodes de prise de notes"]
 author: asier

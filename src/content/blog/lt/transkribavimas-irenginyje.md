@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Ką reiškia transkribavimas įrenginyje"
 description: "Kai garsas tampa tekstu tavo telefone, jo negauna joks serveris. Kas tau pasikeičia, kokie yra apribojimai ir kada verta rinktis debesį."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Stalas iš viršaus su dviem kavos puodeliais, rankomis ir užrašų knygele; viduryje oranžinis iPhone."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Žmogus rašo prie stalo milžiniško telefono viduje, tarp dviejų medžių (DI sukurtas vaizdas)."
 category: "Privatumas"
 tags: ["DI įrenginyje", "Transkripcija", "iPhone"]
 author: asier

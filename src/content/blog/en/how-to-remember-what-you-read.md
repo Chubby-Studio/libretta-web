@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: How to remember what you read, according to memory research
 description: "Rereading and highlighting feel like learning but help little. To remember what you read, close the book, recall it in your own words and revisit it days later."
 date: 2026-12-18
-image: ./how-to-remember-what-you-read.png
-imageAlt: A person sits alone on a black chair in an empty, bright room, legs crossed, holding an open notebook in front of their face; the notebook is the only thing in solid orange (AI-generated image).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "A person walks along a giant bookmark, leaving footprints (AI-generated image)."
 category: Study
 tags: [Memory, Note-taking methods, Students]
 author: patricia

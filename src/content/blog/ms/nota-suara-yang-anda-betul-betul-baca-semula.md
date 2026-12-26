@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Nota suara yang anda betul-betul baca semula"
 description: "Nota suara yang tiada siapa dengar ialah peringatan yang hilang. Tiga tabiat untuk merakam idea yang kemudian boleh anda temui, fahami dan gunakan."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Seseorang menaip pada komputer riba di meja dapur yang membelakangi cahaya; di meja hadapan, sebuah iPhone oren tertiarap."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Seseorang menarik sekeping kad dari laci kad gergasi (imej dijana AI)."
 category: "Idea"
 tags: ["Memo Suara", "Imlak", "Tabiat"]
 author: patricia

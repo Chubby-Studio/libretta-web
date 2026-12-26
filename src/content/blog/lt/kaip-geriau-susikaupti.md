@@ -3,8 +3,8 @@ key: focus-better
 title: "Kaip geriau susikaupti: vienas sąrašas kiekvienam blaškymuisi"
 description: "Kad geriau susikauptum, laikyk šalia sąrašą. Kilus minčiai ar užduočiai, užrašyk ją keliais žodžiais ir tęsk. Prieš pertrauką pasižymėk, nuo kur tęsti."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Žmogus sėdi ant kėdės šviesiame, tuščiame kambaryje ir skaito knygą, laikomą prieš veidą, fone keli kiti skaito ar rašo; priekiniame plane ant stalo ekranu žemyn guli iPhone, vienintelis daiktas ryškiai oranžine spalva (dirbtiniu intelektu sukurtas vaizdas)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Žmogus skaito prie staliuko milžiniškos lempos šviesos rate; už jo liko popieriniai lėktuvėliai (DI sukurtas vaizdas)."
 category: "Produktyvumas"
 tags: ["Susikaupimas", "Įpročiai", "Užrašų darymo metodai"]
 author: asier

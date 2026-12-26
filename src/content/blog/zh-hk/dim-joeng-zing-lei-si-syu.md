@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "個腦亂晒時，點樣整理思緒"
 description: "個腦一次只可以裝大約四件事。整理思緒嘅方法係：先將所有嘢寫落紙或者講出嚟，分成三堆，再幫每件未搞掂嘅事定好下一步。"
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "一個人坐喺光猛、空曠房間嘅椅上面睇書，身邊張枱上面有一張手寫筆記；嗰張紙係畫面入面唯一一樣鮮橙色嘅嘢，背景仲有幾個人分開坐（AI 生成嘅圖片）。"
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "一個人拿着黃色三角形走向有六個格子的巨大托盤（AI 生成圖片）。"
 category: "清晰思緒"
 tags: ["壓力", "專注", "筆記方法"]
 author: patricia

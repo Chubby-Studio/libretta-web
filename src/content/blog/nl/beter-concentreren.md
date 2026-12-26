@@ -3,8 +3,8 @@ key: focus-better
 title: "Beter concentreren: één lijst voor elke afleiding"
 description: "Beter concentreren? Leg een lijst naast je. Schiet er een gedachte of taak door je hoofd, noteer die kort en ga door. Noteer voor je stopt waar je verdergaat."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Iemand zit op een stoel in een lichte, kale ruimte en leest een boek dat voor het gezicht wordt gehouden, met op de achtergrond een paar anderen die lezen of schrijven; op de voorgrond ligt een iPhone omgekeerd op een tafel, het enige in fel oranje (door AI gegenereerde afbeelding)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Iemand leest aan een tafeltje in de lichtkring van een reusachtige lamp; daarbuiten liggen papieren vliegtuigjes (met AI gemaakte afbeelding)."
 category: "Productiviteit"
 tags: ["Focus", "Gewoontes", "Notitiemethoden"]
 author: asier

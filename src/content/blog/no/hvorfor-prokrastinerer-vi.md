@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Hvorfor prokrastinerer vi? Det er ubehag, ikke latskap"
 description: "Hvorfor prokrastinerer vi? For å lindre ubehaget en oppgave gir, ikke av latskap. Hva forskningen sier, og fem måter å gjøre det lettere å begynne på."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Et rom i svart-hvitt med lys fra et vindu; i forgrunnen en lukket oransje mappe på et tomt bord og i bakgrunnen en person i en lenestol, vendt bort og med ansiktet i skygge (KI-generert bilde)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "En person går bort fra en mappe så høy som en bygning (KI-generert bilde)."
 category: "Produktivitet"
 tags: ["Vaner", "Fokus", "ADHD"]
 author: asier

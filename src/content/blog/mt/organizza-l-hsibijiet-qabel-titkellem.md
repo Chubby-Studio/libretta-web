@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Organizza l-ħsibijiet qabel titkellem: sentenza u tliet punti"
 description: "Biex torganizza l-ħsibijiet qabel titkellem, agħżel is-sentenza li trid li jiftakru, tliet punti li jsostnuha, u pprova darba b'leħen għoli."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Persuna minn wara, bilwieqfa f'kamra tal-laqgħat vojta b'ringieli ta' siġġijiet, iżżomm f'idha folja oranġjo bin-noti (immaġni ġġenerata bl-IA)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Persuna fuq l-ewwel waħda minn erba' ġebliet tondi enormi tħares lejn li jmiss (immaġni ġġenerata bl-IA)."
 category: "Komunikazzjoni"
 tags: ["Taħdit fil-pubbliku", "Metodi biex tieħu n-noti", "Karriera"]
 author: patricia

@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Ko nozīmē transkripcija ierīcē"
 description: "Kad skaņa kļūst par tekstu tavā tālrunī, to nesaņem neviens serveris. Kas tev mainās, kādi ir ierobežojumi un kad mākonis ir jēgpilns."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Galds no augšas ar divām kafijas tasēm, rokām un piezīmju grāmatiņu; centrā oranžs iPhone."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Cilvēks raksta pie galda milzīga telefona iekšpusē, starp diviem kokiem (ar MI ģenerēts attēls)."
 category: "Privātums"
 tags: ["MI ierīcē", "Transkripcija", "iPhone"]
 author: asier

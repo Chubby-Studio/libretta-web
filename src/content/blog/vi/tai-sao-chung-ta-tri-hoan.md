@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Tại sao chúng ta trì hoãn? Không phải vì lười"
 description: "Tại sao chúng ta trì hoãn? Để vơi bớt sự khó chịu mà một việc gây ra, không phải vì lười. Nghiên cứu nói gì và năm cách giúp bạn bắt đầu dễ hơn."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Căn phòng đen trắng có ánh sáng từ cửa sổ; phía trước là một bìa hồ sơ màu cam đóng kín trên chiếc bàn trống, phía sau là một người ngồi trên ghế bành, quay sang hướng khác và khuôn mặt chìm trong bóng tối (hình ảnh tạo bằng AI)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Một người đi xa dần khỏi tập hồ sơ cao như tòa nhà (hình ảnh tạo bằng AI)."
 category: "Năng suất"
 tags: ["Thói quen", "Tập trung", "ADHD"]
 author: asier

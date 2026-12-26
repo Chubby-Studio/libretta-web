@@ -6,8 +6,8 @@ date: 2026-11-16
 category: Ideas
 author: patricia
 tags: [Notas de Voz, Dictado, Hábitos]
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: Una persona escribe en un portátil en la mesa de una cocina a contraluz; en la mesa de delante, un iPhone boca abajo en naranja.
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Una persona saca una ficha de un cajón archivador gigante (imagen generada con IA)."
 takeaways:
   - Una nota de voz sirve si la vuelves a encontrar. Empieza cada una diciendo de qué trata, porque esa primera frase es el título que buscarás dentro de un mes.
   - Una idea por nota. Las notas largas con cinco temas mezclados no se vuelven a escuchar.

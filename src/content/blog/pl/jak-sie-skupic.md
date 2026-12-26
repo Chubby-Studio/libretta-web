@@ -3,8 +3,8 @@ key: focus-better
 title: "Jak się skupić: jedna lista na każde rozproszenie"
 description: "Jak się skupić? Trzymaj obok listę. Gdy wpadnie ci do głowy myśl albo zadanie, zapisz je w kilku słowach i wracaj. Przed przerwą zanotuj, gdzie skończyłeś."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Osoba siedzi na krześle w jasnym, pustym pokoju i czyta książkę trzymaną przed twarzą, w tle kilka innych osób czyta lub pisze; na pierwszym planie iPhone leży ekranem w dół na stole, jedyna rzecz w intensywnym pomarańczowym kolorze (obraz wygenerowany przez AI)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Osoba czyta przy stoliku w kręgu światła ogromnej lampy; poza nim leżą papierowe samoloty (obraz wygenerowany przez AI)."
 category: "Produktywność"
 tags: ["Skupienie", "Nawyki", "Metody notowania"]
 author: asier

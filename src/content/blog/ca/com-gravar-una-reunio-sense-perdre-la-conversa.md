@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Com gravar una reunió sense perdre't la conversa"
 description: "Prendre notes i escoltar alhora no funciona. Així es prepara, es grava i es repassa una reunió per sortir-ne amb decisions i no amb una hora d'àudio."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Quatre persones treballen en silenci en una taula llarga d'una sala amb finestrals; en primer pla, una cadira buida de color taronja."
-imageCaption: "La cadira de qui escolta. Si graves, no cal que l'ocupi ningú."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Tres persones diminutes xerren assegudes al platet d'una tassa de cafè gegant (imatge generada amb IA)."
 category: "Reunions"
 tags: ["Transcripció", "Notes de veu", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Apunta només el que l'àudio no recollirà.
 
 > La millor nota d'una reunió cap en una pantalla. Tota la resta és l'àudio.
 
-![Dues persones conversen a banda i banda d'una taula; entre elles, un micròfon de sobretaula de color taronja.](../../../assets/blog/manos-microfono.png)
+![Dues persones conversen a banda i banda d'una taula; entre elles, un micròfon de sobretaula de color taronja.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Un micròfon al mig de la taula recull les dues persones per igual.*
 
 ## Després: d'una hora d'àudio a cinc línies

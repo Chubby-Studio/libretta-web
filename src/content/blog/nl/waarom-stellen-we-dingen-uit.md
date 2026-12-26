@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Waarom stellen we dingen uit? Niet uit luiheid"
 description: "Waarom stellen we dingen uit? Om van het nare gevoel bij een taak af te zijn, niet uit luiheid. Wat onderzoek zegt en vijf manieren om makkelijker te beginnen."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Een kamer in zwart-wit met licht uit een raam; op de voorgrond een gesloten oranje map op een lege tafel en op de achtergrond iemand in een fauteuil, afgewend en met het gezicht in de schaduw (door AI gegenereerde afbeelding)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Iemand loopt weg van een map zo hoog als een gebouw (met AI gemaakte afbeelding)."
 category: "Productiviteit"
 tags: ["Gewoontes", "Focus", "ADHD"]
 author: asier

@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Jak nahrát schůzku a nepřijít přitom o rozhovor"
 description: "Psát poznámky a zároveň poslouchat nejde. Jak schůzku připravit, nahrát a projít, abyste z ní odcházeli s rozhodnutími, ne s hodinou zvuku."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Čtyři lidé tiše pracují u dlouhého stolu v místnosti s velkými okny; v popředí prázdná oranžová židle."
-imageCaption: "Židle toho, kdo poslouchá. Když nahráváte, nikdo na ní sedět nemusí."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Tři drobní lidé si povídají na podšálku obrovského šálku kávy (obrázek vytvořený pomocí AI)."
 category: "Schůzky"
 tags: ["Přepis", "Diktafon", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Zapisujte jen to, co nahrávka nezachytí.
 
 > Nejlepší poznámka ze schůzky se vejde na jednu obrazovku. Všechno ostatní je ve zvuku.
 
-![Dva lidé hovoří na opačných stranách stolu; mezi nimi oranžový stolní mikrofon.](../../../assets/blog/manos-microfono.png)
+![Dva lidé hovoří na opačných stranách stolu; mezi nimi oranžový stolní mikrofon.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Mikrofon uprostřed stolu zachytí oba stejně dobře.*
 
 ## Potom: z hodiny zvuku na pět řádků

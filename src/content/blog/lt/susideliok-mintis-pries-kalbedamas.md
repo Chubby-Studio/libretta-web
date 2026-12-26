@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Susidėliok mintis prieš kalbėdamas: sakinys ir trys punktai"
 description: "Kad susidėliotum mintis prieš kalbėdamas, pasirink sakinį, kurį turi įsiminti kiti, tris jį pagrindžiančius punktus ir kartą parepetuok balsu."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Iš nugaros matomas žmogus stovi tuščioje posėdžių salėje su kėdžių eilėmis ir rankoje laiko oranžinį užrašų lapą (DI sugeneruotas vaizdas)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Žmogus stovi ant pirmo iš keturių didžiulių apvalių akmenų ir žiūri į kitus (DI sukurtas vaizdas)."
 category: "Bendravimas"
 tags: ["Viešas kalbėjimas", "Užrašų darymo metodai", "Karjera"]
 author: patricia

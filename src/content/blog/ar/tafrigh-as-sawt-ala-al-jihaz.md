@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "ما معنى تفريغ الصوت على الجهاز"
 description: "حين يتحول الصوت إلى نص داخل هاتفك، لا يستقبله أي خادم. ما الذي يتغير بالنسبة إليك، وما حدوده، ومتى تكون السحابة خيارًا منطقيًا."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "منظر علوي لطاولة عليها فنجانا قهوة وأيدٍ ودفتر؛ وفي الوسط جهاز iPhone برتقالي."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "شخص يكتب إلى طاولة داخل هاتف عملاق بين شجرتين (صورة مولّدة بالذكاء الاصطناعي)."
 category: "الخصوصية"
 tags: ["الذكاء الاصطناعي على الجهاز", "التفريغ النصي", "iPhone"]
 author: asier

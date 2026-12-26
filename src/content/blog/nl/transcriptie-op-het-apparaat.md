@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Wat transcriptie op het apparaat betekent"
 description: "Als audio in je telefoon tekst wordt, ontvangt geen enkele server het. Wat er voor jou verandert, wat de grenzen zijn en wanneer de cloud zinvol is."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Bovenaanzicht van een tafel met twee koffiekopjes, handen en een notitieboek; in het midden een iPhone in oranje."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Iemand schrijft aan een tafel in een reusachtige telefoon, tussen twee bomen (met AI gemaakte afbeelding)."
 category: "Privacy"
 tags: ["AI op het apparaat", "Transcriptie", "iPhone"]
 author: asier

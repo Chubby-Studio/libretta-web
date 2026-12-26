@@ -3,8 +3,8 @@ key: focus-better
 title: "Hogyan koncentrálj jobban: egy lista minden zavaró gondolatnak"
 description: "Jobb koncentráció: tarts magad mellett egy listát. Ha eszedbe jut egy gondolat vagy feladat, írd le pár szóban, és folytasd. Szünet előtt írd le, hol tartasz."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Egy ember széken ül egy világos, kopár szobában, és az arca elé tartott könyvet olvas, a háttérben néhányan olvasnak vagy írnak; az előtérben egy iPhone fekszik képernyővel lefelé egy asztalon, az egyetlen élénk narancssárga dolog (MI által generált kép)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Valaki egy kis asztalnál olvas egy óriási lámpa fénykörében; azon kívül papírrepülők hevernek (MI-vel készült kép)."
 category: "Produktivitás"
 tags: ["Fókusz", "Szokások", "Jegyzetelési módszerek"]
 author: asier

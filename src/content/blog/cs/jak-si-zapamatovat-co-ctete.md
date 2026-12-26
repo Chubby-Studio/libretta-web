@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Jak si zapamatovat, co čtete, podle výzkumu paměti
 description: "Abyste si zapamatovali, co čtete, zavřete knihu, vybavte si obsah vlastními slovy a vraťte se k němu za pár dní. Opakované čtení pomáhá málo."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Člověk sedí sám na černé židli v prázdné, světlé místnosti, nohu přes nohu, a drží před obličejem otevřený zápisník; zápisník je jediná věc v sytě oranžové barvě (obrázek vytvořený AI).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Člověk jde po obrovské záložce do knihy a nechává za sebou stopy (obrázek vytvořený pomocí AI)."
 category: Studium
 tags: [Paměť, Metody psaní poznámek, Studenti]
 author: patricia

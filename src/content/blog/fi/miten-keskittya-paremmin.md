@@ -3,8 +3,8 @@ key: focus-better
 title: "Miten keskittyä paremmin: yksi lista jokaiselle häiriölle"
 description: "Keskity paremmin pitämällä lista vieressäsi. Kun mieleen tulee ajatus tai tehtävä, kirjoita se muutamalla sanalla ja jatka. Ennen taukoa kirjaa, mistä jatkat."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Ihminen istuu tuolilla valoisassa, paljaassa huoneessa ja lukee kirjaa kasvojensa edessä, taustalla muutama muu lukee tai kirjoittaa; etualalla pöydällä on iPhone näyttö alaspäin, ainoa kirkkaan oranssi asia (tekoälyllä luotu kuva)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Ihminen lukee pienen pöydän ääressä jättiläismäisen lampun valokehässä; sen ulkopuolella on paperilennokkeja (tekoälyllä luotu kuva)."
 category: "Tuottavuus"
 tags: ["Keskittyminen", "Tavat", "Muistiinpanomenetelmät"]
 author: asier

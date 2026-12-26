@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Je li bolje učiti naglas ili u sebi?"
 description: "Naglas izgovorite ono što morate zapamtiti, ostalo čitajte u sebi i na kraju gradivo objasnite napamet. Što kažu istraživanja pamćenja."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Osoba stoji uz dugi zid polica u knjižnici i drži otvorenu narančastu bilježnicu koja joj zaklanja lice (slika izrađena umjetnom inteligencijom)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Osoba na vrhu hrpe golemih knjiga crta narančastu crtu u zraku (slika izrađena umjetnom inteligencijom)."
 category: "Učenje"
 tags: ["Studenti", "Pamćenje", "Metode bilježenja"]
 author: patricia

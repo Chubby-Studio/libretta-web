@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Cum să înregistrezi o ședință fără să pierzi conversația"
 description: "Să iei notițe și să asculți în același timp nu merge. Cum pregătești, înregistrezi și revezi o ședință ca să pleci cu decizii, nu cu o oră de audio."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Patru oameni lucrează în liniște la o masă lungă într-o sală cu ferestre mari; în prim-plan, un scaun gol portocaliu."
-imageCaption: "Scaunul celui care ascultă. Dacă înregistrezi, nu trebuie să stea nimeni pe el."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Trei persoane minuscule stau de vorbă pe farfurioara unei cești de cafea uriașe (imagine generată cu IA)."
 category: "Întâlniri"
 tags: ["Transcriere", "Dictafon", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Notează doar ce nu va prinde înregistrarea.
 
 > Cea mai bună notă de ședință încape pe un ecran. Restul e în audio.
 
-![Două persoane discută de o parte și de alta a unei mese; între ele, un microfon de masă portocaliu.](../../../assets/blog/manos-microfono.png)
+![Două persoane discută de o parte și de alta a unei mese; între ele, un microfon de masă portocaliu.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Un microfon în mijlocul mesei îi prinde pe amândoi la fel de bine.*
 
 ## După: de la o oră de audio la cinci rânduri

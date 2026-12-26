@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "你真的会再看的语音笔记"
 description: "没人听的语音笔记就是丢掉的提醒。三个习惯，让你口述的想法以后找得到、看得懂、用得上。"
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "一个人在逆光的厨房餐桌前用笔记本电脑打字；前面的桌上，一部橙色的 iPhone 屏幕朝下放着。"
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "一个人从巨大的卡片抽屉里抽出一张卡片（AI 生成的图片）。"
 category: "想法"
 tags: ["语音备忘录", "听写", "习惯"]
 author: patricia

@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Des notes vocales que vous relisez vraiment"
 description: "Une note vocale que personne n'écoute est un rappel perdu. Trois habitudes pour dicter des idées que vous pourrez retrouver, comprendre et utiliser."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Une personne tape sur un ordinateur portable à une table de cuisine à contre-jour ; sur la table devant, un iPhone retourné, en orange."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Une personne sort une fiche d'un tiroir à fiches géant (image générée par IA)."
 category: "Idées"
 tags: ["Dictaphone", "Dictée", "Habitudes"]
 author: patricia

@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Catatan suara yang benar-benar kamu baca lagi"
 description: "Catatan suara yang tidak pernah didengar adalah pengingat yang hilang. Tiga kebiasaan untuk mendiktekan ide yang nanti bisa kamu temukan, pahami, dan pakai."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Seseorang mengetik di laptop di meja dapur yang membelakangi cahaya; di meja depan, sebuah iPhone tertelungkup berwarna oranye."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Seseorang menarik selembar kartu dari laci kartu raksasa (gambar dibuat dengan AI)."
 category: "Ide"
 tags: ["Memo Suara", "Dikte", "Kebiasaan"]
 author: patricia

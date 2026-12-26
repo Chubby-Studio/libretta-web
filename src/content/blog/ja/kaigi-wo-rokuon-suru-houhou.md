@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "会話を聞き逃さずに会議を録音する方法"
 description: "メモを取りながら聞くのは無理があります。会議の準備、録音、振り返りのやり方を押さえれば、1時間の音声ではなく決定事項を持ち帰れます。"
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "大きな窓のある部屋の長いテーブルで、4人が静かに作業している。手前にはオレンジ色の空いた椅子が一つ。"
-imageCaption: "記録係の椅子。録音すれば、誰もそこに座らなくて済みます。"
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "巨大なコーヒーカップのソーサーに腰かけておしゃべりする小さな三人（AIで生成した画像）。"
 category: "会議"
 tags: ["文字起こし", "ボイスメモ", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ draft: false
 
 > いちばん良い会議メモは、画面一枚に収まります。残りは音声に任せればいい。
 
-![テーブルを挟んで話す二人。その間にオレンジ色の卓上マイク。](../../../assets/blog/manos-microfono.png)
+![テーブルを挟んで話す二人。その間にオレンジ色の卓上マイク。](../../../assets/blog/microfono-en-la-mesa.webp)
 *テーブルの中央に置いたマイクは、二人の声を同じように拾います。*
 
 ## 会議の後：1時間の音声を5行に

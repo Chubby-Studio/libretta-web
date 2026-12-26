@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Cách ghi âm cuộc họp mà không bỏ lỡ cuộc trò chuyện"
 description: "Vừa ghi chép vừa lắng nghe là không ổn. Cách chuẩn bị, ghi âm và xem lại một cuộc họp để bạn ra về với các quyết định, không phải một giờ âm thanh."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Bốn người lặng lẽ làm việc quanh một chiếc bàn dài trong căn phòng có cửa sổ lớn; ở tiền cảnh là một chiếc ghế trống màu cam."
-imageCaption: "Chiếc ghế của người lắng nghe. Nếu bạn ghi âm, không ai cần ngồi vào đó."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Ba người tí hon ngồi trò chuyện trên đĩa lót của tách cà phê khổng lồ (hình ảnh tạo bằng AI)."
 category: "Cuộc họp"
 tags: ["Chép lời", "Ghi âm", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Chỉ ghi lại những gì bản ghi âm sẽ không bắt được.
 
 > Ghi chú cuộc họp tốt nhất vừa trong một màn hình. Mọi thứ còn lại nằm trong âm thanh.
 
-![Hai người trò chuyện ở hai bên một chiếc bàn; giữa họ là một chiếc micro để bàn màu cam.](../../../assets/blog/manos-microfono.png)
+![Hai người trò chuyện ở hai bên một chiếc bàn; giữa họ là một chiếc micro để bàn màu cam.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Một chiếc micro giữa bàn thu cả hai người như nhau.*
 
 ## Sau đó: từ một giờ âm thanh còn năm dòng

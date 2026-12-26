@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "你真的會再看的語音筆記"
 description: "沒人聽的語音筆記就是丟掉的提醒。三個習慣，讓你口述的想法以後找得到、看得懂、用得上。"
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "一個人在逆光的廚房餐桌前用筆電打字；前面的桌上，一部橙色的 iPhone 螢幕朝下放著。"
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "一個人從巨大的卡片抽屜裡抽出一張卡片（AI 生成的圖片）。"
 category: "想法"
 tags: ["語音備忘錄", "聽寫", "習慣"]
 author: patricia

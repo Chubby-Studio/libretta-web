@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Apa maksud transkripsi pada peranti"
 description: "Apabila audio menjadi teks dalam telefon anda, tiada pelayan yang menerimanya. Apa yang berubah untuk anda, apa hadnya dan bila awan wajar digunakan."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Pandangan atas meja dengan dua cawan kopi, tangan dan buku nota; di tengah, sebuah iPhone oren."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Seseorang menulis di meja di dalam telefon gergasi, di antara dua pokok (imej dijana AI)."
 category: "Privasi"
 tags: ["AI pada peranti", "Transkripsi", "iPhone"]
 author: asier

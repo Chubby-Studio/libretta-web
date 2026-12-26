@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "如何錄下會議，又不錯過對話"
 description: "邊記筆記邊聽其實做不到。學會如何準備、錄音和回顧一場會議，你帶走的就是決定，而不是一小時的錄音。"
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "四個人在一間有大窗户的房間裏，圍着一張長桌安靜地工作；前景是一把橙色的空椅子。"
-imageCaption: "記錄員的椅子。如果錄音，就沒人需要坐在那裏。"
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "三個小小的人坐在巨大咖啡杯的杯碟上聊天（AI 生成圖片）。"
 category: "會議"
 tags: ["轉錄", "語音備忘錄", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ draft: false
 
 > 最好的會議筆記一屏就能裝下。其餘的交給錄音。
 
-![兩個人隔着桌子交談；他們中間是一支橙色的桌面麥克風。](../../../assets/blog/manos-microfono.png)
+![兩個人隔着桌子交談；他們中間是一支橙色的桌面麥克風。](../../../assets/blog/microfono-en-la-mesa.webp)
 *放在桌子中間的麥克風能同樣清楚地收到兩個人的聲音。*
 
 ## 會後：從一小時錄音到五行字

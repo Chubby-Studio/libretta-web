@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Miksi vitkuttelemme? Syynä on epämukavuus, ei laiskuus"
 description: "Miksi vitkuttelemme? Helpottaaksemme tehtävän herättämää epämukavaa oloa, emme laiskuuttamme. Mitä tutkimus sanoo ja viisi tapaa helpottaa aloittamista."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Mustavalkoinen huone, johon tulee valoa ikkunasta; etualalla suljettu oranssi kansio tyhjällä pöydällä ja taustalla nojatuolissa istuva ihminen, joka on kääntynyt poispäin ja jonka kasvot ovat varjossa (tekoälyllä luotu kuva)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Ihminen kävelee poispäin kansiosta, joka on korkea kuin rakennus (tekoälyllä luotu kuva)."
 category: "Tuottavuus"
 tags: ["Tavat", "Keskittyminen", "ADHD"]
 author: asier

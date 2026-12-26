@@ -4,9 +4,8 @@ title: Cómo grabar una reunión sin perderte la conversación
 description: Tomar notas y escuchar a la vez no funciona. Así se prepara, se graba y se repasa una reunión para salir de ella con decisiones y no con un audio de una hora.
 date: 2026-11-23
 updated: 2026-12-01
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: Cuatro personas trabajan en silencio en una mesa larga de una sala con ventanales; en primer plano, una silla vacía en naranja.
-imageCaption: La silla de quien escucha. Si grabas, no tiene que ocuparla nadie.
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Tres personas diminutas charlan sentadas en el platillo de una taza de café gigante (imagen generada con IA)."
 category: Reuniones
 author: asier
 tags: [Transcripción, Notas de Voz, iPhone]
@@ -51,7 +50,7 @@ Apunta solo lo que el audio no va a recoger.
 
 > La mejor nota de una reunión cabe en una pantalla. Todo lo demás es el audio.
 
-![Dos personas conversan a ambos lados de una mesa; entre ellas, un micrófono de sobremesa en naranja.](../../../assets/blog/manos-microfono.png)
+![Dos personas conversan a ambos lados de una mesa; entre ellas, un micrófono de sobremesa en naranja.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Un micrófono en el centro de la mesa recoge a los dos por igual.*
 
 ## Después: de una hora de audio a cinco líneas

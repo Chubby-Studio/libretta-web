@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Mettre de l'ordre dans ses pensées quand tout s'embrouille"
 description: "Pour mettre de l'ordre dans ses pensées, tout sortir sur papier ou à voix haute, trier en trois piles et donner à chaque tâche une prochaine étape."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Une personne assise sur une chaise dans une pièce claire et dépouillée, en train de lire, à côté d'une table avec une feuille de notes manuscrites ; la feuille est le seul élément orange vif, et quelques autres personnes sont assises à l'écart au fond (image générée par IA)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Une personne porte un triangle jaune vers un plateau géant à six compartiments (image générée par IA)."
 category: "Esprit clair"
 tags: ["Stress", "Concentration", "Méthodes de prise de notes"]
 author: patricia

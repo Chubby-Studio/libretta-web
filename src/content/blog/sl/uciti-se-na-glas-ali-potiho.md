@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Se je bolje učiti na glas ali potiho?"
 description: "Na glas povejte tisto, kar si morate zapomniti, ostalo berite potiho in na koncu snov razložite na pamet. Kaj pravijo raziskave spomina."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Oseba stoji ob dolgi steni knjižnih polic v knjižnici in drži odprt oranžen zvezek, ki ji zakriva obraz (slika, ustvarjena z umetno inteligenco)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Oseba na vrhu kupa velikanskih knjig riše v zrak oranžno črto (slika, ustvarjena z UI)."
 category: "Učenje"
 tags: ["Študenti", "Spomin", "Metode zapisovanja"]
 author: patricia

@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Usporiadajte si myšlienky, než prehovoríte: veta a tri body"
 description: "Než prehovoríte, usporiadajte si myšlienky: vyberte vetu, ktorú si majú ľudia zapamätať, tri body, ktoré ju podporia, a raz si to povedzte nahlas."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Osoba zozadu, stojaca v prázdnej zasadacej miestnosti s radmi stoličiek, drží v ruke oranžový hárok s poznámkami (obrázok vytvorený umelou inteligenciou)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Človek na prvom zo štyroch obrovských okrúhlych kameňov sa pozerá na ďalšie (obrázok vytvorený pomocou AI)."
 category: "Komunikácia"
 tags: ["Verejné vystupovanie", "Metódy písania poznámok", "Kariéra"]
 author: patricia

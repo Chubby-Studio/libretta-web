@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Glasovne bilješke koje stvarno ponovno pročitaš"
 description: "Glasovna bilješka koju nitko ne sluša izgubljeni je podsjetnik. Tri navike za diktiranje ideja koje poslije možeš pronaći, razumjeti i iskoristiti."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Osoba tipka na laptopu za kuhinjskim stolom u protusvjetlu; na stolu ispred leži iPhone okrenut zaslonom prema dolje, narančast."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Osoba izvlači karticu iz goleme kartotečne ladice (slika izrađena umjetnom inteligencijom)."
 category: "Ideje"
 tags: ["Diktafon", "Diktiranje", "Navike"]
 author: patricia

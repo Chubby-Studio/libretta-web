@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Come registrare una riunione senza perdere la conversazione"
 description: "Prendere appunti e ascoltare insieme non funziona. Come preparare, registrare e rivedere una riunione per uscirne con decisioni, non con un'ora di audio."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Quattro persone lavorano in silenzio a un lungo tavolo in una sala con grandi finestre; in primo piano, una sedia vuota arancione."
-imageCaption: "La sedia di chi ascolta. Se registri, nessuno deve occuparla."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Tre persone minuscole chiacchierano sedute sul piattino di una tazza di caffè gigante (immagine generata con IA)."
 category: "Riunioni"
 tags: ["Trascrizione", "Memo Vocali", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Annota solo ciò che l'audio non raccoglierà.
 
 > La migliore nota di una riunione sta in uno schermo. Tutto il resto è l'audio.
 
-![Due persone parlano ai lati di un tavolo; tra loro, un microfono da tavolo arancione.](../../../assets/blog/manos-microfono.png)
+![Due persone parlano ai lati di un tavolo; tra loro, un microfono da tavolo arancione.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Un microfono al centro del tavolo raccoglie entrambi allo stesso modo.*
 
 ## Dopo: da un'ora di audio a cinque righe

@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Strukturer tankene før du snakker: én setning og tre punkter"
 description: "Strukturer tankene før du snakker: velg setningen folk skal huske, tre punkter som støtter den, og øv én gang høyt. Det tar fem minutter."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "En person sett bakfra, stående i et tomt møterom med rader av stoler, holder et oransje notatark i hånden (KI-generert bilde)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "En person på den første av fire enorme runde steiner ser mot de neste (KI-generert bilde)."
 category: "Kommunikasjon"
 tags: ["Offentlige taler", "Notatmetoder", "Karriere"]
 author: patricia

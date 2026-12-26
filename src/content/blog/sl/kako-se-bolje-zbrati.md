@@ -3,8 +3,8 @@ key: focus-better
 title: "Kako se bolje zbrati: en seznam za vsako motnjo"
 description: "Kako se bolje zbrati? Imejte ob sebi seznam. Ko se pojavi misel ali opravilo, ga zapišite z nekaj besedami in nadaljujte. Pred koncem zapišite, kje ste."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Oseba sedi na stolu v svetli, prazni sobi in bere knjigo, ki jo drži pred obrazom, v ozadju nekaj drugih ljudi bere ali piše; v ospredju na mizi leži iPhone z zaslonom navzdol, edina stvar v močni oranžni barvi (slika, ustvarjena z UI)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Oseba bere za mizico v krogu svetlobe velikanske svetilke; zunaj njega ležijo papirnata letala (slika, ustvarjena z UI)."
 category: "Produktivnost"
 tags: ["Osredotočenost", "Navade", "Metode zapisovanja"]
 author: asier

@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Cómo ordenar tus pensamientos cuando tienes la mente saturada"
 description: "Tu cabeza sostiene unas cuatro cosas a la vez. Para ordenar tus pensamientos, sácalos en papel o en voz alta, haz tres montones y da a cada uno su próximo paso."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Una persona sentada en una silla en una sala luminosa y casi vacía, leyendo, junto a una mesa con una hoja de notas escrita a mano; la hoja es lo único en naranja intenso, y al fondo hay otras personas sentadas aparte (imagen generada con IA)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Una persona lleva un triángulo amarillo hacia una bandeja gigante con seis compartimentos (imagen generada con IA)."
 category: "Mente clara"
 tags: ["Estrés", "Concentración", "Métodos de toma de notas"]
 author: patricia

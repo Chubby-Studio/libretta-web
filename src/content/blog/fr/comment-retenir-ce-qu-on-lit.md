@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Comment retenir ce qu'on lit, selon la recherche sur la mémoire
 description: "Pour retenir ce que vous lisez, fermez le livre, rappelez-vous le contenu avec vos mots et revenez-y quelques jours plus tard. Relire aide peu."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Une personne assise seule sur une chaise noire dans une pièce vide et lumineuse, jambes croisées, tient un carnet ouvert devant son visage ; le carnet est la seule chose en orange vif (image générée par IA).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Une personne marche sur un marque-page géant et y laisse ses empreintes (image générée par IA)."
 category: Études
 tags: [Mémoire, Méthodes de prise de notes, Étudiants]
 author: patricia

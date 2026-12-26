@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Memo Vocali su iPhone: durata massima e cosa la interrompe"
 description: "Apple non fissa una durata massima per Memo Vocali: decide lo spazio libero. Quanto occupa un'ora di registrazione, cosa può interromperla e come prepararla."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Un iPhone arancione a faccia in giù in primo piano su un lungo tavolo; sullo sfondo, in controluce e sfocate, diverse persone sedute ai due lati (immagine generata con IA)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Una persona minuscola davanti all'estremità di un rotolo gigante di nastro arancione (immagine generata con IA)."
 category: "Guide Apple"
 tags: ["Memo Vocali", "iPhone", "Trascrizione"]
 author: asier

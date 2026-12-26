@@ -3,8 +3,8 @@ key: focus-better
 title: "Cómo concentrarse mejor: una lista para cada distracción"
 description: "Para concentrarte mejor, ten una lista al lado. Si surge una idea o una tarea suelta, apúntala en pocas palabras y vuelve. Antes de parar, anota dónde seguir."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Una persona sentada en una silla en una sala luminosa y desnuda lee un libro que sostiene delante de la cara, con otras personas leyendo o escribiendo al fondo; en primer plano, un iPhone bocabajo sobre una mesa, lo único en naranja intenso (imagen generada con IA)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Una persona lee en una mesita dentro del círculo de luz de una lámpara gigante; fuera quedan unos aviones de papel (imagen generada con IA)."
 category: "Productividad"
 tags: ["Concentración", "Hábitos", "Métodos de toma de notas"]
 author: asier

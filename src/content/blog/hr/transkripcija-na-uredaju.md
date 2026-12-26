@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Što znači transkripcija na uređaju"
 description: "Kad zvuk postane tekst unutar tvog mobitela, nijedan ga poslužitelj ne prima. Što se za tebe mijenja, koja su ograničenja i kad oblak ima smisla."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Pogled odozgo na stol s dvije šalice kave, rukama i bilježnicom; u sredini narančasti iPhone."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Osoba piše za stolom unutar golemog mobitela, između dva stabla (slika izrađena umjetnom inteligencijom)."
 category: "Privatnost"
 tags: ["UI na uređaju", "Transkripcija", "iPhone"]
 author: asier

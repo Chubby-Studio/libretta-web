@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Sesli mi yoksa sessiz mi ders çalışmak daha iyi?"
 description: "Hatırlaman gerekenleri sesli söyle, gerisini sessiz oku ve sonunda bakmadan, ezberden anlat. Bellek araştırmaları sesli çalışma için ne diyor?"
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Bir kütüphanede uzun bir raf duvarının yanında ayakta duran biri, yüzünü kapatan açık turuncu bir defter tutuyor (yapay zekâ ile üretilmiş görsel)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Dev kitaplardan oluşan bir yığının tepesindeki bir kişi havaya turuncu bir çizgi çiziyor (yapay zekâyla üretilmiş görsel)."
 category: "Ders çalışma"
 tags: ["Öğrenciler", "Hafıza", "Not alma yöntemleri"]
 author: patricia

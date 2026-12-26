@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Como organizar os pensamentos quando a cabeça está uma confusão"
 description: "Para organizar os pensamentos, tire tudo da cabeça em papel ou em voz alta, divida em três montes e dê a cada assunto pendente um próximo passo."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Uma pessoa sentada numa cadeira numa sala clara e quase vazia, a ler, ao lado de uma mesa com uma folha de notas escritas à mão; a folha é a única coisa em laranja forte, e ao fundo há outras pessoas sentadas à parte (imagem gerada por IA)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Uma pessoa leva um triângulo amarelo para um tabuleiro gigante com seis compartimentos (imagem gerada com IA)."
 category: "Mente clara"
 tags: ["Stress", "Foco", "Métodos de tomar notas"]
 author: patricia

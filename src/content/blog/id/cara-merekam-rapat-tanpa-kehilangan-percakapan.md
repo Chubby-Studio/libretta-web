@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Cara merekam rapat tanpa kehilangan percakapan"
 description: "Mencatat sambil mendengarkan tidak berhasil. Begini cara menyiapkan, merekam, dan meninjau rapat agar kamu keluar dengan keputusan, bukan rekaman satu jam."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Empat orang bekerja dalam diam di meja panjang di ruangan berjendela besar; di latar depan, sebuah kursi kosong berwarna oranye."
-imageCaption: "Kursi orang yang mendengarkan. Kalau kamu merekam, tidak ada yang perlu duduk di sana."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Tiga orang mungil mengobrol sambil duduk di tatakan cangkir kopi raksasa (gambar dibuat dengan AI)."
 category: "Rapat"
 tags: ["Transkripsi", "Memo Suara", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Catat hanya yang tidak akan tertangkap rekaman.
 
 > Catatan rapat terbaik muat dalam satu layar. Sisanya ada di audio.
 
-![Dua orang berbicara di dua sisi meja; di antara mereka ada mikrofon meja berwarna oranye.](../../../assets/blog/manos-microfono.png)
+![Dua orang berbicara di dua sisi meja; di antara mereka ada mikrofon meja berwarna oranye.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Mikrofon di tengah meja menangkap keduanya sama baiknya.*
 
 ## Setelahnya: dari satu jam audio menjadi lima baris

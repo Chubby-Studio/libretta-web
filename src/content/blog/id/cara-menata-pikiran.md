@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Cara menata pikiran saat kepala terasa penuh dan kacau"
 description: "Cara menata pikiran: keluarkan semuanya di kertas atau dengan suara, pilah ke dalam tiga tumpukan, lalu beri setiap urusan satu langkah berikutnya."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Seseorang duduk di kursi di ruangan terang dan lengang sambil membaca, di samping meja dengan selembar catatan tulisan tangan; lembaran itu satu-satunya benda berwarna oranye terang, dan di latar belakang beberapa orang lain duduk terpisah (gambar buatan AI)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Seseorang membawa segitiga kuning ke kotak raksasa dengan enam sekat (gambar dibuat dengan AI)."
 category: "Pikiran jernih"
 tags: ["Stres", "Fokus", "Metode mencatat"]
 author: patricia

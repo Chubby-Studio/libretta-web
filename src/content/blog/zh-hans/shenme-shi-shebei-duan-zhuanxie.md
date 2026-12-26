@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "什么是设备端语音转写？"
 description: "当音频在你的手机里变成文字，就没有任何服务器会收到它。这对你意味着什么、有哪些局限，以及什么时候用云端仍然合理。"
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "俯拍的一张桌子：两只咖啡杯、几只手和一本笔记本；正中间是一部橙色的 iPhone。"
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "一个人在两棵树之间的巨大手机里伏案书写（AI 生成的图片）。"
 category: "隐私"
 tags: ["设备端 AI", "转写", "iPhone"]
 author: asier

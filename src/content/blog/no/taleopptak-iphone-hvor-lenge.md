@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Taleopptak på iPhone: så lenge kan du ta opp"
 description: "Apple setter ingen tidsgrense for Taleopptak, det er ledig plass som avgjør. Se hvor mye en time tar, hva som kan stoppe opptaket og hvordan du forbereder deg."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "En oransje iPhone ligger med skjermen ned i forgrunnen på et langt bord; i bakgrunnen sitter flere personer på begge sider, i motlys og ute av fokus (KI-generert bilde)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "En bitte liten person står ved enden av en gigantisk rull med oransje teip (KI-generert bilde)."
 category: "Apple-guider"
 tags: ["Taleopptak", "iPhone", "Transkripsjon"]
 author: asier

@@ -3,8 +3,8 @@ key: focus-better
 title: "Com concentrar-se millor: una llista per a cada distracció"
 description: "Per concentrar-te millor, tingues una llista al costat. Si surt una idea o una tasca solta, apunta-la en dues paraules i torna. Abans de parar, anota on seguir."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Una persona asseguda en una cadira en una sala lluminosa i nua llegeix un llibre que sosté davant la cara, amb altres persones llegint o escrivint al fons; en primer pla, un iPhone de cap per avall sobre una taula, l'única cosa en taronja intens (imatge generada amb IA)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Una persona llegeix en una tauleta dins del cercle de llum d'un llum gegant; a fora hi queden uns avions de paper (imatge generada amb IA)."
 category: "Productivitat"
 tags: ["Concentració", "Hàbits", "Mètodes per prendre apunts"]
 author: asier

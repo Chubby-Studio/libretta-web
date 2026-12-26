@@ -3,8 +3,8 @@ key: focus-better
 title: "Bättre koncentration: en lista för varje distraktion"
 description: "Bättre koncentration: ha en lista bredvid dig. Dyker en tanke eller uppgift upp, skriv ner den kort och fortsätt. Innan du slutar, skriv var du ska fortsätta."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "En person sitter på en stol i ett ljust, kalt rum och läser en bok som hålls framför ansiktet, med några andra som läser eller skriver i bakgrunden; i förgrunden ligger en iPhone med skärmen nedåt på ett bord, det enda i stark orange (AI-genererad bild)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "En person läser vid ett litet bord i ljuscirkeln från en jättelik lampa; utanför ligger pappersflygplan (AI-genererad bild)."
 category: "Produktivitet"
 tags: ["Fokus", "Vanor", "Anteckningsmetoder"]
 author: asier

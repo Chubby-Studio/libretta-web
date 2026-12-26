@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Näin nauhoitat kokouksen menettämättä keskustelua"
 description: "Muistiinpanot ja kuunteleminen yhtä aikaa eivät onnistu. Näin valmistelet, nauhoitat ja käyt läpi kokouksen ja lähdet päätösten etkä tunnin äänitteen kanssa."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Neljä ihmistä työskentelee hiljaa pitkän pöydän ääressä suurin ikkunoin varustetussa huoneessa; etualalla tyhjä oranssi tuoli."
-imageCaption: "Kuuntelijan tuoli. Jos nauhoitat, kenenkään ei tarvitse istua siinä."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Kolme pikkuruista ihmistä juttelee jättiläismäisen kahvikupin aluslautasella (tekoälyllä luotu kuva)."
 category: "Kokoukset"
 tags: ["Litterointi", "Äänimuistiot", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Kirjoita ylös vain se, mitä äänite ei tallenna.
 
 > Paras kokousmuistiinpano mahtuu yhdelle näytölle. Kaikki muu on äänitteessä.
 
-![Kaksi ihmistä keskustelee pöydän vastakkaisilla puolilla; heidän välissään oranssi pöytämikrofoni.](../../../assets/blog/manos-microfono.png)
+![Kaksi ihmistä keskustelee pöydän vastakkaisilla puolilla; heidän välissään oranssi pöytämikrofoni.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Mikrofoni keskellä pöytää tallentaa molemmat yhtä hyvin.*
 
 ## Jälkeenpäin: tunnin äänitteestä viiteen riviin

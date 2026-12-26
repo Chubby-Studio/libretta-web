@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Häälmärkmed, mida sa päriselt uuesti loed"
 description: "Häälmärge, mida keegi ei kuula, on kadunud meeldetuletus. Kolm harjumust, et dikteerida ideid, mida hiljem leiad, mõistad ja kasutad."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Inimene kirjutab sülearvutis köögilaua taga vastu valgust; eesmisel laual lebab ekraaniga allapoole oranž iPhone."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Inimene tõmbab hiigelsuurest kartoteegisahtlist kaardi (tehisintellektiga loodud pilt)."
 category: "Ideed"
 tags: ["Häälmemod", "Dikteerimine", "Harjumused"]
 author: patricia

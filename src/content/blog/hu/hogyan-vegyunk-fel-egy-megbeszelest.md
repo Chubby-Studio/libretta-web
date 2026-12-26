@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Így vedd fel a megbeszélést, hogy ne maradj le a beszélgetésről"
 description: "Jegyzetelni és figyelni egyszerre nem megy. Így készítsd elő, vedd fel és nézd át a megbeszélést, hogy döntésekkel távozz, ne egy óra hanganyaggal."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Négy ember csendben dolgozik egy hosszú asztalnál egy nagy ablakos teremben; az előtérben egy üres narancssárga szék."
-imageCaption: "Annak a széke, aki figyel. Ha felveszed, senkinek sem kell ott ülnie."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Három apró ember beszélget egy óriási kávéscsésze alátétjén ülve (MI-vel készült kép)."
 category: "Megbeszélések"
 tags: ["Átírás", "Diktafon", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Csak azt jegyezd fel, amit a felvétel nem fog rögzíteni.
 
 > A legjobb megbeszélés-jegyzet elfér egy képernyőn. Minden más a hanganyagban van.
 
-![Két ember beszélget egy asztal két oldalán; köztük egy narancssárga asztali mikrofon.](../../../assets/blog/manos-microfono.png)
+![Két ember beszélget egy asztal két oldalán; köztük egy narancssárga asztali mikrofon.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Az asztal közepén álló mikrofon mindkettőjüket egyformán veszi.*
 
 ## Utána: egy óra hanganyagból öt sor

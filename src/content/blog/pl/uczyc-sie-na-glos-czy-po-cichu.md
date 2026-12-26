@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Uczyć się na głos czy po cichu: co działa lepiej?"
 description: "Mów na głos to, co musisz zapamiętać, resztę czytaj po cichu, a na koniec wyjaśnij wszystko z pamięci, bez zaglądania. Co mówią badania nad pamięcią."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Osoba stojąca przy długiej ścianie regałów w bibliotece trzyma otwarty pomarańczowy notes, który zasłania jej twarz (obraz wygenerowany przez AI)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Osoba na szczycie stosu ogromnych książek rysuje w powietrzu pomarańczową linię (obraz wygenerowany przez AI)."
 category: "Nauka"
 tags: ["Studenci", "Pamięć", "Metody notowania"]
 author: patricia

@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Sådan optager du et møde på iPhone, når I sidder sammen
 description: "Sådan optager du et fysisk møde på iPhone: med Memoer, Noter eller en app, der tager noter for dig, og hvor du lægger telefonen, så alle kan høres."
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: To personer ved et træbord set oppefra, kun deres hænder og underarme; den ene skriver i en spiralblok, den anden holder en kop kaffe, og mellem dem ligger en telefon med skærmen nedad, det eneste i kraftig orange (AI-genereret billede).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Fire personer taler sammen om et enormt rundt bord med en lille telefon i midten (AI-genereret billede)."
 category: Møder
 tags: [iPhone, Memoer, Transskription]
 author: patricia

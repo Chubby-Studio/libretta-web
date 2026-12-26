@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Enregistrer une réunion sans perdre le fil de la conversation"
 description: "Prendre des notes et écouter en même temps ne marche pas. Comment préparer, enregistrer et relire une réunion pour en sortir avec des décisions."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Quatre personnes travaillent en silence autour d'une longue table dans une salle aux grandes fenêtres ; au premier plan, une chaise vide orange."
-imageCaption: "La chaise de celui qui écoute. Si vous enregistrez, personne n'a besoin de l'occuper."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Trois personnes minuscules bavardent, assises sur la soucoupe d'une tasse de café géante (image générée par IA)."
 category: "Réunions"
 tags: ["Transcription", "Dictaphone", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Notez seulement ce que l'audio ne captera pas.
 
 > La meilleure note de réunion tient sur un écran. Tout le reste, c'est l'audio.
 
-![Deux personnes discutent de part et d'autre d'une table ; entre elles, un micro de table orange.](../../../assets/blog/manos-microfono.png)
+![Deux personnes discutent de part et d'autre d'une table ; entre elles, un micro de table orange.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Un micro au milieu de la table capte les deux personnes de la même façon.*
 
 ## Après : d'une heure d'audio à cinq lignes

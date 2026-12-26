@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Was Transkription auf dem Gerät bedeutet"
 description: "Wird Audio in deinem Handy zu Text, empfängt es kein Server. Was sich für dich ändert, wo die Grenzen liegen und wann die Cloud sinnvoll ist."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Blick von oben auf einen Tisch mit zwei Kaffeetassen, Händen und einem Notizbuch; in der Mitte ein iPhone in Orange."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Eine Person schreibt an einem Tisch in einem riesigen Handy zwischen zwei Bäumen (KI-generiertes Bild)."
 category: "Datenschutz"
 tags: ["KI auf dem Gerät", "Transkription", "iPhone"]
 author: asier

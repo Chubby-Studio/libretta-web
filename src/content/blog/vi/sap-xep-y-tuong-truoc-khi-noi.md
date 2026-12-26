@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Sắp xếp ý tưởng trước khi nói: một câu và ba ý"
 description: "Để sắp xếp ý tưởng trước khi nói, hãy chọn câu bạn muốn người nghe nhớ, ba ý nâng đỡ câu đó, rồi tập nói thành tiếng một lần. Chỉ mất năm phút."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Một người quay lưng lại, đứng trong phòng họp trống với những hàng ghế, tay cầm tờ ghi chú màu cam (ảnh do AI tạo)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Một người đứng trên viên đá đầu tiên trong bốn viên đá tròn rất lớn, nhìn về những viên tiếp theo (hình ảnh tạo bằng AI)."
 category: "Giao tiếp"
 tags: ["Nói trước công chúng", "Phương pháp ghi chép", "Sự nghiệp"]
 author: patricia

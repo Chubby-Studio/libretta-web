@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Kā ierakstīt sanāksmi un nepalaist garām sarunu"
 description: "Pierakstīt un klausīties vienlaikus nesanāk. Kā sagatavot, ierakstīt un pārskatīt sanāksmi, lai aizietu ar lēmumiem, nevis ar stundu audio."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Četri cilvēki klusi strādā pie gara galda telpā ar lieliem logiem; priekšplānā tukšs oranžs krēsls."
-imageCaption: "Klausītāja krēsls. Ja ieraksti, nevienam tajā nav jāsēž."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Trīs sīki cilvēciņi tērzē, sēžot uz milzīgas kafijas tases apakštasītes (ar MI ģenerēts attēls)."
 category: "Sanāksmes"
 tags: ["Transkripcija", "Balss piezīmes", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Pieraksti tikai to, ko ieraksts nenotvers.
 
 > Labākā sanāksmes piezīme ietilpst vienā ekrānā. Viss pārējais ir audio.
 
-![Divi cilvēki sarunājas abpus galdam; starp viņiem oranžs galda mikrofons.](../../../assets/blog/manos-microfono.png)
+![Divi cilvēki sarunājas abpus galdam; starp viņiem oranžs galda mikrofons.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Mikrofons galda vidū abus uztver vienlīdz labi.*
 
 ## Pēc tam: no stundas audio līdz piecām rindām

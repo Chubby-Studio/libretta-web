@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Sakārto domas pirms runāšanas: viens teikums un trīs punkti"
 description: "Lai sakārtotu domas pirms runāšanas, izvēlies teikumu, kas citiem jāatceras, trīs punktus, kas to pamato, un vienreiz izmēģini skaļi."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "No muguras redzams cilvēks stāv tukšā sanāksmju telpā ar krēslu rindām un tur rokā oranžu piezīmju lapu (ar MI ģenerēts attēls)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Cilvēks stāv uz pirmā no četriem milzīgiem apaļiem akmeņiem un skatās uz nākamajiem (ar MI ģenerēts attēls)."
 category: "Komunikācija"
 tags: ["Publiskā runa", "Piezīmju veidošanas metodes", "Karjera"]
 author: patricia

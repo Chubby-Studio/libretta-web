@@ -3,8 +3,8 @@ key: focus-better
 title: "Kuidas paremini keskenduda: üks nimekiri iga segaja jaoks"
 description: "Paremaks keskendumiseks hoia nimekirja enda kõrval. Kui tuleb mõte või ülesanne, kirjuta see paari sõnaga üles ja jätka. Enne pausi märgi, kust jätkad."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Inimene istub heledas ja lagedas toas toolil ning loeb raamatut, mida hoiab näo ees, taustal loevad või kirjutavad mõned teised; esiplaanil lebab laual ekraaniga allapoole iPhone, ainus asi erkoranžis (tehisintellektiga loodud pilt)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Inimene loeb väikese laua taga hiigelsuure lambi valgusringis; väljaspool seda on paberlennukid (tehisintellektiga loodud pilt)."
 category: "Produktiivsus"
 tags: ["Keskendumine", "Harjumused", "Märkmete tegemise meetodid"]
 author: asier

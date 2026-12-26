@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Slik rydder du i tankene når hodet er fullt"
 description: "Hodet holder rundt fire ting om gangen. For å rydde i tankene får du alt ut på papir eller høyt, deler det i tre hauger og gir hver åpen sak et neste steg."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "En person sitter på en stol i et lyst, enkelt rom og leser, ved siden av et bord med ett håndskrevet notatark; arket er det eneste i sterk oransje, og i bakgrunnen sitter noen andre mennesker for seg selv (KI-generert bilde)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "En person bærer en gul trekant mot et gigantisk brett med seks rom (KI-generert bilde)."
 category: "Klart hode"
 tags: ["Stress", "Fokus", "Notatmetoder"]
 author: patricia

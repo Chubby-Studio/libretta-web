@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Voice notes you actually read again"
 description: "A voice note nobody listens to is a lost reminder. Three habits for dictating ideas you can later find, understand and use."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "A person types on a laptop at a backlit kitchen table; on the table in front, an iPhone face down in orange."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "A person pulls a card out of a giant card drawer (AI-generated image)."
 category: "Ideas"
 tags: ["Voice Memos", "Dictation", "Habits"]
 author: patricia

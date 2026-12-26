@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Mõtete korrastamine enne rääkimist: üks lause ja kolm punkti"
 description: "Mõtete korrastamiseks enne rääkimist vali lause, mida teised peaksid meeles pidama, kolm seda toetavat punkti ja harjuta üks kord valjusti."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Selja tagant nähtud inimene seisab tühjas koosolekuruumis tooliridade juures ja hoiab käes oranži märkmelehte (tehisintellekti loodud pilt)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Inimene seisab esimesel neljast tohutust ümmargusest astmekivist ja vaatab järgmiste poole (tehisintellektiga loodud pilt)."
 category: "Suhtlemine"
 tags: ["Avalik esinemine", "Märkmete tegemise meetodid", "Karjäär"]
 author: patricia

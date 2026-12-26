@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Kif tiftakar dak li taqra, skont ir-riċerka fuq il-memorja
 description: "Biex tiftakar dak li taqra, agħlaq il-ktieb, ftakar il-kontenut bi kliemek u erġa' lura għalih ftit jiem wara. Li terġa' taqra jgħin ftit."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Persuna bilqiegħda waħedha fuq siġġu iswed f'kamra vojta u mdawla, b'riġel fuq riġel, iżżomm notebook miftuħ quddiem wiċċha; in-notebook huwa l-unika ħaġa oranġjo qawwi (immaġni ġġenerata bl-IA).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Persuna timxi fuq bookmark ġgant u tħalli l-marki ta' saqajha (immaġni ġġenerata bl-IA)."
 category: Studju
 tags: [Memorja, Metodi biex tieħu n-noti, Studenti]
 author: patricia

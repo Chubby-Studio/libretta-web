@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Cómo grabar una reunión con el iPhone, en persona
 description: Notas de Voz, Notas o una app que toma apuntes por ti. Cómo grabar una reunión presencial con el iPhone, dónde dejar el móvil y qué decir antes de grabar.
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Dos personas en una mesa de madera vistas desde arriba, solo sus manos y antebrazos; una escribe en una libreta de espiral, la otra sujeta una taza de café, y entre ellas hay un móvil boca abajo, lo único en naranja intenso (imagen generada con IA).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Cuatro personas hablan alrededor de una mesa redonda enorme con un móvil pequeño en el centro (imagen generada con IA)."
 category: Reuniones
 tags: [iPhone, Notas de Voz, Transcripción]
 author: patricia

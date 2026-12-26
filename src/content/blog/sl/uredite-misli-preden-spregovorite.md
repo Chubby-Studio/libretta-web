@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Uredite misli, preden spregovorite: en stavek in tri točke"
 description: "Uredite misli, preden spregovorite: izberite stavek, ki naj si ga ljudje zapomnijo, tri točke, ki ga podpirajo, in enkrat vadite na glas."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Oseba, vidna od zadaj, stoji v prazni sejni sobi z vrstami stolov in v roki drži oranžen list z zapiski (slika, ustvarjena z UI)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Oseba na prvem od štirih ogromnih okroglih kamnov gleda proti naslednjim (slika, ustvarjena z UI)."
 category: "Komunikacija"
 tags: ["Javno nastopanje", "Metode zapisovanja", "Kariera"]
 author: patricia

@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Hangosan vagy csendben jobb tanulni?"
 description: "Mondd ki hangosan, amit meg kell jegyezned, a többit olvasd csendben, a végén pedig magyarázd el fejből. Ezt mondja a memóriakutatás."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Egy ember áll egy könyvtár hosszú polcsora mellett, és nyitott narancssárga jegyzetfüzetet tart, amely eltakarja az arcát (MI-vel készült kép)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Valaki óriási könyvek halmának tetején narancssárga vonalat rajzol a levegőbe (MI-vel készült kép)."
 category: "Tanulás"
 tags: ["Diákok", "Memória", "Jegyzetelési módszerek"]
 author: patricia

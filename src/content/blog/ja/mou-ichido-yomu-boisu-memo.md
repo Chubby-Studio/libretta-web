@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "あとで本当に読み返すボイスメモの残し方"
 description: "誰も聞かないボイスメモは、失われたリマインダーです。あとで見つけて、理解して、使えるアイデアを吹き込むための三つの習慣を紹介します。"
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "逆光のキッチンテーブルでノートパソコンに向かう人。手前のテーブルには、オレンジ色の iPhone が伏せて置かれている。"
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "巨大なカード用の引き出しから一枚のカードを引き出す人（AIで生成した画像）。"
 category: "アイデア"
 tags: ["ボイスメモ", "音声入力", "習慣"]
 author: patricia

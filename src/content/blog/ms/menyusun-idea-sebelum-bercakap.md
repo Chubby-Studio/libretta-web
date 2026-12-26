@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Susun idea anda sebelum bercakap: satu ayat, tiga isi"
 description: "Untuk menyusun idea sebelum bercakap, tentukan ayat yang anda mahu orang ingat, pilih tiga isi yang menyokongnya dan berlatih sekali dengan suara kuat."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Seseorang dilihat dari belakang, berdiri di bilik mesyuarat kosong dengan barisan kerusi, memegang sehelai nota berwarna oren (imej dijana AI)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Seseorang di atas batu pertama daripada empat batu bulat besar memandang ke arah batu seterusnya (imej dijana AI)."
 category: "Komunikasi"
 tags: ["Pengucapan awam", "Kaedah mencatat nota", "Kerjaya"]
 author: patricia

@@ -3,8 +3,8 @@ key: focus-better
 title: "집중력 높이는 법: 모든 딴생각을 위한 목록 하나"
 description: "집중력을 높이려면 옆에 목록을 하나 두세요. 다른 생각이나 할 일이 떠오르면 몇 단어로 적고 하던 일로 돌아가고, 멈추기 전에는 다시 시작할 지점을 적어 두세요."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "밝고 텅 빈 방에서 한 사람이 의자에 앉아 얼굴 앞에 든 책을 읽고 있고, 뒤쪽에서는 몇 사람이 읽거나 쓰고 있다. 앞쪽 테이블에는 화면이 아래로 향한 iPhone이 놓여 있으며, 선명한 주황색은 그것 하나뿐이다(AI로 생성한 이미지)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "거대한 램프의 둥근 빛 안에서 작은 책상에 앉아 책을 읽는 사람과 빛 밖에 놓인 종이비행기들 (AI로 생성한 이미지)."
 category: "생산성"
 tags: ["집중", "습관", "필기법"]
 author: asier

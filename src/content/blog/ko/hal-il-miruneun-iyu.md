@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "할 일을 미루는 이유: 게으름이 아니라 불편한 감정을 피하는 것"
 description: "할 일을 미루는 이유는 게을러서가 아니라 그 일이 주는 불편함을 덜기 위해서예요. 연구 결과와 더 쉽게 시작하는 다섯 가지 방법을 소개합니다."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "창문으로 빛이 드는 흑백의 방. 앞쪽에는 빈 탁자 위에 닫힌 주황색 서류철이 있고, 뒤쪽에는 안락의자에 앉은 사람이 다른 쪽을 향한 채 얼굴이 그늘에 가려져 있다(AI 생성 이미지)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "건물만큼 높은 서류철에서 멀어져 가는 사람 (AI로 생성한 이미지)."
 category: "생산성"
 tags: ["습관", "집중", "ADHD"]
 author: asier

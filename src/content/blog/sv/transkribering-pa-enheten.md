@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Vad transkribering på enheten betyder"
 description: "När ljud blir text inuti din telefon tar ingen server emot det. Vad det ändrar för dig, vilka gränser det har och när molnet är vettigt."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Ett bord sett ovanifrån med två kaffekoppar, händer och ett anteckningsblock; i mitten en iPhone i orange."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "En person skriver vid ett bord inuti en jättelik telefon, mellan två träd (AI-genererad bild)."
 category: "Integritet"
 tags: ["AI på enheten", "Transkribering", "iPhone"]
 author: asier

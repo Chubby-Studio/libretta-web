@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: "Meeting mit dem iPhone aufnehmen: so klappt es vor Ort"
 description: "So nimmst du ein Meeting vor Ort mit dem iPhone auf: mit Sprachmemos, Notizen oder einer App, die mitschreibt, und so liegt das Handy richtig."
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Zwei Personen an einem Holztisch von oben gesehen, nur Hände und Unterarme; eine schreibt in ein Spiralheft, die andere hält eine Kaffeetasse, und zwischen ihnen liegt ein Handy mit dem Display nach unten, als Einziges in kräftigem Orange (KI-generiertes Bild).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Vier Menschen unterhalten sich an einem riesigen runden Tisch, in der Mitte liegt ein kleines Handy (KI-generiertes Bild)."
 category: Meetings
 tags: [iPhone, Sprachmemos, Transkription]
 author: patricia

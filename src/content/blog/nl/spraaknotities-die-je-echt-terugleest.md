@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Spraaknotities die je echt terugleest"
 description: "Een spraaknotitie die niemand beluistert, is een verloren herinnering. Drie gewoontes om ideeën in te spreken die je later terugvindt, begrijpt en gebruikt."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Iemand typt op een laptop aan een keukentafel in tegenlicht; op de tafel ervoor ligt een iPhone met het scherm naar beneden, in oranje."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Iemand trekt een kaart uit een reusachtige kaartenbak (met AI gemaakte afbeelding)."
 category: "Ideeën"
 tags: ["Dictafoon", "Dicteren", "Gewoontes"]
 author: patricia

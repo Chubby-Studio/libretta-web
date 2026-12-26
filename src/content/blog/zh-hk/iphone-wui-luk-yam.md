@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: 如何用 iPhone 錄下面對面會議
 description: 語音備忘錄、備忘錄，還是一個替你記筆記的 App？用 iPhone 錄面對面會議的方法、手機應該放在哪裡，以及按下錄音前要說些甚麼。
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: 從上方俯視一張木桌，只能看到兩個人的手和前臂；一人在線圈本上寫字，另一人端着一杯咖啡，兩人之間有一部屏幕朝下的手機，是畫面裏唯一的亮橙色物體（AI 生成圖片）。
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "四個人圍着巨大的圓桌交談，桌子中央放着一部小手機（AI 生成圖片）。"
 category: 會議
 tags: [iPhone, 語音備忘錄, 轉錄]
 author: patricia

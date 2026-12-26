@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Hvad transskription på enheden betyder"
 description: "Når lyd bliver til tekst inde i din telefon, modtager ingen server den. Hvad det ændrer for dig, hvilke grænser det har, og hvornår skyen giver mening."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Et bord set oppefra med to kaffekopper, hænder og en notesbog; i midten en iPhone i orange."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "En person skriver ved et bord inde i en kæmpe telefon mellem to træer (AI-genereret billede)."
 category: "Privatliv"
 tags: ["AI på enheden", "Transskription", "iPhone"]
 author: asier

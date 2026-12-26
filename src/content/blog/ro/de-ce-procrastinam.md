@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "De ce procrastinăm? Nu din lene, ci din disconfort"
 description: "De ce procrastinăm? Ca să scăpăm de disconfortul pe care ni-l dă o sarcină, nu din lene. Ce spune cercetarea și cinci moduri de a începe mai ușor."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "O cameră în alb-negru cu lumină de la fereastră; în prim-plan, un dosar portocaliu închis pe o masă goală, iar în fundal, o persoană așezată într-un fotoliu, întoarsă în altă parte și cu fața în umbră (imagine generată cu AI)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "O persoană se îndepărtează de un dosar înalt cât o clădire (imagine generată cu IA)."
 category: "Productivitate"
 tags: ["Obiceiuri", "Concentrare", "ADHD"]
 author: asier

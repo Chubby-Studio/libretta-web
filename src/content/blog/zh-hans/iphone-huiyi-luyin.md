@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: 如何用 iPhone 录下线下会议
 description: 语音备忘录、备忘录，还是一个替你记笔记的 App？用 iPhone 录线下会议的方法、手机该放在哪里，以及按下录音前该说些什么。
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: 从上方俯视一张木桌，只能看到两个人的手和前臂；一人在线圈本上写字，另一人端着一杯咖啡，两人之间有一部屏幕朝下的手机，是画面里唯一的亮橙色物体（AI 生成图片）。
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "四个人围着巨大的圆桌交谈，桌子中央放着一部小手机（AI 生成的图片）。"
 category: 会议
 tags: [iPhone, 语音备忘录, 转写]
 author: patricia

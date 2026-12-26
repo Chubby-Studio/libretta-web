@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Kaj pomeni prepis v napravi"
 description: "Ko zvok postane besedilo v tvojem telefonu, ga ne prejme noben strežnik. Kaj se zate spremeni, kakšne so omejitve in kdaj ima oblak smisel."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Pogled od zgoraj na mizo z dvema skodelicama kave, rokami in beležko; na sredini oranžen iPhone."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Oseba piše za mizo v velikanskem telefonu med dvema drevesoma (slika, ustvarjena z UI)."
 category: "Zasebnost"
 tags: ["UI v napravi", "Prepis", "iPhone"]
 author: asier

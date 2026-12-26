@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "iPhonen Äänimuistiot: nauhoituksen enimmäiskesto"
 description: "Apple ei rajoita Äänimuistioiden kestoa, vaan vapaa tila ratkaisee. Katso, paljonko tunti vie tilaa, mikä voi katkaista nauhoituksen ja miten valmistaudut."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Oranssi iPhone näyttö alaspäin etualalla pitkällä pöydällä; taustalla useita ihmisiä istuu pöydän molemmin puolin vastavalossa ja epätarkkoina (tekoälyn luoma kuva)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Pikkuruinen ihminen seisoo jättiläismäisen oranssin teippirullan pään edessä (tekoälyllä luotu kuva)."
 category: "Apple-oppaat"
 tags: ["Äänimuistiot", "iPhone", "Litterointi"]
 author: asier

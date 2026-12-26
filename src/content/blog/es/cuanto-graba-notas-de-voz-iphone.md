@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Notas de Voz en el iPhone: duración máxima y qué la corta"
 description: "Apple no pone un límite de duración a Notas de Voz: manda el espacio libre. Cuánto ocupa una hora de grabación, qué puede cortarla y cómo prepararla."
 date: 2026-12-25
-image: ./cuanto-graba-notas-de-voz-iphone.png
-imageAlt: Un iPhone naranja boca abajo en primer término sobre una mesa alargada; al fondo, a contraluz y desenfocadas, varias personas sentadas a los lados (imagen generada con IA).
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Una persona diminuta frente al extremo de un rollo gigante de cinta naranja (imagen generada con IA)."
 category: Guías de Apple
 tags: [Notas de Voz, iPhone, Transcripción]
 author: asier

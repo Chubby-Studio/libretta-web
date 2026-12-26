@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Miks me asju edasi lükkame? Põhjus pole laiskus"
 description: "Miks me asju edasi lükkame? Et leevendada ebamugavust, mida ülesanne tekitab, mitte laiskusest. Mida ütlevad uuringud ja viis viisi, kuidas kergemini alustada."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Mustvalge tuba aknast langeva valgusega; esiplaanil suletud oranž kaust tühjal laual ja tagaplaanil tugitoolis istuv inimene, kes on ära pööranud ja kelle nägu on varjus (tehisintellektiga loodud pilt)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Inimene kõnnib eemale kaustast, mis on kõrge nagu maja (tehisintellektiga loodud pilt)."
 category: "Produktiivsus"
 tags: ["Harjumused", "Keskendumine", "ATH"]
 author: asier

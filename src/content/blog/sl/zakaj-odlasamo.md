@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Zakaj odlašamo: ni lenoba, temveč izogibanje nelagodju"
 description: "Zakaj odlašamo? Da si olajšamo nelagodje, ki ga vzbuja naloga, ne iz lenobe. Kaj pravijo raziskave in pet načinov, kako si olajšati začetek."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Črno-bela soba s svetlobo iz okna; v ospredju zaprta oranžna mapa na prazni mizi, v ozadju pa oseba, ki sedi v naslanjaču, obrnjena stran in z obrazom v senci (slika, ustvarjena z umetno inteligenco)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Oseba se oddaljuje od mape, visoke kot stavba (slika, ustvarjena z UI)."
 category: "Produktivnost"
 tags: ["Navade", "Osredotočenost", "ADHD"]
 author: asier

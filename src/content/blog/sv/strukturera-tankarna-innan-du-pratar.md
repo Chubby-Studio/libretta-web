@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Strukturera tankarna innan du pratar: en mening, tre punkter"
 description: "Strukturera tankarna innan du pratar: välj meningen du vill att folk ska minnas, tre punkter som bär upp den och öva en gång högt. Det tar fem minuter."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "En person sedd bakifrån, stående i ett tomt mötesrum med rader av stolar, håller ett orange anteckningsblad i handen (AI-genererad bild)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "En person på den första av fyra enorma runda stenar ser mot de nästa (AI-genererad bild)."
 category: "Kommunikation"
 tags: ["Tala inför publik", "Anteckningsmetoder", "Karriär"]
 author: patricia

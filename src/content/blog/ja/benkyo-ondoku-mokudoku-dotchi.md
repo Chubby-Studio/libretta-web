@@ -3,8 +3,8 @@ key: study-out-loud
 title: "勉強は音読と黙読のどっちがいい？記憶に残る使い分け"
 description: "覚えたいところは声に出し、残りは黙読。最後に何も見ずに自分の言葉で説明する。音読と黙読のどちらが記憶に残るのか、研究をもとに使い分けを紹介します。"
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "図書館の長い本棚の横に立ち、開いたオレンジ色のノートで顔を隠している人（AI生成画像）。"
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "巨大な本の山の上に立ち、空中にオレンジ色の線を描く人（AIで生成した画像）。"
 category: "勉強"
 tags: ["学生", "記憶", "ノート術"]
 author: patricia

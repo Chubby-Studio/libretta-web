@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Cara merekam rapat tatap muka di iPhone
 description: "Cara merekam rapat tatap muka di iPhone: Memo Suara, Catatan, atau aplikasi yang mencatat untuk Anda, dan di mana meletakkan ponsel."
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Dua orang di meja kayu dilihat dari atas, hanya tangan dan lengan bawah mereka; satu menulis di buku spiral, yang lain memegang cangkir kopi, dan di antara mereka ada ponsel yang ditelungkupkan, satu-satunya benda berwarna oranye terang (gambar buatan AI).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Empat orang mengobrol mengelilingi meja bundar besar dengan ponsel kecil di tengahnya (gambar dibuat dengan AI)."
 category: Rapat
 tags: [iPhone, Memo Suara, Transkripsi]
 author: patricia
