@@ -128,7 +128,7 @@ const jsonLd = {
             {category && <p class="meta"><a href={categoryPath(code, category)}>{category}</a></p>}
           </div>
         </div>
-        <div class="under">
+        <div class="under" id="head">
           <Byline code={code} by={by} date={date} revised={revised} minutes={minutes} />
           {entry.data.image && (
             <p class="credit">

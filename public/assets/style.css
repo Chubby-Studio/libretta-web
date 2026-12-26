@@ -1219,3 +1219,43 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 :is(.prose, .prose > p:first-child, .prose td:not(:first-child), .post .takeaways li, .faq details p) { color: var(--read); }
 .post :is(.prose, .takeaways, .faq) :is(strong, b, a):not(.cta *) { color: var(--ink); }
 .post .prose blockquote:not(:has(> p:first-child > strong:first-child)) :is(strong, b, a) { color: inherit; }
+
+/* From a list to a post the card that was touched grows into the head of the post, and back
+   (Flight.astro). The mass is painted in the colour of the drawing, so nothing stretches; the drawing
+   keeps its height and opens to the sides; the title arrives once there is room for it. */
+.posts > li, .featured:has(h2 a) { transition: scale 0.15s ease-out; }
+:is(.posts > li, .featured):has(:is(h2, h3) a:active, .thumb:active) { scale: 0.98; }
+@media (prefers-reduced-motion: reduce) { :is(.posts > li, .featured):has(a:active) { scale: none; } }
+::view-transition-group(bar) { z-index: 3; }
+[data-flight] { --fl-fly: 0.5s linear(0, 0.033, 0.109, 0.206, 0.309, 0.409, 0.501, 0.584, 0.656, 0.718, 0.77, 0.813, 0.849, 0.879, 0.903, 0.922, 0.938, 0.951, 0.961, 0.969, 0.976, 0.981, 0.985, 0.988, 0.991, 0.993, 0.994, 0.996, 1); --fl-r: 2rem; --fl-card: 1.25rem; --fl-edge: var(--fl-r) var(--fl-r) 0 0; }
+@media (min-width: 40rem) { [data-flight] { --fl-card: var(--radius); } }
+@supports (corner-shape: squircle) {
+  [data-flight] { --fl-r: 3.5rem; --fl-card: 2rem; }
+  @media (min-width: 40rem) { [data-flight] { --fl-card: var(--radius); } }
+  ::view-transition-image-pair(cover), ::view-transition-image-pair(cover-art) { corner-shape: squircle; }
+}
+@media (min-width: 64rem) { [data-flight] { --fl-edge: 0 var(--fl-r) var(--fl-r) 0; } }
+[data-flight]::view-transition-group(*) { animation-duration: 0.5s; animation-timing-function: linear(0, 0.033, 0.109, 0.206, 0.309, 0.409, 0.501, 0.584, 0.656, 0.718, 0.77, 0.813, 0.849, 0.879, 0.903, 0.922, 0.938, 0.951, 0.961, 0.969, 0.976, 0.981, 0.985, 0.988, 0.991, 0.993, 0.994, 0.996, 1); }
+[data-flight]::view-transition-image-pair(cover) { overflow: clip; border-radius: var(--fl-r); background: var(--fl-cover); }
+[data-flight]::view-transition-image-pair(cover-art) { overflow: clip; border-radius: var(--fl-edge); }
+[data-flight~="plain"]::view-transition-image-pair(cover) { animation: mass var(--fl-fly) both; }
+[data-flight~="plain"]::view-transition-image-pair(cover-art) { animation: edge var(--fl-fly) both; }
+[data-flight~="back"]::view-transition-image-pair(cover) { animation-name: mass-back; }
+[data-flight~="back"]::view-transition-image-pair(cover-art) { animation-name: edge-back; }
+[data-flight~="mass"]::view-transition-image-pair(*) { animation-name: none; }
+@keyframes mass { from { border-radius: var(--fl-card); } }
+@keyframes edge { from { border-radius: var(--fl-card); } }
+@keyframes mass-back { to { border-radius: var(--fl-card); } }
+@keyframes edge-back { to { border-radius: var(--fl-card); } }
+[data-flight]::view-transition-new(cover) { display: none; }
+[data-flight]::view-transition-old(cover) { width: 100%; height: 100%; object-fit: cover; object-position: 86% 50%; animation: 0.15s ease-out both leave; mix-blend-mode: normal; }
+[data-flight]::view-transition-old(cover-art), [data-flight]::view-transition-new(cover-art) { width: 100%; height: 100%; object-fit: cover; object-position: 86% 50%; mix-blend-mode: normal; }
+[data-flight]::view-transition-old(cover-title) { animation: 0.12s ease-out both leave; mix-blend-mode: normal; }
+[data-flight]::view-transition-new(cover-title) { animation: 0.3s 0.12s ease-out both show; mix-blend-mode: normal; }
+@keyframes show { from { opacity: 0; } }
+/* Cut to the shape of the card, the large drawing is the small one: it travels alone, both ways. Only
+   from the right, where a card is not mirrored and the head is, it waits for the mass to have grown. */
+[data-flight]::view-transition-old(cover-art), [data-flight]::view-transition-new(cover-art) { animation: none; }
+[data-flight~="in"]::view-transition-old(cover-art), [data-flight~="back"]::view-transition-new(cover-art) { display: none; }
+[data-flight~="turned"]::view-transition-old(cover-art) { animation: 0.12s ease-out both leave; }
+[data-flight~="turned"]::view-transition-new(cover-art) { animation: 0.25s 0.2s ease-out both show; }
