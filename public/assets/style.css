@@ -1259,3 +1259,24 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 [data-flight~="in"]::view-transition-old(cover-art), [data-flight~="back"]::view-transition-new(cover-art) { display: none; }
 [data-flight~="turned"]::view-transition-old(cover-art) { animation: 0.12s ease-out both leave; }
 [data-flight~="turned"]::view-transition-new(cover-art) { animation: 0.25s 0.2s ease-out both show; }
+
+/* The colour of the drawing runs through the post: its cards take a breath of it instead of grey, the
+   steps are numbered on it, and what to keep closes the text on the whole colour. */
+@media (prefers-color-scheme: light) { .post[data-category] { --grey-500: #626267; } }
+.post[data-category] { --grey-100: color-mix(in oklab, var(--mark) var(--breath, 11%), var(--paper)); --niebla: var(--grey-100); --grey-300: color-mix(in oklab, var(--mark) calc(var(--breath, 11%) * 2.1), var(--paper)); }
+@media (prefers-color-scheme: dark) { .post[data-category] { --grey-100: color-mix(in oklab, var(--mark) 26%, #101012); --grey-300: color-mix(in oklab, var(--mark) 45%, #101012); } }
+.prose ol { padding: 0; }
+.prose ol > li { position: relative; padding-inline-start: 2.75rem; }
+.prose ol > li + li { margin-top: 1rem; }
+.prose ol > li::marker { content: ""; }
+.prose ol > li::before { content: counter(list-item); position: absolute; inset-inline-start: 0; top: 0; display: grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: 50%; background: var(--mark); color: var(--on-mark); font: 600 var(--label)/1 var(--sans); font-variant-numeric: tabular-nums; }
+.recap { margin-top: 4rem; padding: 1.75rem 1.5rem; border-radius: 2rem; background: var(--mark); color: var(--on-mark); }
+@supports (corner-shape: squircle) { .recap { border-radius: 3.5rem; corner-shape: squircle; } }
+.recap h2 { margin: 0; color: inherit; font-size: var(--title); line-height: 1.15; letter-spacing: -0.015em; }
+.recap ul { list-style: none; margin: 1.125rem 0 0; padding: 0; }
+.recap li { margin: 0; padding-block: 1rem; border-top: 1px solid color-mix(in srgb, currentColor 24%, transparent); font-size: var(--body); line-height: 1.45; text-wrap: pretty; }
+.recap li:last-child { padding-bottom: 0; }
+@media (min-width: 40rem) { .recap { padding: 2.5rem; } }
+@media (min-width: 76rem) { .post:has(> .contents) > .contents { grid-row: 1; } .post:has(> .contents) > .prose { grid-row: 1; } }
+.opening.head-scale + .post .prose { padding-top: 2.25rem; }
+@media (min-width: 40rem) { .opening.head-scale + .post .prose { padding-top: 3.5rem; } }

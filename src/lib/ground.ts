@@ -17,7 +17,8 @@ async function read(file: string): Promise<string | undefined> {
   const light = 0.2126 * channel(r) + 0.7152 * channel(g) + 0.0722 * channel(b);
   // Black or white, whichever reads better on it.
   const ink = (light + 0.05) / 0.053 > 1.05 / (light + 0.05) ? "#0A0A0A" : "#FFFFFF";
-  return `--mark: rgb(${r} ${g} ${b}); --on-mark: ${ink}`;
+  // A light colour needs more of itself for its breath on a card to be seen.
+  return `--mark: rgb(${r} ${g} ${b}); --on-mark: ${ink}; --breath: ${ink === "#FFFFFF" ? "11%" : "26%"}`;
 }
 
 export function ground(image?: ImageMetadata): Promise<string | undefined> {
