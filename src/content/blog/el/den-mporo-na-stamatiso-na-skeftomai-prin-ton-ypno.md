@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Δεν σταματάς να σκέφτεσαι πριν κοιμηθείς; Κάνε τη λίστα"
 description: "Για να σταματήσεις να σκέφτεσαι πριν κοιμηθείς, γράψε για πέντε λεπτά τι έχεις να κάνεις. Σε μια μελέτη, όσοι το έκαναν κοιμήθηκαν περίπου 9 λεπτά νωρίτερα."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Ένα σκοτεινό υπνοδωμάτιο με αναμμένο πορτατίφ· κόντρα στο φως, η σιλουέτα ενός ατόμου που κάθεται στο κρεβάτι σκύβει πάνω από ένα πορτοκαλί σημειωματάριο (εικόνα που δημιουργήθηκε με ΤΝ)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Ένα άτομο περπατά πάνω σε ένα τεράστιο μαξιλάρι, κάτω από το φεγγάρι, και απομακρύνεται από ένα μπλεγμένο πορτοκαλί νήμα (εικόνα που δημιουργήθηκε με ΤΝ)."
 category: "Καθαρό μυαλό"
 tags: ["Άγχος", "Συνήθειες"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: δεν μπορώ να σταματήσω να σκέφτομαι πριν κοιμηθώ
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

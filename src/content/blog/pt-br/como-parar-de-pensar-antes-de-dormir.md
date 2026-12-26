@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Não consegue parar de pensar antes de dormir? Faça a lista"
 description: "Para parar de pensar antes de dormir, escreva por cinco minutos o que você tem a fazer. Em um estudo, quem fez isso dormiu cerca de 9 minutos mais cedo."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Um quarto escuro com um abajur aceso; na contraluz, a silhueta de uma pessoa sentada na cama se inclina sobre um bloco de notas laranja (imagem gerada com IA)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Uma pessoa caminha sobre um travesseiro gigante, sob a lua, e se afasta de um fio laranja emaranhado (imagem gerada com IA)."
 category: "Mente clara"
 tags: ["Estresse", "Hábitos"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: como parar de pensar antes de dormir
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

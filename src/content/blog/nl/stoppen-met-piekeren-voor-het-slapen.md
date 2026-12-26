@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Piekeren voor het slapen? Schrijf dit lijstje"
 description: "Stoppen met piekeren voor het slapen: schrijf vijf minuten op wat je nog moet doen. In een onderzoek vielen mensen daarmee zo'n 9 minuten eerder in slaap."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Een donkere slaapkamer met een brandend bedlampje; in tegenlicht buigt het silhouet van iemand die rechtop in bed zit zich over een oranje notitieblok (met AI gemaakte afbeelding)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Iemand loopt onder de maan over een reusachtig kussen, weg van een verwarde oranje draad (met AI gemaakte afbeelding)."
 category: "Helder hoofd"
 tags: ["Stress", "Gewoontes"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: piekeren voor het slapen
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

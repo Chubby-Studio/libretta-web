@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Ajatukset pyörivät päässä, kun pitäisi nukkua? Tee lista"
 description: "Kun ajatukset pyörivät ennen nukahtamista, kirjoita viisi minuuttia siitä, mitä on tekemättä. Tutkimuksessa se nopeutti nukahtamista noin 9 minuuttia."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Pimeä makuuhuone, jossa palaa yölamppu; vastavalossa sängyssä istuvan ihmisen siluetti kumartuu oranssin muistilehtiön ylle (tekoälyllä luotu kuva)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Ihminen kävelee jättiläismäisen tyynyn poikki kuun alla, poispäin sotkeutuneesta oranssista langasta (tekoälyllä luotu kuva)."
 category: "Kirkas mieli"
 tags: ["Stressi", "Tavat"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: ajatukset pyörivät päässä nukkumaan mennessä
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

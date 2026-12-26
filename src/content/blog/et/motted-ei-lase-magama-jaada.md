@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Mõtted ei lase magama jääda? Kirjuta see nimekiri"
 description: "Kui mõtted ei lase magama jääda, kirjuta viis minutit üles, mis on tegemata. Uuringus jäid seda teinud inimesed magama umbes 9 minutit varem."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Pime magamistuba põleva öölambiga; vastu valgust kummardub voodis istuva inimese siluett oranži märkmiku kohale (tehisintellektiga loodud pilt)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Inimene kõnnib kuu all üle hiiglasliku padja, eemale sassis oranžist niidist (tehisintellektiga loodud pilt)."
 category: "Selge meel"
 tags: ["Stress", "Harjumused"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: mõtted ei lase magama jääda
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

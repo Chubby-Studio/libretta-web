@@ -94,7 +94,7 @@ I praksis tilføjer du før et møde, et opkald eller fyraften to linjer til din
 
 ## Opvejer det ikke, at man arbejder hurtigere med afbrydelser?
 
-Måske bliver du hurtigere, men det koster. I et forsøg fra 2008 af Gloria Mark, Daniela Gudith og Ulrich Klocke besvarede 48 personer arbejdsmails med og uden hyppige afbrydelser. Afbrudt blev de hurtigere færdige, uden flere fejl, men rapporterede markant mere stress, frustration, tidspres og anstrengelse. Fart under afbrydelser låner du fra, hvordan du har det sidst på dagen.
+Måske bliver du hurtigere, men det koster. I et forsøg fra 2008 af Gloria Mark, Daniela Gudith og Ulrich Klocke besvarede 48 personer arbejdsmails med og uden hyppige afbrydelser. Afbrudt blev de hurtigere færdige, uden flere fejl, men rapporterede markant mere stress, frustration, tidspres og anstrengelse. Fart under afbrydelser låner du fra, hvordan du har det sidst på dagen. Og kører hovedet stadig, når du ligger i sengen, så prøv [listen på fem minutter før sengetid](/da/blog/tankemylder-inden-du-skal-sove/).
 
 ## Kan man føre listen med stemmen?
 

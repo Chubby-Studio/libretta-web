@@ -94,7 +94,7 @@ Unii participanți au scris, înainte de a schimba, ce numesc autoarele un **pla
 
 ## Nu compensează faptul că lucrezi mai repede cu întreruperi?
 
-Poate devii mai rapid, dar te costă. Într-un experiment din 2008 al Gloriei Mark, al Danielei Gudith și al lui Ulrich Klocke, 48 de oameni au răspuns la e-mailuri de serviciu cu și fără întreruperi dese. Când erau întrerupți, terminau mai repede, fără mai multe greșeli, dar raportau semnificativ mai mult stres, frustrare, presiune a timpului și efort. Viteza sub întreruperi e împrumutată din felul în care te simți la sfârșitul zilei.
+Poate devii mai rapid, dar te costă. Într-un experiment din 2008 al Gloriei Mark, al Danielei Gudith și al lui Ulrich Klocke, 48 de oameni au răspuns la e-mailuri de serviciu cu și fără întreruperi dese. Când erau întrerupți, terminau mai repede, fără mai multe greșeli, dar raportau semnificativ mai mult stres, frustrare, presiune a timpului și efort. Viteza sub întreruperi e împrumutată din felul în care te simți la sfârșitul zilei. Iar dacă mintea nu se oprește nici în pat, încearcă [lista de cinci minute înainte de somn](/ro/blog/cum-sa-nu-te-mai-gandesti-inainte-de-somn/).
 
 ## Poți ține lista vocal?
 

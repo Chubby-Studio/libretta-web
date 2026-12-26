@@ -84,7 +84,7 @@ To detaljer fra artikkelen er nyttige i praksis:
 
 Så for hvert punkt i haugen "gjøre" skriver du det aller neste fysiske steget, ikke målet. Ikke "ordne det med bilen", men "ringe verkstedet mandag klokka ni". For haugen "bestemme" er neste steg ofte et spørsmål som må besvares, eller en dato du skal bestemme deg innen. Er steget klart og du utsetter det likevel, kan du lese [hvorfor vi prokrastinerer](/no/blog/hvorfor-prokrastinerer-vi/).
 
-Det samme virker om kvelden. I en søvnlaboratoriestudie fra 2018 ba Michael Scullin og kolleger 57 unge voksne om å skrive i fem minutter før de la seg, enten en gjøremålsliste for de neste dagene eller en liste over det de allerede hadde gjort. Gjøremålsgruppen sovnet etter omtrent 16 minutter i snitt, mot omtrent 25 for den andre gruppen. Hvis hodet fylles opp ved sengetid, er fem minutter med morgendagens liste den billigste versjonen av hele denne metoden.
+Det samme virker om kvelden. I en søvnlaboratoriestudie fra 2018 ba Michael Scullin og kolleger 57 unge voksne om å skrive i fem minutter før de la seg, enten en gjøremålsliste for de neste dagene eller en liste over det de allerede hadde gjort. Gjøremålsgruppen sovnet etter omtrent 16 minutter i snitt, mot omtrent 25 for den andre gruppen. Hvis hodet fylles opp ved sengetid, er fem minutter med morgendagens liste den billigste versjonen av hele denne metoden. Vi viser steg for steg hvordan du gjør det, i [hva du kan gjøre når du ikke klarer å slutte å tenke før du skal sove](/no/blog/klarer-ikke-slutte-a-tenke-nar-du-skal-sove/).
 
 ## Hva gjør du med tankene som er følelser?
 

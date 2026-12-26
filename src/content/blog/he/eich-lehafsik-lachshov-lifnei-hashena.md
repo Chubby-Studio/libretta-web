@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "לא מצליחים להפסיק לחשוב לפני השינה? כתבו רשימה"
 description: "כדי להפסיק לחשוב לפני השינה, כתבו במשך חמש דקות מה אתם צריכים לעשות. במחקר אחד, מי שעשו זאת נרדמו כ-9 דקות מוקדם יותר."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "חדר שינה חשוך עם מנורת לילה דולקת; כנגד האור, צללית של אדם שיושב במיטה רוכנת מעל פנקס כתום (תמונה שנוצרה בבינה מלאכותית)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "אדם צועד על כרית ענקית לאור הירח ומתרחק מחוט כתום סבוך (תמונה שנוצרה בבינה מלאכותית)."
 category: "ראש צלול"
 tags: ["לחץ", "הרגלים"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: איך להפסיק לחשוב לפני השינה
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

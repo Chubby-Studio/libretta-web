@@ -94,7 +94,7 @@ V praksi pred sestankom, klicem ali koncem dneva seznamu dodajte dve vrstici:
 
 ## Ali hitrejše delo ob prekinitvah tega ne odtehta?
 
-Morda boste hitrejši, vendar vas to nekaj stane. V poskusu Glorie Mark, Daniele Gudith in Ulricha Klockeja iz leta 2008 je 48 ljudi odgovarjalo na službeno e-pošto s pogostimi prekinitvami in brez njih. Ko so jih prekinjali, so končali hitreje, brez več napak, vendar so poročali o občutno več stresa, frustracije, časovnega pritiska in napora. Hitrost ob prekinitvah si sposodite pri tem, kako se boste počutili ob koncu dneva.
+Morda boste hitrejši, vendar vas to nekaj stane. V poskusu Glorie Mark, Daniele Gudith in Ulricha Klockeja iz leta 2008 je 48 ljudi odgovarjalo na službeno e-pošto s pogostimi prekinitvami in brez njih. Ko so jih prekinjali, so končali hitreje, brez več napak, vendar so poročali o občutno več stresa, frustracije, časovnega pritiska in napora. Hitrost ob prekinitvah si sposodite pri tem, kako se boste počutili ob koncu dneva. Če vam glava dela tudi v postelji, poskusite [petminutni seznam pred spanjem](/sl/blog/kako-nehati-razmisljati-pred-spanjem/).
 
 ## Ali lahko seznam vodite z glasom?
 

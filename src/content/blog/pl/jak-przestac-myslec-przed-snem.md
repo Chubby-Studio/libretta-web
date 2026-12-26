@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Gonitwa myśli przed snem? Zrób tę listę w pięć minut"
 description: "Aby przestać myśleć przed snem, przez pięć minut zapisuj, co masz do zrobienia. W badaniu osoby, które to robiły, zasypiały o około 9 minut szybciej."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Ciemna sypialnia z zapaloną lampką nocną; pod światło sylwetka osoby siedzącej w łóżku pochyla się nad pomarańczowym notesem (obraz wygenerowany przez AI)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Osoba idzie po ogromnej poduszce pod księżycem, oddalając się od splątanej pomarańczowej nici (obraz wygenerowany przez AI)."
 category: "Jasny umysł"
 tags: ["Stres", "Nawyki"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: jak przestać myśleć przed snem
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "寝る前の考え事が止まらないときは、5分だけリストを書く"
 description: "寝る前の考え事が止まらないなら、5分間、これからやることを書き出しましょう。ある研究では、書いた人は約9分早く眠りにつきました。"
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "ベッドサイドのランプがともる暗い寝室。逆光の中、ベッドに座る人のシルエットがオレンジ色のメモ帳にかがみ込んでいる（AIで生成した画像）。"
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "月の下、巨大な枕の上を歩く人が、絡まったオレンジ色の糸から離れていく（AIで生成した画像）。"
 category: "頭の整理"
 tags: ["ストレス", "習慣"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: 寝る前 考え事 止まらない
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

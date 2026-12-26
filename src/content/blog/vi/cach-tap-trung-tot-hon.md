@@ -94,7 +94,7 @@ Trên thực tế, trước một cuộc họp, một cuộc gọi hoặc cuối
 
 ## Làm nhanh hơn khi bị gián đoạn chẳng phải đã bù lại sao?
 
-Có thể bạn nhanh hơn, nhưng phải trả giá. Trong một thí nghiệm năm 2008 của Gloria Mark, Daniela Gudith và Ulrich Klocke, 48 người trả lời email công việc khi bị ngắt quãng thường xuyên và khi không. Khi bị ngắt quãng, họ xong sớm hơn, không sai nhiều hơn, nhưng cho biết căng thẳng, bực bội, áp lực thời gian và nỗ lực cao hơn rõ rệt. Tốc độ khi bị gián đoạn là thứ bạn vay từ cảm giác của mình lúc cuối ngày.
+Có thể bạn nhanh hơn, nhưng phải trả giá. Trong một thí nghiệm năm 2008 của Gloria Mark, Daniela Gudith và Ulrich Klocke, 48 người trả lời email công việc khi bị ngắt quãng thường xuyên và khi không. Khi bị ngắt quãng, họ xong sớm hơn, không sai nhiều hơn, nhưng cho biết căng thẳng, bực bội, áp lực thời gian và nỗ lực cao hơn rõ rệt. Tốc độ khi bị gián đoạn là thứ bạn vay từ cảm giác của mình lúc cuối ngày. Và nếu lên giường rồi mà đầu óc vẫn chưa yên, hãy thử [danh sách năm phút trước khi ngủ](/vi/blog/cach-ngung-suy-nghi-truoc-khi-ngu/).
 
 ## Có thể ghi danh sách bằng giọng nói không?
 

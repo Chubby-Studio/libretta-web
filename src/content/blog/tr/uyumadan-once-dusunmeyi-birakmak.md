@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Uyumadan önce düşünmeden duramıyor musun? Liste yap"
 description: "Uyumadan önce düşünmeyi bırakmak için beş dakika boyunca yapacaklarını yaz. Bir araştırmada bunu yapanlar yaklaşık 9 dakika daha erken uyudu."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Komodin lambası açık, karanlık bir yatak odası; ters ışıkta, yatakta oturan bir kişinin silueti turuncu bir not defterinin üzerine eğiliyor (yapay zekâ ile oluşturulmuş görsel)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Bir kişi ayın altında dev bir yastığın üzerinde yürüyerek dolaşmış turuncu bir iplikten uzaklaşıyor (yapay zekâ ile oluşturulmuş görsel)."
 category: "Berrak zihin"
 tags: ["Stres", "Alışkanlıklar"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: uyumadan önce düşünmeyi bırakmak
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

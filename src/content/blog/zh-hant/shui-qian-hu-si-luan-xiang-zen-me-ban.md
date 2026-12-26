@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "睡前胡思亂想睡不著怎麼辦？花五分鐘寫一張清單"
 description: "睡前胡思亂想睡不著，可以花五分鐘寫下接下來要做的事。在一項研究中，這樣做的人入睡時間早了約 9 分鐘。"
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "昏暗的臥室裡亮著一盞床頭燈；逆光中，一個坐在床上的人影俯身看著一本橘色便條本（AI 生成的圖片）。"
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "月亮下，一個人走在巨大的枕頭上，漸漸遠離一團纏結的橘色線（AI 生成的圖片）。"
 category: "清晰思緒"
 tags: ["壓力", "習慣"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: 睡前胡思亂想睡不著怎麼辦
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

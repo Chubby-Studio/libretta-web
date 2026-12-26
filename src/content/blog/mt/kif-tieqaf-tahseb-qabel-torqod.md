@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Ma tistax tieqaf taħseb qabel torqod? Ikteb din il-lista"
 description: "Biex tieqaf taħseb qabel torqod, ikteb għal ħames minuti x'għandek tagħmel. Fi studju, min għamel hekk raqad madwar 9 minuti qabel."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Kamra tas-sodda mudlama b'lampa mixgħula ħdejn is-sodda; kontra d-dawl, is-silwett ta' persuna bilqiegħda fis-sodda mgħawġa fuq notepad oranġjo (stampa ġġenerata bl-IA)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Persuna timxi fuq imħadda ġgantija, taħt il-qamar, u titbiegħed minn ħajta oranġjo mħabbla (stampa ġġenerata bl-IA)."
 category: "Moħħ ċar"
 tags: ["Stress", "Drawwiet"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: kif tieqaf taħseb qabel torqod
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

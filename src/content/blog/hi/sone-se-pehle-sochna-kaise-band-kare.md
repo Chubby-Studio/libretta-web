@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "सोने से पहले सोचना बंद नहीं होता? यह सूची लिखिए"
 description: "सोने से पहले सोचना कैसे बंद करें: पाँच मिनट तक लिखिए कि आगे क्या करना है। एक अध्ययन में ऐसा करने वाले लोग लगभग 9 मिनट पहले सो गए।"
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "अँधेरा शयनकक्ष जिसमें बिस्तर के पास का लैंप जल रहा है; रोशनी के सामने, बिस्तर पर बैठे एक व्यक्ति की छाया नारंगी नोटपैड पर झुकी है (AI से बनाई गई तस्वीर)।"
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "एक व्यक्ति चाँद के नीचे एक विशाल तकिए पर चलते हुए उलझे हुए नारंगी धागे से दूर जा रहा है (AI से बनाई गई तस्वीर)।"
 category: "साफ़ मन"
 tags: ["तनाव", "आदतें"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: सोने से पहले सोचना कैसे बंद करें
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

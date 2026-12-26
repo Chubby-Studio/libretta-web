@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Kako prestati razmišljati prije spavanja? Napišite popis"
 description: "Da biste prestali razmišljati prije spavanja, pet minuta zapisujte što vas čeka. U istraživanju su ljudi koji su to učinili zaspali oko 9 minuta ranije."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Mračna spavaća soba s upaljenom noćnom lampom; u protusvjetlu se silueta osobe koja sjedi u krevetu naginje nad narančasti blok (slika izrađena uz pomoć AI-ja)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Osoba hoda po divovskom jastuku pod mjesecom i udaljava se od zapetljane narančaste niti (slika izrađena uz pomoć AI-ja)."
 category: "Bistar um"
 tags: ["Stres", "Navike"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: kako prestati razmišljati prije spavanja
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

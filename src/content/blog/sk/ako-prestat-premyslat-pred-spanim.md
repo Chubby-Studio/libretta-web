@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Neviete pred spaním prestať premýšľať? Napíšte zoznam"
 description: "Chcete prestať premýšľať pred spaním? Päť minút píšte, čo vás čaká. V štúdii ľudia, ktorí to urobili, zaspali asi o 9 minút skôr."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Tmavá spálňa so zapnutou nočnou lampou; v protisvetle sa silueta človeka sediaceho v posteli skláňa nad oranžovým blokom (obrázok vytvorený AI)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Človek kráča po obrovskom vankúši pod mesiacom a vzďaľuje sa od zamotanej oranžovej nite (obrázok vytvorený AI)."
 category: "Čistá myseľ"
 tags: ["Stres", "Návyky"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: ako prestať premýšľať pred spaním
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

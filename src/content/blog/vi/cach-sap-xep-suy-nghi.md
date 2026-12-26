@@ -84,7 +84,7 @@ Hai chi tiết trong bài báo hữu ích khi áp dụng:
 
 Vậy với mỗi mục trong nhóm "cần làm", hãy viết bước hành động cụ thể gần nhất, không phải mục tiêu. Không phải "lo vụ xe", mà là "gọi tiệm sửa xe lúc chín giờ sáng thứ Hai". Với nhóm "cần quyết định", bước tiếp theo thường là một câu hỏi cần trả lời hoặc một ngày bạn sẽ quyết định. Nếu bước tiếp theo đã rõ mà bạn vẫn cứ hoãn lại, hãy đọc [tại sao chúng ta trì hoãn](/vi/blog/tai-sao-chung-ta-tri-hoan/).
 
-Điều này cũng hiệu quả vào ban đêm. Trong một nghiên cứu tại phòng thí nghiệm giấc ngủ năm 2018, Michael Scullin và cộng sự yêu cầu 57 người trẻ viết trong năm phút trước khi ngủ, hoặc danh sách việc cần làm cho những ngày tới, hoặc danh sách những gì đã làm xong. Nhóm viết việc cần làm ngủ được sau trung bình khoảng 16 phút, so với khoảng 25 phút của nhóm kia. Nếu đầu bạn đầy ắp lúc đi ngủ, năm phút với danh sách ngày mai là phiên bản rẻ nhất của cả phương pháp này.
+Điều này cũng hiệu quả vào ban đêm. Trong một nghiên cứu tại phòng thí nghiệm giấc ngủ năm 2018, Michael Scullin và cộng sự yêu cầu 57 người trẻ viết trong năm phút trước khi ngủ, hoặc danh sách việc cần làm cho những ngày tới, hoặc danh sách những gì đã làm xong. Nhóm viết việc cần làm ngủ được sau trung bình khoảng 16 phút, so với khoảng 25 phút của nhóm kia. Nếu đầu bạn đầy ắp lúc đi ngủ, năm phút với danh sách ngày mai là phiên bản rẻ nhất của cả phương pháp này. Cách làm từng bước có trong bài [nên làm gì khi không ngừng suy nghĩ trước khi ngủ](/vi/blog/cach-ngung-suy-nghi-truoc-khi-ngu/).
 
 ## Làm gì với những suy nghĩ là cảm xúc?
 

@@ -94,7 +94,7 @@ V praxi před schůzkou, hovorem nebo koncem dne připište do seznamu dva řád
 
 ## Nevyrovná to rychlejší práce při vyrušování?
 
-Možná budete rychlejší, ale něco vás to stojí. V experimentu z roku 2008, který vedly Gloria Mark, Daniela Gudith a Ulrich Klocke, odpovídalo 48 lidí na pracovní e-maily s častým vyrušováním i bez něj. Když je vyrušovali, skončili rychleji a bez víc chyb, ale uváděli výrazně víc stresu, frustrace, časového tlaku a úsilí. Rychlost při vyrušování si půjčujete z toho, jak se budete cítit na konci dne.
+Možná budete rychlejší, ale něco vás to stojí. V experimentu z roku 2008, který vedly Gloria Mark, Daniela Gudith a Ulrich Klocke, odpovídalo 48 lidí na pracovní e-maily s častým vyrušováním i bez něj. Když je vyrušovali, skončili rychleji a bez víc chyb, ale uváděli výrazně víc stresu, frustrace, časového tlaku a úsilí. Rychlost při vyrušování si půjčujete z toho, jak se budete cítit na konci dne. A pokud vám hlava běží i v posteli, zkuste [pětiminutový seznam před spaním](/cs/blog/jak-prestat-premyslet-pred-spanim/).
 
 ## Dá se seznam vést hlasem?
 

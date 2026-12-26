@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Kattog az agyad elalvás előtt? Írd meg ezt a listát"
 description: "Ha kattog az agyad elalvás előtt, írd le öt percben, mi vár rád. Egy kutatásban, akik ezt tették, körülbelül 9 perccel hamarabb aludtak el."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Sötét hálószoba égő éjjelilámpával; ellenfényben egy ágyban ülő ember sziluettje egy narancssárga jegyzettömb fölé hajol (mesterséges intelligenciával készült kép)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Egy ember óriási párnán sétál a hold alatt, és távolodik egy összegubancolódott narancssárga fonaltól (mesterséges intelligenciával készült kép)."
 category: "Tiszta fej"
 tags: ["Stressz", "Szokások"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: nem tudok elaludni mert kattog az agyam
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

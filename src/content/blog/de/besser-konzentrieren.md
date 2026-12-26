@@ -94,7 +94,7 @@ In der Praxis fügst du vor einem Meeting, einem Anruf oder dem Feierabend zwei 
 
 ## Gleicht schnelleres Arbeiten mit Unterbrechungen das nicht aus?
 
-Vielleicht wirst du schneller, aber es kostet dich etwas. In einem Experiment von Gloria Mark, Daniela Gudith und Ulrich Klocke aus dem Jahr 2008 beantworteten 48 Menschen Arbeitsmails mit und ohne häufige Unterbrechungen. Unterbrochen waren sie schneller fertig, ohne mehr Fehler, berichteten aber deutlich mehr Stress, Frust, Zeitdruck und Anstrengung. Tempo unter Unterbrechungen borgst du dir von deinem Befinden am Ende des Tages.
+Vielleicht wirst du schneller, aber es kostet dich etwas. In einem Experiment von Gloria Mark, Daniela Gudith und Ulrich Klocke aus dem Jahr 2008 beantworteten 48 Menschen Arbeitsmails mit und ohne häufige Unterbrechungen. Unterbrochen waren sie schneller fertig, ohne mehr Fehler, berichteten aber deutlich mehr Stress, Frust, Zeitdruck und Anstrengung. Tempo unter Unterbrechungen borgst du dir von deinem Befinden am Ende des Tages. Und wenn der Kopf abends im Bett weiterläuft, probier [die Fünf-Minuten-Liste vor dem Schlafen](/de/blog/gedankenkarussell-stoppen-einschlafen/).
 
 ## Kann man die Liste per Sprache führen?
 

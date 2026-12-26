@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Không ngừng suy nghĩ trước khi ngủ? Hãy viết danh sách này"
 description: "Để ngừng suy nghĩ trước khi ngủ, hãy dành năm phút viết ra việc cần làm. Trong một nghiên cứu, những người làm vậy ngủ được sớm hơn khoảng 9 phút."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Phòng ngủ tối với một chiếc đèn đầu giường đang bật; ngược sáng, bóng một người ngồi trên giường cúi xuống cuốn sổ màu cam (hình ảnh tạo bằng AI)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Một người bước trên chiếc gối khổng lồ dưới ánh trăng, rời xa một sợi chỉ màu cam rối (hình ảnh tạo bằng AI)."
 category: "Đầu óc minh mẫn"
 tags: ["Căng thẳng", "Thói quen"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: cách ngừng suy nghĩ trước khi ngủ
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

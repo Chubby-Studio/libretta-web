@@ -84,7 +84,7 @@ Għax pjan huwa biżżejjed biex moħħok iħallih, anki qabel ma jsir il-kompit
 
 Għalhekk, għal kull ħaġa fil-munzell "x'tagħmel", ikteb il-pass fiżiku li jmiss, mhux il-għan. Mhux "nirranġa l-kwistjoni tal-karozza", imma "inċempel lill-garaxx it-Tnejn fid-disgħa". Għall-munzell "x'tiddeċiedi", il-pass li jmiss ħafna drabi huwa mistoqsija li trid twieġeb jew data sa meta se tiddeċiedi. Jekk il-pass huwa ċar u xorta tibqa' tipposponih, aqra [għaliex nipposponu](/mt/blog/ghaliex-nipposponu/).
 
-L-istess ħaġa taħdem bil-lejl. Fi studju f'laboratorju tal-irqad tal-2018, Michael Scullin u l-kollegi tiegħu talbu lil 57 żagħżugħ adult jiktbu għal ħames minuti qabel jorqdu, jew lista ta' x'għandhom jagħmlu għall-ġranet ta' wara jew lista ta' dak li kienu diġà għamlu. Il-grupp tal-lista ta' x'għandhom jagħmlu raqad f'medja ta' madwar 16-il minuta, kontra madwar 25 għall-grupp l-ieħor. Jekk rasek timtela meta tmur torqod, ħames minuti mal-lista ta' għada huma l-irħas verżjoni ta' dan il-metodu kollu.
+L-istess ħaġa taħdem bil-lejl. Fi studju f'laboratorju tal-irqad tal-2018, Michael Scullin u l-kollegi tiegħu talbu lil 57 żagħżugħ adult jiktbu għal ħames minuti qabel jorqdu, jew lista ta' x'għandhom jagħmlu għall-ġranet ta' wara jew lista ta' dak li kienu diġà għamlu. Il-grupp tal-lista ta' x'għandhom jagħmlu raqad f'medja ta' madwar 16-il minuta, kontra madwar 25 għall-grupp l-ieħor. Jekk rasek timtela meta tmur torqod, ħames minuti mal-lista ta' għada huma l-irħas verżjoni ta' dan il-metodu kollu. Nispjegaw kif tagħmilha, pass pass, f'[x'tagħmel meta ma tistax tieqaf taħseb qabel torqod](/mt/blog/kif-tieqaf-tahseb-qabel-torqod/).
 
 ## X'tagħmel bil-ħsibijiet li huma sentimenti?
 

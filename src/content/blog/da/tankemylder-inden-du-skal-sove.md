@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Tankemylder, når du skal sove? Skriv denne liste"
 description: "Få ro på tankemylder, når du skal sove: Skriv i fem minutter det ned, du mangler. I et studie faldt folk på den måde i søvn cirka 9 minutter tidligere."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Et mørkt soveværelse med en tændt sengelampe; i modlys læner silhuetten af en person, der sidder i sengen, sig over en orange notesblok (AI-genereret billede)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "En person går hen over en kæmpe hovedpude under månen, væk fra en sammenfiltret orange tråd (AI-genereret billede)."
 category: "Klart sind"
 tags: ["Stress", "Vaner"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: tankemylder når man skal sove
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

@@ -94,7 +94,7 @@ Fil-prattika, qabel laqgħa, telefonata jew tmiem il-ġurnata, żid żewġ linji
 
 ## Ix-xogħol aktar mgħaġġel bl-interruzzjonijiet ma jpattix?
 
-Forsi ssir aktar mgħaġġel, imma tħallas għaliha. F'esperiment tal-2008 ta' Gloria Mark, Daniela Gudith u Ulrich Klocke, 48 persuna wieġbu emails tax-xogħol b'interruzzjonijiet frekwenti u mingħajrhom. Meta ġew interrotti, spiċċaw f'inqas ħin, mingħajr aktar żbalji, imma rrappurtaw ferm aktar stress, frustrazzjoni, pressjoni tal-ħin u sforz. Il-veloċità taħt l-interruzzjonijiet tissellifha minn kif tħossok fl-aħħar tal-ġurnata.
+Forsi ssir aktar mgħaġġel, imma tħallas għaliha. F'esperiment tal-2008 ta' Gloria Mark, Daniela Gudith u Ulrich Klocke, 48 persuna wieġbu emails tax-xogħol b'interruzzjonijiet frekwenti u mingħajrhom. Meta ġew interrotti, spiċċaw f'inqas ħin, mingħajr aktar żbalji, imma rrappurtaw ferm aktar stress, frustrazzjoni, pressjoni tal-ħin u sforz. Il-veloċità taħt l-interruzzjonijiet tissellifha minn kif tħossok fl-aħħar tal-ġurnata. U jekk rasek tibqa' għaddejja anke fis-sodda, ipprova [il-lista ta' ħames minuti qabel torqod](/mt/blog/kif-tieqaf-tahseb-qabel-torqod/).
 
 ## Tista' żżomm il-lista bil-vuċi?
 

@@ -94,7 +94,7 @@ U praksi, prije sastanka, poziva ili kraja dana, dodajte popisu dva retka:
 
 ## Ne nadoknađuje li to brži rad uz prekide?
 
-Možda ćete biti brži, ali to ima cijenu. U pokusu Glorije Mark, Daniele Gudith i Ulricha Klockea iz 2008. godine 48 ljudi odgovaralo je na poslovne e-mailove s čestim prekidima i bez njih. Kad su ih prekidali, završili su brže, bez više pogrešaka, ali su prijavili znatno više stresa, frustracije, vremenskog pritiska i napora. Brzinu uz prekide posuđujete od toga kako ćete se osjećati na kraju dana.
+Možda ćete biti brži, ali to ima cijenu. U pokusu Glorije Mark, Daniele Gudith i Ulricha Klockea iz 2008. godine 48 ljudi odgovaralo je na poslovne e-mailove s čestim prekidima i bez njih. Kad su ih prekidali, završili su brže, bez više pogrešaka, ali su prijavili znatno više stresa, frustracije, vremenskog pritiska i napora. Brzinu uz prekide posuđujete od toga kako ćete se osjećati na kraju dana. A ako vam glava radi i u krevetu, isprobajte [popis od pet minuta prije spavanja](/hr/blog/kako-prestati-razmisljati-prije-spavanja/).
 
 ## Može li se popis voditi glasom?
 

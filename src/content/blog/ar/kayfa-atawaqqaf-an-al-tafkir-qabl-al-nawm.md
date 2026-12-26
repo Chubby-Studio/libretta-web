@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "لا تستطيع التوقف عن التفكير قبل النوم؟ اكتب هذه القائمة"
 description: "للتوقف عن التفكير قبل النوم، اكتب لمدة خمس دقائق ما عليك فعله. في إحدى الدراسات، نام من فعلوا ذلك أبكر بنحو 9 دقائق."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "غرفة نوم مظلمة فيها مصباح مضاء بجانب السرير؛ وعكس الضوء ينحني ظل شخص جالس في السرير فوق دفتر ملاحظات برتقالي (صورة مولّدة بالذكاء الاصطناعي)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "شخص يمشي فوق وسادة عملاقة تحت القمر، مبتعدًا عن خيط برتقالي متشابك (صورة مولّدة بالذكاء الاصطناعي)."
 category: "ذهن صافٍ"
 tags: ["التوتر", "العادات"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: كيف أتوقف عن التفكير قبل النوم
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

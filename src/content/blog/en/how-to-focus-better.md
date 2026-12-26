@@ -93,7 +93,7 @@ In practice, before a meeting, a call or the end of the day, add two lines to yo
 
 ## Doesn't working faster with interruptions make up for it?
 
-You may get faster, but it costs you. In a 2008 experiment by Gloria Mark, Daniela Gudith and Ulrich Klocke, 48 people answered work emails with and without frequent interruptions. When interrupted, they finished in less time, with no more errors, but reported significantly more stress, frustration, time pressure and effort. Speed under interruption is borrowed from how you feel at the end of the day.
+You may get faster, but it costs you. In a 2008 experiment by Gloria Mark, Daniela Gudith and Ulrich Klocke, 48 people answered work emails with and without frequent interruptions. When interrupted, they finished in less time, with no more errors, but reported significantly more stress, frustration, time pressure and effort. Speed under interruption is borrowed from how you feel at the end of the day. And if your mind is still going when you get into bed, try [the five-minute list before sleep](/blog/cant-stop-thinking-before-sleep/).
 
 ## Can you keep the list by voice?
 

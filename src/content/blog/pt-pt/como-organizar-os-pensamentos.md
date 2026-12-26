@@ -84,7 +84,7 @@ Há dois pormenores do artigo que são úteis na prática:
 
 Por isso, para cada item do monte "fazer", escreva o próximo passo físico, não o objetivo. Não "tratar do carro", mas "ligar para a oficina na segunda às nove". Para o monte "decidir", o próximo passo é muitas vezes uma pergunta a responder ou uma data até à qual vai decidir. Se o passo está claro e mesmo assim o adia, leia [porque procrastinamos](/pt-pt/blog/porque-procrastinamos/).
 
-O mesmo resulta à noite. Num estudo em laboratório do sono de 2018, Michael Scullin e colegas pediram a 57 jovens adultos que escrevessem durante cinco minutos antes de se deitarem, ou uma lista de tarefas para os dias seguintes, ou uma lista do que já tinham feito. O grupo da lista de tarefas adormeceu em cerca de 16 minutos em média, contra cerca de 25 do outro grupo. Se a cabeça lhe enche à hora de deitar, cinco minutos com a lista de amanhã são a versão mais barata de todo este método.
+O mesmo resulta à noite. Num estudo em laboratório do sono de 2018, Michael Scullin e colegas pediram a 57 jovens adultos que escrevessem durante cinco minutos antes de se deitarem, ou uma lista de tarefas para os dias seguintes, ou uma lista do que já tinham feito. O grupo da lista de tarefas adormeceu em cerca de 16 minutos em média, contra cerca de 25 do outro grupo. Se a cabeça lhe enche à hora de deitar, cinco minutos com a lista de amanhã são a versão mais barata de todo este método. Explicamos como fazê-la, passo a passo, em [o que fazer quando não consegue deixar de pensar antes de dormir](/pt-pt/blog/como-deixar-de-pensar-antes-de-dormir/).
 
 ## O que fazer com os pensamentos que são sentimentos?
 

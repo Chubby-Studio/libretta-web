@@ -94,7 +94,7 @@ Praktikas lisa enne koosolekut, kõnet või tööpäeva lõppu nimekirja kaks ri
 
 ## Kas kiirem töö katkestustega seda ei korva?
 
-Võib-olla muutud kiiremaks, aga see maksab. Gloria Marki, Daniela Gudithi ja Ulrich Klocke 2008. aasta katses vastas 48 inimest tööalastele e-kirjadele sagedaste katkestustega ja ilma. Katkestatuna said nad kiiremini valmis ega teinud rohkem vigu, kuid teatasid tunduvalt suuremast stressist, frustratsioonist, ajasurvest ja pingutusest. Kiirust katkestuste all laenad sellest, kuidas end päeva lõpus tunned.
+Võib-olla muutud kiiremaks, aga see maksab. Gloria Marki, Daniela Gudithi ja Ulrich Klocke 2008. aasta katses vastas 48 inimest tööalastele e-kirjadele sagedaste katkestustega ja ilma. Katkestatuna said nad kiiremini valmis ega teinud rohkem vigu, kuid teatasid tunduvalt suuremast stressist, frustratsioonist, ajasurvest ja pingutusest. Kiirust katkestuste all laenad sellest, kuidas end päeva lõpus tunned. Ja kui pea ka voodis edasi töötab, proovi [viie minuti nimekirja enne und](/et/blog/motted-ei-lase-magama-jaada/).
 
 ## Kas nimekirja saab pidada häälega?
 

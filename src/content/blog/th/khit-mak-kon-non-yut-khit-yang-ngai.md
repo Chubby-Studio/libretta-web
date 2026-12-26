@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "คิดมากก่อนนอน หยุดคิดไม่ได้? ลองเขียนลิสต์นี้"
 description: "คิดมากก่อนนอน ลองใช้เวลาห้านาทีเขียนสิ่งที่ต้องทำ ในงานวิจัยหนึ่ง คนที่ทำแบบนี้หลับเร็วขึ้นประมาณ 9 นาที"
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "ห้องนอนมืดที่เปิดโคมไฟหัวเตียงไว้ เงาของคนที่นั่งบนเตียงย้อนแสงก้มลงเหนือสมุดโน้ตสีส้ม (ภาพสร้างด้วย AI)"
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "คนคนหนึ่งเดินบนหมอนยักษ์ใต้แสงจันทร์ ห่างออกไปจากเส้นด้ายสีส้มที่พันกันยุ่ง (ภาพสร้างด้วย AI)"
 category: "จิตใจปลอดโปร่ง"
 tags: ["ความเครียด", "นิสัย"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: คิดมากก่อนนอน หยุดคิดยังไง
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

@@ -94,7 +94,7 @@ Pratikte bir toplantıdan, bir aramadan ya da günün sonundan önce listene iki
 
 ## Kesintilerle daha hızlı çalışmak bunu telafi etmez mi?
 
-Belki hızlanırsın ama bunun bir bedeli var. Gloria Mark, Daniela Gudith ve Ulrich Klocke'nin 2008 tarihli deneyinde 48 kişi iş e-postalarını sık kesintiyle ve kesintisiz yanıtladı. Bölündüklerinde daha kısa sürede, daha fazla hata yapmadan bitirdiler ama belirgin biçimde daha fazla stres, hayal kırıklığı, zaman baskısı ve çaba bildirdiler. Kesinti altındaki hızı, günün sonunda nasıl hissedeceğinden ödünç alırsın.
+Belki hızlanırsın ama bunun bir bedeli var. Gloria Mark, Daniela Gudith ve Ulrich Klocke'nin 2008 tarihli deneyinde 48 kişi iş e-postalarını sık kesintiyle ve kesintisiz yanıtladı. Bölündüklerinde daha kısa sürede, daha fazla hata yapmadan bitirdiler ama belirgin biçimde daha fazla stres, hayal kırıklığı, zaman baskısı ve çaba bildirdiler. Kesinti altındaki hızı, günün sonunda nasıl hissedeceğinden ödünç alırsın. Yatakta da kafan durmuyorsa [uyumadan önce beş dakikalık listeyi](/tr/blog/uyumadan-once-dusunmeyi-birakmak/) dene.
 
 ## Listeyi sesle tutabilir misin?
 

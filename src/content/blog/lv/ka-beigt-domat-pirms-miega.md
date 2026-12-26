@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Nevari beigt domāt pirms miega? Uzraksti šo sarakstu"
 description: "Lai beigtu domāt pirms miega, piecas minūtes raksti, kas tev jādara. Pētījumā cilvēki, kuri tā darīja, aizmiga apmēram 9 minūtes ātrāk."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Tumša guļamistaba ar ieslēgtu naktslampiņu; pretgaismā gultā sēdoša cilvēka siluets noliecies pār oranžu piezīmju bloku (MI radīts attēls)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Cilvēks iet pa milzīgu spilvenu zem mēness, attālinoties no samezglota oranža pavediena (MI radīts attēls)."
 category: "Skaidrs prāts"
 tags: ["Stress", "Paradumi"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: kā beigt domāt pirms miega
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

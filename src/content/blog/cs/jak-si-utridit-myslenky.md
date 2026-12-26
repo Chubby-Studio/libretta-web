@@ -84,7 +84,7 @@ Dva detaily ze studie se hodí v praxi:
 
 U každé položky z hromádky „udělat" si tedy zapište nejbližší fyzický krok, ne cíl. Ne „vyřešit to s autem", ale „v pondělí v devět zavolat do servisu". U hromádky „rozhodnout" je dalším krokem často otázka, kterou je třeba zodpovědět, nebo datum, do kdy se rozhodnete. Když je krok jasný, a přesto ho odkládáte, podívejte se, [proč prokrastinujeme](/cs/blog/proc-prokrastinujeme/).
 
-Totéž funguje večer. Ve studii ze spánkové laboratoře z roku 2018 požádali Michael Scullin a kolegové 57 mladých dospělých, aby pět minut před spaním psali buď seznam úkolů na další dny, nebo seznam toho, co už udělali. Skupina se seznamem úkolů usnula v průměru asi za 16 minut, druhá skupina asi za 25. Pokud se vám hlava plní při usínání, pět minut se seznamem na zítřek je nejlevnější verze celé této metody.
+Totéž funguje večer. Ve studii ze spánkové laboratoře z roku 2018 požádali Michael Scullin a kolegové 57 mladých dospělých, aby pět minut před spaním psali buď seznam úkolů na další dny, nebo seznam toho, co už udělali. Skupina se seznamem úkolů usnula v průměru asi za 16 minut, druhá skupina asi za 25. Pokud se vám hlava plní při usínání, pět minut se seznamem na zítřek je nejlevnější verze celé této metody. Jak na něj krok za krokem, popisujeme v článku [co dělat, když nemůžete před spaním přestat přemýšlet](/cs/blog/jak-prestat-premyslet-pred-spanim/).
 
 ## Co dělat s myšlenkami, které jsou pocity?
 

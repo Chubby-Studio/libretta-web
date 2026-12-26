@@ -94,7 +94,7 @@ Na prática, antes de uma reunião, de uma ligação ou do fim do dia, acrescent
 
 ## Trabalhar mais rápido com interrupções não compensa?
 
-Talvez você fique mais rápido, mas isso tem um custo. Num experimento de 2008 de Gloria Mark, Daniela Gudith e Ulrich Klocke, 48 pessoas responderam e-mails de trabalho com e sem interrupções frequentes. Interrompidas, terminaram em menos tempo, sem mais erros, mas relataram bem mais estresse, frustração, pressão de tempo e esforço. A velocidade sob interrupção é emprestada de como você se sente no fim do dia.
+Talvez você fique mais rápido, mas isso tem um custo. Num experimento de 2008 de Gloria Mark, Daniela Gudith e Ulrich Klocke, 48 pessoas responderam e-mails de trabalho com e sem interrupções frequentes. Interrompidas, terminaram em menos tempo, sem mais erros, mas relataram bem mais estresse, frustração, pressão de tempo e esforço. A velocidade sob interrupção é emprestada de como você se sente no fim do dia. E se na cama a cabeça continuar girando, experimente [a lista de cinco minutos antes de dormir](/pt-br/blog/como-parar-de-pensar-antes-de-dormir/).
 
 ## Dá para manter a lista por voz?
 

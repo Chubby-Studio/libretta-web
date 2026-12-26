@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Klarer du ikke slutte å tenke når du skal sove?"
 description: "For å slutte å tenke når du skal sove, skriv ned i fem minutter det du har igjen å gjøre. I en studie sovnet de som gjorde det rundt 9 minutter tidligere."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Et mørkt soverom med en tent nattbordslampe; i motlys bøyer silhuetten av en person som sitter i sengen, seg over en oransje notatblokk (KI-generert bilde)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "En person går over en gigantisk pute under månen, bort fra en sammenfiltret oransje tråd (KI-generert bilde)."
 category: "Klart hode"
 tags: ["Stress", "Vaner"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: klarer ikke slutte å tenke når jeg skal sove
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

@@ -94,7 +94,7 @@ Praksē pirms sapulces, zvana vai darba dienas beigām pievieno sarakstam divas 
 
 ## Vai ātrāks darbs ar pārtraukumiem to neatsver?
 
-Varbūt kļūsi ātrāks, bet tas maksā. Glorijas Markas, Danielas Gudītas un Ulriha Klokes 2008. gada eksperimentā 48 cilvēki atbildēja uz darba e-pastiem ar biežiem pārtraukumiem un bez tiem. Pārtraukti viņi pabeidza ātrāk, bez vairāk kļūdām, taču ziņoja par ievērojami lielāku stresu, vilšanos, laika spiedienu un piepūli. Ātrumu pārtraukumu laikā tu aizņemies no tā, kā jutīsies dienas beigās.
+Varbūt kļūsi ātrāks, bet tas maksā. Glorijas Markas, Danielas Gudītas un Ulriha Klokes 2008. gada eksperimentā 48 cilvēki atbildēja uz darba e-pastiem ar biežiem pārtraukumiem un bez tiem. Pārtraukti viņi pabeidza ātrāk, bez vairāk kļūdām, taču ziņoja par ievērojami lielāku stresu, vilšanos, laika spiedienu un piepūli. Ātrumu pārtraukumu laikā tu aizņemies no tā, kā jutīsies dienas beigās. Un, ja galva nerimst arī gultā, izmēģini [piecu minūšu sarakstu pirms miega](/lv/blog/ka-beigt-domat-pirms-miega/).
 
 ## Vai sarakstu var vest ar balsi?
 

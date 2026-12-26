@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Negali nustoti galvoti prieš miegą? Parašyk šį sąrašą"
 description: "Kad nustotum galvoti prieš miegą, penkias minutes rašyk, ką turi padaryti. Tyrime taip darę žmonės užmigo maždaug 9 minutėmis greičiau."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Tamsus miegamasis su įjungta naktine lempa; prieš šviesą lovoje sėdinčio žmogaus siluetas palinkęs virš oranžinio bloknoto (DI sukurtas vaizdas)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Žmogus eina per milžinišką pagalvę po mėnuliu, toldamas nuo susipainiojusio oranžinio siūlo (DI sukurtas vaizdas)."
 category: "Aiškus protas"
 tags: ["Stresas", "Įpročiai"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: kaip nustoti galvoti prieš miegą
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

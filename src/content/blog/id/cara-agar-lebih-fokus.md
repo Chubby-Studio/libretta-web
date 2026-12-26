@@ -94,7 +94,7 @@ Dalam praktiknya, sebelum rapat, telepon, atau akhir hari, tambahkan dua baris k
 
 ## Bukankah bekerja lebih cepat saat disela menutupinya?
 
-Mungkin kamu jadi lebih cepat, tetapi ada harganya. Dalam eksperimen 2008 oleh Gloria Mark, Daniela Gudith, dan Ulrich Klocke, 48 orang membalas email kerja dengan dan tanpa interupsi yang sering. Saat disela, mereka selesai lebih cepat tanpa lebih banyak kesalahan, tetapi melaporkan stres, frustrasi, tekanan waktu, dan usaha yang jauh lebih besar. Kecepatan di bawah interupsi kamu pinjam dari perasaanmu di akhir hari.
+Mungkin kamu jadi lebih cepat, tetapi ada harganya. Dalam eksperimen 2008 oleh Gloria Mark, Daniela Gudith, dan Ulrich Klocke, 48 orang membalas email kerja dengan dan tanpa interupsi yang sering. Saat disela, mereka selesai lebih cepat tanpa lebih banyak kesalahan, tetapi melaporkan stres, frustrasi, tekanan waktu, dan usaha yang jauh lebih besar. Kecepatan di bawah interupsi kamu pinjam dari perasaanmu di akhir hari. Dan kalau di tempat tidur pikiranmu masih berputar, coba [daftar lima menit sebelum tidur](/id/blog/cara-berhenti-berpikir-sebelum-tidur/).
 
 ## Bisakah daftar dibuat dengan suara?
 

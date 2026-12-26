@@ -84,7 +84,7 @@ Två detaljer från artikeln är användbara i praktiken:
 
 Så för varje punkt i högen "göra" skriver du nästa fysiska steg, inte målet. Inte "fixa det där med bilen" utan "ringa verkstaden på måndag klockan nio". För högen "bestämma" är nästa steg ofta en fråga att besvara eller ett datum då du ska bestämma dig. Är steget tydligt och du ändå skjuter upp det, läs [varför vi skjuter upp saker](/sv/blog/varfor-skjuter-vi-upp-saker/).
 
-Samma sak fungerar på kvällen. I en sömnlabbstudie från 2018 bad Michael Scullin och kollegor 57 unga vuxna att skriva i fem minuter innan de lade sig, antingen en att göra-lista för de kommande dagarna eller en lista över det de redan hade gjort. Att göra-gruppen somnade efter ungefär 16 minuter i genomsnitt, mot ungefär 25 för den andra gruppen. Om huvudet fylls på vid läggdags är fem minuter med morgondagens lista den billigaste versionen av hela den här metoden.
+Samma sak fungerar på kvällen. I en sömnlabbstudie från 2018 bad Michael Scullin och kollegor 57 unga vuxna att skriva i fem minuter innan de lade sig, antingen en att göra-lista för de kommande dagarna eller en lista över det de redan hade gjort. Att göra-gruppen somnade efter ungefär 16 minuter i genomsnitt, mot ungefär 25 för den andra gruppen. Om huvudet fylls på vid läggdags är fem minuter med morgondagens lista den billigaste versionen av hela den här metoden. Hur du gör, steg för steg, berättar vi i [vad du kan göra när du inte kan sluta tänka när du ska sova](/sv/blog/sluta-tanka-nar-du-ska-sova/).
 
 ## Vad gör du med tankarna som är känslor?
 

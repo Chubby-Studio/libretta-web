@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Tidak bisa berhenti berpikir sebelum tidur? Tulis ini"
 description: "Cara berhenti berpikir sebelum tidur: tulis lima menit apa yang harus kamu kerjakan. Dalam studi, cara ini membuat orang tidur sekitar 9 menit lebih cepat."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Kamar tidur gelap dengan lampu meja menyala; melawan cahaya, siluet seseorang yang duduk di tempat tidur membungkuk di atas buku catatan oranye (gambar dibuat dengan AI)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Seseorang berjalan di atas bantal raksasa di bawah bulan, menjauh dari benang oranye yang kusut (gambar dibuat dengan AI)."
 category: "Pikiran jernih"
 tags: ["Stres", "Kebiasaan"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: cara berhenti berpikir sebelum tidur
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

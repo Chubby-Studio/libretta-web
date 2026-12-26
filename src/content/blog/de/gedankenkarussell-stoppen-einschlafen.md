@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Gedankenkarussell beim Einschlafen? Schreib diese Liste"
 description: "Gedankenkarussell stoppen: Schreib vor dem Schlafen fünf Minuten auf, was ansteht. In einer Studie schliefen Menschen damit rund 9 Minuten früher ein."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Ein dunkles Schlafzimmer mit eingeschalteter Nachttischlampe; im Gegenlicht beugt sich die Silhouette einer im Bett sitzenden Person über einen orangefarbenen Notizblock (KI-generiertes Bild)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "Eine Person geht unter dem Mond über ein riesiges Kissen und entfernt sich von einem verhedderten orangefarbenen Faden (KI-generiertes Bild)."
 category: "Klarer Kopf"
 tags: ["Stress", "Gewohnheiten"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: gedankenkarussell stoppen einschlafen
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

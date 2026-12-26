@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "자기 전 생각 멈추는 법: 5분만 목록을 써 보세요"
 description: "자기 전 생각이 멈추지 않는다면 5분 동안 앞으로 할 일을 적어 보세요. 한 연구에서 이렇게 한 사람들은 약 9분 더 빨리 잠들었습니다."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "침대 옆 램프가 켜진 어두운 침실. 역광 속에서 침대에 앉은 사람의 실루엣이 주황색 메모장 위로 몸을 숙이고 있다(AI로 생성한 이미지)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "달 아래에서 한 사람이 거대한 베개 위를 걸으며 엉킨 주황색 실에서 멀어지고 있다(AI로 생성한 이미지)."
 category: "맑은 정신"
 tags: ["스트레스", "습관"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: 자기 전 생각 멈추는 법
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

@@ -3,8 +3,8 @@ key: stop-overthinking-at-night
 title: "Nu te poți opri din gândit înainte de somn? Fă lista asta"
 description: "Ca să nu te mai gândești la toate înainte de somn, scrie cinci minute ce ai de făcut. Într-un studiu, cei care au scris au adormit cu vreo 9 minute mai repede."
 date: 2026-12-26
-image: ../es/como-dejar-de-pensar-antes-de-dormir.png
-imageAlt: "Un dormitor întunecat cu o veioză aprinsă; în contralumină, silueta unei persoane așezate în pat se apleacă peste un carnețel portocaliu (imagine generată cu IA)."
+image: ../../../assets/blog/stop-overthinking-at-night.webp
+imageAlt: "O persoană merge pe o pernă uriașă, sub lună, și se îndepărtează de un fir portocaliu încâlcit (imagine generată cu IA)."
 category: "Minte limpede"
 tags: ["Stres", "Obiceiuri"]
 author: patricia
@@ -36,10 +36,10 @@ sources:
     url: https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html
   - title: "NHS: Insomnia"
     url: https://www.nhs.uk/conditions/insomnia/
-draft: true
+draft: false
 # focusKeyword: cum să nu te mai gândești înainte de somn
 # scope: global
-# coverPrompt: Figma «Libretta, Imagery», página Blog, marco como-dejar-de-pensar-antes-de-dormir
+# coverPrompt: Figma «Libretta, Imagery», página «Blog, propuesta 26 dic», marco stop-overthinking-at-night
 # related: [organize-your-thoughts, focus-better, stop-procrastinating]
 ---
 

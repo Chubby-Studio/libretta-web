@@ -94,7 +94,7 @@ I praksis legger du, før et møte, en samtale eller slutten av dagen, til to li
 
 ## Veier det ikke opp at man jobber raskere med avbrudd?
 
-Kanskje blir du raskere, men det koster. I et forsøk fra 2008 av Gloria Mark, Daniela Gudith og Ulrich Klocke svarte 48 personer på jobb-e-post med og uten hyppige avbrudd. Når de ble avbrutt, ble de raskere ferdige, uten flere feil, men rapporterte klart mer stress, frustrasjon, tidspress og anstrengelse. Fart under avbrudd låner du fra hvordan du har det på slutten av dagen.
+Kanskje blir du raskere, men det koster. I et forsøk fra 2008 av Gloria Mark, Daniela Gudith og Ulrich Klocke svarte 48 personer på jobb-e-post med og uten hyppige avbrudd. Når de ble avbrutt, ble de raskere ferdige, uten flere feil, men rapporterte klart mer stress, frustrasjon, tidspress og anstrengelse. Fart under avbrudd låner du fra hvordan du har det på slutten av dagen. Og hvis hodet fortsatt surrer når du har lagt deg, prøv [femminutterslisten før leggetid](/no/blog/klarer-ikke-slutte-a-tenke-nar-du-skal-sove/).
 
 ## Kan du føre listen med stemmen?
 

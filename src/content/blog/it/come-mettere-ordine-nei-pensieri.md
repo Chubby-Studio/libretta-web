@@ -84,7 +84,7 @@ Due dettagli dello studio sono utili nella pratica:
 
 Quindi, per ogni voce del mucchio "da fare", scrivi il prossimo passo fisico, non l'obiettivo. Non "sistemare la macchina", ma "chiamare l'officina lunedì alle nove". Per il mucchio "da decidere", il prossimo passo è spesso una domanda a cui rispondere o una data entro cui deciderai. Se il passo è chiaro e continui a rimandarlo, leggi [perché procrastiniamo](/it/blog/perche-procrastiniamo/).
 
-La stessa cosa funziona la sera. In uno studio in laboratorio del sonno del 2018, Michael Scullin e colleghi hanno chiesto a 57 giovani adulti di scrivere per cinque minuti prima di andare a letto, o una lista di cose da fare per i giorni successivi, o una lista di ciò che avevano già fatto. Il gruppo della lista da fare si è addormentato in circa 16 minuti in media, contro circa 25 dell'altro gruppo. Se la testa ti si riempie all'ora di dormire, cinque minuti con la lista di domani sono la versione più economica di tutto questo metodo.
+La stessa cosa funziona la sera. In uno studio in laboratorio del sonno del 2018, Michael Scullin e colleghi hanno chiesto a 57 giovani adulti di scrivere per cinque minuti prima di andare a letto, o una lista di cose da fare per i giorni successivi, o una lista di ciò che avevano già fatto. Il gruppo della lista da fare si è addormentato in circa 16 minuti in media, contro circa 25 dell'altro gruppo. Se la testa ti si riempie all'ora di dormire, cinque minuti con la lista di domani sono la versione più economica di tutto questo metodo. Ti spieghiamo come farla, passo dopo passo, in [cosa fare se non riesci a smettere di pensare prima di dormire](/it/blog/smettere-di-pensare-prima-di-dormire/).
 
 ## Cosa fai con i pensieri che sono emozioni?
 
