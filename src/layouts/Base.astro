@@ -4,6 +4,7 @@ import { LANGUAGES, SITE, language, texts, localized } from "../lib/i18n";
 import { blogLanguages } from "../lib/blog";
 import { APP_STORE_ID } from "../lib/store";
 import { GTM_ID } from "../lib/analytics";
+import Flight from "../components/Flight.astro";
 
 export interface Alternate {
   code: string;
@@ -72,6 +73,8 @@ const absolute = (src: string) => (src.startsWith("http") ? src : SITE + src);
   <link rel="stylesheet" href="/assets/style.css">
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   <script src="/assets/site.js" defer></script>
+  {(page === "blog" || page === "post") && <Flight />}
+  {ogType === "article" && <link rel="expect" href="#head" blocking="render">}
 </head>
 <body>
   <div class="wrap">
