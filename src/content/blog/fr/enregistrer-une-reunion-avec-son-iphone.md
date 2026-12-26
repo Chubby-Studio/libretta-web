@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Comment enregistrer une réunion avec son iPhone, en présentiel
 description: "Comment enregistrer une réunion en présentiel avec l'iPhone : Dictaphone, Notes ou une app qui prend les notes pour vous, et où poser le téléphone."
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Deux personnes à une table en bois vues du dessus, seulement leurs mains et leurs avant-bras ; l'une écrit dans un carnet à spirale, l'autre tient une tasse de café, et entre elles un téléphone posé face contre la table, le seul élément en orange vif (image générée par IA).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Quatre personnes discutent autour d'une immense table ronde, un petit téléphone au milieu (image générée par IA)."
 category: Réunions
 tags: [iPhone, Dictaphone, Transcription]
 author: patricia

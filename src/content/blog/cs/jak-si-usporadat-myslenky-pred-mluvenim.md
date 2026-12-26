@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Uspořádejte si myšlenky, než promluvíte: jedna věta, tři body"
 description: "Než promluvíte, uspořádejte si myšlenky: zvolte větu, kterou si mají lidé zapamatovat, tři body, které ji podpoří, a jednou si to řekněte nahlas."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Osoba zezadu, stojící v prázdné zasedací místnosti s řadami židlí, drží v ruce oranžový list s poznámkami (obrázek vytvořený umělou inteligencí)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Člověk na prvním ze čtyř obrovských kulatých kamenů se dívá k dalším (obrázek vytvořený pomocí AI)."
 category: "Komunikace"
 tags: ["Mluvení na veřejnosti", "Metody psaní poznámek", "Kariéra"]
 author: patricia

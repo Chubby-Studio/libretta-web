@@ -3,8 +3,8 @@ key: focus-better
 title: "如何提高專注力：一張清單，裝下所有分心的事"
 description: "想提高專注力，就在手邊放一張清單。冒出別的念頭或事情時，用幾個字記下來再繼續；停下之前，寫下從哪裡接著做。"
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "一個人坐在明亮空曠的房間裡的椅子上，把書舉在面前閱讀，背景裡有幾個人在讀書或寫字；前景的桌上放著一部螢幕朝下的 iPhone，是畫面中唯一的亮橙色物體（AI 生成的圖片）。"
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "一個人在巨大檯燈的光圈裡坐在小桌前閱讀，光圈外散落著紙飛機（AI 生成的圖片）。"
 category: "效率"
 tags: ["專注", "習慣", "筆記方法"]
 author: asier

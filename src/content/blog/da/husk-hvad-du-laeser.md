@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Sådan husker du, hvad du læser, ifølge hukommelsesforskningen
 description: "For at huske, hvad du læser, så luk bogen, genkald indholdet med dine egne ord, og vend tilbage et par dage senere. Genlæsning hjælper kun lidt."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: En person sidder alene på en sort stol i et tomt, lyst rum med benene over kors og holder en åben notesbog op foran ansigtet; notesbogen er det eneste i klar orange (AI-genereret billede).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "En person går hen over et kæmpe bogmærke og efterlader fodspor (AI-genereret billede)."
 category: Studier
 tags: [Hukommelse, Noteteknikker, Studerende]
 author: patricia

@@ -3,8 +3,8 @@ key: focus-better
 title: "Cara agar lebih fokus: satu daftar untuk setiap gangguan"
 description: "Agar lebih fokus, simpan satu daftar di sampingmu. Muncul pikiran atau tugas lain? Tulis singkat lalu lanjutkan. Sebelum berhenti, catat dari mana lanjut."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Seseorang duduk di kursi di ruangan terang dan kosong, membaca buku yang dipegang di depan wajah, dengan beberapa orang lain membaca atau menulis di latar belakang; di latar depan sebuah iPhone tergeletak tertelungkup di atas meja, satu-satunya benda berwarna oranye pekat (gambar buatan AI)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Seseorang membaca di meja kecil dalam lingkaran cahaya lampu raksasa; di luarnya ada pesawat kertas (gambar dibuat dengan AI)."
 category: "Produktivitas"
 tags: ["Fokus", "Kebiasaan", "Metode mencatat"]
 author: asier

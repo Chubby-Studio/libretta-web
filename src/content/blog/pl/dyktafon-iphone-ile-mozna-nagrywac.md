@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Dyktafon w iPhonie: ile można nagrywać i co przerywa"
 description: "Apple nie ustala limitu czasu w Dyktafonie, decyduje wolne miejsce. Ile zajmuje godzina nagrania, co może je przerwać i jak się do niego przygotować."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Pomarańczowy iPhone leży ekranem w dół na pierwszym planie na długim stole; w tle, pod światło i nieostro, kilka osób siedzi po obu stronach (obraz wygenerowany przez AI)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Maleńka osoba stoi przy końcu ogromnej rolki pomarańczowej taśmy (obraz wygenerowany przez AI)."
 category: "Poradniki Apple"
 tags: ["Dyktafon", "iPhone", "Transkrypcja"]
 author: asier

@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Posložite misli prije nego što progovorite: rečenica i 3 točke"
 description: "Posložite misli prije govora: odaberite rečenicu koju ljudi trebaju zapamtiti, tri točke koje je podupiru i jednom je uvježbajte naglas."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Osoba okrenuta leđima stoji u praznoj sobi za sastanke s redovima stolaca i u ruci drži narančasti list s bilješkama (slika generirana umjetnom inteligencijom)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Osoba na prvom od četiri golema okrugla kamena gleda prema sljedećima (slika izrađena umjetnom inteligencijom)."
 category: "Komunikacija"
 tags: ["Javni nastup", "Metode bilježenja", "Karijera"]
 author: patricia

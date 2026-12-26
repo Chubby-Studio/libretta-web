@@ -3,8 +3,8 @@ key: focus-better
 title: "Cara untuk lebih fokus: satu senarai untuk setiap gangguan"
 description: "Untuk lebih fokus, simpan satu senarai di sebelah anda. Timbul fikiran atau tugasan lain? Tulis ringkas dan teruskan. Sebelum berhenti, catat titik sambung."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Seseorang duduk di atas kerusi dalam bilik yang terang dan kosong, membaca buku yang dipegang di hadapan muka, dengan beberapa orang lain membaca atau menulis di latar belakang; di latar depan sebuah iPhone terletak tertiarap di atas meja, satu-satunya benda berwarna oren terang (imej dijana AI)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Seseorang membaca di meja kecil dalam bulatan cahaya lampu gergasi; di luarnya terdapat kapal terbang kertas (imej dijana AI)."
 category: "Produktiviti"
 tags: ["Fokus", "Tabiat", "Kaedah mencatat nota"]
 author: asier

@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Sådan får du styr på dine tanker, når hovedet er fyldt"
 description: "Få styr på dine tanker: få alt ud på papir eller højt, del det i tre bunker, og giv hver åben opgave et næste skridt. Hovedet rummer kun cirka fire ting."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "En person sidder på en stol i et lyst, enkelt rum og læser, ved siden af et bord med et håndskrevet notatark; arket er det eneste i kraftig orange, og i baggrunden sidder et par andre mennesker for sig selv (AI-genereret billede)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "En person bærer en gul trekant hen til en kæmpe bakke med seks rum (AI-genereret billede)."
 category: "Klart sind"
 tags: ["Stress", "Fokus", "Noteteknikker"]
 author: patricia

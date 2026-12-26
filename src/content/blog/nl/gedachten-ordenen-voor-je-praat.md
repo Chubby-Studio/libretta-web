@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Gedachten ordenen voor je praat: één zin en drie punten"
 description: "Je gedachten ordenen voor je praat? Kies de zin die mensen moeten onthouden, drie punten die hem dragen en oefen één keer hardop. Vijf minuten is genoeg."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Iemand op de rug gezien, staand in een lege vergaderzaal met rijen stoelen, houdt een oranje notitieblad vast (door AI gegenereerde afbeelding)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Iemand staat op de eerste van vier enorme ronde stapstenen en kijkt naar de volgende (met AI gemaakte afbeelding)."
 category: "Communicatie"
 tags: ["Spreken in het openbaar", "Notitiemethoden", "Carrière"]
 author: patricia

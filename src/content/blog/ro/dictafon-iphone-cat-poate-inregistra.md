@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Dictafon pe iPhone: cât poate înregistra și ce îl oprește"
 description: "Apple nu pune o limită de durată în Dictafon, spațiul liber decide. Cât ocupă o oră de înregistrare, ce o poate întrerupe și cum te pregătești."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Un iPhone portocaliu cu fața în jos, în prim-plan, pe o masă lungă; în fundal, în contralumină și neclare, mai multe persoane așezate de o parte și de alta (imagine generată de AI)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "O persoană minusculă în fața capătului unei role uriașe de bandă portocalie (imagine generată cu IA)."
 category: "Ghiduri Apple"
 tags: ["Dictafon", "iPhone", "Transcriere"]
 author: asier

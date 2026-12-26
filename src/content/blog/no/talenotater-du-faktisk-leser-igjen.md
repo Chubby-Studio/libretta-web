@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Talenotater du faktisk leser igjen"
 description: "Et talenotat ingen hører på, er en tapt påminnelse. Tre vaner for å snakke inn ideer som du senere kan finne, forstå og bruke."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "En person skriver på en bærbar PC ved et kjøkkenbord i motlys; på bordet foran ligger en iPhone med skjermen ned, i oransje."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "En person trekker et kort opp av en gigantisk kartotekskuff (KI-generert bilde)."
 category: "Ideer"
 tags: ["Taleopptak", "Diktering", "Vaner"]
 author: patricia

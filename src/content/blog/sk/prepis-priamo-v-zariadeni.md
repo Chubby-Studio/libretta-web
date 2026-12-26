@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Čo znamená prepis priamo v zariadení"
 description: "Keď sa zvuk mení na text vo vašom telefóne, žiadny server ho neprijíma. Čo sa pre vás mení, aké to má limity a kedy dáva zmysel cloud."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Pohľad zhora na stôl s dvoma šálkami kávy, rukami a zápisníkom; uprostred oranžový iPhone."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Človek píše pri stole vnútri obrovského telefónu medzi dvoma stromami (obrázok vytvorený pomocou AI)."
 category: "Súkromie"
 tags: ["AI v zariadení", "Prepis", "iPhone"]
 author: asier

@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Onthouden wat je leest, volgens geheugenonderzoek
 description: "Onthouden wat je leest: sluit het boek, haal de inhoud in je eigen woorden op en kom er een paar dagen later op terug. Herlezen helpt weinig."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Iemand zit alleen op een zwarte stoel in een lege, lichte ruimte, met de benen over elkaar, en houdt een open notitieboek voor het gezicht; het notitieboek is het enige in fel oranje (door AI gegenereerde afbeelding).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Iemand loopt over een reusachtige boekenlegger en laat voetafdrukken achter (met AI gemaakte afbeelding)."
 category: Studeren
 tags: [Geheugen, Notitiemethoden, Studenten]
 author: patricia

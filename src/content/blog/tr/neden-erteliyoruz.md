@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Neden erteliyoruz? Sebep tembellik değil"
 description: "Neden erteliyoruz? Tembellikten değil, bir işin verdiği rahatsızlığı hafifletmek için. Araştırmalar ne diyor ve başlamayı kolaylaştıran beş yol."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Pencereden ışık alan siyah beyaz bir oda; ön planda boş bir masanın üzerinde kapalı turuncu bir dosya, arka planda koltukta oturan, başka yöne dönmüş ve yüzü gölgede kalan bir kişi (yapay zekâ ile oluşturulmuş görsel)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Bir kişi bina yüksekliğinde bir dosyadan uzaklaşıyor (yapay zekâyla üretilmiş görsel)."
 category: "Verimlilik"
 tags: ["Alışkanlıklar", "Odaklanma", "DEHB"]
 author: asier

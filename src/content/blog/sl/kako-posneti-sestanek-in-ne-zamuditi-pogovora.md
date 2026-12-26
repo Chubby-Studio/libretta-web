@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Kako posneti sestanek in ne zamuditi pogovora"
 description: "Zapisovati in hkrati poslušati ne gre. Kako sestanek pripraviti, posneti in pregledati, da odideš z odločitvami in ne z uro posnetka."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Štirje ljudje tiho delajo za dolgo mizo v prostoru z velikimi okni; v ospredju prazen oranžen stol."
-imageCaption: "Stol tistega, ki posluša. Če snemaš, nihče ne rabi sedeti na njem."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Trije drobni ljudje klepetajo na krožničku velikanske skodelice kave (slika, ustvarjena z UI)."
 category: "Sestanki"
 tags: ["Prepis", "Diktafon", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Zapisuj samo tisto, česar posnetek ne bo ujel.
 
 > Najboljši zapis s sestanka se prilega enemu zaslonu. Vse ostalo je v posnetku.
 
-![Dve osebi se pogovarjata na nasprotnih straneh mize; med njima oranžen namizni mikrofon.](../../../assets/blog/manos-microfono.png)
+![Dve osebi se pogovarjata na nasprotnih straneh mize; med njima oranžen namizni mikrofon.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Mikrofon na sredini mize ujame oba enako dobro.*
 
 ## Potem: od ure posnetka do petih vrstic

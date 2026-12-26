@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Hogyan rendezd a gondolataidat, ha káosz van a fejedben"
 description: "A gondolatok rendezéséhez írj le vagy mondj ki mindent, oszd három kupacra, és minden nyitott ügynek adj egy következő lépést."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Egy ember egy széken ül egy világos, üres szobában, és olvas egy asztal mellett, amelyen egyetlen kézzel írt jegyzetlap van; a lap az egyetlen élénk narancssárga dolog, a háttérben néhány másik ember ül külön (MI által generált kép)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Valaki egy sárga háromszöget visz egy óriási, hatrekeszes doboz felé (MI-vel készült kép)."
 category: "Tiszta fej"
 tags: ["Stressz", "Fókusz", "Jegyzetelési módszerek"]
 author: patricia

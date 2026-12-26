@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Notes de veu que de debò tornes a llegir"
 description: "Una nota de veu que ningú escolta és un recordatori perdut. Tres costums per dictar idees que després es puguin trobar, entendre i fer servir."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Una persona escriu en un portàtil a la taula d'una cuina a contrallum; a la taula del davant, un iPhone de cap per avall, de color taronja."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Una persona treu una fitxa d'un calaix arxivador gegant (imatge generada amb IA)."
 category: "Idees"
 tags: ["Notes de veu", "Dictat", "Hàbits"]
 author: patricia

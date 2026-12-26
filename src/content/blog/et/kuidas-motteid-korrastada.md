@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Kuidas mõtteid korrastada, kui pea on puntras"
 description: "Mõtete korrastamiseks too kõik välja paberile või valjusti, jaga kolme hunnikusse ja anna igale lahtisele asjale järgmine samm. Pea mahutab vaid umbes neli."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Inimene istub heledas ja lihtsas toas toolil ja loeb, laua kõrval, millel on üks käsitsi kirjutatud märkmeleht; leht on ainus erkoranž asi ja taustal istub eemal veel mõni inimene (tehisintellekti loodud pilt)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Inimene kannab kollast kolmnurka kuue lahtriga hiigelsuure kasti poole (tehisintellektiga loodud pilt)."
 category: "Selge meel"
 tags: ["Stress", "Keskendumine", "Märkmete tegemise meetodid"]
 author: patricia

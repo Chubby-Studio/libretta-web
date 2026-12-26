@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Xi tfisser traskrizzjoni fuq l-apparat"
 description: "Meta l-ħoss isir test ġewwa t-telefon tiegħek, l-ebda server ma jirċevih. X'jinbidel għalik, x'limiti għandha u meta l-cloud jagħmel sens."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Veduta minn fuq ta' mejda b'żewġ tazzi kafè, idejn u notebook; fin-nofs, iPhone oranġjo."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Persuna tikteb fuq mejda ġewwa telefon ġgant, bejn żewġ siġriet (immaġni ġġenerata bl-IA)."
 category: "Privatezza"
 tags: ["IA fuq l-apparat", "Traskrizzjoni", "iPhone"]
 author: asier

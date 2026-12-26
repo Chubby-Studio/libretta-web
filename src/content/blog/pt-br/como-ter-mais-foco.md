@@ -3,8 +3,8 @@ key: focus-better
 title: "Como ter mais foco: uma lista para cada distração"
 description: "Para ter mais foco, mantenha uma lista ao lado. Surgiu um pensamento ou tarefa solta? Anote em poucas palavras e volte. Antes de parar, anote onde retomar."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Uma pessoa sentada numa cadeira em uma sala clara e vazia lê um livro segurado na frente do rosto, com algumas outras pessoas lendo ou escrevendo ao fundo; em primeiro plano, um iPhone virado para baixo sobre uma mesa, a única coisa em laranja forte (imagem gerada por IA)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Uma pessoa lê em uma mesinha dentro do círculo de luz de uma luminária gigante; do lado de fora ficam aviões de papel (imagem gerada com IA)."
 category: "Produtividade"
 tags: ["Foco", "Hábitos", "Métodos de anotação"]
 author: asier

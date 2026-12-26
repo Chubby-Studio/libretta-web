@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Voice Memos on iPhone: max recording time and what cuts it"
 description: "Apple sets no time limit for Voice Memos: free storage decides. How much space an hour takes, what can cut a recording short and how to prepare a long one."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "An orange iPhone face down in the foreground on a long table; in the background, backlit and out of focus, several people sit along both sides (AI-generated image)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "A tiny person stands at the end of a giant roll of orange tape (AI-generated image)."
 category: "Apple guides"
 tags: ["Voice Memos", "iPhone", "Transcription"]
 author: asier

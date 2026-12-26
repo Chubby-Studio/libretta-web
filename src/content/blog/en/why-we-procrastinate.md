@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Why we procrastinate (and it's not laziness)"
 description: "We procrastinate to escape how a task makes us feel, not out of laziness. What the research says, and five ways to make getting started easier."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "A black and white room lit by a window; in the foreground, a closed orange folder on an empty table and, in the background, a person sitting in an armchair, turned away with their face in shadow (AI-generated image)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "A person walks away from a folder as tall as a building (AI-generated image)."
 category: "Productivity"
 tags: ["Habits", "Focus", "ADHD"]
 author: asier

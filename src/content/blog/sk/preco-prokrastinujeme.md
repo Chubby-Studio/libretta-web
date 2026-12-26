@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Prečo prokrastinujeme? Nie je to lenivosť"
 description: "Prečo prokrastinujeme? Aby sme si uľavili od nepríjemného pocitu z úlohy, nie z lenivosti. Čo hovorí výskum a päť spôsobov, ako si uľahčiť začiatok."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Čiernobiela miestnosť so svetlom z okna; v popredí zatvorené oranžové dosky na prázdnom stole a v pozadí človek sediaci v kresle, otočený inam a s tvárou v tieni (obrázok vytvorený pomocou AI)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Človek odchádza od zložky vysokej ako budova (obrázok vytvorený pomocou AI)."
 category: "Produktivita"
 tags: ["Návyky", "Sústredenie", "ADHD"]
 author: asier

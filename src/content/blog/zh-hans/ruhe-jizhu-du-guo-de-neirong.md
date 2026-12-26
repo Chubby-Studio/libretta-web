@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: 如何记住读过的内容：记忆研究给出的方法
 description: 重读和划线让人觉得在学习，但帮助不大。想记住读过的内容，就合上书，用自己的话回忆一遍，过几天再回来复习。
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: 一个人独自跷着腿坐在空荡明亮房间里的黑色椅子上，把一本打开的笔记本举在脸前；笔记本是画面中唯一的亮橙色物体（AI 生成图像）。
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "一个人走在巨大的书签上，留下一串脚印（AI 生成的图片）。"
 category: 学习
 tags: [记忆, 笔记方法, 学生]
 author: patricia

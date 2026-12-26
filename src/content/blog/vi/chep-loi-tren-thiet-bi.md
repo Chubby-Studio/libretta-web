@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Chép lời trên thiết bị nghĩa là gì"
 description: "Khi âm thanh thành văn bản ngay trong điện thoại, không máy chủ nào nhận được nó. Điều gì thay đổi với bạn, giới hạn là gì và khi nào nên dùng đám mây."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Nhìn từ trên xuống một chiếc bàn có hai tách cà phê, những bàn tay và một cuốn sổ; ở giữa là một chiếc iPhone màu cam."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Một người ngồi viết ở bàn bên trong chiếc điện thoại khổng lồ, giữa hai cái cây (hình ảnh tạo bằng AI)."
 category: "Quyền riêng tư"
 tags: ["AI trên thiết bị", "Chép lời", "iPhone"]
 author: asier

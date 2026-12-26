@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Kif tirrekordja laqgħa mingħajr ma titlef il-konversazzjoni"
 description: "Tieħu n-noti u tisma' fl-istess ħin ma jaħdimx. Kif tipprepara, tirrekordja u terġa' tara laqgħa biex toħroġ b'deċiżjonijiet, mhux b'siegħa awdjo."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Erba' persuni jaħdmu fis-skiet madwar mejda twila f'kamra b'twieqi kbar; fil-quddiem, siġġu vojt oranġjo."
-imageCaption: "Is-siġġu ta' min jisma'. Jekk tirrekordja, ħadd m'għandu għalfejn joqgħod fuqu."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Tliet persuni ċkejknin iparlaw bilqiegħda fuq il-plattina ta' kikkra kafè ġganteska (immaġni ġġenerata bl-IA)."
 category: "Laqgħat"
 tags: ["Traskrizzjoni", "Memos tal-Vuċi", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Ikteb biss dak li r-reġistrazzjoni mhix se taqbad.
 
 > L-aħjar nota ta' laqgħa tidħol fi skrin wieħed. Il-bqija kollu jinsab fl-awdjo.
 
-![Żewġ persuni jitkellmu fuq iż-żewġ naħat ta' mejda; bejniethom, mikrofonu tal-mejda oranġjo.](../../../assets/blog/manos-microfono.png)
+![Żewġ persuni jitkellmu fuq iż-żewġ naħat ta' mejda; bejniethom, mikrofonu tal-mejda oranġjo.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Mikrofonu f'nofs il-mejda jaqbad liż-żewġ persuni bl-istess mod.*
 
 ## Wara: minn siegħa awdjo għal ħames linji

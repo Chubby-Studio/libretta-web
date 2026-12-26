@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "オンデバイスの文字起こしとは？"
 description: "音声がスマートフォンの中で文字になるなら、どのサーバーにも届きません。何が変わるのか、どんな制約があるのか、クラウドが向いているのはどんなときかを解説します。"
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "真上から見たテーブル。コーヒーカップが二つ、手とノート。中央にオレンジ色の iPhone。"
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "二本の木の間に立つ巨大なスマートフォンの中で、机に向かって書く人（AIで生成した画像）。"
 category: "プライバシー"
 tags: ["オンデバイスAI", "文字起こし", "iPhone"]
 author: asier

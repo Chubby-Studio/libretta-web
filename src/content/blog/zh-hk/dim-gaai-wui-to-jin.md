@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "我們為什麼會拖延：不是懶，而是在迴避不舒服的感受"
 description: "我們為什麼會拖延？不是因為懶，而是為了緩解任務帶來的不適。本文介紹相關研究的發現，以及讓開始變得更容易的五個方法。"
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "一間有窗光的黑白房間；前景是空桌上一個闔上的橙色資料夾，背景裏有一個人坐在扶手椅上，轉向另一邊，臉在陰影中（AI 生成圖片）。"
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "一個人從一個大廈那麼高的文件夾旁走開（AI 生成圖片）。"
 category: "效率"
 tags: ["習慣", "專注", "ADHD"]
 author: asier

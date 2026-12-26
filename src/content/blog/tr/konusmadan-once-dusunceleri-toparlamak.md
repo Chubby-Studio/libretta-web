@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Konuşmadan önce düşüncelerini toparla: bir cümle, üç nokta"
 description: "Konuşmadan önce düşüncelerini toparlamak için akılda kalmasını istediğin cümleyi ve onu destekleyen üç noktayı seç, sonra bir kez sesli prova yap."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Sırtı dönük bir kişi, sandalye sıralarının olduğu boş bir toplantı odasında ayakta duruyor ve elinde turuncu bir not kâğıdı tutuyor (yapay zekâyla üretilmiş görsel)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Dört kocaman yuvarlak taşın ilkinde duran bir kişi sonrakilere bakıyor (yapay zekâyla üretilmiş görsel)."
 category: "İletişim"
 tags: ["Topluluk önünde konuşma", "Not alma yöntemleri", "Kariyer"]
 author: patricia

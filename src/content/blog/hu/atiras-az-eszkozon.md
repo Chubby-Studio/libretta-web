@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Mit jelent az átírás az eszközön"
 description: "Ha a hang a telefonodon belül lesz szöveggé, egyetlen szerver sem kapja meg. Mi változik számodra, mik a korlátai, és mikor éri meg a felhő."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Felülnézet egy asztalról két kávéscsészével, kezekkel és egy jegyzetfüzettel; középen egy narancssárga iPhone."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Valaki egy asztalnál ír egy óriási telefon belsejében, két fa között (MI-vel készült kép)."
 category: "Adatvédelem"
 tags: ["Eszközön futó MI", "Átírás", "iPhone"]
 author: asier

@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Proč prokrastinujeme: není to lenost, utíkáme před nepohodou"
 description: "Proč prokrastinujeme? Abychom si ulevili od nepříjemného pocitu z úkolu, ne z lenosti. Co říká výzkum a pět způsobů, jak si usnadnit začátek."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Černobílá místnost se světlem z okna; v popředí zavřené oranžové desky na prázdném stole a v pozadí člověk sedící v křesle, otočený jinam a s tváří ve stínu (obrázek vytvořený pomocí AI)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Člověk odchází od složky vysoké jako dům (obrázek vytvořený pomocí AI)."
 category: "Produktivita"
 tags: ["Návyky", "Soustředění", "ADHD"]
 author: asier

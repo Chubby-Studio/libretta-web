@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Organize your thoughts before speaking: one line, three points"
 description: "To organize your thoughts before speaking, choose the one sentence you want people to remember, back it with three points and rehearse it once out loud."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "A person seen from behind, standing in an empty meeting room with rows of chairs, holds a sheet of notes in orange (AI-generated image)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "A person on the first of four huge round stepping stones looks towards the next ones (AI-generated image)."
 category: "Communication"
 tags: ["Public speaking", "Note-taking methods", "Career"]
 author: patricia

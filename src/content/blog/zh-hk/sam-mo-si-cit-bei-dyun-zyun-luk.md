@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "什麼是設備端語音轉錄？"
 description: "當音頻在你的手機裏變成文字，就沒有任何伺服器會收到它。這對你意味着什麼、有哪些局限，以及什麼時候用雲端仍然合理。"
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "俯拍的一張桌子：兩隻咖啡杯、幾隻手和一本筆記本；正中間是一部橙色的 iPhone。"
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "一個人在兩棵樹之間的巨大手機裏伏案書寫（AI 生成圖片）。"
 category: "私隱"
 tags: ["裝置端 AI", "轉錄", "iPhone"]
 author: asier

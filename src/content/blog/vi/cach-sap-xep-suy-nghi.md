@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Cách sắp xếp suy nghĩ khi đầu óc rối bời"
 description: "Để sắp xếp suy nghĩ, hãy đưa mọi thứ ra giấy hoặc nói thành lời, chia thành ba nhóm và cho mỗi việc còn dang dở một bước tiếp theo."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Một người ngồi trên ghế trong căn phòng sáng sủa, trống trải và đang đọc, bên cạnh chiếc bàn có một tờ ghi chú viết tay; tờ giấy là thứ duy nhất có màu cam đậm, phía sau có vài người khác ngồi tách riêng (ảnh do AI tạo)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Một người mang hình tam giác vàng đến chiếc khay khổng lồ có sáu ngăn (hình ảnh tạo bằng AI)."
 category: "Đầu óc minh mẫn"
 tags: ["Căng thẳng", "Tập trung", "Phương pháp ghi chép"]
 author: patricia

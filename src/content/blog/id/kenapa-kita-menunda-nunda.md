@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Kenapa kita menunda-nunda? Bukan karena malas"
 description: "Kenapa kita menunda-nunda? Untuk meredakan rasa tidak nyaman dari sebuah tugas, bukan karena malas. Apa kata riset dan lima cara agar lebih mudah memulai."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Ruangan hitam putih dengan cahaya dari jendela; di latar depan ada map oranye tertutup di atas meja kosong, dan di latar belakang seseorang duduk di kursi berlengan, menghadap ke arah lain dengan wajah dalam bayangan (gambar dibuat dengan AI)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Seseorang berjalan menjauh dari map setinggi gedung (gambar dibuat dengan AI)."
 category: "Produktivitas"
 tags: ["Kebiasaan", "Fokus", "ADHD"]
 author: asier

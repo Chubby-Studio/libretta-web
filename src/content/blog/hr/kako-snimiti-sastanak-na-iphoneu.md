@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Kako snimiti sastanak uživo na iPhoneu
 description: "Kako snimiti sastanak uživo na iPhoneu: Diktafon, Bilješke ili aplikacija koja bilježi umjesto vas, i gdje staviti mobitel da se svi čuju."
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Dvije osobe za drvenim stolom gledane odozgo, vide se samo šake i podlaktice; jedna piše u bilježnicu sa spiralom, druga drži šalicu kave, a između njih leži mobitel okrenut zaslonom prema dolje, jedino u jarko narančastoj boji (slika generirana umjetnom inteligencijom).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Četiri osobe razgovaraju oko golemog okruglog stola s malim mobitelom u sredini (slika izrađena umjetnom inteligencijom)."
 category: Sastanci
 tags: [iPhone, Diktafon, Transkripcija]
 author: patricia

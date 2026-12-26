@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Kenapa kita suka bertangguh? Bukan kerana malas"
 description: "Kenapa kita suka bertangguh? Untuk meredakan rasa tidak selesa akibat sesuatu tugas, bukan kerana malas. Apa kata kajian dan lima cara untuk mudah bermula."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Bilik hitam putih dengan cahaya dari tingkap; di latar depan sebuah fail oren tertutup di atas meja kosong, dan di latar belakang seseorang duduk di kerusi berlengan, berpaling ke arah lain dengan wajah dalam bayang (imej dijana AI)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Seseorang berjalan menjauhi fail setinggi bangunan (imej dijana AI)."
 category: "Produktiviti"
 tags: ["Tabiat", "Fokus", "ADHD"]
 author: asier

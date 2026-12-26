@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Kafan karmakarışıkken düşüncelerini nasıl toparlarsın"
 description: "Düşüncelerini toparlamak için hepsini kâğıda ya da sesli olarak dök, üç yığına ayır ve açık kalan her işe bir sonraki adım ver."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Bir kişi aydınlık, sade bir odada bir sandalyede oturmuş kitap okuyor; yanındaki masada elle yazılmış tek bir not kâğıdı var. Kâğıt canlı turuncu olan tek şey, arka planda birkaç kişi ayrı ayrı oturuyor (yapay zekâyla üretilmiş görsel)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Bir kişi altı bölmeli dev bir kutuya doğru sarı bir üçgen taşıyor (yapay zekâyla üretilmiş görsel)."
 category: "Berrak zihin"
 tags: ["Stres", "Odaklanma", "Not alma yöntemleri"]
 author: patricia

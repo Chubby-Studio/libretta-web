@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Susun idemu sebelum berbicara: satu kalimat, tiga poin"
 description: "Untuk menyusun ide sebelum berbicara, tentukan kalimat yang ingin diingat orang, pilih tiga poin yang mendukungnya, lalu latih sekali dengan suara keras."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Seseorang terlihat dari belakang, berdiri di ruang rapat kosong dengan deretan kursi, memegang selembar catatan berwarna oranye (gambar buatan AI)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Seseorang di batu pertama dari empat batu bundar besar memandang ke batu berikutnya (gambar dibuat dengan AI)."
 category: "Komunikasi"
 tags: ["Berbicara di depan umum", "Metode mencatat", "Karier"]
 author: patricia

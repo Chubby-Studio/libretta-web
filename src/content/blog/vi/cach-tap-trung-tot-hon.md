@@ -3,8 +3,8 @@ key: focus-better
 title: "Cách tập trung tốt hơn: một danh sách cho mọi thứ gây xao nhãng"
 description: "Để tập trung tốt hơn, hãy để một danh sách bên cạnh. Khi nảy ra ý nghĩ hay việc khác, ghi vài chữ rồi làm tiếp. Trước khi dừng, ghi lại chỗ sẽ làm tiếp."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Một người ngồi trên ghế trong căn phòng sáng sủa, trống trải, đọc cuốn sách cầm trước mặt, phía sau có vài người khác đang đọc hoặc viết; ở tiền cảnh, một chiếc iPhone úp mặt trên bàn, thứ duy nhất có màu cam đậm (ảnh do AI tạo)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Một người đọc sách ở chiếc bàn nhỏ trong vòng sáng của cây đèn khổng lồ, bên ngoài là những chiếc máy bay giấy (hình ảnh tạo bằng AI)."
 category: "Năng suất"
 tags: ["Tập trung", "Thói quen", "Phương pháp ghi chép"]
 author: asier

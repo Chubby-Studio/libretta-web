@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "iPhone Balss piezīmes: cik ilgi var ierakstīt"
 description: "Apple nenosaka Balss piezīmēm laika ierobežojumu, izšķir brīvā vieta. Cik aizņem stunda ieraksta, kas to var pārtraukt un kā sagatavoties."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Oranžs iPhone ar ekrānu uz leju priekšplānā uz gara galda; fonā pretgaismā un neskaidri abās pusēs sēž vairāki cilvēki (MI ģenerēts attēls)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Sīks cilvēciņš stāv pie milzīga oranžas lentes ruļļa gala (ar MI ģenerēts attēls)."
 category: "Apple ceļveži"
 tags: ["Balss piezīmes", "iPhone", "Transkripcija"]
 author: asier

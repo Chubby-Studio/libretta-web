@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Ce înseamnă transcrierea pe dispozitiv"
 description: "Când sunetul devine text în telefonul tău, niciun server nu îl primește. Ce se schimbă pentru tine, ce limite are și când merită cloudul."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Vedere de sus a unei mese cu două cești de cafea, mâini și un carnet; în centru, un iPhone portocaliu."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "O persoană scrie la o masă în interiorul unui telefon uriaș, între doi copaci (imagine generată cu IA)."
 category: "Confidențialitate"
 tags: ["IA pe dispozitiv", "Transcriere", "iPhone"]
 author: asier

@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Co oznacza transkrypcja na urządzeniu"
 description: "Gdy dźwięk zamienia się w tekst w Twoim telefonie, żaden serwer go nie odbiera. Co to zmienia dla Ciebie, jakie ma ograniczenia i kiedy warto sięgnąć po chmurę."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Widok z góry na stół z dwoma kubkami kawy, dłońmi i notesem; na środku pomarańczowy iPhone."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Osoba pisze przy stole wewnątrz ogromnego telefonu, między dwoma drzewami (obraz wygenerowany przez AI)."
 category: "Prywatność"
 tags: ["AI na urządzeniu", "Transkrypcja", "iPhone"]
 author: asier

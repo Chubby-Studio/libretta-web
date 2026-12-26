@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "아이폰 음성 메모 녹음 시간 제한과 녹음이 끊기는 이유"
 description: "Apple은 음성 메모에 시간 제한을 두지 않으며, 남은 저장 공간이 한도를 정합니다. 1시간 녹음의 용량, 녹음이 끊기는 이유, 긴 녹음 준비법을 정리했습니다."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "긴 테이블 앞쪽에 화면을 아래로 하고 놓인 주황색 아이폰. 뒤쪽에는 역광 속에 흐릿하게 여러 사람이 양쪽에 앉아 있다(AI 생성 이미지)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "거대한 주황색 테이프 롤의 끝 앞에 서 있는 아주 작은 사람 (AI로 생성한 이미지)."
 category: "Apple 가이드"
 tags: ["음성 메모", "iPhone", "텍스트 변환"]
 author: asier

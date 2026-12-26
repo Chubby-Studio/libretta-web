@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Cihazda döküm ne demek"
 description: "Ses telefonunun içinde metne dönüştüğünde hiçbir sunucu onu almaz. Senin için neyin değiştiği, sınırlarının ne olduğu ve bulutun ne zaman mantıklı olduğu."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "İki kahve fincanı, eller ve bir defterin bulunduğu bir masanın yukarıdan görünümü; ortada turuncu bir iPhone."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Bir kişi iki ağacın arasındaki dev bir telefonun içinde, bir masada yazıyor (yapay zekâyla üretilmiş görsel)."
 category: "Gizlilik"
 tags: ["Cihaz üzerinde yapay zekâ", "Transkripsiyon", "iPhone"]
 author: asier

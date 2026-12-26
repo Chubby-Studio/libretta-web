@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Näin nauhoitat palaverin iPhonella, kun istutte samassa pöydässä
 description: "Näin nauhoitat kasvokkaisen palaverin iPhonella: Äänimuistiot, Muistiinpanot tai sovellus, joka kirjaa puolestasi, ja minne puhelin kannattaa laittaa."
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Kaksi ihmistä puupöydän ääressä ylhäältä kuvattuna, vain kädet ja kyynärvarret näkyvät; toinen kirjoittaa kierrevihkoon, toinen pitelee kahvikuppia, ja heidän välissään on puhelin näyttö alaspäin, ainoa kirkkaan oranssi esine (tekoälyn luoma kuva).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Neljä ihmistä juttelee valtavan pyöreän pöydän ympärillä, keskellä on pieni puhelin (tekoälyllä luotu kuva)."
 category: Kokoukset
 tags: [iPhone, Äänimuistiot, Litterointi]
 author: patricia

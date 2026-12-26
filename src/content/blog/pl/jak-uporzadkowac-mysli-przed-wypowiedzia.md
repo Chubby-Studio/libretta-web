@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Uporządkuj myśli przed wypowiedzią: jedno zdanie, trzy punkty"
 description: "Żeby uporządkować myśli przed wypowiedzią, wybierz zdanie, które mają zapamiętać inni, i trzy punkty, które je wspierają. Potem przećwicz raz na głos."
 date: 2026-12-22
-image: ../es/como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: "Osoba widziana od tyłu, stojąca w pustej sali konferencyjnej z rzędami krzeseł, trzyma w ręku pomarańczową kartkę z notatkami (obraz wygenerowany przez AI)."
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Osoba na pierwszym z czterech ogromnych okrągłych kamieni patrzy w stronę następnych (obraz wygenerowany przez AI)."
 category: "Komunikacja"
 tags: ["Wystąpienia publiczne", "Metody notowania", "Kariera"]
 author: patricia

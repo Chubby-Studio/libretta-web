@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Hva transkribering på enheten betyr"
 description: "Når lyd blir til tekst inne i telefonen din, er det ingen server som tar imot den. Hva det endrer for deg, hvilke grenser det har og når skyen gir mening."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Et bord sett ovenfra med to kaffekopper, hender og en notatbok; i midten en iPhone i oransje."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "En person skriver ved et bord inne i en gigantisk telefon, mellom to trær (KI-generert bilde)."
 category: "Personvern"
 tags: ["KI på enheten", "Transkripsjon", "iPhone"]
 author: asier

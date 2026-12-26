@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Per què procrastinem: no és mandra, és evitar un malestar"
 description: "Per què procrastinem? Per alleujar el malestar que ens fa una tasca, no per mandra. Què en diu la recerca i cinc maneres de fer que començar costi menys."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Una habitació en blanc i negre amb llum de finestra; en primer pla, una carpeta taronja tancada sobre una taula buida i, al fons, una persona asseguda en una butaca, girada cap a l'altra banda i amb la cara a l'ombra (imatge generada amb IA)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Una persona s'allunya d'una carpeta tan alta com un edifici (imatge generada amb IA)."
 category: "Productivitat"
 tags: ["Hàbits", "Concentració", "TDAH"]
 author: asier

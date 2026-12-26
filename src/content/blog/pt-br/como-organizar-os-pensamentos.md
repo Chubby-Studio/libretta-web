@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Como organizar os pensamentos quando a cabeça está uma bagunça"
 description: "Para organizar os pensamentos, tire tudo da cabeça no papel ou em voz alta, separe em três pilhas e dê a cada pendência um próximo passo."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Uma pessoa sentada numa cadeira em uma sala clara e quase vazia, lendo, ao lado de uma mesa com uma folha de anotações escritas à mão; a folha é a única coisa em laranja forte, e ao fundo há outras pessoas sentadas afastadas (imagem gerada por IA)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Uma pessoa leva um triângulo amarelo até uma bandeja gigante com seis compartimentos (imagem gerada com IA)."
 category: "Mente clara"
 tags: ["Estresse", "Foco", "Métodos de anotação"]
 author: patricia

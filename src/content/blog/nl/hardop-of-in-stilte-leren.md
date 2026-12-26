@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Hardop leren of in stilte: wat werkt beter?"
 description: "Zeg hardop wat je moet onthouden, lees de rest in stilte en leg het aan het eind uit je hoofd uit, zonder te kijken. Dit zegt het geheugenonderzoek."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Iemand staat in een bibliotheek naast een lange wand met boekenkasten en houdt een open oranje notitieboek vast dat het gezicht bedekt (met AI gemaakte afbeelding)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Iemand boven op een stapel reusachtige boeken tekent een oranje lijn in de lucht (met AI gemaakte afbeelding)."
 category: "Studeren"
 tags: ["Studenten", "Geheugen", "Notitiemethoden"]
 author: patricia

@@ -3,8 +3,8 @@ key: focus-better
 title: "Kā labāk koncentrēties: viens saraksts katram traucēklim"
 description: "Lai labāk koncentrētos, turi blakus sarakstu. Ja ienāk prātā doma vai uzdevums, pieraksti to pāris vārdos un turpini. Pirms pauzes atzīmē, kur turpināt."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Cilvēks sēž uz krēsla gaišā, tukšā telpā un lasa grāmatu, ko tur sejas priekšā, fonā daži citi lasa vai raksta; priekšplānā uz galda ar ekrānu uz leju guļ iPhone, vienīgā lieta spilgti oranžā krāsā (attēls veidots ar MI)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Cilvēks lasa pie maza galdiņa milzīgas lampas gaismas aplī; ārpus tā palikušas papīra lidmašīnas (ar MI ģenerēts attēls)."
 category: "Produktivitāte"
 tags: ["Koncentrēšanās", "Paradumi", "Piezīmju veidošanas metodes"]
 author: asier

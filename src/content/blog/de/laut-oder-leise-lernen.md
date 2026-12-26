@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Laut oder leise lernen: Was bleibt besser im Kopf?"
 description: "Sprich laut aus, was du dir merken musst, lies den Rest leise und erkläre am Ende alles aus dem Gedächtnis. Was die Forschung zum lauten Lernen sagt."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "Eine Person steht in einer Bibliothek vor einer langen Regalwand und hält ein aufgeschlagenes oranges Notizbuch, das ihr Gesicht verdeckt (KI-generiertes Bild)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "Eine Person auf einem Stapel riesiger Bücher zeichnet eine orange Linie in die Luft (KI-generiertes Bild)."
 category: "Lernen"
 tags: ["Studierende", "Gedächtnis", "Notizmethoden"]
 author: patricia

@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Porque procrastinamos: não é preguiça, é evitar um mal-estar"
 description: "Porque procrastinamos? Para aliviar o mal-estar que uma tarefa provoca, não por preguiça. O que diz a investigação e cinco formas de começar com menos custo."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Uma sala a preto e branco com luz de janela; em primeiro plano, uma pasta laranja fechada sobre uma mesa vazia e, ao fundo, uma pessoa sentada numa poltrona, virada para o outro lado e com o rosto na sombra (imagem gerada com IA)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Uma pessoa afasta-se de uma pasta tão alta como um prédio (imagem gerada com IA)."
 category: "Produtividade"
 tags: ["Hábitos", "Foco", "PHDA"]
 author: asier

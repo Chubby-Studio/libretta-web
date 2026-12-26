@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Kako si zapomniti prebrano, po raziskavah spomina
 description: "Da si zapomnite prebrano, zaprite knjigo, prikličite vsebino s svojimi besedami in se k njej vrnite čez nekaj dni. Ponovno branje pomaga malo."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Oseba sedi sama na črnem stolu v prazni, svetli sobi, s prekrižanimi nogami, in drži odprt zvezek pred obrazom; zvezek je edina stvar v živo oranžni barvi (slika, ustvarjena z UI).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Oseba hodi po velikanskem knjižnem kazalu in pušča stopinje (slika, ustvarjena z UI)."
 category: Učenje
 tags: [Spomin, Metode zapisovanja, Študenti]
 author: patricia

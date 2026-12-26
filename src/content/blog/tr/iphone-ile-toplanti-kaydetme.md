@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: iPhone ile yüz yüze toplantı nasıl kaydedilir?
 description: "iPhone ile yüz yüze bir toplantı nasıl kaydedilir: Ses Kayıtları, Notlar ya da yerinize not alan bir uygulama ve telefonu nereye koyacağınız."
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Yukarıdan görülen ahşap bir masada iki kişinin yalnızca elleri ve önkolları; biri spiralli bir deftere yazıyor, diğeri bir fincan kahve tutuyor ve aralarında ekranı aşağı bakan bir telefon duruyor, canlı turuncu olan tek şey o (yapay zekâ ile üretilmiş görsel).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Dört kişi, ortasında küçük bir telefon duran kocaman yuvarlak bir masanın etrafında konuşuyor (yapay zekâyla üretilmiş görsel)."
 category: Toplantılar
 tags: [iPhone, Ses Kayıtları, Transkripsiyon]
 author: patricia

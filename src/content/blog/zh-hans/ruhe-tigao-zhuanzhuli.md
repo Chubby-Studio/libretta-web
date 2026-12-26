@@ -3,8 +3,8 @@ key: focus-better
 title: "如何提高专注力：一张清单，装下所有分心的事"
 description: "想提高专注力，就在手边放一张清单。冒出别的念头或事情时，用几个字记下来再继续；停下之前，写下从哪里接着做。"
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "一个人坐在明亮空旷的房间里的椅子上，把书举在面前阅读，背景里有几个人在读书或写字；前景的桌上放着一部屏幕朝下的 iPhone，是画面中唯一的亮橙色物体（AI 生成的图片）。"
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "一个人在巨大台灯的光圈里伏在小桌前阅读，光圈外散落着纸飞机（AI 生成的图片）。"
 category: "效率"
 tags: ["专注", "习惯", "笔记方法"]
 author: asier

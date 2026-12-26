@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "डिवाइस पर ट्रांसक्रिप्शन का क्या मतलब है"
 description: "जब ऑडियो आपके फ़ोन के अंदर ही टेक्स्ट बनता है, तो कोई सर्वर उसे नहीं पाता। आपके लिए क्या बदलता है, इसकी सीमाएँ क्या हैं और क्लाउड कब सही है।"
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "ऊपर से दिखती एक मेज़ जिस पर कॉफ़ी के दो कप, हाथ और एक नोटबुक है; बीच में एक नारंगी iPhone।"
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "दो पेड़ों के बीच एक विशाल फ़ोन के अंदर कोई मेज़ पर लिख रहा है (AI से बनी छवि)।"
 category: "निजता"
 tags: ["डिवाइस पर AI", "ट्रांसक्रिप्शन", "iPhone"]
 author: asier

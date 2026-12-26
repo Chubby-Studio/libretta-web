@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Äänimuistiinpanot, jotka oikeasti luet uudelleen"
 description: "Äänimuistiinpano, jota kukaan ei kuuntele, on kadonnut muistutus. Kolme tapaa sanella ideoita niin, että löydät, ymmärrät ja käytät ne myöhemmin."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Henkilö kirjoittaa kannettavalla keittiön pöydän ääressä vastavalossa; edessä olevalla pöydällä on iPhone näyttö alaspäin, oranssina."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Ihminen vetää kortin jättiläismäisestä korttilaatikosta (tekoälyllä luotu kuva)."
 category: "Ideat"
 tags: ["Äänimuistiot", "Sanelu", "Tavat"]
 author: patricia

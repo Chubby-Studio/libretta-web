@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Jak uporządkować myśli, gdy w głowie panuje chaos"
 description: "Żeby uporządkować myśli, wyrzuć wszystko na papier albo na głos, podziel na trzy stosy i każdej otwartej sprawie daj następny krok."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Osoba siedzi na krześle w jasnym, pustym pokoju i czyta, obok stołu z jedną odręcznie zapisaną kartką notatek; kartka jest jedyną rzeczą w intensywnym pomarańczu, a w tle kilka innych osób siedzi osobno (obraz wygenerowany przez AI)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Osoba niesie żółty trójkąt w stronę ogromnej tacy z sześcioma przegródkami (obraz wygenerowany przez AI)."
 category: "Jasny umysł"
 tags: ["Stres", "Skupienie", "Metody notowania"]
 author: patricia

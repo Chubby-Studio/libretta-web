@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Apa arti transkripsi di perangkat"
 description: "Saat audio menjadi teks di dalam ponselmu, tidak ada server yang menerimanya. Apa yang berubah untukmu, apa batasannya, dan kapan cloud masuk akal."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Tampak atas meja dengan dua cangkir kopi, tangan, dan buku catatan; di tengahnya, sebuah iPhone berwarna oranye."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Seseorang menulis di meja di dalam ponsel raksasa, di antara dua pohon (gambar dibuat dengan AI)."
 category: "Privasi"
 tags: ["AI di perangkat", "Transkripsi", "iPhone"]
 author: asier

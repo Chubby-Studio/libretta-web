@@ -3,8 +3,8 @@ key: study-out-loud
 title: "Er det bedst at læse højt eller stille, når du studerer?"
 description: "Sig det højt, du skal huske, læs resten stille, og slut af med at forklare det efter hukommelsen uden at kigge. Det siger forskningen i hukommelse."
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "En person står ved en lang væg af reoler på et bibliotek og holder en åben orange notesbog, der dækker ansigtet (AI-genereret billede)."
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "En person oven på en stak kæmpe bøger tegner en orange streg i luften (AI-genereret billede)."
 category: "Studier"
 tags: ["Studerende", "Hukommelse", "Noteteknikker"]
 author: patricia

@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Balss piezīmes, kuras tu tiešām pārlasi"
 description: "Balss piezīme, kuru neviens neklausās, ir pazaudēts atgādinājums. Trīs ieradumi, lai iediktētu idejas, kuras vēlāk atradīsi, sapratīsi un izmantosi."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Cilvēks raksta klēpjdatorā pie virtuves galda pretgaismā; uz priekšējā galda ar ekrānu uz leju guļ oranžs iPhone."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Cilvēks izvelk kartīti no milzīgas kartotēkas atvilktnes (ar MI ģenerēts attēls)."
 category: "Idejas"
 tags: ["Balss piezīmes", "Diktēšana", "Paradumi"]
 author: patricia

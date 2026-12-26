@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Slik tar du opp et møte uten å miste samtalen"
 description: "Å ta notater og lytte samtidig fungerer ikke. Slik forbereder, tar opp og går du gjennom et møte, så du går derfra med beslutninger og ikke en time med lyd."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Fire personer jobber stille ved et langt bord i et rom med store vinduer; i forgrunnen en tom stol i oransje."
-imageCaption: "Stolen til den som lytter. Hvis du tar opp, trenger ingen å sitte der."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Tre bittesmå personer prater mens de sitter på skålen til en gigantisk kaffekopp (KI-generert bilde)."
 category: "Møter"
 tags: ["Transkripsjon", "Taleopptak", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Skriv bare ned det lyden ikke kommer til å fange.
 
 > Det beste møtenotatet får plass på én skjerm. Resten er lyden.
 
-![To personer snakker sammen på hver sin side av et bord; mellom dem en bordmikrofon i oransje.](../../../assets/blog/manos-microfono.png)
+![To personer snakker sammen på hver sin side av et bord; mellom dem en bordmikrofon i oransje.](../../../assets/blog/microfono-en-la-mesa.webp)
 *En mikrofon midt på bordet fanger opp begge like godt.*
 
 ## Etterpå: fra en time med lyd til fem linjer

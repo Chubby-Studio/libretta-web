@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Ce que signifie la transcription sur l'appareil"
 description: "Quand l'audio devient texte dans votre téléphone, aucun serveur ne le reçoit. Ce qui change pour vous, ses limites et quand le cloud a du sens."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Vue du dessus d'une table avec deux tasses de café, des mains et un carnet ; au centre, un iPhone orange."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Une personne écrit à une table dans un téléphone géant, entre deux arbres (image générée par IA)."
 category: "Confidentialité"
 tags: ["IA sur l'appareil", "Transcription", "iPhone"]
 author: asier

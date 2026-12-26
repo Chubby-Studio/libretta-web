@@ -3,8 +3,8 @@ key: focus-better
 title: "Kif tikkonċentra aħjar: lista waħda għal kull distrazzjoni"
 description: "Biex tikkonċentra aħjar, żomm lista ħdejk. Meta jiġik ħsieb jew xogħol ieħor, iktbu fi ftit kliem u kompli. Qabel tieqaf, ikteb minn fejn se tkompli."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Persuna bilqiegħda fuq siġġu f'kamra mdawla u vojta qed taqra ktieb li żżomm quddiem wiċċha, b'xi nies oħra jaqraw jew jiktbu fl-isfond; fil-quddiem iPhone mqiegħed wiċċu 'l isfel fuq mejda, l-unika ħaġa oranġjo qawwi (stampa ġġenerata bl-IA)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Persuna taqra fuq mejda żgħira fiċ-ċirku tad-dawl ta' lampa ġganteska; barra minnu hemm ajruplani tal-karti (immaġni ġġenerata bl-IA)."
 category: "Produttività"
 tags: ["Konċentrazzjoni", "Drawwiet", "Metodi biex tieħu n-noti"]
 author: asier

@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Dlaczego prokrastynujemy? To nie lenistwo"
 description: "Dlaczego prokrastynujemy? By ulżyć sobie w dyskomforcie, jaki budzi zadanie, a nie z lenistwa. Co mówią badania i pięć sposobów, by łatwiej zacząć."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Czarno-białe pomieszczenie ze światłem z okna; na pierwszym planie zamknięta pomarańczowa teczka na pustym stole, a w tle osoba siedząca w fotelu, odwrócona w inną stronę, z twarzą w cieniu (obraz wygenerowany przez AI)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Osoba oddala się od teczki wysokiej jak budynek (obraz wygenerowany przez AI)."
 category: "Produktywność"
 tags: ["Nawyki", "Skupienie", "ADHD"]
 author: asier

@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Dictafoon op de iPhone: maximale opnametijd en wat hem stopt"
 description: "Apple stelt geen tijdslimiet aan Dictafoon: de vrije ruimte bepaalt het. Hoeveel een uur opname inneemt, wat de opname kan stoppen en hoe je je voorbereidt."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Een oranje iPhone ligt met het scherm naar beneden op de voorgrond op een lange tafel; op de achtergrond zitten in tegenlicht en onscherp meerdere mensen aan beide kanten (door AI gegenereerde afbeelding)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Een piepklein persoon staat bij het uiteinde van een reusachtige rol oranje tape (met AI gemaakte afbeelding)."
 category: "Apple-handleidingen"
 tags: ["Dictafoon", "iPhone", "Transcriptie"]
 author: asier

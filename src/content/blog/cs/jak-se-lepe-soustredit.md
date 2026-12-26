@@ -3,8 +3,8 @@ key: focus-better
 title: "Jak se lépe soustředit: jeden seznam na každé rozptýlení"
 description: "Jak se lépe soustředit? Mějte vedle sebe seznam. Napadne vás myšlenka nebo úkol? Zapište ho pár slovy a pokračujte. Než skončíte, poznamenejte si, kde navázat."
 date: 2026-12-20
-image: ../en/how-to-focus-better.png
-imageAlt: "Člověk sedí na židli ve světlé, prázdné místnosti a čte knihu, kterou drží před obličejem, v pozadí několik dalších lidí čte nebo píše; v popředí leží na stole iPhone obrazovkou dolů, jediná věc v sytě oranžové barvě (obrázek vytvořený pomocí AI)."
+image: ../../../assets/blog/focus-better.webp
+imageAlt: "Člověk čte u stolku v kruhu světla obrovské lampy; mimo něj leží papírové vlaštovky (obrázek vytvořený pomocí AI)."
 category: "Produktivita"
 tags: ["Soustředění", "Návyky", "Metody psaní poznámek"]
 author: asier

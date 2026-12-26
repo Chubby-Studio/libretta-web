@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Notițe vocale pe care chiar le recitești"
 description: "O notiță vocală pe care n-o ascultă nimeni e un memento pierdut. Trei obiceiuri ca să dictezi idei pe care apoi să le poți găsi, înțelege și folosi."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "O persoană scrie pe un laptop la o masă de bucătărie în contralumină; pe masa din față, un iPhone cu ecranul în jos, portocaliu."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "O persoană scoate o fișă dintr-un sertar uriaș pentru fișe (imagine generată cu IA)."
 category: "Idei"
 tags: ["Dictafon", "Dictare", "Obiceiuri"]
 author: patricia

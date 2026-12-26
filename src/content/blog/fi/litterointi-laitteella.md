@@ -3,8 +3,8 @@ key: transcribir-en-el-dispositivo
 title: "Mitä litterointi laitteella tarkoittaa"
 description: "Kun ääni muuttuu tekstiksi puhelimesi sisällä, mikään palvelin ei vastaanota sitä. Mitä se muuttaa sinulle, mitkä ovat rajat ja milloin pilvi on järkevä."
 date: 2026-11-09
-image: ../../../assets/blog/mesa-iphone-cenital.png
-imageAlt: "Pöytä ylhäältä kuvattuna: kaksi kahvikuppia, käsiä ja muistikirja; keskellä oranssi iPhone."
+image: ../../../assets/blog/transcribir-en-el-dispositivo.webp
+imageAlt: "Ihminen kirjoittaa pöydän ääressä jättiläismäisen puhelimen sisällä kahden puun välissä (tekoälyllä luotu kuva)."
 category: "Yksityisyys"
 tags: ["Laitteella toimiva tekoäly", "Litterointi", "iPhone"]
 author: asier

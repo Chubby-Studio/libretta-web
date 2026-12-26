@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Memo Suara iPhone: berapa lama bisa merekam"
 description: "Apple tidak membatasi durasi Memo Suara, ruang kosong yang menentukan. Berapa ukuran rekaman satu jam, apa yang bisa menghentikannya, dan cara menyiapkannya."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "iPhone oranye tertelungkup di latar depan di atas meja panjang; di latar belakang, melawan cahaya dan tidak fokus, beberapa orang duduk di kedua sisi (gambar buatan AI)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Seseorang yang mungil berdiri di ujung gulungan pita oranye raksasa (gambar dibuat dengan AI)."
 category: "Panduan Apple"
 tags: ["Memo Suara", "iPhone", "Transkripsi"]
 author: asier

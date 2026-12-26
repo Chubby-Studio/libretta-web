@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Cara mengingat apa yang dibaca, menurut riset tentang memori
 description: "Cara mengingat apa yang dibaca: tutup bukunya, ingat kembali isinya dengan kata-katamu sendiri, lalu ulangi beberapa hari kemudian."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Seseorang duduk sendirian di kursi hitam di ruangan kosong yang terang, menyilangkan kaki, dan memegang buku catatan terbuka di depan wajahnya; buku catatan itu satu-satunya benda berwarna oranye terang (gambar buatan AI).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Seseorang berjalan di atas pembatas buku raksasa dan meninggalkan jejak kaki (gambar dibuat dengan AI)."
 category: Belajar
 tags: [Ingatan, Metode mencatat, Pelajar]
 author: patricia

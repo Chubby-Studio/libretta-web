@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Röstmemon i iPhone: så länge kan du spela in"
 description: "Apple sätter ingen tidsgräns för Röstmemon, det är det lediga utrymmet som styr. Så mycket tar en timme, det här kan avbryta och så förbereder du dig."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "En orange iPhone ligger med skärmen nedåt i förgrunden på ett långt bord; i bakgrunden sitter flera personer på båda sidor, i motljus och ur fokus (AI-genererad bild)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "En pytteliten person står vid änden av en jättelik rulle orange tejp (AI-genererad bild)."
 category: "Apple-guider"
 tags: ["Röstmemon", "iPhone", "Transkribering"]
 author: asier

@@ -3,9 +3,8 @@ key: grabar-reuniones
 title: "Cara merakam mesyuarat tanpa terlepas perbualan"
 description: "Mencatat sambil mendengar tidak menjadi. Cara menyediakan, merakam dan menyemak mesyuarat supaya anda keluar dengan keputusan, bukan rakaman sejam."
 date: 2026-11-23
-image: ../../../assets/blog/equipo-silla-vacia.png
-imageAlt: "Empat orang bekerja dengan senyap di meja panjang dalam bilik bertingkap besar; di latar depan, sebuah kerusi kosong berwarna oren."
-imageCaption: "Kerusi orang yang mendengar. Jika anda merakam, tiada siapa perlu duduk di situ."
+image: ../../../assets/blog/grabar-reuniones.webp
+imageAlt: "Tiga orang kecil berbual sambil duduk di atas piring cawan kopi gergasi (imej dijana AI)."
 category: "Mesyuarat"
 tags: ["Transkripsi", "Memo Suara", "iPhone"]
 author: asier
@@ -51,7 +50,7 @@ Catat hanya apa yang tidak akan ditangkap rakaman.
 
 > Nota mesyuarat terbaik muat dalam satu skrin. Selebihnya ada dalam audio.
 
-![Dua orang berbual di dua sisi meja; di antara mereka, sebuah mikrofon meja berwarna oren.](../../../assets/blog/manos-microfono.png)
+![Dua orang berbual di dua sisi meja; di antara mereka, sebuah mikrofon meja berwarna oren.](../../../assets/blog/microfono-en-la-mesa.webp)
 *Mikrofon di tengah meja menangkap kedua-duanya sama baik.*
 
 ## Selepas itu: daripada sejam audio kepada lima baris

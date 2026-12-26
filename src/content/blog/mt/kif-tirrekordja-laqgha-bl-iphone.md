@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Kif tirrekordja laqgħa wiċċ imb'wiċċ bl-iPhone
 description: "Kif tirrekordja laqgħa wiċċ imb'wiċċ bl-iPhone: Memos tal-Vuċi, Notes jew app li tieħu n-noti minflokok, u fejn tpoġġi t-telefon."
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Żewġ persuni madwar mejda tal-injam meqjusa minn fuq, jidhru biss idejhom u dirgħajhom; waħda tikteb f'kwadern bl-ispirali, l-oħra żżomm kikkra kafè, u bejniethom hemm telefon wiċċu 'l isfel, l-uniku ħaġa oranġjo qawwi (stampa ġġenerata bl-IA).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Erba' persuni jitkellmu madwar mejda tonda enormi b'telefon żgħir fin-nofs (immaġni ġġenerata bl-IA)."
 category: Laqgħat
 tags: [iPhone, Memos tal-Vuċi, Traskrizzjoni]
 author: patricia

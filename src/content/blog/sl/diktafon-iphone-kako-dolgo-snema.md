@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Diktafon na iPhonu: kako dolgo snema in kaj ga ustavi"
 description: "Apple za Diktafon ne navaja časovne omejitve, odloča prosti prostor. Koliko zasede ura posnetka, kaj ga lahko prekine in kako se pripravite na dolgo snemanje."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Oranžen iPhone z zaslonom navzdol v ospredju na dolgi mizi; v ozadju v protisvetlobi in neostro na obeh straneh sedi več ljudi (slika, ustvarjena z umetno inteligenco)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Drobna oseba stoji ob koncu velikanskega zvitka oranžnega traku (slika, ustvarjena z UI)."
 category: "Vodniki za Apple"
 tags: ["Diktafon", "iPhone", "Prepis"]
 author: asier

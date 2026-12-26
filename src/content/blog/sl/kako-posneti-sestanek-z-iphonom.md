@@ -3,8 +3,8 @@ key: record-meeting-iphone
 title: Kako posneti sestanek v živo z iPhonom
 description: "Kako posneti sestanek v živo z iPhonom: Diktafon, Beležke ali aplikacija, ki si zapiske dela namesto vas, in kam položiti telefon."
 date: 2026-12-17
-image: ../en/how-to-record-a-meeting-on-iphone.png
-imageAlt: Dve osebi za leseno mizo, gledani od zgoraj, vidijo se le roke in podlakti; ena piše v zvezek s spiralo, druga drži skodelico kave, med njima pa leži telefon z zaslonom navzdol, edini predmet v živo oranžni barvi (slika, ustvarjena z umetno inteligenco).
+image: ../../../assets/blog/record-meeting-iphone.webp
+imageAlt: "Štirje ljudje se pogovarjajo okoli ogromne okrogle mize z majhnim telefonom na sredini (slika, ustvarjena z UI)."
 category: Sestanki
 tags: [iPhone, Diktafon, Prepis]
 author: patricia

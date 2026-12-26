@@ -3,8 +3,8 @@ key: organize-ideas-before-speaking
 title: "Organiza tus ideas antes de hablar: una frase y tres puntos"
 description: "Para organizar tus ideas antes de hablar, decide la frase que quieres que recuerden, elige tres puntos que la sostengan y ensáyalo una vez en voz alta."
 date: 2026-12-22
-image: ./como-organizar-tus-ideas-antes-de-hablar.png
-imageAlt: Una persona de espaldas, de pie en una sala de reuniones vacía con filas de sillas, sostiene en la mano una hoja de notas en naranja (imagen generada con IA).
+image: ../../../assets/blog/organize-ideas-before-speaking.webp
+imageAlt: "Una persona, de pie en la primera de cuatro piedras redondas enormes, mira hacia las siguientes (imagen generada con IA)."
 category: Comunicación
 tags: [Hablar en público, Métodos de toma de notas, Carrera profesional]
 author: patricia

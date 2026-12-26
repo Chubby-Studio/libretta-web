@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Kāpēc mēs atliekam darbus? Tas nav slinkums"
 description: "Kāpēc mēs atliekam darbus? Lai atvieglotu nepatīkamo sajūtu, ko rada uzdevums, nevis slinkuma dēļ. Ko saka pētījumi un pieci veidi, kā vieglāk sākt."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Melnbalta istaba ar gaismu no loga; priekšplānā aizvērta oranža mape uz tukša galda, bet fonā atzveltnes krēslā sēdošs cilvēks, kas novērsies uz otru pusi un kura seja ir ēnā (MI radīts attēls)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Cilvēks iet prom no mapes, kas ir augsta kā ēka (ar MI ģenerēts attēls)."
 category: "Produktivitāte"
 tags: ["Paradumi", "Koncentrēšanās", "UDHS"]
 author: asier

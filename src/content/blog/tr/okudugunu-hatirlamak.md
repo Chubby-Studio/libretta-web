@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Okuduğunu hatırlamak için ne yapmalı? Bellek araştırmalarına göre
 description: "Okuduğunu hatırlamak için kitabı kapat, içeriği kendi sözlerinle hatırla ve birkaç gün sonra ona geri dön. Tekrar okumak az işe yarar."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Boş ve aydınlık bir odada siyah bir sandalyede tek başına bacak bacak üstüne atmış oturan bir kişi, yüzünün önünde açık bir defter tutuyor; defter canlı turuncu olan tek şey (yapay zekâyla üretilmiş görsel).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Bir kişi dev bir kitap ayracının üzerinde yürüyor ve ayak izleri bırakıyor (yapay zekâyla üretilmiş görsel)."
 category: Ders çalışma
 tags: [Hafıza, Not alma yöntemleri, Öğrenciler]
 author: patricia

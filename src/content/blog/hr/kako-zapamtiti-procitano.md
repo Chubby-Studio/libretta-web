@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Kako zapamtiti pročitano, prema istraživanjima pamćenja
 description: "Da biste zapamtili pročitano, zatvorite knjigu, prisjetite se sadržaja svojim riječima i vratite mu se za nekoliko dana. Ponovno čitanje malo pomaže."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Osoba sjedi sama na crnoj stolici u praznoj, svijetloj prostoriji, prekriženih nogu, i drži otvorenu bilježnicu ispred lica; bilježnica je jedino u žarko narančastoj boji (slika generirana umjetnom inteligencijom).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Osoba hoda po golemoj knjižnoj oznaci i ostavlja otiske stopala (slika izrađena umjetnom inteligencijom)."
 category: Učenje
 tags: [Pamćenje, Metode bilježenja, Studenti]
 author: patricia

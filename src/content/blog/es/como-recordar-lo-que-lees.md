@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: "Cómo recordar lo que lees, según la ciencia de la memoria"
 description: Releer y subrayar parecen estudiar, pero ayudan poco. Para recordar lo que lees, cierra el libro, recuérdalo con tus palabras y vuelve a él unos días después.
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Una persona sentada sola en una silla negra en una sala vacía y luminosa, con las piernas cruzadas, sostiene un cuaderno abierto delante de la cara; el cuaderno es lo único en naranja intenso (imagen generada con IA).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Una persona camina sobre un marcapáginas gigante y deja sus huellas (imagen generada con IA)."
 category: Estudio
 tags: [Memoria, Métodos de toma de notas, Estudiantes]
 author: patricia

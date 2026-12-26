@@ -3,8 +3,8 @@ key: notas-de-voz
 title: "Hlasové poznámky, ku ktorým sa naozaj vraciate"
 description: "Hlasová poznámka, ktorú nikto nepočúva, je stratená pripomienka. Tri návyky, ako diktovať nápady, ktoré potom nájdete, pochopíte a využijete."
 date: 2026-11-16
-image: ../../../assets/blog/cocina-iphone-a.png
-imageAlt: "Človek píše na notebooku pri kuchynskom stole v protisvetle; na stole vpredu leží iPhone displejom nadol, oranžový."
+image: ../../../assets/blog/notas-de-voz.webp
+imageAlt: "Človek vyťahuje kartičku z obrovskej kartotéky (obrázok vytvorený pomocou AI)."
 category: "Nápady"
 tags: ["Diktafón", "Diktovanie", "Návyky"]
 author: patricia

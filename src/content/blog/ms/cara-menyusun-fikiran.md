@@ -3,8 +3,8 @@ key: organize-your-thoughts
 title: "Cara menyusun fikiran apabila kepala terasa serabut"
 description: "Cara menyusun fikiran: keluarkan semuanya di atas kertas atau dengan suara, asingkan kepada tiga longgokan dan beri setiap urusan satu langkah seterusnya."
 date: 2026-12-19
-image: ../en/how-to-organize-your-thoughts.png
-imageAlt: "Seseorang duduk di atas kerusi dalam bilik yang terang dan lapang sambil membaca, di sebelah meja dengan sehelai kertas nota tulisan tangan; kertas itu satu-satunya benda berwarna oren terang, dan di latar belakang beberapa orang lain duduk berasingan (imej dijana AI)."
+image: ../../../assets/blog/organize-your-thoughts.webp
+imageAlt: "Seseorang membawa segi tiga kuning ke arah kotak gergasi dengan enam petak (imej dijana AI)."
 category: "Minda jernih"
 tags: ["Tekanan", "Fokus", "Kaedah mencatat nota"]
 author: patricia

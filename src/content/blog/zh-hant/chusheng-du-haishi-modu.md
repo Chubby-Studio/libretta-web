@@ -3,8 +3,8 @@ key: study-out-loud
 title: "學習時出聲讀好還是默讀好？記憶研究這樣說"
 description: "要記住的內容讀出聲，其餘的默讀，最後闔上筆記，不看書憑記憶講一遍。出聲讀和默讀哪個記得更牢，來看看記憶研究怎麼說，以及具體怎麼做。"
 date: 2026-12-24
-image: ../es/estudiar-en-voz-alta-o-en-silencio.png
-imageAlt: "圖書館裡，一個人站在一長排書架旁，手裡打開的橘色筆記本遮住了臉（AI 生成圖片）。"
+image: ../../../assets/blog/study-out-loud.webp
+imageAlt: "一個人站在一疊巨大的書上，在空中畫出一條橘色的線（AI 生成的圖片）。"
 category: "學習"
 tags: ["學生", "記憶", "筆記方法"]
 author: patricia

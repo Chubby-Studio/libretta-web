@@ -3,8 +3,8 @@ key: stop-procrastinating
 title: "Perché procrastiniamo: non è pigrizia, è evitare un disagio"
 description: "Perché procrastiniamo? Per alleviare il disagio che ci dà un compito, non per pigrizia. Cosa dice la ricerca e cinque modi per iniziare con meno fatica."
 date: 2026-12-23
-image: ../es/por-que-procrastinamos.png
-imageAlt: "Una stanza in bianco e nero con la luce di una finestra; in primo piano una cartella arancione chiusa su un tavolo vuoto e, sullo sfondo, una persona seduta in poltrona, girata dall'altra parte e con il viso in ombra (immagine generata con IA)."
+image: ../../../assets/blog/stop-procrastinating.webp
+imageAlt: "Una persona si allontana da una cartella alta come un palazzo (immagine generata con IA)."
 category: "Produttività"
 tags: ["Abitudini", "Concentrazione", "ADHD"]
 author: asier

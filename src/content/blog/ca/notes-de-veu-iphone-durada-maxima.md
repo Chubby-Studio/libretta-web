@@ -3,8 +3,8 @@ key: voice-memos-max-length
 title: "Notes de veu a l'iPhone: durada màxima i què la talla"
 description: "Apple no posa cap límit de durada a Notes de veu: mana l'espai lliure. Quant ocupa una hora de gravació, què la pot tallar i com preparar-la."
 date: 2026-12-25
-image: ../es/cuanto-graba-notas-de-voz-iphone.png
-imageAlt: "Un iPhone taronja de cap per avall en primer terme sobre una taula allargada; al fons, a contrallum i desenfocades, diverses persones assegudes a banda i banda (imatge generada amb IA)."
+image: ../../../assets/blog/voice-memos-max-length.webp
+imageAlt: "Una persona diminuta davant de l'extrem d'un rotlle gegant de cinta taronja (imatge generada amb IA)."
 category: "Guies d'Apple"
 tags: ["Notes de veu", "iPhone", "Transcripció"]
 author: asier

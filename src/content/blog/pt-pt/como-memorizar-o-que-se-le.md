@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: Como memorizar o que se lê, segundo a investigação sobre memória
 description: "Para memorizar o que lê, feche o livro, recorde o conteúdo pelas suas palavras e volte a ele alguns dias depois. Reler e sublinhar ajudam pouco."
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: Uma pessoa sentada sozinha numa cadeira preta, numa sala vazia e luminosa, de pernas cruzadas, segura um caderno aberto à frente da cara; o caderno é a única coisa em laranja forte (imagem gerada por IA).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "Uma pessoa caminha sobre um marcador de livros gigante e deixa as suas pegadas (imagem gerada com IA)."
 category: Estudo
 tags: [Memória, Métodos de tomar notas, Estudantes]
 author: patricia

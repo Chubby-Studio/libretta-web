@@ -3,8 +3,8 @@ key: remember-what-you-read
 title: 읽은 내용 기억하는 법, 기억 연구가 말해 주는 것
 description: 다시 읽기와 형광펜 긋기는 공부하는 느낌을 주지만 효과는 작습니다. 읽은 내용을 기억하려면 책을 덮고 내 말로 떠올린 뒤, 며칠 후에 다시 돌아오세요.
 date: 2026-12-18
-image: ../en/how-to-remember-what-you-read.png
-imageAlt: 텅 빈 밝은 방에서 검은 의자에 홀로 다리를 꼬고 앉은 사람이 펼친 노트를 얼굴 앞에 들고 있다. 선명한 주황색은 노트뿐이다 (AI 생성 이미지).
+image: ../../../assets/blog/remember-what-you-read.webp
+imageAlt: "거대한 책갈피 위를 걸으며 발자국을 남기는 사람 (AI로 생성한 이미지)."
 category: 공부
 tags: [기억력, 필기법, 학생]
 author: patricia
