@@ -25,6 +25,7 @@
      hairlines in Grey 200. Grey 700 stays as a name for the ink of reading text. */
   --grey-700: #0A0A0A;
   --grey-500: #6B6B70;
+  --read: #57575C;
   --grey-400: #8E8E93;
   --grey-300: #E6E6E9;
   --grey-100: #F2F2F4;
@@ -45,6 +46,7 @@
     --ink: #FFFFFF;
     --grey-700: #FFFFFF;
     --grey-500: #A1A1A6;
+    --read: #B4B4B9;
     --grey-400: #6B6B70;
     --grey-300: rgb(255 255 255 / 0.12);
     --grey-100: #1C1C1E;
@@ -1171,3 +1173,49 @@ header.bar { position: fixed; z-index: 30; inset: 0 0 auto; height: var(--bar-h)
 [dir="rtl"] .all .arrow { transform: scaleX(-1); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) { .all a:hover .arrow { translate: 0.1875rem 0; } [dir="rtl"] .all a:hover .arrow { translate: -0.1875rem 0; } }
 @media (max-width: 39.99rem) { .all a { width: 100%; } }
+
+/* The contents of a post at hand while it is read on a phone or a tablet: one small piece at the foot of
+   the window, in the colour of the drawing, with the section being read. It grows from where it is
+   touched and moves as the app does (LibrettaMotion): what arrives bounces, what opens is smooth.
+   Only the clip and transforms move, so opening it never lays the page out again. */
+.guide { --smooth: 0.5s linear(0, 0.033, 0.109, 0.206, 0.309, 0.409, 0.501, 0.584, 0.656, 0.718, 0.77, 0.813, 0.849, 0.879, 0.903, 0.922, 0.938, 0.951, 0.961, 0.969, 0.976, 0.981, 0.985, 0.988, 0.991, 0.993, 0.994, 0.996, 1); --bounce: 0.8s linear(0, 0.054, 0.182, 0.341, 0.504, 0.652, 0.776, 0.874, 0.945, 0.994, 1.025, 1.04, 1.046, 1.045, 1.039, 1.032, 1.025, 1.018, 1.012, 1.007, 1.003, 1.001, 0.999, 0.998, 0.998, 0.998, 0.998, 0.998, 1); --row: 3.25rem; --w: min(100vw - 2rem, 26rem); --c: min(var(--w), 19rem); --side: calc((var(--w) - var(--c)) / 2); --shift: var(--side);
+  position: fixed; z-index: 20; inset-inline: 0; bottom: calc(max(1rem, env(safe-area-inset-bottom)) + var(--lift, 0px)); margin-inline: auto; width: var(--w); display: flex; flex-direction: column-reverse; background: var(--mark); color: var(--on-mark); font-size: var(--label);
+  clip-path: inset(calc(100% - var(--row)) var(--side) 0 round 1.625rem); visibility: hidden; translate: 0 calc(var(--row) + 2rem); -webkit-user-select: none; user-select: none; }
+.guide.here { visibility: visible; translate: 0 0; }
+.guide.open { clip-path: inset(0 0 0 round 1.75rem); }
+[dir="rtl"] .guide { --shift: calc(-1 * var(--side)); }
+.guide button { flex: none; align-self: center; display: flex; align-items: center; gap: 0.75rem; width: var(--c); height: var(--row); padding: 0 1.5rem; border: 0; background: none; color: inherit; font: 600 var(--label)/1.3 var(--sans); text-align: start; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.guide .now { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.guide .count { flex: none; font-weight: 500; font-variant-numeric: tabular-nums; }
+.guide .turn { flex: none; width: 0.75rem; height: 0.75rem; fill: none; stroke: currentColor; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
+.guide.open .now { translate: calc(-1 * var(--shift)) 0; }
+.guide.open :is(.count, .turn) { translate: var(--shift) 0; }
+.guide.open .turn { rotate: 180deg; }
+.guide ol { visibility: hidden; max-height: min(60svh, 30rem); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; padding: 0.625rem 0.625rem 0; }
+.guide.open ol { visibility: visible; }
+.guide li + li { margin-top: 0.125rem; }
+.prose h2[tabindex="-1"]:focus { outline: none; }
+.contents .guide a { display: flex; align-items: center; min-height: 2.75rem; padding: 0.5rem 0.875rem; border-radius: 1.125rem; color: inherit; line-height: 1.3; }
+.contents .guide a:is([aria-current], :active) { background: color-mix(in srgb, currentColor 16%, transparent); }
+@media (hover: hover) { .contents .guide a:hover { background: color-mix(in srgb, currentColor 10%, transparent); } }
+.contents .guide :is(a, button):focus-visible { outline: 2px solid currentColor; outline-offset: -4px; border-radius: 1.375rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .guide { scale: 1; transition: clip-path var(--smooth), translate var(--smooth), visibility 0s 0.5s, scale 0.15s ease-out; }
+  .guide.here { transition: clip-path var(--smooth), translate var(--bounce), visibility 0s, scale 0.15s ease-out; }
+  .guide:not(.open):has(button:active) { scale: 0.97; }
+  .guide :is(.now, .count, .turn) { transition: translate var(--smooth), rotate var(--smooth); }
+  .guide ol { transition: visibility 0s 0.5s; }
+  .guide.open ol { transition-delay: 0s; }
+}
+@media (max-width: 75.99rem) and (scripting: enabled) {
+  .post > .contents { margin: 0; background: none; }
+  .contents > details { display: none; }
+}
+@media (min-width: 76rem) { .guide { display: none; } }
+@media print { .guide { display: none; } }
+
+/* What is read runs in grey, a step darker than a caption; the titles, the bold words and the links stay
+   in ink, so a page can be skimmed by them. */
+:is(.prose, .prose > p:first-child, .prose td:not(:first-child), .post .takeaways li, .faq details p) { color: var(--read); }
+.post :is(.prose, .takeaways, .faq) :is(strong, b, a):not(.cta *) { color: var(--ink); }
+.post .prose blockquote:not(:has(> p:first-child > strong:first-child)) :is(strong, b, a) { color: inherit; }
