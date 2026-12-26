@@ -28,79 +28,92 @@ Firma: Asier (`asier`) o Patricia (`patricia`), alternando. Donde pone «cualqui
 | 16 | vie 1 ene | Diario | `journaling-benefits` | What journaling does for you, according to research | global | A | Patricia | pendiente |
 | 17 | sáb 2 ene | Productividad | `back-to-work-after-holidays` | Back to work after the holidays: a first-day plan to pick up where you left off | global | A | Asier | pendiente |
 | 18 | dom 3 ene | Comunicación | `better-listener` | 7 habits of good listeners (and how to remember what was said) | global | A | Patricia | pendiente |
-| 19 | lun 4 ene | Reuniones | `meeting-summary` | Meeting summary template: three examples you can copy | global | A | Patricia | pendiente |
-| 20 | mar 5 ene | Estudio | `memorize-for-exam` | Memorizing for an exam: six techniques that work, and two that don't | global | A | Patricia | pendiente |
-| 21 | mié 6 ene | Mente clara | `name-your-emotions` | Why putting feelings into words helps | global | A | Patricia | pendiente |
-| 22 | jue 7 ene | Productividad | `plan-your-day` | Plan your workday in five minutes | global | A | Patricia | pendiente |
+| 19 | lun 4 ene | Guías de Apple | `transcribe-voice-memos` | How to transcribe Voice Memos on iPhone | global | A | Asier | pendiente |
+| 20 | mar 5 ene | Reuniones | `meeting-summary` | Meeting summary template: three examples you can copy | global | A | Patricia | pendiente |
+| 21 | mié 6 ene | Guías de Apple | `voice-memos-not-syncing` | Voice Memos not syncing between iPhone, Mac and Watch: what to check first | global | A | Asier | pendiente |
+| 22 | jue 7 ene | Estudio | `memorize-for-exam` | Memorizing for an exam: six techniques that work, and two that don't | global | A | Patricia | pendiente |
 | 23 | vie 8 ene | Guías de Apple | `where-voice-memos-stored` | Where are Voice Memos stored on iPhone and Mac? | global | A | Asier | pendiente |
-| 24 | sáb 9 ene | Diario | `journaling-beginners` | Journaling for beginners: your first week, day by day | global | A | Patricia | pendiente |
+| 24 | sáb 9 ene | Mente clara | `name-your-emotions` | Why putting feelings into words helps | global | A | Patricia | pendiente |
 | 25 | dom 10 ene | Entrevistas | `transcribe-an-interview` | Transcribing an interview: by hand, with an app or on your device? | global | A | Asier | pendiente |
-| 26 | lun 11 ene | Comunicación | `public-speaking-record` | Get better at public speaking: record yourself | global | A | Asier | pendiente |
-| 27 | mar 12 ene | Estudio | `concentrate-studying` | Can't concentrate when you study? Eight causes and what to do | global | A | Patricia | pendiente |
-| 28 | mié 13 ene | Mente clara | `know-yourself` | How to know yourself better: questions to answer out loud | global | A | Patricia | pendiente |
-| 29 | jue 14 ene | Productividad | `autonomy-at-work` | How to be more autonomous at work | global | A | Asier | pendiente |
-| 30 | vie 15 ene | Reuniones | `adhd-meetings` | ADHD in meetings: stop taking notes and actually listen | global | A | Patricia | pendiente |
-| 31 | sáb 16 ene | Ideas | `ideas-on-a-walk` | Walk to think: why ideas come on a walk, and how to keep them | global | A | Patricia | pendiente |
-| 32 | dom 17 ene | Estudio | `write-less-understand-more` | Write less, understand more: what note-taking research says | global | A | Patricia | pendiente |
-| 33 | lun 18 ene | Reuniones | `client-meeting-notes` | Client meeting notes for freelancers: what to capture | global | A | Patricia | pendiente |
-| 34 | mar 19 ene | Estudio | `feynman-technique` | The Feynman technique: explain it out loud | global | A | Patricia | pendiente |
-| 35 | mié 20 ene | Mente clara | `imposter-syndrome` | Imposter syndrome: what it is and what actually helps | global | A | Asier | pendiente |
-| 36 | jue 21 ene | Productividad | `become-freelancer` | How to become a freelancer: what to organize first | global | A | Asier | pendiente |
-| 37 | vie 22 ene | Guías de Apple | `transcribe-voice-memos` | How to transcribe Voice Memos on iPhone | global | A | Asier | pendiente |
-| 38 | sáb 23 ene | Diario | `voice-journaling` | Voice journaling: how to start and what the research says | global | A | Patricia | pendiente |
-| 39 | dom 24 ene | Guías de Apple | `libretta-vs-voice-memos` | Libretta vs Voice Memos | global | A | Asier | pendiente |
-| 40 | lun 25 ene | Comunicación | `difficult-conversation` | How to prepare a difficult conversation | global | A | Patricia | pendiente |
-| 41 | mar 26 ene | Estudio | `oposiciones-grabar-temas` | Grabarte los temas de la oposición: método paso a paso | local:es | A | Patricia | pendiente |
-| 42 | mié 27 ene | Mente clara | `switch-off-after-work` | How to switch off from work when you get home | global | A | Asier | pendiente |
-| 43 | jue 28 ene | Productividad | `gtd-capture` | Getting Things Done in ten minutes: start with capture | global | A | Asier | pendiente |
-| 44 | vie 29 ene | Reuniones | `one-on-one-prep` | Your 1:1 with your manager: what to bring and what to write down | global | A | Asier | pendiente |
-| 45 | sáb 30 ene | Ideas | `be-more-creative` | How to be more creative at work | global | A | Patricia | pendiente |
-| 46 | dom 31 ene | Notas e IA | `obsidian-voice-notes` | How to add voice notes to Obsidian | global | A | Asier | pendiente |
-| 47 | lun 1 feb | Reuniones | `meeting-notes-no-cloud` | Meeting notes that never leave your device | global | A | Asier | pendiente |
-| 48 | mar 2 feb | Estudio | `learn-faster` | How to learn faster, according to research | global | A | Patricia | pendiente |
-| 49 | mié 3 feb | Mente clara | `mental-load` | Mental load: what it is and how to put it down | global | A | Patricia | pendiente |
-| 50 | jue 4 feb | Productividad | `hacerse-autonomo` | Hacerse autónomo en España: los primeros 90 días | local:es | A | Asier | pendiente |
-| 51 | vie 5 feb | Guías de Apple | `dictate-on-mac` | How to dictate on a Mac: shortcut, settings and tips | global | A | Asier | pendiente |
-| 52 | sáb 6 feb | Diario | `morning-pages` | Morning pages, and the spoken version | global | A | Patricia | pendiente |
-| 53 | dom 7 feb | Reuniones | `libretta-vs-granola` | Libretta vs Granola, for one person | global | A | Asier | pendiente |
-| 54 | lun 8 feb | Comunicación | `job-interview-prep` | Prepare a job interview out loud | global | A | Patricia | pendiente |
-| 55 | mar 9 feb | Estudio | `language-speaking-journal` | Record yourself speaking a language: the transcribe and correct routine | global | A | Patricia | pendiente |
-| 56 | mié 10 feb | Mente clara | `get-unstuck` | Stuck on a problem? Talk it through | global | A | Asier | pendiente |
-| 57 | jue 11 feb | Productividad | `procrastination-adhd` | How to stop procrastinating with ADHD | global | A | Patricia | pendiente |
-| 58 | vie 12 feb | Privacidad | `on-device-vs-cloud` | On-device or cloud transcription: what actually changes | global | A | Asier | pendiente |
-| 59 | sáb 13 feb | Ideas | `organize-ideas-to-write` | How to organize your ideas before writing | global | A | Patricia | pendiente |
-| 60 | dom 14 feb | Entrevistas | `qualitative-transcription` | Transcribing qualitative interviews: verbatim or clean? | global | A | Patricia | pendiente |
-| 61 | lun 15 feb | Reuniones | `follow-up-email-client` | The follow-up email after a client meeting, with examples | global | A | cualquiera | pendiente |
-| 62 | mar 16 feb | Estudio | `transcript-active-recall` | Turn a lecture transcript into active recall questions | global | A | Patricia | pendiente |
-| 63 | mié 17 feb | Mente clara | `stop-overthinking` | How to stop overthinking: get it out of your head | global | A | Patricia | pendiente |
-| 64 | jue 18 feb | Productividad | `week-working-for-yourself` | Organize your week when you work for yourself | global | B | Asier | pendiente |
-| 65 | vie 19 feb | Guías de Apple | `record-in-apple-notes` | Record and transcribe audio in Apple Notes | global | A | cualquiera | pendiente |
-| 66 | sáb 20 feb | Diario | `decision-journal` | How to keep a decision journal | global | A | Asier | pendiente |
-| 67 | dom 21 feb | Reuniones | `stop-taking-notes-in-meetings` | I stopped taking notes in meetings. Here is what I do instead | global | A | Patricia | pendiente |
-| 68 | lun 22 feb | Comunicación | `ask-for-a-raise` | How to ask for a raise: bring your record | global | A | Asier | pendiente |
-| 69 | mar 23 feb | Estudio | `notes-at-university` | How to take notes at university (and not miss the class) | global | A | Patricia | pendiente |
-| 70 | mié 24 feb | Mente clara | `talk-to-yourself-third-person` | Talk to yourself by name: distanced self-talk | global | B | Patricia | pendiente |
-| 71 | jue 25 feb | Productividad | `morning-routine` | A morning routine you will actually keep | global | B | Patricia | pendiente |
-| 72 | vie 26 feb | Reuniones | `founder-meeting-notes` | Meeting notes for founders: what to keep from every call | global | A | Asier | pendiente |
-| 73 | sáb 27 feb | Ideas | `first-draft-by-talking` | Write a first draft by talking | global | A | Patricia | pendiente |
-| 74 | dom 28 feb | Notas e IA | `notes-context-ai-agent` | Give your AI agent the context: notes as files | global | A | Asier | pendiente |
-| 75 | lun 1 mar | Reuniones | `back-to-back-meetings` | Back-to-back meetings? How to remember what each one decided | global | A | Patricia | pendiente |
-| 76 | mar 2 mar | Estudio | `study-notes-adhd` | Study notes with ADHD: capture first, organize later | global | A | Patricia | pendiente |
-| 77 | mié 3 mar | Ideas | `brain-dump-adhd` | Brain dump for ADHD: a voice routine that sticks | global | A | Patricia | pendiente |
-| 78 | jue 4 mar | Productividad | `be-more-disciplined` | Discipline is a system, not willpower | global | B | Asier | pendiente |
-| 79 | vie 5 mar | Guías de Apple | `watch-voice-notes` | Voice notes on Apple Watch: what works | global | A | Asier | pendiente |
-| 80 | sáb 6 mar | Diario | `work-log` | Keep a work log: five minutes at the end of the day | global | A | Asier | pendiente |
-| 81 | dom 7 mar | Ideas | `adhd-voice-notes` | Typing or talking? Why voice notes work for ADHD brains | global | A | Patricia | pendiente |
-| 82 | lun 8 mar | Comunicación | `remember-names` | How to remember names and faces | global | A | Patricia | pendiente |
-| 83 | mar 9 mar | Estudio | `record-online-class` | How to record an online class on Zoom, Meet or Teams | global | A | cualquiera | pendiente |
-| 84 | mié 10 mar | Mente clara | `think-clearly-under-pressure` | How to think clearly under pressure | global | B | Asier | pendiente |
-| 85 | jue 11 mar | Productividad | `pomodoro` | The Pomodoro technique, honestly | global | B | cualquiera | pendiente |
-| 86 | vie 12 mar | Productividad | `ceo-thinking-time` | Thinking time: why CEOs block it and what to do with it | global | A | Asier | pendiente |
-| 87 | sáb 13 mar | Diario | `own-your-journal` | Own your journal: why your entries should be files | global | A | Asier | pendiente |
-| 88 | dom 14 mar | Estudio | `record-a-lecture` | Is recording your lectures worth it? Yes, if you do this afterwards | global | A | Patricia | pendiente |
-| 89 | lun 15 mar | Mente clara | `stop-ruminating-conversations` | Replaying a conversation in your head? How to stop ruminating | global | A | Patricia | pendiente |
-| 90 | mar 16 mar | Ideas | `brain-dump-by-voice` | Brain dump by voice: a 10-minute template | global | A | Patricia | pendiente |
+| 26 | lun 11 ene | Guías de Apple | `voice-memo-transcript-missing` | No transcript in Voice Memos? Why it's missing and how to get one | global | A | Patricia | pendiente |
+| 27 | mar 12 ene | Mente clara | `forget-what-i-was-going-to-say` | Why do I forget what I was going to say? | global | A | Asier | pendiente |
+| 28 | mié 13 ene | Guías de Apple | `recover-deleted-voice-memos` | Deleted a voice memo? Where to look before you pay for an app | global | A | Patricia | pendiente |
+| 29 | jue 14 ene | Productividad | `plan-your-day` | Plan your workday in five minutes | global | A | Asier | pendiente |
+| 30 | vie 15 ene | Guías de Apple | `dictate-on-mac` | How to dictate on a Mac: shortcut, settings and tips | global | A | Patricia | pendiente |
+| 31 | sáb 16 ene | Comunicación | `public-speaking-record` | Get better at public speaking: record yourself | global | A | Asier | pendiente |
+| 32 | dom 17 ene | Diario | `journaling-beginners` | Journaling for beginners: your first week, day by day | global | A | Patricia | pendiente |
+| 33 | lun 18 ene | Guías de Apple | `record-iphone-locked` | Can an iPhone record audio while locked? | global | A | Asier | pendiente |
+| 34 | mar 19 ene | Comunicación | `stop-interrupting-people` | How to stop interrupting people: write it down, then wait | global | A | Patricia | pendiente |
+| 35 | mié 20 ene | Guías de Apple | `voice-memo-to-mp3` | Voice memo to MP3, without uploading it anywhere | global | A | Asier | pendiente |
+| 36 | jue 21 ene | Estudio | `concentrate-studying` | Can't concentrate when you study? Eight causes and what to do | global | A | Patricia | pendiente |
+| 37 | vie 22 ene | Guías de Apple | `dictation-not-working` | iPhone dictation not working? What to check, quickest first | global | A | Asier | pendiente |
+| 38 | sáb 23 ene | Mente clara | `know-yourself` | How to know yourself better: questions to answer out loud | global | A | Patricia | pendiente |
+| 39 | dom 24 ene | Reuniones | `adhd-meetings` | ADHD in meetings: stop taking notes and actually listen | global | A | Asier | pendiente |
+| 40 | lun 25 ene | Guías de Apple | `libretta-vs-voice-memos` | Libretta vs Voice Memos | global | A | Patricia | pendiente |
+| 41 | mar 26 ene | Ideas | `ideas-on-a-walk` | Walk to think: why ideas come on a walk, and how to keep them | global | A | Asier | pendiente |
+| 42 | mié 27 ene | Guías de Apple | `mac-system-audio` | Record your Mac's sound and your microphone at once | global | A | Patricia | pendiente |
+| 43 | jue 28 ene | Estudio | `write-less-understand-more` | Write less, understand more: what note-taking research says | global | A | Asier | pendiente |
+| 44 | vie 29 ene | Guías de Apple | `combine-voice-memos` | Combine voice memos into one file | global | A | Patricia | pendiente |
+| 45 | sáb 30 ene | Mente clara | `switch-off-after-work` | How to switch off from work when you get home | global | A | Asier | pendiente |
+| 46 | dom 31 ene | Reuniones | `client-meeting-notes` | Client meeting notes for freelancers: what to capture | global | A | Patricia | pendiente |
+| 47 | lun 1 feb | Guías de Apple | `record-in-apple-notes` | Record and transcribe audio in Apple Notes | global | A | Asier | pendiente |
+| 48 | mar 2 feb | Estudio | `feynman-technique` | The Feynman technique: explain it out loud | global | A | Patricia | pendiente |
+| 49 | mié 3 feb | Guías de Apple | `muffled-voice-memos` | Why your voice memos sound muffled, and the settings to check | global | A | Asier | pendiente |
+| 50 | jue 4 feb | Diario | `voice-journaling` | Voice journaling: how to start and what the research says | global | A | Patricia | pendiente |
+| 51 | vie 5 feb | Guías de Apple | `airpods-microphone` | AirPods as a microphone: when your recording uses them and when it doesn't | global | A | Asier | pendiente |
+| 52 | sáb 6 feb | Comunicación | `difficult-conversation` | How to prepare a difficult conversation | global | A | Patricia | pendiente |
+| 53 | dom 7 feb | Productividad | `gtd-capture` | Getting Things Done in ten minutes: start with capture | global | A | Asier | pendiente |
+| 54 | lun 8 feb | Guías de Apple | `watch-voice-notes` | Voice notes on Apple Watch: what works | global | A | Patricia | pendiente |
+| 55 | mar 9 feb | Reuniones | `one-on-one-prep` | Your 1:1 with your manager: what to bring and what to write down | global | A | Asier | pendiente |
+| 56 | mié 10 feb | Guías de Apple | `action-button-voice-memo` | Action button to record a voice memo: set it up and test it | global | A | Patricia | pendiente |
+| 57 | jue 11 feb | Estudio | `oposiciones-grabar-temas` | Grabarte los temas de la oposición: método paso a paso | local:es | A | Asier | pendiente |
+| 58 | vie 12 feb | Guías de Apple | `send-long-voice-memo` | A voice memo too long to send: the ways that work | global | A | Patricia | pendiente |
+| 59 | sáb 13 feb | Notas e IA | `obsidian-voice-notes` | How to add voice notes to Obsidian | global | A | Asier | pendiente |
+| 60 | dom 14 feb | Ideas | `be-more-creative` | How to be more creative at work | global | A | Patricia | pendiente |
+| 61 | lun 15 feb | Reuniones | `meeting-notes-no-cloud` | Meeting notes that never leave your device | global | A | Asier | pendiente |
+| 62 | mar 16 feb | Estudio | `learn-faster` | How to learn faster, according to research | global | A | Patricia | pendiente |
+| 63 | mié 17 feb | Reuniones | `libretta-vs-granola` | Libretta vs Granola, for one person | global | A | Asier | pendiente |
+| 64 | jue 18 feb | Mente clara | `mental-load` | Mental load: what it is and how to put it down | global | A | Patricia | pendiente |
+| 65 | vie 19 feb | Privacidad | `on-device-vs-cloud` | On-device or cloud transcription: what actually changes | global | A | Asier | pendiente |
+| 66 | sáb 20 feb | Diario | `morning-pages` | Morning pages, and the spoken version | global | A | Patricia | pendiente |
+| 67 | dom 21 feb | Mente clara | `get-unstuck` | Stuck on a problem? Talk it through | global | A | Asier | pendiente |
+| 68 | lun 22 feb | Comunicación | `job-interview-prep` | Prepare a job interview out loud | global | A | Patricia | pendiente |
+| 69 | mar 23 feb | Reuniones | `follow-up-email-client` | The follow-up email after a client meeting, with examples | global | A | Asier | pendiente |
+| 70 | mié 24 feb | Estudio | `language-speaking-journal` | Record yourself speaking a language: the transcribe and correct routine | global | A | Patricia | pendiente |
+| 71 | jue 25 feb | Productividad | `week-working-for-yourself` | Organize your week when you work for yourself | global | B | Asier | pendiente |
+| 72 | vie 26 feb | Ideas | `organize-ideas-to-write` | How to organize your ideas before writing | global | A | Patricia | pendiente |
+| 73 | sáb 27 feb | Diario | `decision-journal` | How to keep a decision journal | global | A | Asier | pendiente |
+| 74 | dom 28 feb | Productividad | `procrastination-adhd` | How to stop procrastinating with ADHD | global | A | Patricia | pendiente |
+| 75 | lun 1 mar | Comunicación | `ask-for-a-raise` | How to ask for a raise: bring your record | global | A | Asier | pendiente |
+| 76 | mar 2 mar | Entrevistas | `qualitative-transcription` | Transcribing qualitative interviews: verbatim or clean? | global | A | Patricia | pendiente |
+| 77 | mié 3 mar | Reuniones | `founder-meeting-notes` | Meeting notes for founders: what to keep from every call | global | A | Asier | pendiente |
+| 78 | jue 4 mar | Estudio | `transcript-active-recall` | Turn a lecture transcript into active recall questions | global | A | Patricia | pendiente |
+| 79 | vie 5 mar | Notas e IA | `notes-context-ai-agent` | Give your AI agent the context: notes as files | global | A | Asier | pendiente |
+| 80 | sáb 6 mar | Mente clara | `stop-overthinking` | How to stop overthinking: get it out of your head | global | A | Patricia | pendiente |
+| 81 | dom 7 mar | Estudio | `notes-at-university` | How to take notes at university (and not miss the class) | global | A | Asier | pendiente |
+| 82 | lun 8 mar | Reuniones | `stop-taking-notes-in-meetings` | I stopped taking notes in meetings. Here is what I do instead | global | A | Patricia | pendiente |
+| 83 | mar 9 mar | Diario | `work-log` | Keep a work log: five minutes at the end of the day | global | A | Asier | pendiente |
+| 84 | mié 10 mar | Mente clara | `talk-to-yourself-third-person` | Talk to yourself by name: distanced self-talk | global | B | Patricia | pendiente |
+| 85 | jue 11 mar | Estudio | `record-online-class` | How to record an online class on Zoom, Meet or Teams | global | A | Asier | pendiente |
+| 86 | vie 12 mar | Ideas | `first-draft-by-talking` | Write a first draft by talking | global | A | Patricia | pendiente |
+| 87 | sáb 13 mar | Productividad | `ceo-thinking-time` | Thinking time: why CEOs block it and what to do with it | global | A | Asier | pendiente |
+| 88 | dom 14 mar | Reuniones | `back-to-back-meetings` | Back-to-back meetings? How to remember what each one decided | global | A | Patricia | pendiente |
+| 89 | lun 15 mar | Diario | `own-your-journal` | Own your journal: why your entries should be files | global | A | Asier | pendiente |
+| 90 | mar 16 mar | Estudio | `study-notes-adhd` | Study notes with ADHD: capture first, organize later | global | A | Patricia | pendiente |
 | 91 | mié 17 mar | Notas e IA | `markdown-notes` | Why your notes should be plain Markdown files | global | A | Asier | pendiente |
+| 92 | jue 18 mar | Ideas | `brain-dump-adhd` | Brain dump for ADHD: a voice routine that sticks | global | A | Patricia | pendiente |
+| 93 | vie 19 mar | Mente clara | `imposter-syndrome` | Imposter syndrome: what it is and what actually helps | global | A | Asier | pendiente |
+| 94 | sáb 20 mar | Ideas | `adhd-voice-notes` | Typing or talking? Why voice notes work for ADHD brains | global | A | Patricia | pendiente |
+| 95 | dom 21 mar | Productividad | `autonomy-at-work` | How to be more autonomous at work | global | A | Asier | pendiente |
+| 96 | lun 22 mar | Estudio | `record-a-lecture` | Is recording your lectures worth it? Yes, if you do this afterwards | global | A | Patricia | pendiente |
+| 97 | mar 23 mar | Productividad | `become-freelancer` | How to become a freelancer: what to organize first | global | A | Asier | pendiente |
+| 98 | mié 24 mar | Mente clara | `stop-ruminating-conversations` | Replaying a conversation in your head? How to stop ruminating | global | A | Patricia | pendiente |
+| 99 | jue 25 mar | Productividad | `be-more-disciplined` | Discipline is a system, not willpower | global | B | Asier | pendiente |
+| 100 | vie 26 mar | Ideas | `brain-dump-by-voice` | Brain dump by voice: a 10-minute template | global | A | Patricia | pendiente |
+| 101 | sáb 27 mar | Mente clara | `think-clearly-under-pressure` | How to think clearly under pressure | global | B | Asier | pendiente |
+| 102 | dom 28 mar | Comunicación | `remember-names` | How to remember names and faces | global | A | Patricia | pendiente |
+| 103 | lun 29 mar | Productividad | `pomodoro` | The Pomodoro technique, honestly | global | B | Asier | pendiente |
+| 104 | mar 30 mar | Productividad | `morning-routine` | A morning routine you will actually keep | global | B | Patricia | pendiente |
 
 Un hueco se puede cambiar por un tema más fresco (lo decide la tarea de palabras clave y lo apunta abajo), nunca saltar.
 
@@ -111,8 +124,8 @@ Los añaden la escucha (lunes) y las palabras clave (miércoles). Formato: `- [A
 Marcados el 23 dic por las palabras clave con resultados de búsqueda, sin autocompletado (la red del entorno bloquea Google y Bing) y sin volúmenes. «Aparece en» dice en qué idiomas de los probados salen páginas que responden justo a esa búsqueda.
 
 - [A] `back-to-work-after-holidays` · Back to work after the holidays: a first-day plan · Productividad · global · principal: «back to work after the holidays» (es «volver al trabajo después de las vacaciones», de «erster Arbeitstag nach dem Urlaub», it «rientro al lavoro dopo le feste»). Aparece en en, es, de, it, pt y ja; en fr, flojo. Casi todo son notas de prensa con consejos genéricos; [CBS News](https://www.cbsnews.com/news/5-ways-to-ease-back-into-work-after-the-holidays), [Gi Group](https://www.gigroup.it/job-space-affrontare-il-rientro-al-lavoro-dopo-le-feste/). En el calendario, día 17 · 23 dic
-- [A] `forget-what-i-was-going-to-say` · Why do I forget what I was going to say? · Mente clara · global · principal: «why do I forget what I was going to say» (es «por qué se me olvida lo que iba a decir», pt-br «esquecer o que ia falar», it «dimentico quello che stavo per dire»). Aparece en en, es, pt e it; en de y fr sale sobre todo el olvido en general. Responden prensa y divulgación; [The Conversation](https://theconversation.com/curious-kids-why-do-i-sometimes-forget-what-i-was-just-going-to-say-116663), [Focus](https://www.focus.it/comportamento/psicologia/dimentichi-quello-che-stavi-per-dire-ecco-perche). Tiene que decir cuándo conviene consultarlo · 23 dic
-- [A] `stop-interrupting-people` · How to stop interrupting people (with ADHD too): write it down, then wait · Comunicación · global · principal: «how to stop interrupting people» (es «dejar de interrumpir a los demás», fr «arrêter de couper la parole»). Aparece en en y es; en fr, poco. En es se explica por qué pasa y casi nadie dice cómo dejarlo; [Life Skills Advocate](https://lifeskillsadvocate.com/blog/14-tips-for-overcoming-interrupting-with-adhd/), [¡Hola!](https://www.hola.com/estar-bien/20260211883251/personas-interrumpen-a-los-demas-psicologia/). No repetir `better-listener` · 23 dic
+- [A] `forget-what-i-was-going-to-say` · Why do I forget what I was going to say? · Mente clara · global · principal: «why do I forget what I was going to say» (es «por qué se me olvida lo que iba a decir», pt-br «esquecer o que ia falar», it «dimentico quello che stavo per dire»). Aparece en en, es, pt e it; en de y fr sale sobre todo el olvido en general. Responden prensa y divulgación; [The Conversation](https://theconversation.com/curious-kids-why-do-i-sometimes-forget-what-i-was-just-going-to-say-116663), [Focus](https://www.focus.it/comportamento/psicologia/dimentichi-quello-che-stavi-per-dire-ecco-perche). Tiene que decir cuándo conviene consultarlo. En el calendario, día 27 · 23 dic
+- [A] `stop-interrupting-people` · How to stop interrupting people (with ADHD too): write it down, then wait · Comunicación · global · principal: «how to stop interrupting people» (es «dejar de interrumpir a los demás», fr «arrêter de couper la parole»). Aparece en en y es; en fr, poco. En es se explica por qué pasa y casi nadie dice cómo dejarlo; [Life Skills Advocate](https://lifeskillsadvocate.com/blog/14-tips-for-overcoming-interrupting-with-adhd/), [¡Hola!](https://www.hola.com/estar-bien/20260211883251/personas-interrumpen-a-los-demas-psicologia/). No repetir `better-listener`. En el calendario, día 34 · 23 dic
 - [B] `adhd-paralysis` · ADHD paralysis: getting started when you can't · Productividad · global · principal: «ADHD paralysis» (es «parálisis por TDAH»). Aparece en en, muy competido por webs de salud, y en es, con hueco; en de casi no hay páginas propias; [Cleveland Clinic](https://health.clevelandclinic.org/adhd-paralysis), [Child Mind](https://childmind.org/es/articulo/que-es-la-paralisis-por-tdah/). Se acerca a `procrastination-adhd` · 23 dic
 - [B] `self-evaluation-review` · Write your self-evaluation from your own notes · Comunicación · global · principal: «self evaluation examples» (es «autoevaluación laboral ejemplos», de «Selbsteinschätzung schreiben»). Aparece en en, es y de, con intención clara, pero lo copan webs de empleo y de recursos humanos; [Built In](https://builtin.com/articles/self-evaluation-examples), [Karrierebibel](https://karrierebibel.de/selbsteinschaetzung/) · 23 dic
 - [B] `word-of-the-year` · Choose a word for your year · Diario · global · principal: «how to choose a word of the year» (de «Jahresmotto»). Aparece en en, con muchos blogs; en pt y de, poco; en es se mezcla con la palabra del año de los diccionarios; [Gretchen Rubin](https://gretchenrubin.com/articles/your-one-word-theme-2026/), [Viva](https://viva.com.br/carreira-e-educacao/como-escolher-uma-palavra-para-guiar-seu-ano-de-2027.html). Solo vale a final de año, y ya están `year-end-review` y `set-goals-stick` · 23 dic
@@ -154,3 +167,10 @@ Una línea por cambio: fecha, día cambiado, qué sale, qué entra y por qué.
   - `study-out-loud` (fr): el título lleva ahora la palabra clave exacta, «apprendre à voix haute ou en silence», y baja de 65 a 52 caracteres. Medir: posición.
   - `focus-better` (lv): no se toca, para poder compararlo en la próxima pasada.
   - Pendiente: `stop-procrastinating` y `study-out-loud` solo reciben dos enlaces por idioma; les vendrían bien uno o dos más desde artículos nuevos.
+- 26 dic, a petición de Patricia: más dudas concretas de iPhone, Mac y Apple Watch, y antes. Los días 11 a 18 no cambian. Desde el 4 de enero y hasta el 12 de febrero hay tres guías de Apple por semana, intercaladas con los temas humanos, que siguen siendo la mayoría.
+  - Se adelantan `transcribe-voice-memos` (19), `dictate-on-mac` (30), `record-in-apple-notes` (47) y `watch-voice-notes` (54). `where-voice-memos-stored` sigue en el 23.
+  - Entran `voice-memos-not-syncing`, `voice-memo-transcript-missing`, `recover-deleted-voice-memos`, `record-iphone-locked`, `voice-memo-to-mp3`, `dictation-not-working`, `mac-system-audio`, `combine-voice-memos`, `muffled-voice-memos`, `airpods-microphone`, `action-button-voice-memo` y `send-long-voice-memo`. Todas salen en el autocompletado de Google, y en las búsquedas probadas responden sobre todo foros, vendedores de programas o guías antiguas.
+  - Entran también dos candidatos: `forget-what-i-was-going-to-say` (27) y `stop-interrupting-people` (34).
+  - Sale `hacerse-autonomo`: es sobre todo normativa, y no se escriben temas legales. Los más generales y más lejos de la app (`imposter-syndrome`, `autonomy-at-work`, `become-freelancer`, `remember-names`, `think-clearly-under-pressure`, `be-more-disciplined`, `pomodoro` y `morning-routine`) pasan al final.
+  - El calendario llega ahora al 30 de marzo. La firma alterna todos los días.
+  - Para escribirlas: comprobar cada paso en la ayuda de Apple de la versión actual, porque muchas respuestas de los foros son de versiones viejas. `voice-memo-transcript-missing` no repite `transcribe-voice-memos`, y `mac-system-audio` no repite `record-call-mac-no-bot`: se enlazan. `record-iphone-locked` y `mac-system-audio` tratan de cómo se hace, nunca de grabar a escondidas ni de si es legal.
